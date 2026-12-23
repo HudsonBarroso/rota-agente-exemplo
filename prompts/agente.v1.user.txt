@@ -1,0 +1,5 @@
+<caso>
+{{caso}}
+</caso>
+
+Data de hoje: {{data_hoje}}

@@ -1,0 +1,15 @@
+# Versões exatas, com as dependências das dependências: vai ao ar o que foi testado (2026-12-22, Python 3.13).
+fastapi==0.168.4
+uvicorn==0.58.0
+starlette==1.11.2
+pydantic==2.14.4
+pydantic_core==2.50.5
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+click==8.5.1
+h11==0.16.0
+idna==3.22
+opentelemetry-api==1.46.2
+typing_extensions==4.16.0
+typing-inspection==0.4.5

@@ -97,3 +97,5 @@ Chave vazada não se resolve com rollback: crie outra, troque no painel e revogu
 ## Licença e textos de lei
 
 Código sob a licença MIT (`LICENSE`). As fatias de lei vêm do texto compilado do Planalto; veja `ORIGEM-DOS-TEXTOS.md`.
+
+Segunda versão: commit usado para testar o deploy automático e a reversão.

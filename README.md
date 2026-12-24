@@ -2,7 +2,7 @@
 
 Um agente que lê o relato de um cliente, busca nos artigos da LGPD e do Código de Defesa do Consumidor, conta prazos e responde citando a fatia da lei. Este repositório é o serviço da aula 3.8 do Programa Rota: API, limites, contêiner, testes e a avaliação que roda antes de cada deploy.
 
-É um exemplo de estudo. Não é orientação jurídica, e os gabaritos da avaliação não foram revisados por um profissional do direito. O serviço será publicado para medição e retirado do ar no mesmo dia; não há URL aberta para testar. Suba o seu.
+É um exemplo de estudo. Não é orientação jurídica, e os gabaritos da avaliação não foram revisados por um profissional do direito. O serviço foi publicado em 2026-12-23, das 11:15 às 21:00 (horário de Brasília), no plano gratuito do Render, região Virginia, e depois excluído; não há URL aberta para testar. Suba o seu.
 
 ## O que ele recusa
 
@@ -93,6 +93,16 @@ Chave vazada não se resolve com rollback: crie outra, troque no painel e revogu
 ## O que a avaliação sem rede pega
 
 `avaliar_sem_rede.py` roda o código deste commit contra respostas gravadas do modelo. Pega regressão no laço, na política, na recuperação e na régua. Não diz nada sobre um prompt novo ou um modelo novo, que pedem chamadas de verdade. Das 38 execuções gravadas, 34 passam; as 4 que reprovam são conhecidas e estão listadas no arquivo.
+
+## Medidas de 2026-12-23
+
+| Medida | n | p50 | p95 | Máximo |
+|---|---|---|---|---|
+| Partida a frio, com hibernação confirmada | 3 | 12,37 s | não se aplica | 17,52 s |
+| `/saude`, serviço acordado | 20 | 0,20 s | 0,22 s | 0,23 s |
+| Consulta, serviço acordado (respostas 200) | 9 | 7,40 s | não se aplica | 13,62 s |
+
+Uma das 10 consultas voltou com 502 (`falha_externa`). Com menos de 20 medidas, o p95 não se aplica.
 
 ## Licença e textos de lei
 

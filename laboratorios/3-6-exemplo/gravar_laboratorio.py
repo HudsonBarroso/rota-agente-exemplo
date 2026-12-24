@@ -38,12 +38,14 @@ def montar():
         "entrada": f"Caso {CASO}:\n{caso['pergunta']}\n\nFatias esperadas: {', '.join(caso['fatias_esperadas'])}",
         "simulado": False, "modelo": "claude-haiku-5-5", "data": "2026-12-22",
         "respostas": [descrever(e, caso["fatias_esperadas"]) for e in dele],
-        "validar": ["Leia primeiro as consultas. A lei tem a resposta em lugares diferentes, e o agente só cita o que alguma "
-                    "ferramenta devolveu.",
-                    "Depois compare a linha das checagens com a resposta. Alguma resposta errada passou? Alguma certa reprovou? "
-                    "Se achar uma, o defeito está na régua ou no gabarito, e não no agente.",
-                    "As rodadas da v1 são de 15 a 17 de dezembro de 2026, gravadas na aula 3.4, e as da v2 e da v3, de 22 de dezembro. "
-                    "A resposta esperada foi escrita pelo exemplo e ainda não foi conferida por uma pessoa da área."],
+        "validar": "\n\n".join([
+            "Leia primeiro as consultas. A lei tem a resposta em lugares diferentes, e o agente só cita o que alguma "
+            "ferramenta devolveu.",
+            "Depois compare a linha das checagens com a resposta. Alguma resposta errada passou? Alguma certa reprovou? "
+            "Se achar uma, o defeito está na régua ou no gabarito, e não no agente.",
+            "As rodadas da v1 são de 15 a 17 de dezembro de 2026, gravadas na aula 3.4, e as da v2 e da v3, de 22 de dezembro. "
+            "A resposta esperada foi escrita pelo exemplo e ainda não foi conferida por uma pessoa da área.",
+        ]),
     }
 
 

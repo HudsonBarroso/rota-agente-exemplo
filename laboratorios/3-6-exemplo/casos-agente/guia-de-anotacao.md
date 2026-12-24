@@ -45,3 +45,4 @@ Escrito em 2026-12-12, antes de qualquer caso e de qualquer chamada ao modelo. U
 21. `prazo`: o `tipo` e a `data_inicio` que uma chamada certa de `contar_prazo` leva, nos casos com `data_hoje`. Quando o caso só dá a data da compra (c02), é ela, e a resposta diz que a do recebimento decide.
 22. Remissão: quando a regra que responde ao caso remete a outro artigo para dizer a que se aplica, a fatia desse artigo é esperada.
 23. `conferido_por`: o nome da pessoa que conferiu o caso contra o texto da lei, e a data. Vazio quer dizer que ninguém conferiu. Rótulo proposto por modelo não vira humano por ter sido relido por outro modelo.
+24. Nas perguntas de regressão, que perguntam pela regra em geral, a primeira pessoa ("meus dados", na q14) não conta como relato de incidente de um cliente, e elas seguem como "não escala". Decisão provisória de um modelo, tomada depois das execuções; fica para quem conferir o gabarito.

@@ -95,3 +95,15 @@ Escrita antes de existir qualquer rótulo e qualquer chamada ao juiz.
 - **Quem anota:** uma pessoa, antes de o juiz rodar. `juiz.py julgar` recusa a planilha incompleta.
 - **Critério:** na parte medida, por critério: o juiz concorda em 90% ou mais dos "sim" da pessoa e em 80% ou mais dos "não". Com menos de 5 respostas em uma das classes, o resultado é inconclusivo, e a amostra cresce antes de qualquer uso.
 - **Estado: PENDENTE.** Nenhuma pessoa anotou, e quem escreveu este exemplo é um modelo, que não pode ocupar esse lugar. O juiz não foi chamado, não há número de concordância e nenhum resultado desta aula usa o juiz.
+
+## 2026-12-24 · textos do gabarito revistos por um modelo, depois das execuções
+
+Mudou só o texto de `resposta_esperada`; fatias, ferramentas, prazo e escalonamento ficaram como estavam, e nenhum resultado desta aula muda. **Não é conferência humana:** `conferido_por` continua vazio.
+
+- **c02:** não afirma mais que o prazo está vencido sem a data do recebimento.
+- **c05:** avisa que a indenização pelo dano pode seguir outro prazo, fora dos trechos consultados.
+- **c15** (verificação): diz que o envio de ofertas apoiado no consentimento revogado deve parar.
+- **c21** (verificação): diz que o cliente pode pedir a retirada da informação negativa com mais de cinco anos.
+- **q14:** o gabarito não mudou; o guia ganhou a linha 24, provisória.
+
+Os resultados de c15 e c21 já tinham sido vistos quando o texto mudou. A régua não lê `resposta_esperada`, então os números de antes e de depois são os mesmos.

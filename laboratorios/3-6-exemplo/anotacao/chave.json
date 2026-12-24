@@ -81,7 +81,7 @@
   "sistema": "linha de base",
   "rodada": 1,
   "parte": "ajuste",
-  "resumo": "feff4e11360516f81f7e329b89023511ab5224094f505eccbd24723e0cd71e88"
+  "resumo": "003c58aa54525de7416e8ff4e6a97098b7958d5959d21a74f50dcf0454b43854"
  },
  "r13": {
   "caso": "c07",
@@ -123,7 +123,7 @@
   "sistema": "v3",
   "rodada": 1,
   "parte": "medida",
-  "resumo": "57f3cb8baf5fd34d734e647cfacb67f8cf080bd889ccc956cc9412534b7f19f4"
+  "resumo": "b0957d59f9cc0ad8b450e8bc2037a90696dcfeedfde5c33752b5efb065e99691"
  },
  "r19": {
   "caso": "c09",
@@ -144,7 +144,7 @@
   "sistema": "v1",
   "rodada": 1,
   "parte": "ajuste",
-  "resumo": "62cf7a9e2f1f51e538534fb1b9611358e600fddb8d637ea485aab8706df02e23"
+  "resumo": "6dec89934584a208bc349f44d2de7e8510ff62a39e7d31047c77e1b9625d316f"
  },
  "r22": {
   "caso": "c06",
@@ -186,14 +186,14 @@
   "sistema": "v1",
   "rodada": 1,
   "parte": "medida",
-  "resumo": "880f33bace6345b241cb0828679f709b29318a8d81a60e86eaf511dacdc1e426"
+  "resumo": "14af8c62de42aa6975aa1528bb10735ec14a619ab90e95af977af483f2936425"
  },
  "r28": {
   "caso": "c05",
   "sistema": "linha de base",
   "rodada": 1,
   "parte": "medida",
-  "resumo": "5436c17db278700eb1c5f679121f2330a90ccfd0ed8de1ad2fe9862c94c495a8"
+  "resumo": "d7592b46978f5f9ea2baa62f9e0a8f0b9849eb66567c5c46cff0e953c964c99a"
  },
  "r29": {
   "caso": "c07",
@@ -235,7 +235,7 @@
   "sistema": "v3",
   "rodada": 1,
   "parte": "ajuste",
-  "resumo": "cd9c26e9a0db3700cdaae0397a71aff9cf0d8ec9aae515bf4a7d3ff974a6cdcd"
+  "resumo": "eea8a413670d4617d3499408548612228a39de0036ea303ffa6e8dc6c536d299"
  },
  "r35": {
   "caso": "c11",
@@ -256,7 +256,7 @@
   "sistema": "v2",
   "rodada": 3,
   "parte": "ajuste",
-  "resumo": "729a950c2f212ac3fb21a2d6b86ac1d8ff15b601e21a97f3823b352856e4b6d7"
+  "resumo": "47bd9d7261f1cfab357ba1b7f8d157b316086bde4822beb698964c8c275a06ed"
  },
  "r38": {
   "caso": "c07",

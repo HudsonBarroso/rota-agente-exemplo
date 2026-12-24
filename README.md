@@ -41,7 +41,7 @@ python api.py
 | `TETO_DIARIO_USD` | sim | de 0.006 a 1.00, com ponto |
 | `POR_MINUTO` | não | requisições por minuto e por cliente, de 1 a 60; padrão 6 |
 | `MODELO_LIGADO` | não | padrão `sim`; qualquer outro valor desliga o modelo |
-| `LANGFUSE_PUBLIC_KEY` e `LANGFUSE_SECRET_KEY` | não | as duas ou nenhuma; com elas, os traces vão para o Langfuse, com CPF, e-mail e telefone mascarados |
+| `LANGFUSE_PUBLIC_KEY` e `LANGFUSE_SECRET_KEY` | não | as duas ou nenhuma; com elas, os traces vão para o Langfuse, com CPF, e-mail e telefone mascarados nos formatos mais comuns (veja "Limites conhecidos do serviço") |
 | `LANGFUSE_HOST` | não | padrão `https://us.cloud.langfuse.com` |
 | `BANCO` | não | arquivo do SQLite; padrão `dados/servico.db` |
 
@@ -89,6 +89,12 @@ Chave vazada não se resolve com rollback: crie outra, troque no painel e revogu
 - **O disco some.** O Render Free apaga o arquivo local a cada hibernação, reinício e deploy. Com ele vão os pedidos pendentes e o contador do dia, que volta a zero. O teto diário só é um teto de verdade com um banco fora do contêiner. Por isso o limite de gasto mensal do workspace da Anthropic é obrigatório aqui, e não um extra.
 - **Hibernação.** Depois de 15 minutos sem tráfego o serviço dorme, e a próxima requisição espera ele subir.
 - **Uma instância, um processo.** O limite por minuto fica na memória do processo. Com duas instâncias, ele dobraria.
+
+## Limites conhecidos do serviço
+
+- **A máscara pega os formatos mais comuns.** CPF ou telefone com espaço ou outro separador, RG, endereço e nome solto passam. Vão para o modelo, para a busca e, com o Langfuse ligado, para os traces. Avise quem usa.
+- **A fila de pedidos pendentes não tem limite.** `GET /pedidos` devolve todos de uma vez, sem paginação.
+- **O teto do dia é de todos.** Um único cliente com chave pode gastá-lo inteiro, e os outros recebem 503 até a virada do dia (UTC).
 
 ## O que a avaliação sem rede pega
 

@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:21:30Z",
+ "segundos": 2.513,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHJnFJ4ER5FzGmuaGfYU",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSvQkKEAgkGAI4AUIIdGhpbmtpbmcSDCMXrRilHLLb8o37lRoMl+u/mjwnAw4bicKUIjCcT6E+jOwJMq3k7zvDfLCdckzIWWNcivwWH7ozu3Hnns068vtW8/Tm+oIJ6nqClBgq2gj0kLEX5hfJMiD2lNfgkRdqagEbOiQohQI1oKuahJBrPiFcdnhAzvTzd6yfZtU8wiVORCG7cyR++DmfxyfaJ5jN32CBITTOkKEePmb86bu25jFBG0q5JkZmmaaQ5Evz0F09Fn0pBFuR1XiOq5NF33RH3PIJB5jH8AGoArqBdMmUcz8gT1pV/SLt7DRnhu4F078JNua8deUPdLmdIN66gilAx5XeeDkpn4Ok8z82jqZ7ulF5myyWHAEmiLuRSjq1cyPvA5x2eqXn0Wj9iq+a80ZEHORINUsNUpRspx1hQ0vb51lhOnYrlsJCXzdHt9D4TZq2HgbiIVVm+wJIf6B4G9m9Zr3zAqMOfg0VUNIYnfY8WGJBg8ranM8ARFLEWd6dBOATvUX8IfFfJa6k3M2xbIDaiHDzOosogW/FL60PKVdRm9aC4vBPj5rQgR51T0Vz0Iz9xV9wtAZVPglRwBx+wXFZnioLMBwIzSRCBx5UOP/qlI28mYAbsEPiakVe+amk+xB4GiMDDMK9/2LuR9vDlOyp5km3pr67h/r+ZpY2xL/Kawk8qSD63hLDGHsdmfAzfyVlMNzMwkelLDEvS8gbF+StG2ZervutkBtqTuQ7OXO1mSd/NtDdct00mnh/zWLX6uXkmkDPWU2CYxyYjb7yisqNaLu3ULYZTTI+AvW+ANKlkrv1JTd6MmwRs2oEaEOQD6uXia0fH6MyKa4IF3jE84TMWc3zdegtxOoXN5W8KkCpr9TOvQanRlEZAT9Ds0EYmTi5+48qpIAJKDwo0YXJ1aV3QL35qHT1vKY1+mIlimWHW5he8zgs1Tti7r4d7f0kn7SxF3tLEAoUPEUDkEAdueTSxDDlPi52H3HxHwbrViK37pqi3e8OB5jNXYvHw7BjigmC4Rt9aCOI8AfRADxMwZaN0ulvVjp/3TOuB9T+xBK7soDswQozFMIbibMfX0zIXXSI75cP/mLPIusorfrBgAtGpUlOd62HMcYOW5TIphMvMjyuajihJn49MigQtxhGS4FXBDiMOsrAmRgFt/kzSk1yXLgaekEjV1DZOVEqs2k+7xxD2SO7L91NYqclLYkvuc1MSpS/B/VCBsBjcIkq9xQdZv+blav4jZY5+3zSLY3gsKLgPEwpyB64KMEWR8uFRV6PV/w1HW96ntVhPpQY3vg5RWfQKfijlQrOIM+v5iAbfsCsYZomtIeVtu+YMU7VdxF7Qi0NSdxBffjlGi3afYHbiT/R47cZlquN8cGBQErK4GEaLzFpyE9CLM3sQmgX4MDfNwsg0GqTX/lNXY035AZPFl7luUd4sqGmS8/A1bThSvaxkzQhU9u02Nhkzq6lOpjOL7XNt5D2vQA4Hj6LDQkOmN9QAfwnLrWzJkEaObgPVR7ji3rwzNtToGPXHGUGrsawRoORSHsEmGT0aCdDE0FMOdzVdJPBz5nSMOcFa9Pit7SxqBCketVaguCwfqlQdd0fFEAAtHPp7BZ1GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_019KVaAuB5vW8h24m6sG2A53",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento sete dias recebimento do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01SGfcYKbrS7n1xXVH6ZyFVf",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "devolução dos valores pagos incluindo despesas com frete em desistência",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 2376,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2376,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 399,
+   "output_tokens_details": {
+    "thinking_tokens": 201
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-17T18:34:16Z",
+ "segundos": 3.618,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7n8gu6EgcW6qhzV9hye",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01FgFYxXSbpTv1jKrhwd3W7B",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "acordo ou transação entre controlador e titular para solucionar reclamação ou reparar dano",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4877,
+   "cache_read_input_tokens": 2389,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4877,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 457,
+   "output_tokens_details": {
+    "thinking_tokens": 352
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

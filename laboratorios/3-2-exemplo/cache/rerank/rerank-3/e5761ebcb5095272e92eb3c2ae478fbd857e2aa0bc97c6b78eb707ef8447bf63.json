@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Quando o juiz pode aplicar a desconsideração da personalidade jurídica em favor do consumidor?",
+ "ids": [
+  "cdc-art-028-p01",
+  "cdc-art-002-p01",
+  "cdc-art-051-p01",
+  "cdc-art-039-p02",
+  "cdc-art-005-p01",
+  "lgpd-art-042-p01",
+  "cdc-art-082-p01",
+  "cdc-art-117-p01",
+  "lgpd-art-001-p01",
+  "cdc-art-006-p02",
+  "cdc-art-029-p01",
+  "cdc-art-081-p01",
+  "lgpd-art-002-p01",
+  "cdc-art-018-p02",
+  "cdc-art-049-p01",
+  "cdc-art-040-p01",
+  "cdc-art-051-p03",
+  "cdc-art-017-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-079-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9115767478942871,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.46394550800323486,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.45326828956604004,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.44690608978271484,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.44403040409088135,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4421626329421997,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4387992024421692,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.430245965719223,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4169623851776123,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.40286368131637573,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4023386538028717,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3916338086128235,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3862783908843994,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3813977837562561,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3813541829586029,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3789917230606079,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3672183156013489,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.34663593769073486,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2993202805519104,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2989312410354614,
+   "index": 8
+  }
+ ],
+ "tokens": 4037,
+ "segundos": 0.411,
+ "quando": "2026-12-11T15:42:26Z"
+}

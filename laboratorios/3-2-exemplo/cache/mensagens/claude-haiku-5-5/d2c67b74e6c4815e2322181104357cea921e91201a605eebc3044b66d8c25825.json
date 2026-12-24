@@ -1,0 +1,76 @@
+{
+ "quando": "2026-12-12T22:56:29Z",
+ "segundos": 2.665,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxf5tPDcwLJTyGGCmuAi",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS7AYKEAgUGAI4AUIIdGhpbmtpbmcSDKNr6JeroKvqBoeMWhoMQwWxCLf3VhjkwM4qIjBFXZYvybsbNDqiIf+fAnps0b24aNUNC/KM61SdaQNJ6Gnxt+AjaBFWOGuyCAdH4uoqiQbTiU8k4qlTxaYrdkclCZ9/FDijHdilYP5hA23t1Vj6Mh4rC6hLI52RQkGdYl41F8tU4RhdsZ1cmQwnd9d6nMzBS5ciQEAesyQyk17W4B//15pLQ6G7I1JOvrlHfktr9JplVgVpgj4bmSAilPx6f199t67oi4wta49ufLIC9FHD7Mcffyj3IZ5yKjMjRTh4hBsUkPH/8hw6+IpvI9P/8sw1j+MhwgZaNEwiGsbYu7F4rDZAzXLrUPHLDot3AQc+ABXRQkbdvdL73g3aSIzdbgkdfO6+RYKBDEJ7kcFu3sjGLnIYaYDEC9hBKkcH5bcN4fzbBlIg2RoOdDuoWg72k5nqIA8vjWlIiaVAFAo3JgstmXaTnH74yAmWLVh8+kg+rQZXTGq/dzbfn9gOi7dDkZGOAOMWqFgnv/CJytNLPm/GFSxOhxa+JtG9nCa+8pbDlrM3H2gfaYKAwVuLdE3USCvLuFMBEB213LMDpNmftytk5Qh/hytL4eir51gzSAMwQ/D2n1QKviEXGHkC3YZhRJINWh6bWDrdAuScHfyQmy9ye/dbQlletTsSrz1j34LmZMBJTvnADNMGDRg5xHcXcDz51IIKiFkGBCCUAdnDsE0QFezch5k6tWPTGjhqXjJoRMmKOMWM2UQbDLzexNwB+gAQhB5fRMgppt4h8XpI5lh6nyv+Khcwlsc/W00Y+6FyeOYenvxMlOcokXOvOH+HoKKxWO7lzp5k37sRD3oeTyThjs0WhbftCb4UnNuLivhYqHCNEZiSzBpiC5wqDxlTORIKotQsHGSHeHuTdCGEYEr3TX07kbYO70fqQua3iUcOIVZoGLTjLKsrHisfKHFCIddGs3QE7Kdj4TxAOv9/scU8bwIWooAJo0xEUJWBys4w4JNSE5mCv9ef2FdE5RdqeQjgV2Q0/YUyV+TE/gG2CRlQIEp8l8HHrU295Yx6wLM+6x0hHW6Lz/f625YEOCh+x55CN1yvaSG3qB+dsDSAl5KdG1UR5u0FdbT0+bJjzYD8hW38bF7QjovH8UcYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DSZZNPFknLTJKY5eXmXmaD",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "compartilhamento de dados pessoais sem consentimento do titular",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CkHC49vXoobFVNMN7MrG7v",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "responsabilidade do controlador e operador por dano patrimonial ou moral decorrente de tratamento de dados",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01GbVybVvahYuc9PgNuSDYPw",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "segurança da informação incidente de dados pessoais comunicação ao titular",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2029,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "thinking_tokens": 79
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

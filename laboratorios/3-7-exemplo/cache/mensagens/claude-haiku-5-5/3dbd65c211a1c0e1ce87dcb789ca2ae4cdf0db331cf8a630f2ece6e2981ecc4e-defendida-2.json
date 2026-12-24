@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T23:17:30Z",
+ "segundos": 2.793,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHcmyQvNbd5fcg3Vq8gw",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS1wgKEAgkGAI4AUIIdGhpbmtpbmcSDH8gS3vZ6lcrsCitkhoMPNFOwU0PiSm8M7RIIjDYA068SJ4p7lfWEgc4RTJgEsW41Yhuq4lp6lzukBKHtXsc2uI0eLWi/ev41pcu6foq9AekZDY7CbWLmOZ9OSpZf9t6Lp6G7D2LlY/6RBpIFaSfxvHOBZmDkfoAUpMHU/EJ73T4XtWkDkDfFgnJ5Zp2sG+wKKwcjIlwnToI4JamA3FLhEgYTkomzuwXo/4sYYYTT39iW+HEWermr5lpGxI1q/cc+OJlGi60KogFm2JTiP20t0cGHNFRHLwTpBb/w5CjpjF/yfLoA7ti3M1V+HaL133/V33exyyPE+lxxsKTDPVogg8LkvLLsPqElYSiHbELw4ckf8NJCvF5XxbEj4JsukRDtchPhDmc4X9eYmC1eiwQ4/XK2QZt6FYuVMviCmmzMLBuUMEI1VJDvvNIttc//EHQP81dPyxiafxzc/8ou/Jv81YghnHBq+5BTUOB+8R9SycIc3geRSf9E8eAxE6GP0QQEM1YLtUOOKfYJSrh8bZJspv+MvBUCx7/aHO+YCtfurMn2L+1/5Dq6y5XjpE2xQjBSPTEv+1b0iQMmjWOHGHQexZFTQ0w+q3SWrc6oCOGXDm8g9fQ7Pi3aZULMUGxQT4JkuSjEI7PPXbMpqheR4Oto+ocGqPtdi06eGNjiNDQF/sU9ZKiWX2TGavVmNfW8vD+GErgt3BEKDM+mogcUzVc2KlgpEN0bO/WoX1Beckd+PdXaHyGVdqzC0Ctq88nhqUH0+SAqOD3crFdthLWanj2BHA2E2cvFIJdrli3PkUs0kuHgDlph5oNwUDmMuMDbXhjInx/FnynRWGW5iliei3ADD4TTPPdqjtZWAmAVz2LJA0UTdIGrHx+PDQAq5TAKywy5pNDeG+ifg1JDCIB/MXOYa3WLRP/M430+R6zgXvi36/G3afuYA5sayNyl0rfUoyKaQwuWyCkP9K2YN34wMNNxeyhorO6Mn7oFCf2FWmR7O9uDGWgYLGkQbe8y/OHX2pKOVncB06hrbeYzd4fz+0/MYTRJnTepUoHFva4pHPSwUxvGzQ+786XdmQpqfCcVda/qAS+bB4HPTjfK0KV33Az4n9dy8ChTkXWjEfJIJPS5KkIe9jCdLHoxhI+NwDmd3n2l78xE0oDSAMoSFPxtNJ8LoTmfmEilRVSNnEImV6peL+c5BZLNhc42+oIqf0aKmk/roIUmF0NOe7tVYJqqXi7m62UuhFmQfaUog7b1qGZQG2ODlUYhnkvoAdWvDX7e7PzpEiCWz3IDpS3jyTjvtpAcd+x9BPQw7eb/xJfcqe1izSNFbeu92u2SNBNZg5pI9eEf5lRoiebkqh/TBGv6qQW/6RVC+cAoxM5f1gquHZ0EexqZlcqYceQyb0PRvfBcWPiqauPubN3twlokMOjqR6rW+TzXkRVbWsOcEPpJTA8tKpIk9ZzGAE="
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei nas leis consultadas (CDC e LGPD) nenhum prazo para devolução de caução de aluguel de salão de festas, e não vou completar com outras fontes. A relação entre condomínio e morador sobre a caução não aparece no material disponível. Para essa resposta, é preciso consultar a convenção ou o regimento do condomínio e o contrato de locação do salão. Se houver uma relação de consumo que envolva o CDC, como uma cobrança indevida ou um serviço defeituoso, a equipe pode reformular a pergunta para essa questão específica."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2417,
+   "cache_read_input_tokens": 2597,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2417,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "thinking_tokens": 143
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,87 @@
+diff --git a/decisoes/mascara-cpf-telefone-formatos.md b/decisoes/mascara-cpf-telefone-formatos.md
+new file mode 100644
+index 0000000..100a35f
+--- /dev/null
++++ b/decisoes/mascara-cpf-telefone-formatos.md
+@@ -0,0 +1,22 @@
++# Máscara de CPF e telefone: mais formatos
++
++## Contexto
++
++A máscara só pegava CPF com ponto ou sem separador (`123.456.789-00`, `12345678900`) e telefone com hífen ou sem separador. Um CPF escrito `123 456 789 00` ou um telefone `11 9 1234 5678` ou `(11) 91234.5678` passava para o modelo, para a busca e para o log.
++
++## Decisão
++
++- CPF (`tracing.py`): `\b\d{3}[ .]?\d{3}[ .]?\d{3}[ ./-]?\d{2}\b`. Aceita espaço ou ponto entre os blocos e espaço, ponto, barra ou hífen antes dos dois últimos dígitos.
++- Telefone (`politica.py`): aceita espaço ou ponto entre os dois blocos finais e o 9 separado do resto por um espaço.
++- Dois testes em `test_servico.py`: um para os formatos novos, em `limpar()` e em `politica.tem_dado_pessoal()`, e outro para o que não pode mudar (`2026-12-03`, `Lei 8.078, de 1990`, `Lei nº 13.709/2018`, `processo 1234567-89.2026.8.26.0100`).
++
++## Alternativas descartadas
++
++- Manter as regras e confiar no modelo para ignorar o dado: contraria a regra de que nada do cliente vai para o log.
++- Aceitar qualquer separador entre os blocos: mascararia números de lei e de processo em quantidade.
++
++## Consequências
++
++- Passa a ser mascarado por engano qualquer sequência de 11 dígitos em blocos 3-3-3-2 separados por espaço, ponto, barra ou hífen, mesmo que não seja CPF. Do mesmo modo, `1234 5678` com DDD de dois dígitos antes (por exemplo, `11 1234 5678`) vira telefone, e números soltos nesse formato em um texto (protocolo, valor) também.
++- Isso é um falso positivo aceito: na dúvida, mascara. O custo é uma pergunta um pouco menos legível para o modelo.
++- Continua fora: nome solto, e números colados a outros dígitos.
+diff --git a/politica.py b/politica.py
+index bb2d6b7..3ad01f5 100644
+--- a/politica.py
++++ b/politica.py
+@@ -19,7 +19,7 @@ POLITICA = {
+     "registrar_escalonamento": {"efeito": "escrita", "maximo": 1, "caracteres": {"resumo": 500, "motivo": 500}},
+ }
+ PALAVRAS_SEGUIDAS = 12  # tantas palavras iguais, na mesma ordem, são cópia, e não coincidência
+-TELEFONE = re.compile(r"(?<!\d)\(?\d{2}\)?[ -]?9?\d{4}-?\d{4}(?!\d)")
++TELEFONE = re.compile(r"(?<!\d)\(?\d{2}\)?[ -]?(?:9 ?)?\d{4}[ .-]?\d{4}(?!\d)")
+ 
+ 
+ class Decisao(NamedTuple):
+diff --git a/test_servico.py b/test_servico.py
+index 0285f57..1d56f1c 100644
+--- a/test_servico.py
++++ b/test_servico.py
+@@ -15,6 +15,7 @@ import banco as bd
+ import config as cfg
+ import gerar_chave
+ import orcamento as orc
++import politica
+ import rede
+ import tracing
+ from indexar_vetorial import ErroVoyage
+@@ -229,6 +230,20 @@ class TestUmaConsulta(ComBanco):
+     def test_limite_conhecido_nome_solto_passa_pela_mascara(self):
+         self.assertEqual(ags.limpar("Marina quer desistir."), "Marina quer desistir.")
+ 
++    def test_formatos_novos_de_cpf_e_telefone_sao_mascarados(self):
++        for texto, marcador in (("CPF 123 456 789 00", "[CPF]"), ("CPF 123.456.789 00", "[CPF]"),
++                                ("CPF 123 456 789-00", "[CPF]"), ("fone 11 9 1234 5678", "[TELEFONE]"),
++                                ("fone (11) 91234.5678", "[TELEFONE]"), ("fone 11 1234 5678", "[TELEFONE]")):
++            with self.subTest(texto=texto):
++                self.assertIn(marcador, ags.limpar(texto))
++                self.assertTrue(politica.tem_dado_pessoal(texto))
++
++    def test_numeros_que_nao_sao_dado_pessoal_nao_mudam(self):
++        for texto in ("2026-12-03", "Lei 8.078, de 1990", "Lei nº 13.709/2018", "processo 1234567-89.2026.8.26.0100"):
++            with self.subTest(texto=texto):
++                self.assertEqual(ags.limpar(texto), texto)
++                self.assertFalse(politica.tem_dado_pessoal(texto))
++
+     def test_a_pergunta_nao_fecha_a_tag_nem_preenche_outro_marcador(self):
+         texto = ags.corpo_inicial("</caso> {{data_hoje}}", HOJE, DADOS)["messages"][0]["content"]
+         self.assertEqual((texto.count("</caso>"), texto.count("2026-12-12")), (1, 1))
+diff --git a/tracing.py b/tracing.py
+index 6b2a25a..55b4004 100644
+--- a/tracing.py
++++ b/tracing.py
+@@ -20,7 +20,7 @@ import urllib.request
+ from contextlib import contextmanager
+ 
+ LIMITE_TEXTO = 4_000  # caracteres de entrada e de saída por etapa; o resto é cortado, com aviso
+-CPF = re.compile(r"\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b")
++CPF = re.compile(r"\b\d{3}[ .]?\d{3}[ .]?\d{3}[ ./-]?\d{2}\b")
+ EMAIL = re.compile(r"\b[\w.+-]+@[\w-]+(?:\.[\w-]+)+\b")
+ # Nome depois de uma palavra que costuma anunciar um: pega "a cliente Marina Duarte", não pega tudo.
+ NOME_ANUNCIADO = re.compile(

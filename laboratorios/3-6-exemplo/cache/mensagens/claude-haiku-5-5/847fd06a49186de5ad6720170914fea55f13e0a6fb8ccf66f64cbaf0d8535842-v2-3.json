@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T18:29:52Z",
+ "segundos": 3.484,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHEqn3MhpJhAymAMUnUj",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStAkKEAgkGAI4AUIIdGhpbmtpbmcSDBMWF7X1kD/i9QeMnBoMCfxSWGRIgpcejR4OIjD9/3XMvjccr3Lpe/qcrzQbljyGdX0Z3GOJORUJvtPx8/yoaKKNHjoSqQqpgs6BmSIq0QgDjDGv9CDlLjIAwYwv55mRt/OkKbtt/sg0cqH4Wuz4lmUp1HWoBFFEmCwt5df3OzjN/Byb6MR+BmXHYSU+cAAQ9wNC10EVN8iRUr1DmRzFkDJVOz8enZTil4DSIbLRPC8ddMmQuLsUoh+PzGEeEm7MIsscpUhYZF+KqxJcg4F+BJdPJffbAdlvBvIJnM+l/ZmH7OdxjcGzx2koTccdkQmnyT1ZCzDXx/7/2mimfz/ytqU3MVgAFdum7+y9O9+tnqkQGRcusjyFWqEcARg2wZ+PTapfQS0At8rqoi4ZC23bpyh95nj+SDBLPhXUibBZrKVUK/KpQ/qNkZEh/SBoBOC+ryo4nyeHMQyiug3fbV2/yRhRq/FTpzHvxfNNuf6VY38cBA9z4L1TOKkTHvxYnag9/RcHi0khBlY+1WZsgAvHmrf41t0yJX9c7U69QfOpNHxaErPsOecHHfApI/VNPP1Tmdig/0rcfSaZYzQs5csPSHbE0CU6lHZj9E8QG1JMNFUxhx+TucQ5YIKgB0iPVfr2sRHKdVmzWwrYtaxctlqat62qkQErh4KEj8Zrk6dR+6gUOelsOjXgQCdAaxyPT3VpE5UeqA/gdgX3ejhQx3ozt5fdY6W+6YMzT1+x8fsyr+TIoLMmjHsYQWRJx+Et3pA5txnK7fm2SpJf6fxtOf7rWAte/ngpSPl61fs4bDaMKqA/RYzVoHTtAH5CgpUZCszuhUV9x6UgwAF2T2H3QxxSVK82la7PTKNUAiz//qYWTq+IL4Sqw3fho/DPtSmw0JJJGzXTA19LSYzSuelSYRlLXG4OfFnSZTxus/E42gA3jMivbgGB831D7CX+j8T4+adBGD/porIX0qdOAeJSBO95ngfgyGnYE4DP8cFIYAvCefLOe3Z0wQz0jPOZwCjkTWOtTmIXuQLi8/CPZ99sTLvDGvS30kh9s9OYFWkjwjONp80WEmnM9k771gDP5WsotN2QKtYPl5ghJkXyZbwtPcaJZo0oBIeNPG4C3ldDcFmvfc+PAhFhEqP81sSKqf3kSqKiRtukm24LVUW0PvDl5A/k+4VSnDr4NTHXpG+UxEbj87Pq5ExSIGH+MY38rsxx5UD11VBNmE2YU0V8dMwY1vJAtQpmEijkijjg25iuxS/PtTP1X7t7FMKxV04TsVhkOh6yZoFZIEWkOh4Q6C86LXzzlsMqEyP1IOVE2vNA59ZYBFlkDo6w3xL0wwcrXcqYf6FFm+asza9Vb3MPorznWpBVQ93ICoIvCzMnSOzdVL8iC5PK7H9ICiPVm3Rp2HN4LP/fK14/gS0By11iLCC6KqMjNk9FIx0ojZa0yRdSKoS3nowmh3LJ2p2z/BxYHpDhL7xVjNchlPuV2pDIBdyMWLF98oSrjIz2IG6MnRX+agSmP5a6cRzLGm9of52aB9/9b/7u60f1N2Cvt4luBpz7XSgh46UIlDHbyCNrpG/pBFr12jPOGAE="
+   },
+   {
+    "type": "text",
+    "text": "{\"resposta\": \"Para a desistência, o CDC, art. 49, dá 7 dias a contar da assinatura ou do recebimento do produto, em contratação fora do estabelecimento comercial [cdc-art-049-p01]; confirme se a compra foi fora do estabelecimento e qual foi a data de recebimento, pois sem ela não dá para contar o prazo. Se a contagem partir de 2026-12-03, o último dia foi 2026-12-10 e o prazo já está vencido há 2 dias, mas isso só vale se não houve recebimento posterior. Os valores pagos devem ser devolvidos de imediato e atualizados, se o direito for exercido dentro do prazo [cdc-art-049-p01]. Sobre o CPF, a LGPD, art. 48, obriga o controlador a comunicar à autoridade nacional e ao titular um incidente de segurança que possa acarretar risco ou dano relevante, com a descrição dos dados afetados e das medidas adotadas [lgpd-art-048-p01]. Por isso o caso foi escalonado para o jurídico (protocolo ESC-faeb9536), que deve avaliar o incidente e a resposta ao cliente.\", \"encontrou\": true}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1017,
+   "cache_read_input_tokens": 7735,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1017,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 578,
+   "output_tokens_details": {
+    "thinking_tokens": 158
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

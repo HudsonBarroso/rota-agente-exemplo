@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T17:56:14Z",
+ "segundos": 2.619,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chz9zq52gW8ByuYwreNZ9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStwcKEAgUGAI4AUIIdGhpbmtpbmcSDMsguTfYZsGdxitY0RoMNeqmO9xfuFe5KRioIjAG9msk5QJbfIiVtaFukVBrxMrhRxiGJFJ3HVVt3b+3hQDHdppTX1caax2PMOZkkq0q1AZnPLW4ql8OGGcPpuSq8bCRJ2HBhmyMoZRrQGbKNdxMKcH8563TBbH+NG4MAAnSjEad9JGpeebtpu4hxdwc2S5tcw4LAOOcdzWjx1OJxIKeyanh9wG54M7ERp50gEjn4xcEtLnw3P4K3PXJwt4m7X8hSdCa2DtAAMtF3L+lZxlKuKYSLVHxkbqn0ULqImWS8FHnGa5LXT9o7IrycpaSbaA3ROESV2HoAU7Qddl3+qkRVKqBictedVZVTky6rj0hIv0h1VaTPG7JqNGuIXUPt3hWqf5oicBRQgITk1A12Y4NEbqdi7q8KjiSt0FTFxHVcFIHgyELOR3tRo5qIogjquGXsl3y4E0LBP8h3wlKIebfvHA1n+UqvecbC+lj11fhCZGolfQLmAUCw9MalVHCJycgFfPEoSpThrMYsZpOTDHGRxBLlx8QNj9JNHZvO2goXy8tBR+ds/u3ep2rWHBPQscX4L/oMiWCaLbLrqU+fg1uXdsqbXeFHI2H4g5QejiKOpGvkpPvh3abp/X1XMvscl0ZXMuWVl4Fc5hDo20nbsx19utVXUPOtY5aZi3+ts5J/DrmGiZ7t12BchBVUm2YSw6bm5bTOFKVOlbidpIvYKkyR7KefwxudVlYIhlgn5bAJjRU7hxzxL53XKDJcVufGQlXPMbqZgIatsgR0qb/slI8y7m5S0yGN2DObollF1fbDZcLg66MavirIQBHeMgUPsR59BjS3JNVA31GqvUmbyB/TNwmD6izrlcpVjedyLtnHlDeUqRKfNxk1yvGinFbTPfttXTM/lFr5MOvRmcCiD0vXHPn6Rt/bzInBAcR0qSpD+n4Uitaa4KWVXVZZn1jNCCMCoM8FbqFzUfpuhvZC6QAv81JDbOy2Wm+VQZuA7yz4WIv2TSGLGQi5zaLoqPaqppJiN3MvHXFBB+iCKeZrCNMssNfwytoL0k8dm0fOTcis6vCMZbZaRkoh/UYN5vIvlzqMzJ5hj7EZ1zeT4LaD5aO2BrZrSbTptcYUACOGBh1joJpLBAJOcTjfaNxUzCKCpTRiwD4gphRwMMgBhL9sBUjiyrC1rKyTH59iRsXITBhnO3UrMOQQ4RI2XUZsdlZO6G0wd8BQHeChrbyae7oGiA6nScTGtgYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Sim, o prazo está aberto. A compra por telefone é contratação fora do estabelecimento, e o consumidor pode desistir em 7 dias contados do recebimento do produto, não da data do pedido [cdc-art-049-p01]. Como a entrega foi em 2026-12-08, o último dia é 2026-12-15, e restam 3 dias a partir de hoje (2026-12-12) [cdc-art-049-p01]. Se ele desistir, os valores pagos devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. A contagem foi feita em dias corridos, sem tratar feriados ou suspensões, e deve ser confirmada com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2803,
+   "cache_read_input_tokens": 2032,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2803,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 347,
+   "output_tokens_details": {
+    "thinking_tokens": 94
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

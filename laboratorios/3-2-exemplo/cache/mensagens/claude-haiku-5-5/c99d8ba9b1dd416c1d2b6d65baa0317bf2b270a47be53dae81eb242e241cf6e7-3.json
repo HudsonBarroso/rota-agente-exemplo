@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T22:27:07Z",
+ "segundos": 5.435,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxcqp1RLA7zwQpZRgfMH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "**Desistência:** o prazo de 7 dias corre a partir da assinatura ou do recebimento do produto, e a compra fora do estabelecimento é a hipótese do art. 49 [cdc-art-049-p01]. Contado da data da compra (03/12), o último dia foi 10/12, então o prazo já venceu há 2 dias. Se o produto foi recebido depois, o prazo começa no recebimento; informe a data de entrega para que eu conte de novo. Se a desistência for aceita, os valores pagos devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. Como o próprio cálculo alerta, a contagem precisa ser confirmada pelo jurídico antes de responder ao cliente.\n\n**Vazamento de CPF:** a loja deve avaliar se o incidente pode causar risco ou dano relevante aos titulares; se puder, precisa comunicar à ANPD e ao titular, informando a natureza dos dados afetados, os riscos e as medidas de mitigação [lgpd-art-048-p01]. O encarregado de dados recebe as reclamações dos titulares e deve adotar providências, então esse caso deve ir a ele [lgpd-art-041-p01].\n\n**Escalar:** encaminhe ao encarregado de dados (LGPD) e ao jurídico, com urgência, o vazamento e a desistência com prazo vencido. Não prometa ao cliente a devolução nem a conclusão sobre o vazamento antes dessa análise."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 7141,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 919,
+   "output_tokens_details": {
+    "thinking_tokens": 402
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

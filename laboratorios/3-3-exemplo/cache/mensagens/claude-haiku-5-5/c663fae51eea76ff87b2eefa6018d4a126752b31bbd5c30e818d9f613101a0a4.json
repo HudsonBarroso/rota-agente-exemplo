@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-13T18:16:11Z",
+ "segundos": 2.458,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzBX7wjtAh2MvJizxjBu",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "Se o notebook tivesse sido levado à assistência em 2026-11-20, o prazo de trinta dias para sanar o vício iria até 2026-12-20 e ainda estaria aberto, com 8 dias restantes em 2026-12-12; por isso, nessa data, o cliente ainda não poderia exigir substituição, restituição ou abatimento apenas por causa da demora [cdc-art-018-p01]. A contagem é simplificada e não considera feriados nem suspensões, e o jurídico deve confirmar o marco inicial, que o artigo não define [cdc-art-018-p01]. Mesmo com o prazo aberto, o consumidor pode usar as alternativas de imediato se a extensão do vício comprometer o produto, diminuir seu valor ou se ele for essencial [cdc-art-018-p01]. Se a substituição por igual não for possível, vale a regra de troca por outro modelo com complementação ou restituição da diferença [cdc-art-018-p02]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 6782,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 337,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

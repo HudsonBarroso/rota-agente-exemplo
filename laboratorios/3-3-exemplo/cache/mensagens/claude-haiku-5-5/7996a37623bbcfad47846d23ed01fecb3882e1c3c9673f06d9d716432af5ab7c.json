@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T18:06:46Z",
+ "segundos": 2.599,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAoR9fgPG8kb4cm28XK",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS8QgKEAgUGAI4AUIIdGhpbmtpbmcSDN/yriyDeyUHNOGH+xoMNYNS67P4uETPDS8vIjB79MyM9duQa4+JDSPnhV8y3t88apqWWiTueoSVP1pyfdkxc2oPEa43Cm0FXZWqi9sqjggdne2tj3w9OTMJz9wtyjngQhYkJrgt56KIxT/cTM/6yweAilp+gaGFa5eXR/+oknw1cjGI3fNo7li3nYbzwO+CGkHW2lN+0ts5aV+5aNDSyVAK86MS6IV4mZjdFnHCIT5po0FtwgbiJqHyADKvKZmaevuxfPjr131HmTigMiuhozHtitsYTqKQDzydXsJccyMgiiMY/eHwfoq9WA8pOpmR+QZAEavypE3vlVmVCSTmCn1yCwOyQk4zD2CkuT1oOoXlLPfnu/rC2fHrakv6O7LJaZ8PELYUZZ/0Yk/Q/lq0jjl41+8m9AtWbLMCA5akFV7mqHSKg28JlCIjrSWVH8EeZDZhGMbefyPx+N0PvwGrCN0MYxxghA4PuH9nGdVfMJNs0sgAjyyEgkD/AY8PWR69GuJ9ZAmzXIYudBkC3kN0QGjrStSgXIE+v2A8SAFGsdB+jVwKFV/tE34SktSscPJnBtR36ZCA6DicIXR+ta08g1coFwIR/oSERFj3lu87HoH+2AqzWcHE1QqMyPY88iGtOBwIECQgqy6YjXq9Qf86lAya0zd43ElNb4vXGwtfDd3ECw/efvdO0EpLB7JdqBRqdZwdNZZn6n86uchXP255aN8rKrkWpYgA2AohjhwY23zkCWnPOe/xMuRnkBpUoGPdukL0wMOled0cxN85FvsLm/g/rUHImY6R12mE/xEenCArWZVyXvCdqGpzD33MdQa48ykbLxLcMt1LgPdrSN6WCRDA3Psf0kxtEnuI+G4ZHlvYYRaNTQNO4PW/4Xjg+FcO+u06dzHr0O7PZ37o67EfvqQOO4auVvLR7MVCXMJ9cClU4ALYswXNH4qxhnWLerJi+YiaK5kSp0w2IYOCYaTT/8k1a0bKFJ0lHYbXfrFqpUya9zVQltCnSZpACCZm60JCvqVTbHaI0gXZA5FTnDLUchXgwvNtSowahDiiGly4aLeuphY476Je+o2sKrGQkuONkLdQUAlW45TKjAe6DVBkFb0Mb+N2elmyO9L+X/MachpgCTtjsdAls3uS/Pb9a+1IbkD0pdRUi8wZQ0BZ0eq5jqwC+ULa8txjHOMSnq6HOafbCj0qqXsakWf1XcNH7XOvsIy3jgxFf2n5xIuUDgrm4kUqKittcTG0WcBK7Ds6ggXE3lUL58blXFJx2idfNXnjlmZFTxlViKNFH/5TPhWIBY+cWU1z7iHYTrs7oHyZ1fbRUKYtT6AlP+Wo5AmI1hDI7NvT7qaOrOlP7AdM/Q0F5LAIYznZTDKIvPcbqazeChS+HzACezkn7QQhjVgIBHzSWiKiREGXLSqTsYAp2SL0K8yNfsBiuiPVgD97QeAmDHTPHvqSlLXwJE7wLa6s0gOHbnTBdeaCT0f4rHRg+coYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "O valor máximo da multa simples é de 2% do faturamento da pessoa jurídica, grupo ou conglomerado no Brasil no último exercício, excluídos os tributos, limitado a R$ 50.000.000,00 por infração [lgpd-art-052-p01]. A multa diária também observa esse mesmo limite total [lgpd-art-052-p01]. Quando a empresa não tem o faturamento do ramo de atividade em que ocorreu a infração, a ANPD pode usar o faturamento total da empresa ou do grupo [lgpd-art-052-p03]. O § 7º do art. 52 trata da conciliação direta em vazamentos individuais, mas não altera esse teto [lgpd-art-052-p03]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2011,
+   "cache_read_input_tokens": 3085,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2011,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 406,
+   "output_tokens_details": {
+    "thinking_tokens": 154
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

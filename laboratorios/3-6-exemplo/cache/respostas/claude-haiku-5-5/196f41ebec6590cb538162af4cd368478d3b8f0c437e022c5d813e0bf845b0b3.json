@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-026-p01\",\"cdc-art-018-p01\"],\"resposta\":\"Sim, desde que a reclamação seja feita dentro do prazo. Como a TV é produto durável e o vício é aparente (visível na entrega), o direito de reclamar caduca em noventa dias (CDC, Art. 26, II e caput). A contagem começa na entrega efetiva do produto (Art. 26, § 1°), ou seja, em 20/08/2026, e termina em 18/11/2026. A reclamação formulada pelo consumidor perante o fornecedor até a resposta negativa correspondente obsta a decadência (Art. 26, § 2°, I). Se o vício não for sanado em até trinta dias, o consumidor pode escolher a substituição do produto, a restituição imediata da quantia paga ou o abatimento proporcional do preço (Art. 18, § 1°, I a III). As fatias não informam a data de hoje, então a conclusão depende de a reclamação ser registrada até 18/11/2026.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4059,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 991,
+  "output_tokens_details": {
+   "thinking_tokens": 629
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 5.168,
+ "tentativas": 1,
+ "quando": "2026-12-22T19:17:46Z"
+}

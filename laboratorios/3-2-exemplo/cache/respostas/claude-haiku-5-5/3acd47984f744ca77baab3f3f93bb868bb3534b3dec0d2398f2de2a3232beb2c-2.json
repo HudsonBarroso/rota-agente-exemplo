@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"lgpd-art-042-p01\",\"lgpd-art-047-p01\"],\"resposta\":\"O Art. 42 da LGPD determina que o controlador ou o operador que, em razão de tratamento de dados pessoais, causar dano patrimonial, moral, individual ou coletivo, em violação à legislação de proteção de dados, é obrigado a repará-lo. Quando o operador descumpre a lei ou não segue instruções lícitas do controlador, responde solidariamente; controladores diretamente envolvidos no tratamento também respondem solidariamente. O Art. 47 obriga os agentes de tratamento, e qualquer pessoa que intervenha em alguma fase do tratamento, a garantir a segurança da informação, mesmo após o término do tratamento. As fatias não dizem como a empresa deve responder ao cliente nem se a empresa é responsável pelo vazamento do e-mail de outra empresa; a parte sobre a resposta prática ao cliente ficou sem resposta nas fatias enviadas.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 3884,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 363,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 2.794,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:59:23Z"
+}

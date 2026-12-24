@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:23:17Z",
+ "segundos": 4.006,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxh8L2ru7XbZhgzdRi5x",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSugsKEAgUGAI4AUIIdGhpbmtpbmcSDFgfMtOJMqO3+XROXxoMi4AP9IlyXlgd1SbBIjBluJP/rTMIV7YOXnDrO9Pur+4Y5nNeJnozdFkb9iOHufabadMCPi+iNonEQ9VN+Fcq1woJ8ZTILMhVFItTWHZmzkjkd79rsOJz3dETLiOt4vC4mrFoFbJO5gKgpY1YZ4AxsxZOaaBrFCDj8SxMi6IQ7yw8yvUL5vIHh0jBMyYSCmV/t+Xl6UbCSUz8xSynlfuh/6G1BguBW8R5AooiVHxwBRZ5/q60mEPlA4IIg4oIR2vpMX4SphxXezRRlCnnNRwtECnrgEoSuJECGOyoJu8Wjy7tOK8YNNdsjjHb2VRBc5z+2vjuSl1fYCGwUwscIfazWgB0RFNWZOi1WtlykjhRRVaT3E6iyfySRWLktmmNg9NqW5EEvtHE+ruoWkmPK77H/0sGbRhf/wuN7J1COwkrep7vBPzsD68l9dtIrx1RuFjmXaRRZZG/AEwxoGx7Ls996p6GBjWjpshXJlqpPJDsULl3ok1//BfBZaUgDX+Ag2d3Fx9qUeos0zDK4mV/+IAojsUM/uIJwGfdhMvEdYN9SF3Te4NgNHCiLEnRxeESv+OPUmOqFzpcjf3LEG5+8JS6TioEt18GAnfjtP5HW4RxAWYr9OEzj58S9MBhWEGq+9dKLOFFizuMi/uDdxQYZkxDm36gWn7GeTvuY/irvkYz9FYZFphQXuj1pWWGcDDFNOteD98O+3A2K5jvEfmH0xQnPrKB+bthbMNTIRrSoA4GGs8JmvJh0y2aU3vQ9j9CIJIpU0jH/HcpPt+B61YQYQ7pPPjWf5CEdtTOqrVodlf/f4rrES4Me7AP+Jw/Pzu2+v18zdaYd75pzDzdtwDp6I/WgaoHJRHpYp3Z6am1rFax28+JHU43TSfCuZcc33D9vdwhZNy0Hq24KRlV+XDxl1WuCLBCVgJv0evqIKrN42vm3GkD/84qx7fWsvIzD2mgkXt9tTeNMPjWvpSn50WIMGeV06l8ZulRPK8+rlUBlNidAg2by27b/iAQNJxXIcc70XIfEwwQlps/vx8FyEL/NJnukbVvMX6i391gH7Xfjr7cY3oZX+nBpFbdyuUsZS60N6XlQ6PKpxy2rM1pz0a3G9Z1oQhCnsR70dxM2Siy9jEjjaHVHZSelcmOL2bwjMHwksAPo2B53sy6iMuCHvdU0ZJTwEyt3ZiN5SbcVwl/Jhu5moVkTgndbQT4oC90yy8J6buHIbwTRPGfsUoesNZVFWrRk/hm4DRlULqmQXFp+Jw8KwM5hn0jXH6pU8uQILXm4H29rYS83PMATNU++qXKykjlAKRS1QOyYG3Tl2t5jFShdd3LWmGgCyiptP3ALec/hm/d6TEzN/2rggp7R9o9hC3icdjMocWwgV2bhI/bK5YiwXfYcG8tjm8MobUtflFKUf+GI3fcEtZn6jRINcVPwHGBAtg2InVzAwpmoJBgfhzhzPXUIbqqfeBC3Hy5M7Cz392Dig447CMdIhYK4TInMaecWOWIHtnutsDBSqArzpXm0WKU/llGe2JBcRDVy/mLoUEfBENbpYouaRklPc6ezFb4osi+7oS40d0+MhUGocvZ8Lx2uJVclH5+LIC+0XGBGnBlj6SQCRGjEbia8FdTfuVkFcBA49D63UuNbMGaZKVGwrIy6bXsndDXPRJckYJETHcmiidxOV4TTgo4qgdAEmJ3JLp73i3V6/t0yE24EK8snOBogwVeDRB/JQQ6G+WDl7fjboF8pJ62OJ7OEaw/7+cxcfCBGXOZFhmNoPSc26NWEBbW7A7alvSPkgiZL3w2tTzy632w/Pl+Ss0Ba0EXhBVbNGcXWuM//ieM9gghE0B4WMLIOXNjui7Y4jSGr/OjZunkG5m7saN/n8h5B0aamKMRR0j33OfVcQ3z9h3s8mG6+kZdHwDVH2DGPhgB"
+   },
+   {
+    "type": "text",
+    "text": "Não, pelo texto do art. 49, o direito de desistir de 7 dias não vale para compra feita na loja física. Esse direito existe quando a contratação ocorre \"fora do estabelecimento comercial, especialmente por telefone ou a domicílio\" [cdc-art-049-p01]. Se a compra foi fora da loja, como pela internet, por telefone ou em casa, o prazo de 7 dias conta a partir da assinatura ou do recebimento do produto ou serviço [cdc-art-049-p01]. Nesse caso, os valores pagos durante o prazo devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. Para calcular o prazo, preciso da data da assinatura ou do recebimento, que não foi informada. Não encontrei, nas leis consultadas, regra de arrependimento para compra em loja física; se a empresa oferece troca ou devolução por política própria, isso não está no CDC consultado."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4520,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 581,
+   "output_tokens_details": {
+    "thinking_tokens": 251
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

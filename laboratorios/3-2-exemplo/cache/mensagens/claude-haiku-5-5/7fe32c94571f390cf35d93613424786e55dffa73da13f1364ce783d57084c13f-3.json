@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:16:21Z",
+ "segundos": 4.004,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxgbfs6smBfkk44JKAQN",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS0AgKEAgUGAI4AUIIdGhpbmtpbmcSDOkJGFoKMzIBEccuzRoMGi27ZfHH4AOZSe6vIjB/JSp+9yApFnHfRekHKBHca5eLCXP6HwfyaZKsp11VVXtrXPkKiRCZh/q5YIVNOTwq7QfAQi55ryIYa4FhndyMu7bj7zX4cctSuzn/yVOOxgMSOs9KBH1lKCIbmG7QOSQzKAOyqdAXGA2Vx65PvAgF5/DTSdtvk2PYc8+ENYWrfsqlt2ndsmo9j2yT83IIZk2O79tsLlE+9FSujsgVNQrZ3mm5j492QieAGRmKQeFFGZZC2Tt4ArEDNeO8LKBrr7muaJPWy6rqgf9572C1rbkD52qHzRDvAQj9FpP2SzSSNFJcq1VIUjUwgzsNbFOTIBrYZuumA+i1E3rrC+j0ouNiLtIOsDu86mijjV/bW5stNNQKjgBm8wa0AmcUcjDG3X/KBCADxhfoYtwslWDHIGXj+pPBjvTmL0HgoyJGWtEJcdMKYfbebzmawoljxX0V2XJmTYvpzVp9V/8X57l854eau329OBDtVEXVVU9t7gWI24cHHUNbNIrzreiszdEO+PQJjeHMmAV2tV6cx/wWc7O9xkCHUqVpqjCTVBghEiAVVRueHBlF4wje3bXnAQ0aAc731p0p6RPOxQCQe6bqZC4nn85cPu2Y8BpA21Ce22iZWKgc1t5zUAfpTWulslZLQio168iqUMp9WsrMbPImhIHp5sj+H87AhSwrdW3Bo57AmmtekMyD1MEJMUQAYDEQmGMJUB+qvKZoud1Q0sRbNZR/y3KFe3yDlOT0EFKI4w9g3ABC5U2WuumQy4QxWfI5RhP3OhrL8K8G17itod30AA9uZ44OmsiURysmZaUq94EKflFDQCxLKzceL/DYEOPdWbBT4D5q2a/imfYmddPVTvK5cOHdWzYLU29veazqnBGFMit/nuDClGODxt31CVVL6rx+/JmpsX2/Ha9DKTEp48rHKK/VXgKGlurWOYktpG5zTl5t0HWABLhVeWpfhIcgItxLwU1wQj/q2Iu7z6hyQsQaZFFhSqIjVOtINS2NMtCEY6fSHebFIoS4Bk6livroieQ5EN2Ny12EPltYBsNzmjxDzSGScEiVBw2OXS16N7KyPyO28naUwX7D4rskRxAo7af64zqbbdm6WGyvprYm9wXj50eIwXYN7nidKaDmIh/RiVkzirMXUo+1w62hSKSFTr2TK80xqT0SgCs5f72TzTcJAD2PW1bdl9GTbErY/hgw89Stb+2fguCGk5DH+hUIarEowJkYoOhYDq/GAWwyJqShwrtll589QHcfFKLvZEyyEUetRHZ9wCmO6ptavc+aCshMLBxOvqmVtQZROaLoUB3nSj3jUBM3ZpKc/wBwZpAzv+pE9MG0bV+QoAF7uPxjwFmSYaILZcN4KZOqLfYlwI5w80VI2DdbUw62SKEqOz7r7kDYRsQkJGTuP3m9t4JOtUoYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "A lei prevê esse aviso, mas só quando o vazamento pode causar risco ou dano relevante aos titulares. Nesses casos, a empresa (controladora) deve comunicar o incidente à autoridade nacional e também a você [lgpd-art-048-p01]. A comunicação deve, no mínimo, descrever a natureza dos dados afetados, quem foi atingido, os riscos, os motivos de eventual demora e as medidas para reverter ou mitigar o prejuízo [lgpd-art-048-p01]. Ela deve ser feita em \"prazo razoável\", conforme definido pela ANPD, e a lei não fixa um número de dias [lgpd-art-048-p01]. Se a empresa tiver adotado medidas técnicas que tornem os dados ininteligíveis para terceiros não autorizados, isso será considerado na avaliação de gravidade [lgpd-art-048-p01]. Não preciso calcular nenhum prazo, pois a data do vazamento e a data de hoje não foram informadas; se você me disser quando soube do fato, posso verificar prazos aplicáveis, mas não encontrei, nas leis consultadas, um prazo fixo para esse aviso."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4294,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 558,
+   "output_tokens_details": {
+    "thinking_tokens": 147
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

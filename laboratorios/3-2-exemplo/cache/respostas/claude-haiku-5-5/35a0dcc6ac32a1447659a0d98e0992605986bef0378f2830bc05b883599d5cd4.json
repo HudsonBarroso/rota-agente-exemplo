@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-049-p01\"],\"resposta\":\"Não. O art. 49 do CDC prevê o direito de desistência no prazo de 7 dias para contratações feitas fora do estabelecimento comercial, especialmente por telefone ou a domicílio. A compra feita na loja física não se enquadra nessa hipótese, conforme o texto das fatias enviadas. As fatias não trazem regra para arrependimento em compras presenciais, então essa parte da pergunta não foi respondida pelo material disponível.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4347,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 191,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 2.147,
+ "tentativas": 1,
+ "quando": "2026-12-12T23:21:53Z"
+}

@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-026-p01\",\"cdc-art-020-p01\"],\"resposta\":\"Em tese, sim, mas o prazo está correndo. Vício aparente ou de fácil constatação, como uma mancha vista na hora, caduca em 30 dias para serviço e produtos não duráveis ou em 90 dias para serviço e produtos duráveis (art. 26, I e II). A contagem começa no término da execução do serviço (art. 26, §1º), ou seja, em 1º/11/2026. As fatias não dizem qual dos dois prazos vale para a lavagem de um tapete, porque listam o serviço nos dois incisos; por isso, dentro de 30 dias contados de 1º/11/2026 o cliente estaria protegido em qualquer dos casos. A reclamação formulada ao fornecedor dentro do prazo obsta a decadência até a resposta negativa, que deve ser transmitida de forma inequívoca (art. 26, §2º, I). Confirmado o vício, o consumidor pode exigir a reexecução do serviço sem custo adicional, a restituição da quantia paga ou o abatimento proporcional do preço (art. 20, I a III).\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 3769,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1858,
+  "output_tokens_details": {
+   "thinking_tokens": 1443
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 9.151,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:35:37Z"
+}

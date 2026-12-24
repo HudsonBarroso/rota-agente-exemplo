@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Quando o fornecedor é obrigado a fazer contrapropaganda?",
+ "ids": [
+  "cdc-art-060-p01",
+  "cdc-art-010-p01",
+  "cdc-art-051-p01",
+  "cdc-art-056-p01",
+  "cdc-art-009-p01",
+  "cdc-art-024-p01",
+  "cdc-art-036-p01",
+  "cdc-art-054g-p02",
+  "cdc-art-040-p01",
+  "cdc-art-030-p01",
+  "cdc-art-067-p01",
+  "cdc-art-039-p01",
+  "lgpd-art-031-p01",
+  "cdc-art-038-p01",
+  "cdc-art-068-p01",
+  "cdc-art-035-p01",
+  "cdc-art-066-p01",
+  "cdc-art-039-p02",
+  "cdc-art-084-p01",
+  "cdc-art-055-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9220824241638184,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7062559723854065,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6089445948600769,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.588434100151062,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5106005668640137,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4986768364906311,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.48932909965515137,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.46086111664772034,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4343835413455963,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.41346994042396545,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4122234880924225,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.39462438225746155,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3864489793777466,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3706195056438446,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3671343922615051,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3629661500453949,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.34901607036590576,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.338047057390213,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3347089886665344,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.27304312586784363,
+   "index": 12
+  }
+ ],
+ "tokens": 3565,
+ "segundos": 0.585,
+ "quando": "2026-12-11T15:31:06Z"
+}

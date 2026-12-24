@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Em 2026-11-20 o titular pediu, por escrito, a declaração completa sobre os dados pessoais dele, com a origem e a finalidade. A empresa ainda não respondeu. Está atrasada?",
+ "ids": [
+  "lgpd-art-019-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-008-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-020-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-009-p02",
+  "lgpd-art-033-p02",
+  "lgpd-art-055j-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-006-p01",
+  "lgpd-art-029-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-021-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-005-p01",
+  "cdc-art-043-p01",
+  "lgpd-art-048-p01",
+  "lgpd-art-007-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8330033421516418,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6181036829948425,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6060094237327576,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5659558773040771,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.5050864815711975,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4868825674057007,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4540303647518158,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4283333420753479,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.40581074357032776,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.40464088320732117,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.40207692980766296,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.40110015869140625,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3879348933696747,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.37801799178123474,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3756585121154785,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.36478450894355774,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.35500985383987427,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.34503284096717834,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.32597434520721436,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3174409568309784,
+   "index": 8
+  }
+ ],
+ "tokens": 6583,
+ "segundos": 21.392,
+ "quando": "2026-12-22T19:19:47Z"
+}

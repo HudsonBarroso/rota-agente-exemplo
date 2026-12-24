@@ -1,0 +1,12 @@
+Guia de anotação das perguntas de avaliação da recuperação (corpus: CDC e LGPD, fatias v1).
+Escrito antes da primeira medição. Uma linha por decisão; quando uma linha mudar, todas as perguntas são revistas.
+
+1. Relevante é a fatia que contém o texto da lei que responde à pergunta, no todo ou em parte: a fatia que uma resposta correta teria de citar.
+2. Fatia que só fala do mesmo assunto sem responder não é relevante (ex.: a lista de sanções do art. 56 do CDC cita a contrapropaganda, mas não diz quando ela cabe).
+3. Quando a resposta se espalha por mais de uma fatia (artigo cortado em p01 e p02, ou dois artigos que se completam), todas são relevantes.
+4. A relevância é binária: relevante ou não. Não há "meio relevante".
+5. A anotação é feita lendo o texto das fatias em fatias/v1/, nunca a saída de uma busca. Para não esquecer fatias, procurar no texto as palavras-chave da resposta (Ctrl+F) e ler cada fatia achada.
+6. Pergunta sem resposta no corpus tem "relevantes": [] e entra de propósito; ela é escrita para soar plausível para a equipe de atendimento.
+7. Tipo: literal (usa as palavras da lei), parafrase (linguagem de cliente, palavras diferentes das da lei), termo_raro (depende de número de artigo, sigla, nome próprio ou termo técnico que aparece em poucas fatias), sem_resposta.
+8. Dificuldade, declarada antes de medir: facil (a resposta está numa fatia, com as palavras da pergunta), medio (precisa ligar a pergunta à lei com algum passo, ou tem mais de uma fatia), dificil (palavras muito diferentes das da lei, várias fatias, ou um assunto vizinho que confunde).
+9. Divisão: perguntas/ é desenvolvimento (24, ampliado para 28 depois da revisão, antes da aula 2.6, com q37 a q40); perguntas-verificacao/ é verificação (12), com os quatro tipos nas duas. Decidida antes da primeira medição.

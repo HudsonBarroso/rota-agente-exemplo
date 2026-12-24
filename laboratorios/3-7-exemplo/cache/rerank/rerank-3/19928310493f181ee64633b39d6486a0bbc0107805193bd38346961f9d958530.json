@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "cobrança de valor não previsto no contrato vantagem excessiva abusiva",
+ "ids": [
+  "cdc-art-051-p02",
+  "cdc-art-042-p01",
+  "cdc-art-039-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-051-p01",
+  "cdc-art-053-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-071-p01",
+  "cdc-art-040-p01",
+  "cdc-art-057-p01",
+  "cdc-art-039-p02",
+  "cdc-art-054f-p01",
+  "cdc-art-052-p01",
+  "cdc-art-060-p01",
+  "cdc-art-049-p01",
+  "cdc-art-041-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-067-p01",
+  "cdc-art-051-p03",
+  "cdc-art-079-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6855242252349854,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.667408287525177,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6207239627838135,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5340151786804199,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5094089508056641,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4869631230831146,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.48611125349998474,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4835740327835083,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.47876182198524475,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.47652333974838257,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.468685507774353,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.40228262543678284,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3937700688838959,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.36621516942977905,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.36464232206344604,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3640615940093994,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.35181838274002075,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3254336416721344,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.31402257084846497,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2889578640460968,
+   "index": 19
+  }
+ ],
+ "tokens": 4639,
+ "segundos": 20.691,
+ "quando": "2026-12-22T22:46:50Z"
+}

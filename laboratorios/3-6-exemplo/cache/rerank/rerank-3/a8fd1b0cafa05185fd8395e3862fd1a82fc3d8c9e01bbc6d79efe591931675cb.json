@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "incidente de segurança com dados pessoais comunicação à ANPD e ao titular",
+ "ids": [
+  "lgpd-art-048-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-055j-p04",
+  "lgpd-art-005-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-045-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-011-p01",
+  "lgpd-art-055a-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-004-p02",
+  "lgpd-art-058b-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-055k-p01",
+  "lgpd-art-007-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9336503148078918,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6072443723678589,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5903118848800659,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5485697388648987,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.542219877243042,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5070710182189941,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.499747633934021,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4977305829524994,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.49723079800605774,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.49459680914878845,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4924716353416443,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.482966810464859,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.45472753047943115,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.44941475987434387,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4399719834327698,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4257363975048065,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.41383567452430725,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.40343934297561646,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3950563073158264,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3916639983654022,
+   "index": 19
+  }
+ ],
+ "tokens": 5568,
+ "segundos": 20.974,
+ "quando": "2026-12-22T18:55:23Z"
+}

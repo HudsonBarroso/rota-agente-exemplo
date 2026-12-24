@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T22:46:55Z",
+ "segundos": 1.56,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHaSqpkfgi8q8TBvTuFY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQShwcKEAgkGAI4AUIIdGhpbmtpbmcSDD8OV1ljpOSQArJ9ixoMRcBj4i3Fyj6eILmXIjD7gxBprdfJFMCDOrWBEpTgn9fyb5ExXkshWjTNLxxm4cL7wHNCZUA7f208TkrVI5MqpAbWnaX63Bex1t4qFcLLFKZ8FilCRBJqSibMo2FQKag2bXmcmGr6Db4tq+9T5SlGfKrJ+MSK7pUJw2SkO+N4Pgr0y10O6WBuN4tIhXB2o3wOaVrOEL5r8xSIGLqzVDpt3TrSLZCRTkaPEnKn+BiNXcry+X/8fH0uLMJk76Hy/BtQRUuQX/KDlQtYy2BQLWfHZbDZR55a+Tf4KzyyI3AYYbxHUw4VJQd2oJ5XyCK1f9BmDSIMnYlAV4JDM3LVtZoes/vXAS9q4g9PW62gz3jHu59XcrGkzQTl1+cyfXfxU/h1mu33MuwXDUweJOQxQ5oHFr9bVNIrYTLWp9Fx6zx888mfr1b3XkQaWYop3AolA31sfyqg3lCf3JF5Yc1slH2hf8cNNgcCCOl7V7+pby6eEz6GkbkgSAuq7yMsNa+fyhxrkJ4xyZLg8xXTM4gjKI9mko/XQwCYeGA8kVTNdUIyfkDs2C/QFVbJk8aEOcgqK5kgqSLxBMCbgFhhZfpWYUqc7MOhu9Zqfo6c/1GGLwAFZHXQSTG3vdmUUaD4w/gFRJhm1H2W/4aWPzIQeFp0pkFC0pQq/3xEBZgMCJKptXnJKFjokqcc65FygbYjIB66S1yJ53R0bjwVDxrgOYz71w84yJq3KI902Z6HMDCdqHSnozGpqxD2Zut/RTfG6AIWud8X5S7NziNnEnxEeeAB7LdBCOSGnulsZpGDh1F1FOxcE7it7MPRZwSFL9EtxSkfAIIe4gewh/wKy0hz+1g5MsaTo5/R86hwtBSDfRi8pUvLF9ZuIG/eDPMoHmIH7l9d9lBGTSonyUiRKb1qbt4z6b+zxcntaPTiCby7iPROudfy5m+DG11mAfUu/sSjjpF2qWAD/T+pEmarNLyy85wTJjFl4/748jNAXPFXTtBrcfwO3MQuw3b3rL22yB3pZsmZgsTtIQL6lgyjaV0wjlbu8ga8ArnvJylowQTGAcKbLdeeXNeJlBzAyFUjtot+B0up4BnI2W0UZoZIEiGohDAmzASt2tEQqHSvqimtae1KOOlcMxkDX5Dt9h8EmtwD+Idwsugzsl9oBMsYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01GUnTgNW5yGTJkRHDeJ73LA",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "taxa de conveniência cobrança percentual máximo ingressos",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01LV2yqzNDzNsejGY7PzibHE",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "venda casada prática abusiva cobrança de serviço não solicitado",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 239,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 239,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 266,
+   "output_tokens_details": {
+    "thinking_tokens": 77
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

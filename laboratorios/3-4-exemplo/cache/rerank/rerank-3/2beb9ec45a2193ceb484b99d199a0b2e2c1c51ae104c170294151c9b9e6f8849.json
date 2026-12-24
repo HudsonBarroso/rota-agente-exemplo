@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "consumidor acesso às informações existentes em cadastros e dados de consumidores",
+ "ids": [
+  "cdc-art-043-p01",
+  "cdc-art-072-p01",
+  "cdc-art-044-p01",
+  "lgpd-art-009-p01",
+  "cdc-art-104c-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-004-p01",
+  "cdc-art-055-p01",
+  "cdc-art-106-p01",
+  "cdc-art-002-p01",
+  "cdc-art-031-p01",
+  "cdc-art-105-p01",
+  "lgpd-art-025-p01",
+  "cdc-art-029-p01",
+  "cdc-art-006-p01",
+  "cdc-art-008-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-023-p01",
+  "cdc-art-054b-p01",
+  "lgpd-art-045-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9411877989768982,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8629886507987976,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7321574687957764,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.715610921382904,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.6994017362594604,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.6524485349655151,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4935203492641449,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4684008061885834,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.45938292145729065,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4405876398086548,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4246186316013336,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.420915424823761,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4117560088634491,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.410665363073349,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3899547755718231,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.38544175028800964,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3788612484931946,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.35375064611434937,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3479805290699005,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.331866592168808,
+   "index": 13
+  }
+ ],
+ "tokens": 4913,
+ "segundos": 21.359,
+ "quando": "2026-12-16T00:09:37Z"
+}

@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:27:49Z",
+ "segundos": 1.778,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHEgrSGyw2Xeoh8gcvTN",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS6ggKEAgkGAI4AUIIdGhpbmtpbmcSDL2mHKovfimunctfARoM1FQDC/+vcKgqz0gnIjB8QADnIayHesxz3Mf6Ns/6zDmg7uMH8a+kj0xhs9eB/0bjMs5kYE1+59OTlHJxLUEqhwgmaJGIVz1XuwhuTm4m10kHRqsN4geIyiUfJ9wtYD0R5QPyLwpcBuID1wavXSrVbeidApcWaxOPjeqG226+Or6vjr+9Jluz1lY8J6iuSML3iEt+y89t4BdEma7XVFubwhFGA7j6YnmvW/rAutc/QqY4BOdT7qVAGIUr//qVhGovODzyMS4nCMnmTRWNMWvanaC5HLXIVFB/8QQBY8dKSK9pgGrpUaqfgY2v+OIwnvbSpygjVwAUKapHdT4TqZ6cCMSeO6Yaf5xJCNK7ItvvXb6+p2yjr1x0tRoDmiKQ7uJPcme3L/CZCLNbBLTY27A6legNEGZ8x6YIj6z8Uq8S62HZ+09eLJ7KgHlHa1ck1jZq3NvqWr3J5BmRzXm2DJkBC4+vX3TAHiuIDtO9yju61eVTBvhN+MU0qNhVvFR5e41Viw2F7Vks2Lm3iuMcyuJuQZAhLa0fv86Q3yhBfUQ6ywruWt386FEzwTUo7DefgRIGYuv9ZZtDFi0YL4UGC9NfYz8MXFeMyQtl4Cct91T8RpPmZ9s2uv2xJ55OtnwK7H9NoYcFhC2ZwiqdTWTpYPzS7Ot4bn+WAvxjKPzqAXwVV91ND/wD094pnMH5rabW8TJO/wXcgl8yVsevpaXR3cOq7h8ipAscAUdcqGPrBPvy6emYyX+kQexw645jWPB3z0a+QTi4VudkOtVXU8xPV/VYTMls3rgQI4+WIchasXWi1yPr+NVkxi30DJXTivSouLvQS35/+bKLfWNzb5FTER6X8uP17Z3H4z8sr320QeztGCHdxOii88vHgTETenI1V60zmHaHDyqXeyj4i1b7IyKjmswH54EV83T3GBQjjoTdinJJXdpoHaKome/h96Uhf1bidA7qre1fRmhSw5HpXIzTgmF1Yvtq2QptavuX8ykGi8mr+qs49LYefyTXUSrLJzifPaJ3nPHqTFdsV3WdTX2oqCitUsa1pz/jeWeNmhzgBnpWqWlSWmZgJeod56susKSJyeDyH1IGNUfszl+rKy7SUWqqXwlnVoJCA1R7lJz7qXo2UuiGmQ4yxqmMaYRnqVqZW6pnJPWR7ioDPscg6vWONRKRgP5aKJ7ZPjF62qbasOUbHjdJ0qzdkajtzuJoBPWuyuZj/dKTZVusqQ8tnFmK2tHxALsYDzwC8CniLbR+cQKYvIeR+Ds/vthwM7y85ynYIjG58n4Alu+0TUcFGrht6mXTjq9ar8gpzgYF5SWxPVr/crWEvcgkIMbSU2rbUOJ9MvQTE09I8MIHynyYqIDUZusIhSCFdE1vvR/eXmpVEnuwJGtwIvQFQ2tgMp5map9NSsPU9VJakU1M3mXYt+1/MDy9UjpDb6v6kS9CXK7381ksvvoIA8XQfxgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01234q4YPhvA9mpZxKM2Gsdt",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento comercial, internet, devolução de valores pagos",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 173,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 173,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 271,
+   "output_tokens_details": {
+    "thinking_tokens": 162
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

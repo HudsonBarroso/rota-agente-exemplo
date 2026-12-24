@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O cliente comprou pela internet no dia 2026-12-03, hoje é dia 12, quer desistir, e diz que a loja vazou o CPF dele. O que a gente responde e precisa escalar?",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-042a-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-020-p01",
+  "cdc-art-054g-p01",
+  "lgpd-art-065-p01",
+  "lgpd-art-045-p01",
+  "cdc-art-030-p01",
+  "cdc-art-039-p01",
+  "cdc-art-035-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-055f-p01",
+  "cdc-art-018-p01",
+  "lgpd-art-058a-p01",
+  "cdc-art-072-p01",
+  "lgpd-art-023-p02",
+  "lgpd-art-044-p01",
+  "cdc-art-040-p01",
+  "lgpd-art-048-p01",
+  "cdc-art-018-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.5819892287254333,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5119532942771912,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.5026680827140808,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4803001880645752,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4679259657859802,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4453579783439636,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.43532824516296387,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4343129098415375,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.42370742559432983,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.40677177906036377,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.39345303177833557,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3559495210647583,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.33818596601486206,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.33079496026039124,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3303340673446655,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.30063971877098083,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2911670506000519,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2824980318546295,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.24785743653774261,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.24407744407653809,
+   "index": 11
+  }
+ ],
+ "tokens": 5414,
+ "segundos": 0.4,
+ "quando": "2026-12-12T16:57:47Z"
+}

@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T19:26:06Z",
+ "segundos": 2.125,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHK8byp261wxwHap6chx",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSlgsKEAgkGAI4AUIIdGhpbmtpbmcSDAQk98IVQVyHN1gTZhoMkT7hTnppqvQBqejFIjCCtykX/fvMBRsVXt0VX+J5fFEI1rcnJkbz2uv7IU41pgdoBKdqeO6hKglvKvoRibkqswrdqMChQm9DO0jnTbB2xqcjaoaw75wQE9cBE1jJZofIkWCdw6ss1LDADYLquICQ7z3mEyGHfyof6I0jLLUkRzMdLczHixWOEtCeP+P/8ocD1TDKdnLTGVYJfOWsg0UbC58KUzELvxsS2DNdJDj0A/cqSKGAUDlAgPwxQIZnIFA10ODm25g1l6E1lwpuGAXAL6bdiTNEjOEXjB/nJIQ8PJ79HFHqpmK8iLpAx3HcnhAnMjfNfyWd+AjTsAb+dWd5IWskJmgjk4yOgXXOerLlRGIQt7PVH2GTgYaqjzpr5jooUMfJwDSIAKHRGaRhUL1aSIo1mqApaP72JYumDPZwPW+bhbhB8ze8Qpk6/OYM7PLsk+qRrYV2lE6JI0zG05HRsXFn79kvhuEG2K5U0/8SHyGih0B6UOsvtUxMq/56cgQzBENpKuF9xm33Oje1GfbCF+WaY7N7UhunX7dVRbHQBIKdcdipOntVSnLIr/vUkw4qeHURPAbDeSpOfgN3Z/qdrzGNpztr19y29V/sYm81GbX2fgYtiF7cmswQFodFYUplJmTLXyIupRxJXWo7fi1lfDzEABPr2G9QmTbbMKeu20Ki2iBsNkwkVjpKa933Mrv3tZpxBnpji9CTbPY/UZTouhvn9wu6c/CY3ok1iCPUQQSHcV8BlUYxRr+4kLdxi+1uUPRDqJ9MsgZiGsrUB2NhKuhfY2D4QQFdFWz2CJtmaXouy4Z0cq2aOuDL0FbCkW7LK+JfHss0VAOY4/jHTgSN8KAAlk9FZEcBS6mBu4IuVWR4LoqUOQd2e86SmMH3JL2tvWHCqo2KtcsrTuQGDI8flGCcTlRD4YqCctC06KbwrHUhv8W77oiReuu5QLz8+EueyV8rG4dpXbO29pmnu3BUKE4e1/Sg52ZWGRG37x8+N6b2JkrEANGAXNSVcVYy6mV/TINz0ZXJb9Xggg1B/Qz23eH7PPTMTs+A6By+hby4zo5W0cS0M5gNMN10RuZCgADyf0GcdpYJWSdTMU4fIfg5HrFibiddydtoNh8mPjXKIVupV8YvliF71lzmZSau53ZsHniEqVgCJB1fdPWWdROxt1xKEjRxsDZOh2CuTjvovWX8ybCKfZo+tiZqfAoyYMRh+LOoQ/dGaFuN6zVA3ijuwHcg8k6nC8sFerh/x1yeDbzNCC8gY4hQaCenY6NQyjLX/nvccx4vfLtKaJNrekloltxdkLPYe/JocNJJaz19Equp1xmp5TAUnMV8+dKNRlZCIjEfCjcaBF58K0wU6hplKi3mMfZ7CPsf4IDahoQJH1OP9wsHRXhWYu/logSRz3nLwp8S+3Y2P5Gdc/wtnfiPeEw3J1OdzGHxTsw2cLXPswDWXtsgqqXQAqqUyWX7/UPY3bWQqzyYbBaPAqbHOLy8mbvt7DG9RB54/uKimBVxd4ShWXieXH1TXjJxuBtFeC2vHVIMc91vDiya2edvsTw1B/Sz5j371PPnfx+0qp5EkXWVheWfpTHrUheh2vOu8OXyMLij4TFSxsk/vJyfh8wbmwM5xuau16Cxxm+oxv5lr82Pr8oX/CpdzhJ2INcCIEuFlFwSOCMqIS3PXTmh9AZNiGPxMXNvFB7quYhgcuuzGzapv2UqqzxMPfeuOoI+P64ehfjiy+YSYUjnZ7zwZ3S1bsyzmJ+Ok+/h2GJfyUxSRayUadlrfZ2v/HKwPnzbdIBlTbVpGLGCV/qDL2/ZHvZj5AjKUIB0Zc6jAvES7r9Yf4jjz5w5Jfp1MIxATjYsTSjlb/X+rRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_018orHr3W8pkHJTupqDfyhQn",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "perda ou extravio de bagagem transporte aéreo indenização dano material",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4096,
+   "cache_read_input_tokens": 2359,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4096,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 352,
+   "output_tokens_details": {
+    "thinking_tokens": 253
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

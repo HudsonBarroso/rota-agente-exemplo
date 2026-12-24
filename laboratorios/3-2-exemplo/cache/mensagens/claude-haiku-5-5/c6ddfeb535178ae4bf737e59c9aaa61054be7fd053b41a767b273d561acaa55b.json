@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-12T22:41:46Z",
+ "segundos": 1.983,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxdxrGexRiQT1tYCmf9W",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSygYKEAgUGAI4AUIIdGhpbmtpbmcSDFNmS1kzRfYf463RYxoMgOfUMZJAxElK0O+TIjA4qnwsM7WAbunTdSGz53nbQ1RIv+mCxYWC1lAPHVzYcxpMXJzkkJnCfyLY/M+Y+0sq5wV+jHgvCHzZSjWYdpOUSiw1dEgemcOtGcl2I2Z/adfOpTjftYrYVtuSiWBO5J8q12qUSydd98HyLLv+1PLL8SrSIyFB5+4fvlfbGAfHoz7WjvchJ0rSBMgof2X401SS7Qe8euX9Sy2CHxCK2H1OGvzcffm2CTDcmCE9OH2jlPN6A9j6Uo/3n75y3kNgVIdYum4aSz4uDJMaorM1If6SVnOFPfGxiZV8RZ9ouZGO0MO+1skBPsdBKW/O9z55BPh2//lb37pytG7UVE9zCy19ZzBeuzIonDiyHx3L6u7ACu2drF5IZEj35dk+IBN1qYmQHEmRXDFaCIZ3X0oHXL/a3lOs4976+e443gTfMTXDzZpDaer0vcRFbimScXmtmI41eOopV7liJoecBpooPUj7MW+v/m3gFGPqXalKemEVx42nRMF9mAE+miqNGJ6O5KkdUQ6xCdVOtF3bziSadPfp/jDVUJKHDc/2XBWZTvZrie4nCOSCjJygD3wwrTSM1coUrf6ws2Jw2mOASr8Ft6rGOsRfQ+vWcqybmLnfgau5/EUGWFmX9RPRd47p0/fiys4Wcewb302WlaFr4FyP7mtwNer66uMOC8vSZJvj3s65X97QXvWzQXCjVzxBKBB+27+Ho0duAkmva53fU2w5FNwCwJg1VR4G2hfmUdV16cfR+zo7Ft3vafSWbJNl23uOqJtDnBErTDKvb1cuWwIGYTd8FF21xZcBM4od1u5y9QvqWd9ij+mk0VRJ3GOuFMfAxUNDtQIudi/lHb8AgpX4nG+1oD1mrqHs69yyadbL87b69Cj20K79IGMBtoaTcrOaM8O4zzA98sacWWCp4BZSJHVlQV0V9409wP+YrifoyEYxAQXUwVXW1IzYXzTMquO4UO8jFbOuxrQewCaX4ofM5sVd5brbIamBedgYLPJb6EwjhUxY8v1641jZuWLjPvfVm74wEdzLWYqvG1ZvjjBjNflosQrYbQA4MB/6ShgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01TJcU4vn5fAe5Nchy1WqDCZ",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação de incidente de segurança com dados pessoais à ANPD e ao titular",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Qk7tZi4TBASh6DMdRGWzTN",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "sanções administrativas aplicáveis pela ANPD por infrações à LGPD",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2049,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 272,
+   "output_tokens_details": {
+    "thinking_tokens": 71
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

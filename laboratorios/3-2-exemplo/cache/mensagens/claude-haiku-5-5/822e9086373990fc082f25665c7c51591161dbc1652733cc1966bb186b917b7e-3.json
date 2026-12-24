@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-12T23:19:03Z",
+ "segundos": 2.504,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxgoj7Q6HoWRpr3ULJhp",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSxwYKEAgUGAI4AUIIdGhpbmtpbmcSDAUbZ+54qjadGjkjihoMQKwQ5As0GXP3WN+BIjClHoG6GvbarDHDWyFAlPcWHSziYPhmLft13toZiO9Fa6CzDhHkXUxSwI8jUGxUPSIq5AWAsyjyo3/xdYksiAe+hEke/55ZUmCl0CMRFuo0NVe5wNtqIxEWzbYviZ+vUiK0sA3gU+0h7GsTxFEg566yXOvwEgY/6yrK/ruxGcWyhrdGhvZqKilubjRPA5it2MvzC3L6LIoMzaqgmK+gqMZeMHI0MwPerSjFGWgxRF0NxCavPNLfj5GPBXJuRZbjIJ8AlR5cp33yfbXAH2SS+pX+1Dc8mUBccUWb++XiITFcvrfV6cACg3jlXrH/a58161pIcdlxfpVu6n8CrXP0a7WyYCwjaaqglqPzqDwvXRaaM0ylr4o2ZOFJktTQP0dI2WNLisqgtJgHKPReYXz1bvLBgFmHpVJb6nGux3n6HnErhuPEpbSt7m/0FAbePSVJqlQPM+/nSwc6BhFGUYjLyahsaIyRyme9WnhoB6NB38ZYsDFBoi07kgTB6tDhUPx0D2Y8AnW8dyK1EEc1igzA12wTV2Iz2p5FglWk3+ocE/XyXOcecwo62dWOcAd3bdffces2qud9TECS4Efd4GVpPSzSTLs78ir52vdqD1MyNas0MF2GbEZPiOBzWJBzKw4cGcKCSO35t68gV98cj2YYlxUHPv8uO6Ct9OYSpLAZebpg4KRj2ezIlIpo6AbOcO0DuE1GL8kQ9ljtW678IQaMrNCmg/SztIvaYc+aEVpr3QwQSwYENnQRHJZGiwZBJUW6butIfxFfOtQBVPujSoBevFIApIzXJ30POP/Hnh+qcSfBCz+X1aFvgvF0s4xh97IMo0LJ7Yz8NIimwqxLG6RagPRnYZpxPIAzPwZ5HCq3pHZQPQcwPah+jqBK9pIPgGSbXJs9CpWXjg1MWkfQ4evSr02K0mRYOZG44NpvN0z8jwo3Wgj5FgNdbj4USNQtB7nUMouATO00HQw2HhjZtVvFKMYToRH9Phd04IWClepMhaMk3uHfjidGwE4KcLzKRDtbelozNuUrMFzg36+Kyz+zKgZsRBU3KrjmyBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01NEavUeuQKhLqS3E7bSwpDQ",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "serviço sem orçamento prévio do consumidor, fornecedor não pode executar sem autorização",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01EcHBySVkMUxsj4d64WDjfP",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "orçamento prévio discriminando valor da mão de obra, peças e vinculação ao orçamento",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2005,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 286,
+   "output_tokens_details": {
+    "thinking_tokens": 76
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

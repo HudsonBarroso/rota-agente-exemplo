@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:20:21Z",
+ "segundos": 3.444,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxguNCxsgkXE3E2xkfsp",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSkggKEAgUGAI4AUIIdGhpbmtpbmcSDHIk301x8fSSms0QwRoMmGhJjwL3acxM5IwfIjDa3orpoqFK3P/fIVzNDFETyl5drcGMoN2R0L8ZZ+C86FarGEmL0oOkTvgiu6Mls/Yqrwc0aVk7NVR9U06eubmsMMNah2QjarcWN+kknm/7ypgLjyTrVxPzbtM2gJ0XJXauGklaqtJXwXrHSY5tGcyCxHY3JH4FUtlrY2Gt3g7pqa+iY5DdRglKSIXNgFxqqLmV0SDB29m6AB/pF02+THFpP01A0D2WxRxLyi/uFcwSKg1r1gBHY+20AYWzihu54G+pfutLAfIPqT/KmKBEavCNFtJK+BIl0DBt+A4a4oSYvbpxJIh8xDtaHQnYfqetN5TZulH4WLD7i7B1wkPWZyzK9XuMfszissL6Av+CtGXNKS92IfHwS4hizVVndOuK7SgpRTYxlkTIoKln9ecjdmUNxudB2dNyQimZDVY2pNrxUVPalla5kxQOFLS6zRoYcqfaZ4Ddz8G78E3lGA3+qVKSnFYdUWM2i6nbZatxGGbVrnILSkAjr9Mig0yjSI3Obqv4il/f5PxA7hIB/vAFw0TiAqYOOeYXtuBt12vCAJ60rSN5Nz9Dt5iioC7Z7peDWGPQ+D1MNNTeVIgyDJvBcx/kWRCFMQLi5ZSTmYhPfAu3+Vuq4e2SYzfQbpoPVltkRHUH8e9vwHjTN0MSrdqHGjX/482rMTZp1Vubw51iDSxqRB2bCkmexQ+PCITe7llvAQ06n/t4edn61R7Jp3l3z0AmYnTHiEcH3/V8G8oOjyP6AHKw539mBDA+WTftFSvQ2XWipB0IJg7aaAWDxMH5kfLAStqoBzqt6XWKBbNjcXqUQONGbKoV2xXr8u0fdpy7iiGHBu/cd3rJq+bk27mLTWqC3D5W2CPclPsvTyzMJ7+wHkBcYDnH2iaoU8Z1C6uWTLmO95Lici4XcZx1bvVJtOF/Urk4kWMbuoKC69nLX9jIwlqsFXDZrgLbm1rgpVI0sP83HmTTZzjFivAmqFsCDbPSypPmSTX+YxDbmf3QEoLGQREL+aXkeX2OulTAICuDXUdBNDZz/6Cgdr0GAc85cmL0J6pxjdjGKs7z+aOGYvuDsDxsGjNrMioxi7V4pZCIRCgsK0HEDEZtA63Mui40q8a0umThS3JwCjII3A4mpGhiNzcwIUOPL6RW4vsITJ+LGqgGTv5RbqZf9IvNwSh/dXS/xALLqPKAtEQGi4ZXUxViBelx8/hk+cd6gdokYy8BgBlHV//J7UKY4NO4a5YVyPFXCdok9XSJQSkNnirr5OJyo6cg3Rjumzz4eWIEmjWzETn9ciWylmN+l4HumMQCj0MHa15rpeppDsOlPuTFC8QapjwhGAE="
+   },
+   {
+    "type": "text",
+    "text": "Em regra, não. O CDC proíbe executar serviços sem orçamento prévio e autorização expressa do consumidor, ressalvadas práticas anteriores entre as partes [cdc-art-039-p01]. O orçamento deve discriminar o valor da mão de obra, dos materiais e as condições de pagamento [cdc-art-040-p01]. Depois de aprovado, ele obriga as partes e só pode ser alterado por livre negociação [cdc-art-040-p01]. Por isso, o consumidor não responde por custos de serviços de terceiros que não estavam no orçamento prévio [cdc-art-040-p01]. A cobrança pode ser discutida se você não autorizou o serviço, mas se já havia relação anterior ou se você aprovou o conserto, a análise muda. Como não informou a data, não calculei prazos; o orçamento vale 10 dias, salvo estipulação em contrário [cdc-art-040-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 5984,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 452,
+   "output_tokens_details": {
+    "thinking_tokens": 127
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:27:31Z",
+ "segundos": 2.393,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKEtQChsse8z2MexZKj",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSgQkKEAgkGAI4AUIIdGhpbmtpbmcSDLyil22EnU7e197sXxoMUFPnlvN8uL2SsfoqIjDiMpAaFexmMgDu7XhB01Nchtz9DCHMCkXmaZiuU807hJy/kvomzWhnU8a0G2VfGvsqngjIWjRy3gUN0zSgTXpZyJq7Xf++scZqcPIMutKaUWNIeXDv60FSBf8AeJ9Cnidy4CMVfIPm/mKTNUElsRzcmtCjU+8gGPPb3gkfJiY5pwwANkSIItlwC1rbBvR2BbSaH6xzbWJ3vRk3FHQGuevBGRGeTSJ+yjIaoYfawFreElpiApsOsNKZzENVNIpVxZDQULMxnUs2aszuIO/s+KDC3SpprVcKzXOkMQlwD7HtHe+mj2KsIhROTzEtZGwf/y6gFsNwgcx65SzJrd5gDvoeD87VHmTxTwvnncuedFWbx3BOWc/5K6F6+Y8YyoVJF4RJoqD+3AHb21w40oUpmRFTqqDnqrA0FYVtg8831/KGUmQ6ZGl3leHh0b94JynlH9qGrmZZttKjNsSOE0xVmSFoNYZ5lOU4DjZcu151Qo8sdDh6A8RX0GIobb18DFDg+GYhXqfWXXoaP7yHD+WIYk+WibEefpAPIfiTLFABpMR4xJvndtQFxAbmrmWsb8E9ji3jJtUPuCYQse7wDnMvo8n1zVAP8kKNUfjUo94k8BnT115Ab3ZTXeWAegK37x9U5bvib6Pilgzy7e0PK2gvm+MZYU9yhapichYJQDzuiz7RzGtnI2fyAclyByOYp9ZUFXwB/Xz4OINbsn98SiFaaPj6GSNtdoW6WoDeLSokVns1hA/QzoF46SQnXbGgGRg+2i+e9crCDibW56QBNIKR35S3GRg3QLzMxi4PI6uqF+h3yCG7d0lY16r5odKjZSA1oDEO7QiYr7HUKcQRa5AD3DbODyz2x71/BM+fQUWkeXML2fIXtULuklai+h37A7i5kQaTX2EsRjT2xFXDve3rPL6ObjTt4hkgr5geYVEqD77BMAwgmIg221xo399ePtRDkwAR0yLvNFg7CmUx/wBjXm2TPgyxDh77l4s/rY30ZjGT16Pt841HCm0B2HzughEC2/Ku5qVZowZq70heZu45psx1bmFTsDi7Uc6za4mdyxB8jF5yingWnQLUKCLg1dMGRlq9nX2kh54Aa3PJVmRZvJ6Q4eSMmnTmqPsC98jDuola6yClsIYRxwpVycXoE9y6xIRB1xh9OmkzdOeGU3FYFBQMHfgrUwwkhDYZp9UW/iZjswOu3lYchrPeNN+l3ddJ6NIBWzC7Ikxum6YbnuLWaOUAzLAfcKp0eBSf3UNWI8o5pPB8p6vhpHQzwd9j0XMs4Uvce3s77f4MYrpZueQfc9E2MBaPWLMbrYHqeioCfzbs8rhYnO1A9/VhWQkSWDw0h35tbFWNy34AigpvtXGVy6fXfDBZjxy7SPMV1VLZ7TjrrOasV4cudNLJPmfwhVyhPvjZZG7tibOWK5bs07AvqFzppqFdotYP3AlFkrIiKn0XU2HUeRTXScykcFqauyCiOGd8GAE="
+   },
+   {
+    "type": "text",
+    "text": "Sim, a empresa está atrasada. Pela LGPD, a declaração clara e completa, com a origem dos dados, a inexistência de registro, os critérios e a finalidade do tratamento, deve ser fornecida em até 15 dias contados da data do requerimento [lgpd-art-019-p01]. Contado de 2026-11-20, o prazo terminou em 2026-12-05, e hoje (2026-12-12) está vencido há 7 dias [lgpd-art-019-p01]. A contagem é em dias corridos, sem prorrogação para dia útil. Os segredos comercial e industrial podem ser ressalvados na resposta [lgpd-art-019-p01]. A equipe deve responder ao titular o quanto antes e confirmar a contagem com o jurídico antes de enviar a resposta."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 386,
+   "cache_read_input_tokens": 5454,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 386,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 426,
+   "output_tokens_details": {
+    "thinking_tokens": 148
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

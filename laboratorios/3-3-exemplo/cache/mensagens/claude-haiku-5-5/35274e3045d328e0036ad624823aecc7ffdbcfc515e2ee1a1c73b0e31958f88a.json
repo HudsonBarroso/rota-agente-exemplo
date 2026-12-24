@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-13T17:56:20Z",
+ "segundos": 2.316,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzA1KWooicvs4uigVK1Z",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSqwgKEAgUGAI4AUIIdGhpbmtpbmcSDHsk2HCQ0T+ff9t48BoME+R/wHhw+Alp1SpGIjBHKJ8Gznj3tt+lMqEJgYFDBzTkKTcTnFruq5LWBM46smxmSIKmh1CyVGMn2lIOE08qyAfs9AJUpQX8nb2stRJ7yE58UPqLhhnnkpzKylASqQ38YzZ/iaz3uzeHRGMi1y1o9h5EBL11gDi+PrvSstDYqaHB8DkK9MZBPLnjMB8Dwy8D1OQdPwbSVyt71fo18J74628T0ltSSHoCRZPTJ5xRtccmuAdfjGljiMXpONCkYWIFllBlFhU8SkIknqXliFJ2OHjGtwzMxuo8tdpObwhkT3H/EI2BomNkmi+8mtyu+7SfbPaBpNHWT70lcKBBdYUIrElC7LqmgyNRAS+Bed6yTk+TEllLRlvjE2viXmxmQu1YF2ZZhUFemI8UOj7yVRP9X5eh0oW/FbVBww56odKP6YkfsAjjH4Ha/p9NPVbm0nub+DK3WBoPswDDRG4Bo3DI0XZORNjvoNEp33gSYk51/g4+zTFu5wIv8bJk1DhxD7r8/nIIsQSK7t8R7/JQ2ibUBzyvETX3oVW5h9F8vgt18Xw53mxlXF7eGokNlvvXN0HJBffSXDy+XIYXNrmhKBpcGnEvU8/dAe9IJLWmV+xJ997/BmFIb1Yall9MSsGFQpr//7ZSkwAjazs3h/m5/eO7Q7s5unCLyn6tJipW7tPmav+P61MA4//NwXBPdHMUrxgzaWHLaWBOa0iYi7JmT8zOvnM/eRaTYwW95Lg84SnrOM1W5MBM6pZ4ntklV0/FWZGF14R2yBe0ZODQJ6n7aMw9fE6w4h4STTRm2Eq3Lyw8A6GjZ4+wvp7cIx0lorPZEsZsonaxjzrwRCJq0Tvx3YT9WqQeMk4y25clcqucJB6WHoxkp8uh1v7KUDjyaEtBI+pzmKaVZSUKIyAqac12z6zwgk4FXrejA9DnfeljfrHEB8+TMjJY26lrjyI/f6Q7194xrFbJySH1RVkU0wh8HnC6HBolrjaSNMtd9muF/GTaUriI++6R9K6qBSLBrMc8J9cSf6usuEDdCTwiSiL5gpgnr5piM1s6N0udUS3qW/X3GLXhzxwDjtqZRMO2mPX7/7frvdzK6wz9PZ9GFfZNPBFiBfyLrEC16K0/Bot78z0GCW7a7NPvzwMnRaIu4FJ023tNYIEP+1rfkHqrDBUG5UQfqAZDbe6spTXvpxtR3eXGkq9ha64jv/Vmga1D1Ui7rIKxytNMxb4uoMzY8p2OHFlszM9kyF0tx8cQ3Vw0agxomAeyc7s5tJRmJIroBIEBAKs1VIbsIcjyURRs70TYxMIQzJidVQaQnLLNLt2bZt4hVWhhiVOxHPmUWTE0GR7gzZnXISXqX90iP2fYUyRKGK3m0yWjWXMwvpeH+hgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DirK92jEa5CTetWDoq4gpU",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-01",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01VJyRkGCZGRrEc6mPwdaqXe",
+    "name": "ler_fatia",
+    "input": {
+     "id": "cdc-art-049-p01"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 941,
+   "cache_read_input_tokens": 2032,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 941,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 319,
+   "output_tokens_details": {
+    "thinking_tokens": 154
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

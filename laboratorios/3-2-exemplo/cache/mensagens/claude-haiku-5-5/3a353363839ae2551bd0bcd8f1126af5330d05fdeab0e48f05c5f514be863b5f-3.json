@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-12T23:26:05Z",
+ "segundos": 1.922,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxhLtxquUb9Tk21r2YB9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpQcKEAgUGAI4AUIIdGhpbmtpbmcSDJYXaRO9+ev49c2PmxoMxhyEAZjgvQCLbX9BIjCMwSy/opV1Vkv3ndD7a1TSl6mDB2FsPkLmGA62Rxw40ddbeEbXpiShyqBtCGvGhlUqwgblv1FosSH7eRT3A7M0jG4HpjaX3gdrSSk6SPSrV+Nbr6E74J0OuVSGdD1rybqanDo5CbzXvq9gGY2oKPJ7fZ4TdCEnYdPGZOIviW7Tx4P+TNg3qG2Mx+hasFkUA2P/Ejq9xHZYbvP2bQkJPIwuS0RRIVPYAwt2mfUluZwhxikYBw8/ADw9a7cBtqOgx0IZOdFNDAnlpmn3QzVTcCaqok2QrMRhhvFeHXuKArXl9eoFvIPUkTTzzbYdu6mRoy6kHW42ufUpHiTNGtKKnD8SfHZfB2xwQQQyFDaiXJGESXpOJPR+XA6lFNgsjC9z2A/l0QH1M944xDXuCA1NYE3WexbjeUWxp7yMrOAZ7JEkbLEk7lZc4SXM74EA7tVGVSYPtQzUWfV88HQKuoQlj6irN+BaSD7+CKj+6khS3q3ni+MvKWIePpGPE52B1n0WIh39jVDqySafJAU+mKO+guOU98fXy7dmWmabh3qAJnG9+rhdNmXgLK+Q+FhLnnOxb/txOVddIF/15e2HzvzsOxP1/qfsegn6Ra/4rVBj7OJfCViGasj++I8Lr66JExpdw3mWrMLE5IdgDbGzHeKMso5NEm8Hf0/0KfCB9Us+SeI+wYw6NDl49Y7cA9/jOvCZARy9G3edDrJoHpSN/UBpkSvcnu94tUOaNHeoW4kTdUUhQwNtg2uK+hzw6+uSVU0c/8+FdOEL3b0ENrMmzQ5JzLJESZpKaNdbxu54kFfGcIQzIIuo70xc+OSSftDzULR9U/ufbri/lr4ScsahNc8ygXdHik0C0lES46hIivZ/08FZa0fSnxWfeOAZ26CEBW0wizrhqauiW2CIdxXeCNqE5hV1Bizy79xTZ2h78cfCvFHUnD7V+KqNyEK/QuY4H51XMbtov9OTMpLdIlhAUoh3VMSjEbMdIQs+2PLdDDhlUu1+mtLtFVjw2YaTQdc/eCq23Iqb1JwRZb5kzfCsthf4OAesNkAoYQuSwJ9/8xS6y1AMq+Bx0Hy0Rc6flFBmn5P/V5CuJVs1Z0fuKrRnQTclSrz/JLS0jSj5Y9umqrQEqldlcXjwcXcg1p081GzkYgaeJPn+O1DC2HX46Kw4RyW7Ty44qh6aWfAYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_011aiZpstCWnht8AjAsHLCN5",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "imposto de importação compras internacionais até 50 dólares",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01AeXew4vnZRrAArfu74wyUD",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "tributos sobre produtos importados do exterior",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2002,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 276,
+   "output_tokens_details": {
+    "thinking_tokens": 98
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

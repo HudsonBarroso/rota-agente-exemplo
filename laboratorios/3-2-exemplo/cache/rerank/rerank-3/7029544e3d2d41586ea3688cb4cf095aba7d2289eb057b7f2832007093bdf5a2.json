@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "A oficina entregou o orçamento ao cliente em 2026-11-30 e não escreveu nada sobre validade. Ele quer aprovar hoje. A oficina é obrigada a manter o valor?",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-030-p01",
+  "cdc-art-031-p01",
+  "cdc-art-011-p01",
+  "cdc-art-052-p01",
+  "cdc-art-024-p01",
+  "cdc-art-039-p02",
+  "lgpd-art-037-p01",
+  "cdc-art-048-p01",
+  "lgpd-art-030-p01",
+  "cdc-art-021-p01",
+  "cdc-art-075-p01",
+  "cdc-art-041-p01",
+  "lgpd-art-053-p01",
+  "cdc-art-039-p01",
+  "cdc-art-079-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-023-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-107-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7766952514648438,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4680655896663666,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.44886037707328796,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.447478711605072,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.41149282455444336,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.41062411665916443,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.37809616327285767,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.37628769874572754,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.35534289479255676,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.33367687463760376,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.32928574085235596,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.31682276725769043,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.29528582096099854,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2927810251712799,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.2815915048122406,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2693747878074646,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.26414382457733154,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.24632523953914642,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.24427509307861328,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.24419005215168,
+   "index": 9
+  }
+ ],
+ "tokens": 3816,
+ "segundos": 20.978,
+ "quando": "2026-12-12T23:04:47Z"
+}

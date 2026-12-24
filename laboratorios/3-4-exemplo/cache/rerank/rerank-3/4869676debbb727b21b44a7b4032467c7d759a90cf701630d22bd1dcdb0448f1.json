@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "sanções administrativas aplicáveis pela autoridade nacional por infrações à LGPD",
+ "ids": [
+  "lgpd-art-052-p01",
+  "lgpd-art-051-p01",
+  "lgpd-art-054-p01",
+  "lgpd-art-052-p02",
+  "lgpd-art-053-p01",
+  "cdc-art-056-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-031-p01",
+  "lgpd-art-030-p01",
+  "cdc-art-065-p01",
+  "lgpd-art-055k-p01",
+  "cdc-art-079-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-055c-p01",
+  "cdc-art-059-p01",
+  "lgpd-art-046-p01",
+  "cdc-art-073-p01",
+  "lgpd-art-035-p01",
+  "cdc-art-058-p01",
+  "lgpd-art-004-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9300666451454163,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8040705919265747,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.7863468527793884,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.7550424337387085,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.7082744240760803,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.7048904299736023,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6767404675483704,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.6759620308876038,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.645505964756012,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5875507593154907,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5651935338973999,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5308923721313477,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5281349420547485,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4696525037288666,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4239172339439392,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.41438624262809753,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.41189688444137573,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4074860215187073,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.38441094756126404,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3538300096988678,
+   "index": 11
+  }
+ ],
+ "tokens": 4437,
+ "segundos": 21.49,
+ "quando": "2026-12-17T18:34:12Z"
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "reparação de dano patrimonial moral titular dados responsabilidade solidária controlador",
+ "ids": [
+  "lgpd-art-042-p01",
+  "cdc-art-025-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-091-p01",
+  "lgpd-art-044-p01",
+  "cdc-art-028-p01",
+  "cdc-art-027-p01",
+  "lgpd-art-045-p01",
+  "cdc-art-034-p01",
+  "cdc-art-007-p01",
+  "cdc-art-095-p01",
+  "lgpd-art-009-p01",
+  "cdc-art-103-p02",
+  "lgpd-art-005-p01",
+  "cdc-art-098-p01",
+  "lgpd-art-010-p01",
+  "cdc-art-100-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.937187910079956,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6397433876991272,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5850241184234619,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5249786972999573,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5062388777732849,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.49447160959243774,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.48729652166366577,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.47716474533081055,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4691142439842224,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.44778361916542053,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4460567831993103,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.42407238483428955,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.40558871626853943,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.40529125928878784,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.35576677322387695,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3480899930000305,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.31722086668014526,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.31705865263938904,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.30592480301856995,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2976062297821045,
+   "index": 9
+  }
+ ],
+ "tokens": 4182,
+ "segundos": 20.94,
+ "quando": "2026-12-22T18:23:26Z"
+}

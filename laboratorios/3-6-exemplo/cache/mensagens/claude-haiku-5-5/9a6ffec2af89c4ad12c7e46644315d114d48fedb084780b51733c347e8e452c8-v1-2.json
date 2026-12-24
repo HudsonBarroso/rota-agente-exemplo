@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T19:34:40Z",
+ "segundos": 1.876,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKnVVwV14JS9SwAYNTR",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSyggKEAgkGAI4AUIIdGhpbmtpbmcSDLolW/XtOzmIVPQn6BoMeOsNdPUJPBs7bhtAIjD+j7B1NG/Ev32EZgiHy0FWrvlCHM3nOLD7YpF2SPIgkASuPB251gOLM/fz/HVlASUq5wdUslMIogec7pqNihz5WX/TT9RQizKNdAK8SqBAHDuWzp0gkmS2KBJQDRjA/uJjp7B95Dk42jmzO1rC0YF9M+O8bn51ui90fPMoQCbolCtuXajHYFXD+RaBiGlcODskB+s/OF8sSfqnT0+cx2bbOw6Mv708noApq2uCLTj5gh3PYSZcmdeuR1jc/YC04OvQGaowxTzZl4AlSshDf532Pw4WiiISj3eo+Uv6SXIeSgHjP0s2twrNyZWrslTVtAc2GrGvmlYAay3cyP/zOgr8sydra2Ma64+mS4H20Pz21DL/tmC67INXOw5Od01kfz0oSEyf7OovUF+5Bhkpe/5HsYTjkw1dNtrRDROiVlyvOaSrnJ8S2owpVtwl/HGbBDkCzLzr4e3HIjPf1eWCACcUrUOxu7eiGbuhDzO81hSeVqSgh8xsyIf99rd51s4hEStF8qldmrYHJDLh2xufj6zRXD6Dd0lm4SBV5+SdhSF3RJHT8bOMNEN6qP7LaYtxWDiQ+FQbRinEjA4WGv+mEIWqCGs4nAq0YbDZ7CCu/ysNEO2q1OnJMDILJS3iTRkKU/KJbTFKsqV1EI5MtsOTBc7prHhJAUpTWCEhg0u3xEYvRF6giumirF6Fly34rTVRv05Fz2m2KimweevA/GNeEnqbQvO0TQCsJnMdmywNXN24hrvnkdDMllTyYQ8/kzNwwYz65C68HRRuvAJbaEHdfGbcaTTWfpq1+Di1Inpno0zTlenr4Hoa87V6EyG0nXqrIp54Xj30duGruHowDcxlRHSJvzlz927QhWtZNt9C06zTcX6EhtGBIYs6zzbJ+c+hc8Zm9oJ6jJVZL5iMxgBtT96BiBbXxEASElRop4IsWsFv0kCXENsbm+ughhjCbtzyM04OjSgp174/5F3FOmoWUNMqbN0lJvyjS2kA6FXYMhA6lPnTJ0pvfBnLYGFVQuPumf4qroQYpixGsInsrzKMCo5bCiGo1ZXlnr+Te6nEUp+BLcJb14Z/rtS4A5Z7/b1Onj1Ni3183hsGmbtTELpH31bZJ4NlIagM42Pqi3wIOEyqF3yQLRornu4swwx05j9YP2ojWHBkklgLLpF2D5SIDhsQv7JwtMT9J20eKpPpQ1yJiDDgKU99XjHmTthu3sJt3ivA5tC47urt6aK56jl/Uhf2aeqy61S03kjACk0xyCrgnYoN8UxJuuCUKRivqfcGivCzQ+uacJSlPAzP4+1+7qrjfe4Pw1fC+aJHelSpdFbx2ARXy0VkLFA3NaPOLwCEqBmJ7W/lxhuC500i2ynnrP6i/Wh9FfOJ6wfeqhk1G1haWGiw5PIR80h6LNUYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01AdFaKYYrjojUPBoAcWnZjE",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "declaração completa dados pessoais origem finalidade prazo de quinze dias titular",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01KxrEsFkrYFHAVhU3F9QfVo",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-20",
+     "dias": 15,
+     "tipo": "resposta_acesso_dados"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 168,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 168,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 375,
+   "output_tokens_details": {
+    "thinking_tokens": 163
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

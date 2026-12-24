@@ -1,0 +1,77 @@
+{
+ "quando": "2026-12-22T23:12:49Z",
+ "segundos": 3.064,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHcRFH59VvJsonCQMJcD",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS5goKEAgkGAI4AUIIdGhpbmtpbmcSDPfU5YAyYcwExOTqoBoMCkDZsvFqjuw3mztTIjCJmZ/Zm8OUbBbo2AfGaUmhBBQMVo2yqYZDYD2cntkCnqUwVNemaB+b6cOPbXe3LT8qgwpPPLk1/ColqCLY/EFFrt4jWbKaDxHVS+PXRIRCsvi86uCYVL2K5xrmTRn3OOHwf8h5wP5R4MasjgyLRqt/B2sL9uVZfyQWyU4yPydOU3GF5zwdHau0xLWOrJdc6Qd8pzsrnHqqS4WiRWz0YnyOiwdxEcTLn7kIofI6yku5a7O0SMrjRoQvhyUUdmvftlaL1V/sqYdMzHz8UCx407W4NMMCDcMHr0qBADkDmx6/jwemDpSN0Kb1jV87GoSpBOeYHR2ZOqh60XpahabflKf+9IPjOB/gvUDHUCfw5GBx9MQyCwaL44tLW1gQGaWFm3x682qqEBuvNW14dXN2cXeOaL0yJ9N9QOTgeZ9jyKmKIww7Iyflfx0yYpJl2b7KC2qPZwDuVl+iQLLc0cEfEEMkZ6WyqQiIEsAx7BpBn61UU5E3p/SA7hNd+/RdlKplbYJenPcslsDF3cjYwfBqJ7+6kVEkhXGtbvndm5jwRUhhrJmf5bvNVMamND+5lM1JAUURZpOwba9uW0cFEf9oVijZ7fSquyEJJBJW5DF6FSaji3Wl6DxorIqw+3bY79+ONT57yRmMkEhaglb8NKRpXOwM62rVgtim7kXBeOTllAJbxlA4Sl+v0rlxwR+t7mzWRGkoOOPGwqi0lI0LZ/B3JGsdzWgLSHkqkRwEoM+UmPIkxLNxFwmEqNf7GV6KcvA2OR52bezaIUBIRalhsLc/iO3DZbG3+I+mRhkSzm+tMy7/LEcRHeiEwxA2ASMynl03K+0LlPj8jobLrrOzy0LnMoovRIwfwnu8uiseL2GfBiKS7i/sd4pjV004Uf0nNHYbqXd9zY8lcCcvfEl5/wMFgLYlgx3/h2AL5I4SGqKFRf6dQQIN6FicW+ACH7QpR/nZ89TNbxkhr1fqwuCth4ffLeZkMY2zTEFRnHikqQBvHPGkmQaYu0ZE12pHCA6vlHE0d3z7zjkAJVfRDpI7h4xykvza3Jh+gTcZvM7uILGQqB8vopoqz1rPNgp1Vx6W5Fo8ZXW2vBtcDS5FqcY+qBZKYY9nZvwevVNh158lIcoc1gTxYXekspoX9gvC8F7aehM0aSkTxMY80mfp9CCyDQSWRc4WuPL5fKYVVUhZob2GqqSLr4dZnmdHOuya+FRf/60Ov7BNcL1lKL1piag6mrsxAN8ImAQ06HnnHi3cOUOg4KGIjdbkpbM+D3Gdt4WnYIyTQI123cTrL2z9zzgcsR/Ax8Ovu7bwq2k3gN0UfXq4wcE7b9kpFpK8FzulakwzMtYNXE2qMArfPG8wx6I/Gb59W70iZxcx2iSmLa+02FLhcq9LtutQcAnydmGrlReYBvrj4XSL5+7L5iB4CnNXycSzZvqxt3isukMlUWJlba6/Ww5RX1oVHXauyvz1zAPIFSaVx3a0hk794MSqSNsAltxCD7cZ+vPHh4ZA75KyjY4/qVq7ljkjy2Ner8ujZBWjGsA2nvAiKPbVYPZDuCYd2bYLMaeDxt0oKMgiqG9VmX7XzZaQTRQZHpMIkMUFCFYEIMo/HnjR6ajeMCzagi7aSKpzlj9uEhY9g2QHS780keQX1VkxBM1iXgw6OPj12/RH9qFAGn6izi3mtlfI20kOSNUdNeEjq7khibKy93rT01xNDoSwCx2ySIAHQERKRFDStIn0EWz85Y5qMECepdKZJyHzuNb5t4xh+bEwZFJwZJnNjWOh7CiJesFi0xgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Tq9QNQ39CxUe4t5wcnmPAQ",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "LGPD direito de acesso declaração clara e completa origem dos dados prazo de 15 dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01QNM2d4sb7fs7EBcZoHL3zC",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "CDC consumidor acesso às informações existentes em cadastros e banco de dados de consumo",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DkfJTF3iMWiMGxUBKwdGJ6",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-01",
+     "dias": 15,
+     "tipo": "resposta_acesso_dados"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 187,
+   "cache_read_input_tokens": 2468,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 187,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 588,
+   "output_tokens_details": {
+    "thinking_tokens": 270
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

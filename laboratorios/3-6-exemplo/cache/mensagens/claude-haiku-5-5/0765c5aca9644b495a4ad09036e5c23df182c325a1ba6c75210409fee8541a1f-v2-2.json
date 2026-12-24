@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:22:47Z",
+ "segundos": 2.685,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHEJWhG6YGUDQxsBvn2t",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS8Q0KEAgkGAI4AUIIdGhpbmtpbmcSDLZC0JDUoJCIr131xxoMa+5R5jznDgxyqmBcIjC1liHjVW+Ay8mx8Rg1GDYhf3X5Sds7xFsjfAtoqRTKxKmiMwxI9fNEE9vbvxPKF/4qjg0CElsftsOXQwLuV8wMqvGXVhiiieeS6xjUcQEcCJ6SXPC51URrBkawynYcjwzl6hudGINX+J04kHU429nwzEAN9j9PDTAdePJOpTv6KeMgBbmr7CF6BzOud4a/Ce9C9T+3a7XfUPwafE2FHNyYSczX7hdMCeQTYP5Gi3gn0WP88jyvBSx0TYSXsBVFpkdj4b0sta+vTmYlk7swCvMITTAnPqr/aV/RrpftBOFAE2KqUyUNOatRRej+mtFmUoRm1LKqM0dH5Dt6oka2evSHdwKrA96fxUX9LDGxSrJIcQriPVhqglB+c2GwzZm6pV0vUg1kXHyD1c2wMIRbPinpfY5MeV2C6vcRKUy+/CzHe9slGCYbfRadnmqlfmaDBH8RCN/PadTvzF6yVnDbDwwxQ3VpmdU8hbz/ZpsbnhHyMiO3ru9MjlgNjB5ginTCdenGVSzwcy/aUBgRltFGJWbB0Oi8oxH2aLZbggztnt7E13ZwANMN1ALMl6nLQSf2NuKqEx419hQvTGaM/wk4BvlOIxVlrlK7VA68E0J6EKnOzQ/1GkS6cbLdaxs4PMEIMLR2A0R5lP92XGO8IagF5fnVf1yS7YVuWZL6CsYmxuPKti2YraPg7LF9dsMR45m6leGZyy1aexhCLFv8ESqdJnT20IQwq4GgjebtDXPegMDPLaolWsNWU9Iy0YyNQDIi/fMjLc3yGZ85rXqF6BV1RiawMg8LCjvOyxC1rH1PdldnUVttXcn5lljq6LWVQwNdMafYVE/4DpOREGzWy7PFsxfI7dTPpF+r5NeuPupAxiHv73LypDTJz6Kv46XKxWvpcM3yMk0vPA/TdVMPVh31LjuO/VLS4t6o7Ml9+UyfW4o9bEEUsSWl6SQXirg2zojFU5ktp3G9l6b8WN51TpSAi2NvoTL4Mt3CNM7eI6NWkXTTD1kVJCF9lRhZEpFBk1qRfKpm+LOPwMSjbCqjs6m4m16vpSrG+cs3SPAHJZi2FClclgT0GKFCxBWULJAqnBOXffqI9s9HYWjWlDUT3IMSq29vlfO8Lmjug1siCePifQtNsLo7ZumjxVvmITibKUgXVsIFGkQakHMAAULyt4ucoK4dV0vQhneTUUd8qa949pumV+yz0m65tBbhYjhP2XyoXXbb6M4W2IQL9LxmqX9F83S4PqJDuTnomH/z9WiZu2QJgN65yB1CSXnUW7Cz5hRE3+FL6AmjQrCRQ6WBQqrgfAKUglh8vT6OiCMX1Tm+mCaSHFckiI9ZGznGTlqcZTc5M+8WE1kccCg635loSYovR5zNSZaGvk6yjrciB19bzX6myPWmUDW7+zCMGNLE5XVSMOw3cnrCDHR0p53s7BTd4XTvJyOzGPpvXmy58SudpmMFv8255U0u3c4CVPgF3HtIUgzua8BMlN8yjLcH1klnVLOrjCtcRJTO1u212FXI4HMRWuyc+SutuGmB0uMtAYasj9hRZIj64NuX3Smse+szrLAaZ4H/Vh2YXtq/b7P+BnRS++3vQxT/jdXhhoBB+nLRKDqgdd3R5aIunRXptuIJnpMDX0AwgM3gcJDchGbBniklrprtTBQBDwXes38/8LZ0MjfezAsOd33y3K0zORgOpGcdgPibGDRzRY8J3AFgeoI8Quqo0VE7tBhodLPtvS5SWgJkvlsboTWAl0z3/CtO9TY1Uf8V9rKBg4QNjKdZyVokXGmjp6ROi7i8jTY88Xqh9LDPKiu4Ck+11RM98m2rJERnvQUbO/vtcWqIby6FTvLkjBjauq7hfEAnEHhtcMXgLrwEkORkLVTozEU1IGkJvwAqfIxhLV8mR3obxBmEdkWFxlXcENRqFYSswqQ3IifRSN1qGZnLhPH4RkPieZwesRx6uzBGhXZEshA50xvDYcO2VxBrtwA9yhF57vPgufsr3qFz8PeyYoWkFbGGBvSqqAqLorKB2Rxc/EKcYsAkUJRT7qPiNhobfMhyB5shwRz3NentPBC05TcgT/Z9lmfHvzG8jkelzB6F18pyM3+46W6IHoWBc6hhtg0oxL/dE5BxDI9IdcIgjTNu4s5EGmdnr01asMgBJW0LUZRxIK1ry/FuF/OD+dllgrg4PRVA+koeHmQIGgiWWRvvbJxEKK1cPCU2oAq4zhBWjIpaF66AF7D3WXwbHwzK9aG4R6oATAlp7+D/WxC1OcQP9OpbqUfEF14w4U7jWaxZQm3GErXjxQ47xsQyCt9dJjqIYmAUesnBgn8lGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Rm2pAH9V5mwUgdP2sXUQAu",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "reparação de dano patrimonial moral titular dados responsabilidade solidária controlador",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4845,
+   "cache_read_input_tokens": 2770,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4845,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 449,
+   "output_tokens_details": {
+    "thinking_tokens": 346
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-12T22:47:27Z",
+ "segundos": 3.23,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxePvCVV1XbXdDk8fKiE",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSowkKEAgUGAI4AUIIdGhpbmtpbmcSDGwASuSI4hp63jdcpBoMVGDLAiM8hFtqZgXTIjCrggZYv5IfFroEMZ2mPzPH7ui9agfRzMhMXSqCKCnLnWOZ/VooD8Onzy1qKFw758MqwAj3Z1gMpRUmaED2oKWtUr8UuvXUL2R68sjiRqvBpUCDWeJLWlLawcgJ3b7AaJJephyJvazvx9kA0H6JjFhTcqIX7bXzfFCxFD2dXI8Px5Nd1JBLs7fpVvwgWDCwRQLrJ/qJgsOHliTYALRhpeFFWCoEmfAGZbjFrFxaMVJkObileYkbHsuyyPjulq/PTcWAOqdPE2yg4UsKxMeeVABYKosVuRZgILlPFMV8kKD6o6vTjr/fc/ylmiFEaWEEBXS91mXPIDXl6iFZaW7Ey1nT1+k0OsBePQga9Ke+3P3R9v9xxehw7G+j6N50KUE1znyWRwtcZoih847VzblfNEiPbKC1UleF8J3sLaqAXxz04H96jWYYsy24jf2OarqlWRLctbZvRqYPebveOWSOTS8U4IpuEI+baWh5bFGeq7/MDt3tCUzHJVHzHrX1hm8JA9b5ipdiT8YpAlfFH6jJCg/lIhC3rm0KxcJe7FEE5czN/UxjzTBtIv5U2gZz3zZJFzYM7wrU1MqQW7Q6JtTt8VWRZLJyoneTSZKtjMMcPuIroK2uHNyhWJr0X3H/Xea/+vKXNz8jPKvtlbpmMetd9bmJFJv3i1GlXRU79Q/M1F9HpvXErJcdCAZwpvr0tkQPiKrLvxEqUdhgSkB1CLkui+pkgStMsJDLHAdVEy5McjIB+7JHTIl0nlOGRd+aTc74TJET924eSQv9HqCEpV2mw1BsP3D6at09l0G2ddTjkHCgf6gaMlne3sQkzYnCjdy/PyY1HBNYKfXS+liB9E4oHutbF0ApeGgPrJqAr93fkFUCMcK85fqRoW2JwPcHSS9OdRn6Vxz99rSrMr6tPiRwuUUjo4WH+VdbuohHNXeIBsRH8NUWC4BClIrXGYswVT3rXyu8rZK62g9beEe5yNe6Hj/d90+st7u8kDyACFXs+Q9fr8tglvgRfOSjPotRqX3drBw5n2TWqJRxYCmNBOpQDtwCyRt9wAh6DDLIuTTXjBfbpnY7G4vcVO5HXttE3B9gToP1ASX9O3VVmTIIPSLiwFU1EnB3BvM7oBNgkCNALY+3N7pf6Xoz3kw3CI/TfbyU1OWj0khBqazRb/HXukldj5Wmmmn0yfy7HrNnR5zBeu7J8ScKm/j5D7+c9ypJ1bFDwbPgTFw+vD7NsgSQurHe9WJQ6b1zV+EhXlyAXi0d/5OkWYyy8Qi61VFaKixLgtbLP5/cANA1BKDssWklfp7Takevqp64qnBrrWhmEWg62UxVfFcYQ7LYjnZK2xpGPXNrJ0F2qcToTHu7JNb4z+a43oZA6Xd/BuLExVfsx2b0jf0p2fb0pZX/KsUHH+RF47v1uZl0PCzmMIX89bWZDiDlKtL4JGhnr/NopOSKQlf/JUIJi6A9yVJh+j1Y/SZeDvT6vvUJltM1VRtFtYWQsMp1NFwjjbY4H2awiNjXK9HaQkRpIXZP0hgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CQcKpU4QQPZE8d3bqfuKJ6",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "declaração completa dados pessoais origem prazo titular acesso LGPD",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01HyoXR4DZv4VpgAf6z7ufsx",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "consumidor acesso às informações existentes em cadastros e banco de dados de consumo",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2068,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 402,
+   "output_tokens_details": {
+    "thinking_tokens": 205
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "vício de serviço prazo para reclamar início da contagem com a entrega do produto ou término da execução",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-027-p01",
+  "cdc-art-018-p01",
+  "cdc-art-024-p01",
+  "cdc-art-058-p01",
+  "cdc-art-040-p01",
+  "cdc-art-020-p01",
+  "cdc-art-023-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-100-p01",
+  "cdc-art-018-p02",
+  "cdc-art-054f-p01",
+  "cdc-art-049-p01",
+  "cdc-art-050-p01",
+  "cdc-art-074-p01",
+  "cdc-art-014-p01",
+  "cdc-art-054g-p02",
+  "cdc-art-019-p01",
+  "cdc-art-034-p01",
+  "cdc-art-021-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9247440099716187,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5807098150253296,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.557995617389679,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5254836678504944,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4852581322193146,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4217003285884857,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.41512584686279297,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.40262460708618164,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3603055775165558,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3594874441623688,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.34597763419151306,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3443305790424347,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.34415337443351746,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.33342358469963074,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3265640437602997,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2998672425746918,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2992627024650574,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.27964696288108826,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2703969180583954,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2590060234069824,
+   "index": 8
+  }
+ ],
+ "tokens": 3774,
+ "segundos": 21.14,
+ "quando": "2026-12-16T00:05:25Z"
+}

@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-22T18:26:22Z",
+ "segundos": 2.837,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHEaLSKHL7nT7JdsqwZB",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "{\"resposta\": \"O caso descreve um possível incidente de segurança com dados pessoais do cliente, e a LGPD manda o controlador comunicar à autoridade nacional e ao titular a ocorrência de incidente que possa acarretar risco ou dano relevante, com conteúdo mínimo definido no § 1º [lgpd-art-048-p01]. Sobre a indenização, o art. 42 obriga o controlador ou operador que cause dano patrimonial ou moral, em violação à legislação de proteção de dados, a repará-lo [lgpd-art-042-p01]. O art. 43 só isenta os agentes se provarem que não trataram os dados, que não houve violação à lei, ou que o dano decorre de culpa exclusiva do titular ou de terceiro [lgpd-art-043-p01]. O juiz pode inverter o ônus da prova a favor do cliente quando a alegação for verossímil ou a prova for excessivamente onerosa para ele [lgpd-art-042-p01]. A resposta ao cliente deve, portanto, reconhecer o relato, sem confirmar nem negar culpa antes da apuração, e encaminhar o caso ao encarregado pelo tratamento de dados, que recebe reclamações dos titulares e adota providências [lgpd-art-041-p01]. O texto consultado não fixa um prazo para a comunicação, pois ele é \\\"razoável, conforme definido pela autoridade nacional\\\", e a data do incidente não foi informada; o caso foi registrado para atendimento humano.\", \"encontrou\": true}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 867,
+   "cache_read_input_tokens": 7673,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 867,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 534,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

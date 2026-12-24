@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "devolução de caução em dias pelo fornecedor",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-049-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-040-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-018-p01",
+  "cdc-art-024-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-051-p01",
+  "cdc-art-023-p01",
+  "cdc-art-077-p01",
+  "cdc-art-118-p01",
+  "cdc-art-050-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-035-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-041-p01",
+  "cdc-art-114-p01",
+  "cdc-art-104-p01",
+  "cdc-art-074-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.4766506850719452,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.46424931287765503,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4366735816001892,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4316152334213257,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4044225513935089,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.39217039942741394,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3743448257446289,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.37255001068115234,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.37199994921684265,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3641398549079895,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.35193803906440735,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3484050929546356,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.34372127056121826,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3279861807823181,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3157632052898407,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.30784761905670166,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3039553165435791,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.29141178727149963,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.24965327978134155,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.24900317192077637,
+   "index": 11
+  }
+ ],
+ "tokens": 3947,
+ "segundos": 20.401,
+ "quando": "2026-12-22T16:35:34Z"
+}

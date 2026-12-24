@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "consumidor acesso às informações existentes em cadastros e banco de dados de consumo",
+ "ids": [
+  "cdc-art-043-p01",
+  "cdc-art-044-p01",
+  "cdc-art-072-p01",
+  "cdc-art-104c-p01",
+  "cdc-art-055-p01",
+  "cdc-art-002-p01",
+  "cdc-art-004-p01",
+  "cdc-art-073-p01",
+  "cdc-art-105-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-025-p01",
+  "cdc-art-006-p01",
+  "lgpd-art-009-p01",
+  "cdc-art-029-p01",
+  "cdc-art-008-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-020-p01",
+  "lgpd-art-045-p01",
+  "cdc-art-107-p01",
+  "lgpd-art-023-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9403554201126099,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8675785064697266,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.7691763043403625,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6789177656173706,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.627550482749939,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5009464025497437,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.49510711431503296,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4834149479866028,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4706558287143707,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4458051323890686,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4449421465396881,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4392920136451721,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4194350242614746,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.41481906175613403,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3888552486896515,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.38588908314704895,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3563745617866516,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.35081028938293457,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3478776812553406,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.32364144921302795,
+   "index": 13
+  }
+ ],
+ "tokens": 4476,
+ "segundos": 20.981,
+ "quando": "2026-12-12T22:48:41Z"
+}

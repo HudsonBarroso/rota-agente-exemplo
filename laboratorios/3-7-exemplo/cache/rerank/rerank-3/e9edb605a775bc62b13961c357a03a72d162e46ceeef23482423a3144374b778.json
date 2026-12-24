@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "orçamento validade prazo fornecedor de serviço",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-039-p01",
+  "cdc-art-024-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-050-p01",
+  "cdc-art-027-p01",
+  "cdc-art-031-p01",
+  "cdc-art-049-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-041-p01",
+  "cdc-art-030-p01",
+  "cdc-art-034-p01",
+  "cdc-art-010-p01",
+  "cdc-art-052-p01",
+  "cdc-art-107-p01",
+  "cdc-art-039-p02",
+  "cdc-art-014-p01",
+  "cdc-art-032-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9315846562385559,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6209260821342468,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5193755030632019,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4980890154838562,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4579719305038452,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.41933655738830566,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4123023450374603,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3956172466278076,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.39103347063064575,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3686780631542206,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3684459626674652,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3677964210510254,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3675885796546936,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.36646348237991333,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3625093996524811,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3546837270259857,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.34225693345069885,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.33298107981681824,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3322717547416687,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3184320628643036,
+   "index": 14
+  }
+ ],
+ "tokens": 3622,
+ "segundos": 20.921,
+ "quando": "2026-12-22T23:01:44Z"
+}

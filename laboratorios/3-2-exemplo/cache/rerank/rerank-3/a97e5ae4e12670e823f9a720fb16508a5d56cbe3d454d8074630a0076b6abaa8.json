@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O que a LGPD determina sobre o Inep?",
+ "ids": [
+  "lgpd-art-062-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-055j-p02",
+  "lgpd-art-058b-p01",
+  "lgpd-art-063-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-004-p02",
+  "lgpd-art-009-p02",
+  "lgpd-art-005-p03",
+  "lgpd-art-055k-p01",
+  "lgpd-art-023-p01",
+  "lgpd-art-055g-p01",
+  "cdc-art-063-p01",
+  "lgpd-art-031-p01",
+  "cdc-art-023-p01",
+  "lgpd-art-013-p01",
+  "cdc-art-031-p01",
+  "lgpd-art-055j-p04",
+  "cdc-art-054d-p01",
+  "lgpd-art-001-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6467399597167969,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.47760194540023804,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.45648878812789917,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.45169904828071594,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.44888660311698914,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.448249489068985,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.43430203199386597,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.43315473198890686,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.43201979994773865,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.43138182163238525,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4197486937046051,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.41304293274879456,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4051777124404907,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3996778130531311,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.39473414421081543,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3897783160209656,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.34840086102485657,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.33633747696876526,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.30213242769241333,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3017347753047943,
+   "index": 14
+  }
+ ],
+ "tokens": 4001,
+ "segundos": 0.401,
+ "quando": "2026-12-11T15:31:47Z"
+}

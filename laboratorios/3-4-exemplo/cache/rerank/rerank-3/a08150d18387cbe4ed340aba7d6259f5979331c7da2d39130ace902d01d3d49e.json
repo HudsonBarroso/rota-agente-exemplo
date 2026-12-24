@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "caução garantia locação restituição depósito condomínio salão de festas",
+ "ids": [
+  "cdc-art-053-p01",
+  "cdc-art-074-p01",
+  "cdc-art-050-p01",
+  "cdc-art-035-p01",
+  "cdc-art-024-p01",
+  "cdc-art-020-p01",
+  "cdc-art-075-p01",
+  "cdc-art-048-p01",
+  "cdc-art-030-p01",
+  "cdc-art-041-p01",
+  "cdc-art-095-p01",
+  "cdc-art-039-p02",
+  "cdc-art-087-p01",
+  "lgpd-art-006-p01",
+  "cdc-art-040-p01",
+  "cdc-art-066-p01",
+  "cdc-art-026-p01",
+  "cdc-art-031-p01",
+  "cdc-art-019-p01",
+  "cdc-art-116-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.3452474772930145,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3313330113887787,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3291420340538025,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.32609403133392334,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.29201218485832214,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2865167558193207,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.28459736704826355,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2766121029853821,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.2693955898284912,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2641628384590149,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.26071062684059143,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2606409788131714,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.25471189618110657,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.25450167059898376,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.24653509259223938,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.24522660672664642,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.24480809271335602,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.24459674954414368,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2444184124469757,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.24381287395954132,
+   "index": 15
+  }
+ ],
+ "tokens": 3271,
+ "segundos": 20.959,
+ "quando": "2026-12-16T00:14:31Z"
+}

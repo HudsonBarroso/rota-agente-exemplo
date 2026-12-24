@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T22:40:20Z",
+ "segundos": 4.261,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxdrPMV8LF5Q6NSS763Y",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Como o vício não foi sanado no prazo máximo de trinta dias, o cliente pode escolher entre a substituição, a restituição da quantia paga ou o abatimento proporcional do preço [cdc-art-018-p01]. Se ele optar pela substituição e ela não for possível, a lei permite trocar por outro produto de espécie, marca ou modelo diferente, com complementação ou restituição da diferença de preço, sem prejuízo da restituição e do abatimento [cdc-art-018-p02]. A restituição deve ser imediata e monetariamente atualizada, e pode incluir perdas e danos [cdc-art-018-p01]. A escolha é do consumidor, não da loja [cdc-art-018-p01]. A informação de que o prazo de trinta dias já passou veio do caso; a data de início não foi informada, então não consegui calcular prazos com a ferramenta."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4768,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 670,
+   "output_tokens_details": {
+    "thinking_tokens": 367
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:45:08Z",
+ "segundos": 1.97,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLansk2kA235Lkm3vZb",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS3gcKEAgkGAI4AUIIdGhpbmtpbmcSDHtVe1d4RyuywQltLRoMSso4n0R4RnH5RRXeIjC9pFK2ylwV7kiCqLojs2slWnIllAKW6zG7u+qzX4uCfMHbEUCeRbMinkfy+5qggtUq+wZkxUgbyMX7VuW6w7Z5uXHzCU4ptnX+0b6SZx0zHO3u0c2XOZj87HjaLboJOdQzouO1GH50//5MC7dqtoRG7Kt/TiHAOVvfhD5C1iZKjcv7tKVag3xv2dkDvRW+A5FIiiwkeJ/Kz4g7Wam3IUQv45s3Nxl5+go6AGqwLn1/lYmAr1C8VH/tF95WyYJC7oNo2dQtO+EG838+q5IiR4qo/nhSSnLPsyXDpf//GDa/rBINDd8MFOzn01lOhzpaN9kHzE/zg85aipwKYEyBvsK3NfKNoN4HgL4nZTMfrYg6DGIi1M7zAa1UITRawrOlvRIXHT1RYtSh0Z3WEBZ5WZ4evOzNGq2pAYli6lZ9Jh9N0b3J5d4rLNxMsixlWxeDEEjP6uc5QezRA3Snc4cDB6Jn9yCeeL05h18G11gi4c/pPnzB2SA9+aTF9IgyEKFV0BS74ohTrlf2WxXY1y3tkYn9R8q2O6MQeKApL68T0FsO1NdbhLUFDNqHEs7PUqwtZGyDZlvjki84v/JJ8kVGG9h7fPtzKbo0xzAMfeAiGX8JR18dOyLQKZhEQhPLpigyJw3Ocip+nxa44d00rOt/5V0fmWj9gvsXi6+qdgIuwtE1CRDqLGJriGbSkkm3POOjF4veXd4pqroPxFjP6loRD4uN87189ZmgTq3OoOBHrNx3pawWPA8MD9IwaZEf6htTmVZcaTTVJFdC07GWobAfSakUV1mScWM8zQe9beOzP3X5UJFdZHV5PhLCqjVOOactVagoAoXItWg9VgeLj94S4EJDqXom44PNFX+a6ZWqpSGorYgfvROnUTSf8FhIk954A4AvWkYMbkDo/BxnxCGNBsZQaIOC+0yRhupYsiWXICck4tq8sOuUSrHGNvHZ2PpKXiNvdqq6yvHhEBhstiIpxwaQO7kfPvcMWUHb+pp4ZG63iL+jJdCMwLzOgbKT7VDoVP/9QkbZ/gJvnjtj1p1tWnpOOqkHMVmNezzFLvlBG0Cb1JN6dKp85Gw2M01kN6qKxjpzb9+ViYTNuOM5+m6BbXl+Xlw/CbvXK0XLbwF79r6YBk2gnIi9WpeqrxvZD3w+Qp3qK2wkCI3UQBtkxfKBDQ3jlDns0rQ4AFayd6yzOjsHXvCRTtwlQ1OYR+hF9yk8dSDJLe9lquokwa+wyViK6AdsjN12oRI1RQglFCtQCKgYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "O consumidor pode desistir do contrato em **7 dias**, contados da assinatura ou do ato de recebimento do produto ou serviço, quando a contratação ocorrer fora do estabelecimento comercial, especialmente por telefone ou a domicílio [cdc-art-049-p01]. Se ele desistir, os valores pagos durante o prazo de reflexão devem ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. Para dizer se o prazo ainda está aberto, preciso da data de assinatura ou de recebimento, que não foi informada, e da data de hoje, que também não consta no caso."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2539,
+   "cache_read_input_tokens": 2351,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2539,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 305,
+   "output_tokens_details": {
+    "thinking_tokens": 82
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

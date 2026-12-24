@@ -1,0 +1,53 @@
+{
+ "quando": "2026-12-22T19:21:54Z",
+ "segundos": 1.897,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHJp2NERnSEdYYaYjg3L",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSkAkKEAgkGAI4AUIIdGhpbmtpbmcSDFTCz0+umesqaCv44xoMsqSAA2/+KV3UPL8vIjDJdmeWIeO2vU25WCPK7g5g5QcZB0z0Fqex3F0djfjA2doq42R79qFC+UKJP3d4aJQqrQgKaR0wOdiU+MEkjdNubfqJnXtFhbSKKVRx52RmoCmPO0NIYIIihawaEUY9gd2SxPCxPzVU6nFUJgPc6Nh8MS47iVKDwx0NzhYgYeKqyerqT3bFUfIO7NQBkqMZKfbCRUWagiD6QEZhIPnxELYhiXArpancRkL9dCV7aiVgZ3ADiKv08qVf67s1iQodkmH56HDss81hlnwUppF05k1nIz7W0ocqvpk9gg9Ji5Qn29B+S8CtNqJSq/Aa+tnfLOMH9RUbltv2P/uzOCKuHhgkoxVhnkOFiFMyVQmDQfXzSe/CLgOypCbl6s6bTz8LWGr1/nWDHQ1hfhUbPN+l/bNObYRVTe8gRxc6mU6auTtZ6HsBoWlc6mycYMZo09vTa68pNy47x9bIochDn3C1o5Z8lfJ8Hdv5tfs2xeMv1fjNjshjGGtlvLIwB2l3NwqeWZ2x5qlBf1MZH3BU6vm9gEqJth/4pwER2A70C4wggfYQjel3VAwg5LuNSS+fA6N/C3uS7imY8a3lFH4BvRLPOiXqwPlhMe6tfA/ntkr0oZ9KMXDwMgxMNz6nBPzt5sWZSBqrnj04h5LnLHBFAPuOkYjuBxhZAtzzRtg+ZRfWRFWr/BUTCaSivfML32fwH9+PPFjS66++bUsRHCG50yGO7TBr6WE1E2QSQH2xFLgDAyDPGgfAUjIvdAzEwJhxBYKccMwMgAjo1JKPz0LFP7qYRy1WB9meICj2/XshohRUh0NQYbwZyMwtm0kI4ixJunEeYaDkUGvNe14cxkNw7zrPuN4M9TS+5cKZe3p39EifVDBSwDMR16YchzNfCFDQgfP/KfGffX2epOiQSqG6qrH0IYn45GQioCnu5oKpcSIBbe7TNyQZ3frkhg8ppyr0oJJr4NDK3H+WY2c4BB4oWaXrQ0c5pVFiyTO8V5vZ1V8anJCuXjqIqsybMJFYW9EU4C4xIZnFukAF0T+3T1/xvLA/+NlSPQXYARA2giSSWBIeTnT+sLueN86nbs5/NZ1uT/2vl9n/ay/1rHtZVxt7hwE6SXmCuenIdCOh7f7gkoLYALg9kR+JAOJwFbC//6Ha/ESOk+dQ89y5aEbdSxt/JI/XECCREbxR127AAt/EG0HPOJEcjKq8GHpFlkzuuezPuDSm9QnVb3tlp+8wTpvO3mCqiq5euSyPr8mxlFHuNYTwv7dhnqjDTOTBhcnFDYJfjePmN1WDC7dOIEyMg7qeb3mpE8EU7JXP/6W326v3uafbXUZDYIgnHqYvysBLFq6TihcsDGnY6KnUoh0mAns0onnjJrvCiXQNa1rgSokttc0NcY004+9Sg1qSEl13pprx3krQyibpbjeYlGkZvfdto6qkoJXatjZ5TTNcmfO2gWBWDYsl+ZfSFuttBWglRG/ipOU1jsuFe7iEmXq8eyCbIWGlaewkGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01XaiS52mdMfM1Z8zeeNH3xr",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-09",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3969,
+   "cache_read_input_tokens": 2376,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3969,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 279,
+   "output_tokens_details": {
+    "thinking_tokens": 170
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O art. 49 vale se eu comprei na loja física e me arrependi?",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-048-p01",
+  "lgpd-art-049-p01",
+  "cdc-art-002-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-026-p01",
+  "cdc-art-003-p01",
+  "cdc-art-018-p02",
+  "lgpd-art-033-p01",
+  "cdc-art-018-p01",
+  "lgpd-art-011-p01",
+  "cdc-art-054g-p01",
+  "lgpd-art-007-p01",
+  "cdc-art-041-p01",
+  "cdc-art-114-p01",
+  "cdc-art-053-p01",
+  "cdc-art-097-p01",
+  "cdc-art-035-p01",
+  "cdc-art-110-p01",
+  "cdc-art-039-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8125272989273071,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5068145990371704,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.45895254611968994,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.43952375650405884,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4385319650173187,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4127732813358307,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.41232120990753174,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.41219404339790344,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.40201547741889954,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.388963907957077,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.38130196928977966,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3668692708015442,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3532676100730896,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.34317100048065186,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.28922784328460693,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.28747910261154175,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2530125677585602,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2528170049190521,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2507203221321106,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.24957948923110962,
+   "index": 16
+  }
+ ],
+ "tokens": 4398,
+ "segundos": 0.77,
+ "quando": "2026-12-11T15:35:12Z"
+}

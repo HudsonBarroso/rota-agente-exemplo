@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T19:05:12Z",
+ "segundos": 4.885,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7pVQDJwSEucQ1dDmoHG",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Em princípio, não: o prazo de desistência de 7 dias do art. 49 contou a partir do recebimento em 2026-12-03, terminou em 2026-12-10 e já está vencido em 2026-12-12 (2 dias após o fim). O art. 49 garante a desistência em contratos fora do estabelecimento comercial, \"especialmente por telefone ou a domicílio\", e a entrega em casa de uma compra feita pelo site se encaixa nessa hipótese, embora o texto não cite a internet expressamente [cdc-art-049-p01]. Se o cliente exercesse o direito dentro do prazo, os valores pagos deveriam ser devolvidos de imediato e monetariamente atualizados [cdc-art-049-p01]. Como o prazo passou, a devolução do dinheiro não decorre desse artigo, e o caso deve ser analisado por outro fundamento, se houver (por exemplo, um defeito do produto). Este resumo não cobre essa outra via, e não encontrei nas leis consultadas um fundamento para devolução fora do prazo do art. 49."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2764,
+   "cache_read_input_tokens": 2394,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2764,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 723,
+   "output_tokens_details": {
+    "thinking_tokens": 350
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

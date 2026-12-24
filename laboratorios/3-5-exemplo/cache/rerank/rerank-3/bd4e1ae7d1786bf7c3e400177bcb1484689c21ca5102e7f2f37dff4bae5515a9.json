@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo decadencial reclamar vício aparente produto durável não durável 30 90 dias",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-049-p01",
+  "cdc-art-050-p01",
+  "cdc-art-058-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-018-p02",
+  "cdc-art-032-p01",
+  "cdc-art-090-p01",
+  "cdc-art-012-p01",
+  "lgpd-art-030-p01",
+  "cdc-art-074-p01",
+  "cdc-art-104-p01",
+  "cdc-art-023-p01",
+  "cdc-art-030-p01",
+  "cdc-art-024-p01",
+  "cdc-art-100-p01",
+  "cdc-art-070-p01",
+  "cdc-art-077-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9374381303787231,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7629730701446533,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.46524348855018616,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4222269058227539,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4198344945907593,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.41125908493995667,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4018440246582031,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3644266724586487,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3640884459018707,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3523573577404022,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.33748728036880493,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.33604758977890015,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3255119323730469,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3188748061656952,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3182973265647888,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.31486257910728455,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3038613796234131,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.29159167408943176,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.24799729883670807,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.24717548489570618,
+   "index": 19
+  }
+ ],
+ "tokens": 3218,
+ "segundos": 21.028,
+ "quando": "2026-12-22T16:28:34Z"
+}

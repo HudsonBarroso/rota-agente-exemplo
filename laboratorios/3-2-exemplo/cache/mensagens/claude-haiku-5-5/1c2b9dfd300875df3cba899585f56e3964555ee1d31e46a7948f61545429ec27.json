@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:23:08Z",
+ "segundos": 3.194,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxh7mmtXFGvqfWCFTYWr",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSvwgKEAgUGAI4AUIIdGhpbmtpbmcSDEWVpwjATvHtOZdhgBoMDWKqXilRZMhy56rsIjB09BdAnEZ9fO+UzoSBGPzOqokezVnVXPMEJtA/va0Zc0xl6hFhNiphq3P96t6dbFYq3AcSLe+s1Cea57/Q4YPO7Sxhif/tyyc/oZ7P43Lkire6c21wRnrqvZTluLuDqrKhfQvhE48JnnDADQfL5Wj1m1XWNrDFA0rvw4gvLM7/wMZe/FhXR6SrkmaxZ6M7M4xhEWtp+3gDEi0M2FaAKnkrkBtH5JKtjxMUq0cWfYQiqTuP3mYlw6K54jDEnWsyM34VqFmRcdoau5Jj2lu+a0K9XB+crXBB5t7Zb3hwVTt599dZiXwsZKWTjbOAkbtB0G/O4sbRopunK+Zb9JdAqa4TDM8sTVmgq8vA1VDc4wy8ZN8HLWsuclBrxSfovie17kTqSrAmS4elvichyCewVEu9q0fK0mZyfG5bPh3mcFxz9JKXfp2kq45zkgguEFSbstp9T7GwQg8sjfaNMoLud0qN1vwnPVJB7Syu+WRZ+ik/iMZ3CFKkhygrtLoXTt90L5z+iF3XFEKvhVM0ID5BH8pCIGH/WkXYHG5cZXOzq846lRAZaOYHF5fLV3dsD0Fu3hhJS37MvLHNg7Q5A2UvFRlXQ8Tj+OoEHc74h0WsgMK0m/tmkAdMU4f+yORjE442zVMK4mj5j//Pm7ILdFOGrLPPQS0MbIsWJ1mH8Z773O1MusUu7dBUuG12BlM9likcM2FvFfG8XDaQnFXq3Ezbb6Ot7f9c4kRLCSSbeQbJaV+JJjdteRUnlpFQLT3gFVjVNSFM/5W0lNAt720waGO0JRiFm7yC2R3I15fQ/pc4ZTQd3ePaHQnEfYBatdCVE58eUOH2TN1g1m+aa+B3QXMZvy092wT3emqoq+duuVYVrft/AksgT4iWPEQ90hQyEErn3U2U52Ay7JswcylBHI7mmImPBtGlN04wKji1f9+bPg5b9yuN69T6Z1n0oVMKSYi4ecYn0NRoivWQT+oRzVwgxlagr3nxEytEfhnS9Xz1oWmQSH2QMsMxDzQvDNn11EwpvDxRp4I/f2c+Je83lik3SbLDNXfRGsvwGKU8Bbsp08sO6WCeMbovXHyOKRLV2VjFkjVCUkiM72RLGZEGxsahn8MWV6LGwmqIZvvIe3bJSxz0PXC4E6kqWRvE1JM/UOiz4yeKX5ZmttWvOo4kfIyV7SMnfNnt1hesVUhZRTd0FsDwvsES+BJC0nIgL+7iDtcy8WrL+3JLQRKNvH6piGziFcM2nokqH4jUi+nNNu3+n/RdfGgr7cCKILgdEpRDLFtE9MWhzEFhqnLlccUx5OQ3jhGUiPurncTERfx9dMMGUTHAtNapYnGvo2xHjLCicdrHm/kvD+L7LOGrrDmYCgm4Qv3aFvelIC6WP7kANdvvGfeGGAE="
+   },
+   {
+    "type": "text",
+    "text": "Não. O art. 49 garante o direito de desistir em 7 dias apenas quando a contratação ocorre fora do estabelecimento comercial, especialmente por telefone ou a domicílio [cdc-art-049-p01]. Uma compra feita dentro da loja física, portanto, não se enquadra nesse direito de arrependimento. Se o cliente pagou algo durante o prazo de reflexão de uma compra fora da loja, os valores devem ser devolvidos de imediato e monetariamente atualizados [cdc-art-049-p01]. Nas leis consultadas não encontrei regra que trate de troca ou devolução de produto comprado na loja física por simples arrependimento, e não completei essa resposta com outras fontes. Se o produto tiver vício, aplica-se a responsabilidade por vícios de qualidade, com o prazo de 30 dias para saná-lo antes das alternativas do consumidor [cdc-art-018-p01]. Para contar prazos, é preciso informar a data da compra ou do recebimento do produto, que não foi informada."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 7046,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 497,
+   "output_tokens_details": {
+    "thinking_tokens": 134
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

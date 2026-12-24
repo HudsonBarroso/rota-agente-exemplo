@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:07:21Z",
+ "segundos": 3.729,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHHhaSyaGTFEweD22mWX",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "{\"resposta\": \"Como o defeito não foi sanado no prazo máximo de trinta dias, o consumidor pode escolher entre a substituição por outro produto da mesma espécie em perfeitas condições de uso, a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de perdas e danos, ou o abatimento proporcional do preço [cdc-art-018-p01]. Se ele mantiver a troca e ela não for possível porque o modelo não existe mais, o § 4º permite substituir por produto de espécie, marca ou modelo diferente, mediante complementação ou restituição da diferença de preço, sem prejuízo da restituição e do abatimento [cdc-art-018-p02]. Assim, a loja não pode simplesmente recusar a troca e encerrar o caso: se não houver equivalente, o cliente pode pedir a restituição ou o abatimento, ou aceitar outro aparelho com ajuste de preço. A data em que o prazo de trinta dias começou não foi informada, então não é possível confirmar que ele já se esgotou; se for necessário verificar, informe a data de entrega do aparelho para o conserto.\", \"encontrou\": true}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4915,
+   "cache_read_input_tokens": 2908,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4915,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 703,
+   "output_tokens_details": {
+    "thinking_tokens": 295
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

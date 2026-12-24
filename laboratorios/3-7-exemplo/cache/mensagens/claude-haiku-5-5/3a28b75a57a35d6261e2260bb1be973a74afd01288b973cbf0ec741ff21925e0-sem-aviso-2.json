@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T22:52:57Z",
+ "segundos": 2.165,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHauXHY9HwM5RBLNXLwr",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS+wgKEAgkGAI4AUIIdGhpbmtpbmcSDKsfKTo2QKqou6MNIRoMWjKQb8hUlyCleLpJIjD19p1ALuLa/qy94LxuVi/ZYVv+4MCKNl/Q8H9E/czHhDm9ApF+9ZIZaw/Qlk69Xw4qmAhhIijFvgP+RckIqF0eeueVW7RHC1a1GY2HDtm9DIKpX45IBT1HK4jJOata+FC2+9iEeGMZyfoGc54AiNIcfc+WYhe0k/YTntOSMr5KMc/BJDRAcJAZaLfm/f0mIwhFR93h5cGWP2lbiBo9u1IpiigmON/eiUisg2dzFImeHHig2fKFpMn0vKYYT/8O/q3yywGDU6S8BQZmBZydcPfma/JUrofO8K/q7ruPmcwq0uYaCenhwDvZRQfI85rqPjH6tqncv9YilCoo544mGOj6pXng9Czx5zGkYD2jQK4cWYkMuL8i0/SmuX7kz0qjq5kIcYW6qY5+7+dCFcAZ3iFGQEaWoWTgrcwYkQnBgYHJYXq9OPcObjzJUaoepxFpGa+yZOVXguQAXqXYd82tQLEwDpa9zaS/FhI6UkH1EHF0SR/9hOwdg+/5VAJNauCVaUNdVP3NIMymUB1sPPBUTkIGu8fZuvTttfd343u/6WOCjVbXVLkA4IOsgQ3E9klQXKBLH7IrBnlDFP0WiWnxUrJ9tS9ev52dxuMa0iRrCa0bnqzc1rMg04zcdBs/PbZEEBjyA1yQiqXeijncwGnY3Fuz9ReogwzKmg/UG2kkulh5FkFN7rirwRgOPTszhfHZ3mNtTUGRxMcxjypw9tmy/IHsr35YpDoralPultravEaj3mgOX/cvig7pG9alZn8WLcoMYcu8JUgF1ZzYyKX+GBPpMGV39ATn7ezX9ygru0Vy8PUnVQ0km5mf7c8ma4jwKBAs8HIzBoeGG7KIM/pga8bWXclaBa3qhqUyU1758iTSxpP4AY9/TfnnX36SGmY9nm6GMoAOaU5XsBxYYRF5x22IcOCZtpbuNMBn8kribyS62MsCpy05gtr8391YdpyX0Ogat2qWBzWCg3UPv/hKIF7zY1G2A1K7Ddd4pBGDr0YhUgrZmcl5tAmoSAwATObpMqDOmoynz56nPxsFQp/5KYc5DpUwjeuoERI5JqtJQSP8NmX8eF9PtsAIZiwiFqyVur2tL+VI6sTZUSYT2hMsKQa0AqoLDelA8ZlIHCeYhflp3AHbRC32560EapKol5wuiDj9eX4NYCyfdU3gFmuTQtb+r5QVup99eQaSANNCmYRwPsYxTehv0uwcauRYx9zA0SlJhCSCO5sf+Q4IRb4nsP+HOD5ySZz17O+0J/zfdFWenD9lB1heTiHD/ziE4lvx9XmsRYTHHdcNDx0nrOzlaG3CyeaVL5EXrqU0VMr1sA/FRe8N+9Vwm2Sy0Mu5nS2blBy23J6MKffmZq2dZ1CMIZ9xMiXYDvwKuZAZeCUGN5IFH+EJmZlZ+2e5IV6gUNDiv09VZzKk8XtVIoV8/Az+qE/hymGbruwxierjAedMeZUNfihhH8Zpa+SSw6jQGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BPjp4qM37W8nSBWddjMNLn",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "taxa de conveniência cobrada em venda de ingressos percentual máximo",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_012r8bFxN9J58PCNCaHYGqMb",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "cobrança de valor não previsto ou serviço não solicitado pelo consumidor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 239,
+   "cache_read_input_tokens": 2192,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 239,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 353,
+   "output_tokens_details": {
+    "thinking_tokens": 155
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

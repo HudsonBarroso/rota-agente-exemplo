@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O anúncio mostrava um preço e a loja se recusa a vender por esse valor. Quais são os meus direitos?",
+ "ids": [
+  "cdc-art-052-p01",
+  "cdc-art-020-p01",
+  "cdc-art-006-p01",
+  "cdc-art-051-p01",
+  "cdc-art-042-p01",
+  "cdc-art-040-p01",
+  "cdc-art-035-p01",
+  "cdc-art-039-p02",
+  "cdc-art-083-p01",
+  "cdc-art-041-p01",
+  "lgpd-art-009-p02",
+  "cdc-art-030-p01",
+  "cdc-art-039-p01",
+  "cdc-art-079-p01",
+  "lgpd-art-001-p01",
+  "cdc-art-018-p01",
+  "lgpd-art-052-p03",
+  "cdc-art-019-p01",
+  "cdc-art-018-p02",
+  "cdc-art-107-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8462890386581421,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.6611844301223755,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.6294168829917908,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6255210638046265,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5857123732566833,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5658398270606995,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.565773069858551,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5325998067855835,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5198183059692383,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.5183581709861755,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.47173166275024414,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.46820804476737976,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4662676453590393,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.45611637830734253,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4557324945926666,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.40288278460502625,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3627846837043762,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.31072312593460083,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.28409522771835327,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.27794185280799866,
+   "index": 13
+  }
+ ],
+ "tokens": 4786,
+ "segundos": 0.41,
+ "quando": "2026-12-11T15:27:03Z"
+}

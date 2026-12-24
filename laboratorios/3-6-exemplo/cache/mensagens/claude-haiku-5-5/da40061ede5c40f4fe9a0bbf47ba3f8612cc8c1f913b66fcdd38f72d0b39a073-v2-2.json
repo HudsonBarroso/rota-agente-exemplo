@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T18:23:39Z",
+ "segundos": 2.842,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHENKCaBS4yXY2KbUEE5",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS9wcKEAgkGAI4AUIIdGhpbmtpbmcSDOQOhb/yshDYOvD4fhoMZ+0rsm3XWGJE0vG1IjD1udJJ4Ak0DwaogZh4pbRWl6i0DzPbMVg1HjerudU4ncojT//euCQhfiNy83W7ViQqlAdH3q5EUaAV4DtmQfHhO4GikDg/WvCHRGh6nMiFHH1QZHXr0L2RtD8VNmopvHExbMi0jFYbV6IHKNdTZ9ZSd6JN3W8Y1qb5dwuEHthxYVrAOq2AT6MsaljMA2Ma2NSSitHlBLW5dghqFvY/ni3dPQu0gXuTs7pw1q2bgtxL/YTW3FaP83fXLO5laAM/2M8gHvdY5amkHtD7xmTQj7WihqyY9gcvKweyDfV9hCkyXnhGmlcqPX1Dbzupib9mgFe+cVO6I3l8pgTYu8m3xVwKxUWpfUUCmLG3A/FbgDZRpQR5/4ejtxHoVXjTkk1z85g6Kp7YdTs67XtnFwJJ5xSlHxEWsJOUN+mwIj58KK/IOPYQ41LGlMS1PZC803UmgigjIp549K8q5Se8iZ/tWEDNR5Sy1en/UGEUegu1SrBPNhZ7AERSHy0oj194w35u7jcTlON4NYlmLDZHKvYpkik1O8Az2sim2VSCMGnf7r/VhrTO6V5AOxs8BaptNtZViWySQDCNDv8SRus2cTXkTqK4iVN5jXmvmBgs5d/ATx9YsEwqXq2gbT+khlqf6GusD3IJKtny7yy/192MmuT6aRkUkt6XqW0tcnK6/+I+VPwY9EVme6fBF6jssC/jESvCzrx1aWUi/zK8unRNyBTHC3X5A9sC43CjUqMkwRtsBFO56xY2SLOtnVkc/YTTKHuzySfGDurfaj7ALQcjlw0O0OQxx9KhJVOFrmr24Jctb1LKfB4qjPJ2o3fSVtY32VxC42mjF+w3J7IviBMaS88TdRsuFZVlZHk1I6cyrGeuQBKXmU4VlT+ESyMUXKIJPoubiiiJnX8fbb5m6ulUV0gDz8EUfNBzCg+4yBYJKvh3hGvsJifMkrMg4OxODOgvS+8g7W5dlcvqKFfLZjz/rlajz9Y091moFwUdFCNNbkFo0vK66MTjWnktP4sJOIP9U5QO5gddWy2QqQy/LLPdJk+OT3IZTrAYDOWy85MgVV9Y8g0Bf4+4CQfrYE+6XwSNfRaokmZ085vpbwaqrjFab/jlCw/qc0WUeZqULcktdnXvHe5yw0YIhh4yqfVozonVRAVZs7SA9mpgFZrFFcsaWQiwJjaY36eTSpPfffFdfw+7tqIfRxrklYIarPlB+uRhXTQwfQ78wG77B1eMDCDVCOgTr6xyP51A6M3o4tVyEDk6lIqZJOIpujPB5Kw7H60rcaLRK1PKSBgW1zksGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_015tFzKdQvbpELrLcmuJE3HD",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de acesso do titular confirmação e declaração de dados pessoais origem prazo",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01QaZzimzqfNMcuxuL2Hvn9H",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "consumidor acesso às informações existentes em cadastros e bancos de dados de consumo, correção, prazo de cinco dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 187,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 187,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 359,
+   "output_tokens_details": {
+    "thinking_tokens": 144
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

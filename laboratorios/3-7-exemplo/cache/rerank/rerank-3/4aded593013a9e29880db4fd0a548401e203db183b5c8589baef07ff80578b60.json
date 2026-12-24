@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo decadencial reclamar vício aparente serviços não duráveis 30 dias",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-049-p01",
+  "cdc-art-030-p01",
+  "cdc-art-027-p01",
+  "cdc-art-043-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-020-p01",
+  "cdc-art-044-p01",
+  "cdc-art-018-p02",
+  "cdc-art-040-p01",
+  "cdc-art-054g-p01",
+  "lgpd-art-030-p01",
+  "cdc-art-104-p01",
+  "cdc-art-023-p01",
+  "cdc-art-077-p01",
+  "cdc-art-024-p01",
+  "cdc-art-039-p02",
+  "cdc-art-014-p01",
+  "cdc-art-118-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9386777281761169,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7150641679763794,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4570837616920471,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4504406154155731,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4118141829967499,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.38709720969200134,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3869473934173584,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3667905926704407,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.36422795057296753,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3551364243030548,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.34989434480667114,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.32329848408699036,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.32142138481140137,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.317655473947525,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3166760504245758,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.30787232518196106,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.30694741010665894,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.25901827216148376,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2503974139690399,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.243986576795578,
+   "index": 15
+  }
+ ],
+ "tokens": 4036,
+ "segundos": 21.028,
+ "quando": "2026-12-22T23:10:34Z"
+}

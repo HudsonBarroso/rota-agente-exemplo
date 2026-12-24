@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-018-p01\",\"cdc-art-018-p02\"],\"resposta\":\"Como o vício não foi sanado no prazo máximo de trinta dias, o consumidor pode escolher entre a substituição do produto por outro da mesma espécie, em perfeitas condições de uso, a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos, ou o abatimento proporcional do preço (CDC, Art. 18, § 1°, I a III). Como a substituição por outro igual não é possível, o § 4° do Art. 18 permite a troca por produto de espécie, marca ou modelo diversos, mediante complementação ou restituição de eventual diferença de preço. Essa troca por modelo diferente não afasta as opções de restituição e abatimento do § 1°, II e III. As fatias não tratam de prazos de reclamação nem de outras situações do caso, então esses pontos não foram respondidos.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4435,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 843,
+  "output_tokens_details": {
+   "thinking_tokens": 498
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 4.775,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:39:01Z"
+}

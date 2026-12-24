@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:29:54Z",
+ "segundos": 2.224,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHEr2zXjgLwoX6fhGGbQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSwwgKEAgkGAI4AUIIdGhpbmtpbmcSDAHILV4r7ogIzAMbABoMb48C9MuBEOc8/CrhIjDMp7/0d/TmqwDWJZ5HkYQUFFbP63l7nxRlE1noQl3tvahZIPJqWUi2SdKzDEVPRagq4AfaAvGq3eFoQFKQh91b8za9KVw+HsYh49NGZTAxduDLTyVYc1OMQfap/8IZm0zro7sTCTdXgyJi/c5MwKsDpRMp17DC/hOaNDPsmzVu24Zqm0Y5I0RXwD4pOuX8/o7xeu/gchiqVPgvy47cpDH7CNCFBn3xxgREK1HMF+t6mO3rMvx4Y3EUnKJ3gChMyX6BSWnRh8Zq5zn3znEEheqLOokbuY++zjLaFTXNH/mu+mJdtd+rwmBrshG4F+wEVtIJ5r7oeUmMqylxOtiPUCCbCYkR5SW181DEaX/Nhmkoo5//2bYmciPXdGOjgpt1Kz+Sm5/9YTJ0ec1dCJLQ5cQSe/vGvy0rmrrtgfpYr2X2kAsJConGoBQDMvPBFgcTatBVGF3MMqXbfjLQ6n6lXoPGadrUEu5yMLhv05UGMPHwBC3VmMbpPUax9U+3kHeChrMa3jom4d9hM87d1qtham3RWMA2Nkb6V4tHQB2hu8hCCbLrHHpPlgMhQCyU8f+FPTIvIQRQsPJSXGXk5tqK4bzwoQB9hK81ZBtajh8B4Y4Bs9llznuAxaN7Ut9Y+Vt1JpkcyhQPjNyCh2nhdckKg+DjUgGtCC2GQNcfnMZa/JrpQ76FnqLn6xwZe1fFNR6OsDafpnvsqW/3Xi2mOOdlP6S30AkgWppukl/DBTIMy3H+Ho65mDl/eztPy6zR4FTYBCQiNvK9lPafe3y+02I+rE2BWmk0KDyizXGo7ojmcr4m/y0T5po27FgL9lZ3+Qo85ekuwlsozO+vxJOmBO9Dmofvols7Zv1OSBDSyrk3fkatmpOeJ9jcGPaah68tU+vUhQ9oFdVZbQbyACl0I1AABRtuQW0ZwZqQufMk8J3Igu7h02IIY4er8ikPcwIvw6RDvx9MeqDIc31FitNHjPlnOkEmp0At7IpTV97VHz24RcBF7HTCO/FgdDMBuQsvDymo9Zq8p39FvtKOXK7+0vRMbpNdTvnRQF5DfD3CAa4h799LtU7ShAEoMdPJ6Ou1eFaGeB0pzR0m0nmQ27bKn+EV8M1ouUZdcpb4O/DK8oSLRpn6B4H6Cqbi2A6dXJDHL3tQPt1D5JsaWJDf3SOmpMgNwL486GqOv4ujGXxhAeqXoDr4TUmuY8e5vryDEY5slxPfhCc9UutBWNZNyoBGZ+w3pRArHzTnFeWzPjJgY76g47oKxjqVWpvqiLXCUJwHWeh0F0pmlkHdoFkGeBl4RSjp29ENgCVbShL0nU9eP1dMhq1RSXBYIzH5LqXp+6D7TjWGxdg4S6WbObarQmzI9bjwYha7TPK9R5Kmqqi1UoDxDL8QI2rzwhgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Tv1hJMq5krB1bw24gLj4Z3",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento prazo de sete dias a contar da assinatura ou do recebimento do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 155,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 155,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 293,
+   "output_tokens_details": {
+    "thinking_tokens": 174
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

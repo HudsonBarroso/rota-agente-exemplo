@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T23:23:08Z",
+ "segundos": 3.088,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHdCtYBWnZEEuXV6pxF7",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStwgKEAgkGAI4AUIIdGhpbmtpbmcSDEX5NNZLp0Ctb/sorRoM9WcAV5ThqMFreM+JIjBKOBtD0wlt/UlCewwsU6U5Y34uN8Ehsp70YTmrb5Lum1tAMTlWcJu5/url/HmGOTYq1AcHSdikU4Z6DVp+w5gdIKI4GbgeSrc+mqgzrrhZ3rQt+/d2+XKM3tsftf31vkwQ1IRgYRFhAGdlikVkNGxPBbidjtd9a/X7R4BEVCz673WWZqHr6BHDTN8oEdMeNqE5VUWLEKEvb0MwlcGEOwtqqi2oJvYWfF+JC6HTrPZkmzLTyDO4Zaa2DpS2YHBI17igR1vDCsAZrZExxVlWzI/upXGQzm2pLDgri0Wu0kxbMDh7E3BQwSs22RH+E61kUidWD4/SwsYK6uetwUva8E7R/q1ojxqGxCwcaw59MsZRzJKCeFk3cxVTjhZEVAbhWSWj+eWFCxnXRRpy0JibnmDS+EojG4RKcGUGuwvd/PiB4cgyfXfjhEcZlyZ/fBX3YZFdDTAvML5fXd+k9ruoMf0viuWDbyBg2moh2zaTkZf+CWCkYpya6572OaAlkBkERmKeD1xJv2IINHhPhcj31a2BzX9P9zJvXRg+MjWkmD1eljFGBsG/3Ez5k1oF9mChT/fZu7699zji1T1Umsz5U/Y977ux+fMRRzmpTvq1UsTot/+zXtj2LZKEBahl65B88wS/Tf/phXlHCK6Tlt69iNE3k1qT7R8EF4QvTmTVBEzr+TC74zb6RE43rTc+FBjFzUeFx3SIsTB90eW71ZkNoWXXDTGuXMZvuG2yij6zyVM8ffQoBVkNV6xK5bBQf6Kxe3f1u2bo+1mN6XehSr1YK2dkjMHxI7K/kVrgbEPgdimtzc8xG4dkjxz07jkHdfmoGI5JIGwo1lDhZ+Eu6xZyVF/1L1E5+PHiLL/dxQYg8TjynyStM1IYw4EAbVOMXKQW/sAc62fwFIsANqAcOl2aVVGU2dzbIN6GjXx4rQUPkj4Sq3IvmYu+NzBt2ISa+OfgAT71Ld4l0wgmZ5CZYIqNtkGF5VM1zjzz2rjaH+2gWqAIEp1pRGYEIkR8bmFki9LCcw5lxXfxS+9TCvfvHow0yZMGiPNWYPAwUuIy8ceHB+0lbzHkE4Zhzapb44AkISxE4DiSDJSq/VszGozqhVdMXY9sB4gV1t0brKfMD2M/vQbSasRyGXS9SgnlKAwk9IFO2h3MT9lIw2VcMH170UzFJOiYpXiqY76kSrkQ+1bUCGKUntqtUTeErFGc65wD05ZH87SHzWJceH801iVD+cS25H0fcZP9X0hsSdkxjSGN+ihNK4t5tSg/BBX4mJAibB0dsYAHyWj9HcEPmKmf3BJ5BK1NxX0nRLR7T26Xx3j20Q+BCKJ2sMrqC9w+WKeXVguiHMUjzZ9qnUX223F61C7e1UY4JwcIzNtphRgB"
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei nos trechos do CDC e da LGPD consultados nenhuma regra sobre prazo de devolução de caução em aluguel de salão de festas de condomínio, por isso não há prazo a informar. Os trechos encontrados tratam de outros assuntos: direito de arrependimento em contratação fora do estabelecimento [cdc-art-049-p01], prazos para reclamar de vícios [cdc-art-026-p01] e garantia legal por vícios de produtos [cdc-art-018-p01]. Como a pergunta envolve a relação entre condomínio e morador, a resposta provavelmente está em outra lei, como o Código Civil ou a convenção do condomínio, que não fazem parte do corpus consultado. Recomendo verificar o regulamento do salão de festas e a convenção do condomínio. Se houver uma data de devolução ou de término do aluguel, ela é necessária para calcular qualquer prazo."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1895,
+   "cache_read_input_tokens": 2597,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1895,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 443,
+   "output_tokens_details": {
+    "thinking_tokens": 122
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

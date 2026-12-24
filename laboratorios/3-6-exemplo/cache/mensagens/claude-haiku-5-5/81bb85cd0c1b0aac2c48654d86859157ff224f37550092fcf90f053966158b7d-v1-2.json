@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:48:26Z",
+ "segundos": 4.107,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLqGJeNbyHatNJvFdgH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSrQ8KEAgkGAI4AUIIdGhpbmtpbmcSDK13yfribFzVc0lAwxoMJ/YkIWKoO8k2341UIjAGDVfj2pNa5XCNy5vu4BvYYQV1MwUcXIf/ccCaxdBUbV4pT8eZGiZMnXx6rFIP2Zgqyg531ORtmOk0KOuypTYvCo9PvtWs+Vk8TMvMLwc1Qbo7xctk8DLjZFf8Mva0H9NulpUl0+JOr89mAyi7icJoiiWkShAvvC7Xkpo4wij1wSr6MKPJAizcAIPxvZXZzXoZ7qjbAUnIpUcdGe/gOuS9q+TCHH5lFQgE/jGy+QYqeko0lXTR5lYuqp1JOpMG5brpBsvROfjDk8sGLz1MLtHRoKOXz6sxew0FEyIX6bUZdtrHL+wrhRMgzizE6KtwZRx4ARF4fLRCpxrm3JDwg0YdyCLUc6ZVi2V812O1F0fIn8milFb8FFVly0JE0BgPP/7GZffY5xdZd2CIxlYcWXduhwSufQoAVPndVaNd0dgIUbwRTCLUc/dYAE7pvlnzj1S75EwMs383LXby857k0006UJ1d8+wj4SNtUl5kcgmhuBKWSHVgoIxibex5coJE9lssaRR/xkoD2umDV0RNhgOVxBaF3xecH/rA8IuhwKX5Fe5YtRj6zF6vqSWistvefF7gQxPa8fTnyacUt+BMdYPbXPqh/FAmIzjS7EzojXt8qzjdoCReKBn3NaBv8+FERfec2RnA8ht7diKSdb/NCLv/AM02V+t4y8B3mbZNeUaAkDBI2+yIgoobvK8kzcfjbjNcFpmE4bLVN+rS4HZL9dRAEpOlaLfVEG1ZqXBjZ/4OTX9UzeakU6su7vV/TGp5rTpCMpXEQIOS0qSnBcJRgxt7aFVQjNp97mZIA1h+j+fLx9OJNhOXqg4dIR/x5OqCyDy0A9QNvV5XrWTyXXapOv4/LlA5nWV8V+aPEXaTp5AYKrhjX2WaHDVZJNkUTypmcI/39o6CA6COJFVGTBTDhSCoY1AwdXxJsKoE2IoqZvt24XJqoNM3fE/Uk6rQwOLdQt08E5r4oXynT8cYPs8V7X29johdpbzYfSvHRd9rI3ekHXN/kGH95GqkhzDRmsxTn29SNwoh8vodw/OPENX6/80twML1IfQdvNKvxVWEE17BBhVrDE3SQo8b1uEEVsbbhOqJ+Qg5GO3oRfqPpstjLlkZKjIbBYOGMDRfnyt7xpSmB+jY2R1QwOJGiEJPdlUAMDLcVE41kEzbSQIGPZoxJEavfwlRmFVFxxsY16rjC7hP2AVGolqrZCjHtc/2lT184fzV6eAV/+FdPMwiz/rHO/388MIxDlFbHVlHkfTuutcGVzehzhb7VE5HR1Tg9hRd9qQfb7FxVjwgZue5ZThpLN2hEmeePvNnCs2g96Bmfx1Dro88V48LYZy/taQOS59d5MJlQGeoaQGDxff6JE1E4j8MhVxGMeO4miE1jY6rlgH58usTPjWpwXve6khbUeRN9xR9P8uVSU8zyMs+QmHPFZqw2StkKtI7xsh4qmtXv/tqOYg4WKpAgAvGqHCa7Q8bdqKVyj0/RbFPG5oxk/HrMV4QFYDDh9grmsHtTlq46mB0NAVBk0fGO1uMmTmokJVFw4T0PKCz3G+AtYxQzrs3rmGTJf1Gixvbe1+SlAhbnjvO5toUA7sg2Jl0BSsAl3ST9AI+OT5hzGB+MGTYu/+FkB+kZuWX4NWJryTCz+9rACz058QDhXZmIKmiJkYPxqdMHHnmLOWraG7pTGTyHyId2MaSFjcdn+89z97hr11NZluiex13bWxEGEZioLmSSV6yAcmBlR6hDqSQgEpUjF/R8qOK2+3oSi16STYzyXhFDoLvpLCPLMcSLSxyoUVNCL5tK7k67MNz8+SWSjFgnKiTJovQB8ksB4n517fbGIHJTmwimGrBi442rc4B8T6hL+TC8PIUd5mYNilBMGRlTEj+bGkNlSVsssp3P6ChZ7yGmmRgUAnxvGNLN8L9Q6iE/NNrUKiIjOiLlZ8t0EMz6LXrLKxa3EDtxKNwaXe4aBzIf7OHTx8GbttFjdvxU4AYwRPTQSoWtFJHppTaOyDvgRy6dqGUp+YtE/5S1ZGyvTR6RsIKWLd1GlSIYrja6uC2CEiqGirxDDZdb2u+9vH3xi28jMYF+C+vVk1FtUTZ3dG6Vzb8LzK2M9F83KNmG4a+0vqeRXdxs5eZI6eRIPMLG/qI5PhIc7231ZTR7eLYu+m94zSS5g0OtUYhWHdph8GJA7dFexqRhpxMtE0gZLEowisaaLQUGAZCtH4bSnEPvhhtwT9PiLqB+2nc5ydea+xl70vXxB75QOaYQ8pMo3qNDkJeMGrm0unRWCMWIGhr5QU0ELrz7exsonYifjlziqplCzz+47CHp1+mlkcvkWmx/mE9yKWkVTDi/VEIJHnB9OUXCBa9LcUmNNIPUmaLCfKDJWjacxQXDENXEmV/95LAGFxDA69iHMYERRDRzPZjlEITR18tYL7Dyab1O8NgCYGUUayUqSvleCsKkvxJAN3CT4JRMIwkk/a8tNgzOTqnMRgL2IFCwJWCU9DVZqtz0P1azZTQifXEzn1+ycFT2YoXmf0nvUYz0F9APydFfAQ9k7wE504QLCGXmOIpOWbkonCZ3/cYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Não, em regra. O art. 49 se aplica quando a contratação ocorre fora do estabelecimento comercial, \"especialmente por telefone ou a domicílio\", e o prazo de 7 dias conta da assinatura ou do recebimento do produto ou serviço [cdc-art-049-p01]. Uma compra feita dentro da loja física, portanto, não se enquadra no texto do artigo. Nas leis consultadas, não encontrei um direito de desistência por arrependimento para compras feitas na loja física. Se a compra foi fora da loja (por telefone, em casa ou outro meio fora do estabelecimento), o prazo de 7 dias pode valer, e os valores pagos devem ser devolvidos de imediato e com correção monetária [cdc-art-049-p01]. Para contar o prazo, preciso da data da assinatura ou do recebimento do produto."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3889,
+   "cache_read_input_tokens": 2338,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3889,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 713,
+   "output_tokens_details": {
+    "thinking_tokens": 414
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

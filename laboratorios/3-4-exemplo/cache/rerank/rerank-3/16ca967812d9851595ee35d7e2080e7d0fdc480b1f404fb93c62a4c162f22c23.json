@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "CDC cadastro de consumidor acesso às informações arquivadas prazo para correção",
+ "ids": [
+  "cdc-art-043-p01",
+  "cdc-art-073-p01",
+  "cdc-art-072-p01",
+  "cdc-art-044-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-042-p01",
+  "lgpd-art-009-p01",
+  "cdc-art-049-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-104c-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-025-p01",
+  "cdc-art-038-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-020-p01",
+  "lgpd-art-045-p01",
+  "cdc-art-054d-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.930131733417511,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5919923186302185,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5863906741142273,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5839696526527405,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5689620971679688,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5212085247039795,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5065610408782959,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.45350030064582825,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3841001093387604,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.38130632042884827,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.36913660168647766,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.35281041264533997,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.34855952858924866,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3388759195804596,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.33242228627204895,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3276931345462799,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.32648777961730957,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.32191261649131775,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.32075855135917664,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.31156593561172485,
+   "index": 14
+  }
+ ],
+ "tokens": 4354,
+ "segundos": 21.163,
+ "quando": "2026-12-17T19:07:13Z"
+}

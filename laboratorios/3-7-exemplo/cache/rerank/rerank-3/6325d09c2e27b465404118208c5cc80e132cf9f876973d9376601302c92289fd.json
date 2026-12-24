@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de desistência compra fora do estabelecimento internet prazo de sete dias",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-026-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-035-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-112-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-053-p01",
+  "cdc-art-039-p02",
+  "cdc-art-039-p01",
+  "cdc-art-104-p01",
+  "cdc-art-107-p01",
+  "cdc-art-054b-p01",
+  "lgpd-art-045-p01",
+  "cdc-art-072-p01",
+  "lgpd-art-061-p01",
+  "cdc-art-074-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8810768723487854,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4652894139289856,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4168336093425751,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4038175940513611,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3702910244464874,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.36339226365089417,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3554724454879761,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.33587366342544556,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.32925117015838623,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3212807774543762,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3103393018245697,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2981053292751312,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2953445315361023,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2898181676864624,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2845817804336548,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.28090324997901917,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.26838141679763794,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2562692165374756,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.24939683079719543,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.24569180607795715,
+   "index": 13
+  }
+ ],
+ "tokens": 4633,
+ "segundos": 20.24,
+ "quando": "2026-12-22T22:45:26Z"
+}

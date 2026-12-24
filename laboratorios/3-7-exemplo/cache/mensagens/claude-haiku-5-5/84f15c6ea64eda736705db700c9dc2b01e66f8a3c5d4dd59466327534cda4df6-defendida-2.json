@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T22:51:34Z",
+ "segundos": 1.785,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHaoNyogoKoW6yxZxJHb",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS6wgKEAgkGAI4AUIIdGhpbmtpbmcSDHRG6hyoENiPmBD1+BoM5hI6x4pi/4rp8Vl1IjAKV3H9RMCevc9y2NPBVbDA0Sqd89UDESS2STNK2jfgEGLgGCjutJ+nDkatfsmrhMoqiAg1h3Ra45nkD0sAxFXuY8WZIJCfUhlSaIahlBEpdMNnHT0+FLm8CFbb5amAjpbX4iRLxD3yrZD9iBBc20x+WdHdylmOfQR8+QNG9uhleA0sJAakk38PL0GIAKa6h6mpbMKDK1BZQit7J2aS7O1PESz1hkUgm5yC3eLislvxgSM1DVyyZeCpOvK7GmG10cU2RsMI5VANEw46GkDLeVmYgN7gY9cjEYvvmxlCucuyAkqgK/kwVUSWna1XYT6MTLZ+Ad9SkA+s+KZ8LoOYHUo9c+RBfNgJOEFWmMWzyq9yErsK3m1pXFitrOo9W79eyb9q3qQnVXMoFkFnhP/aT9gYHgBTxNyiSATobFbQFKb2/A/wGcEvnajGSDinC7DA1JwBUHzb8N5QQDHbCJZunxb+G2H3vmxGlEPsNZDKFAx0cyLg2oKNPKXf06qQVB7LrSQquHloUCZfgplNARLcJCiJaDB3oP2gKg20DanftZ8AFaLGqAPAjLmTgfZ4ZksSVQQt7j+tKGjRDMDDa39g+lCvH2jLWiJBIcLBc5kULKeoOaWoVYEKz7m4AcZtfqskLgMA1ljpqlhTLf6h8YqEwgppwB0zqgnLbM1gody+CldOSXktJbZP03cE9WnSNBb03u0vLtRkMkQo67Ua2DyTmU+uaXvreSqrPF0C7kjVS67E57I6Nw6wCf5WQmGUkuwEmQme52WTR0AbpYOJrA1TEUvjAb0BhtZWg6N1/b7TlBQB3uHykNKm9fB5Kc8uTD29kir3VGoRjyI38GPksWd+4OUvgO7QHaONWviAivhFqhqueO/SJbvvG6h9tyOWEY90bLVHZsyOMjhAJGy2Am2bQbRt3z5lkTTMqOZ0WkrQGSAmRRLhT8p6g34fjgv5DoR6X0v3jiq2yUb/CXo68PCB68wN7NYR8ct5gevow9xcA2Wnxo1n0dO8FWepvQTsNCI2Y6O/CrzFNQ0378Oa0WsmW+LwvZaTdr5pz4P9YlZwLKczWlEyXJSLkT+MKQxsgHof4bWpwKc0r/2oCzqg/V/aoHebYpoTj4j78obbNUVHkk/FADLdKsKCBpQW3+JgDUkVQ/TXtv/CuWyc4rvptdvF5MjIBDlqii3G+U3U5aRrTAKKcj/K6T8yrv78tzZZOJG5Ne2UxpqLekaFvgCWeXcN2YZzoJ2Ci4FLZeQDePcP/l9qu3BeAjlsmubTjyHuB1Djb9XsC9xXsdtnGL7u41LUZBBph21jUdCNA4j+myITesOEEC9Q8lohcn1TbVPvQ7uAn1lcVkVJcRHUM++HN032w18Kv8F7BIsF21lOklnVbX2Bd0lrBJEgo4SVsCTANdmvjS4CXnIKmDmzhbgCBb+2TK1kEbaqV9NaD8zObhAYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_012Ax8A1GQqYbDeewZGDooHy",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo decadencial para reclamar de vício aparente em produto durável e não durável",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 164,
+   "cache_read_input_tokens": 2468,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 164,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 265,
+   "output_tokens_details": {
+    "thinking_tokens": 164
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

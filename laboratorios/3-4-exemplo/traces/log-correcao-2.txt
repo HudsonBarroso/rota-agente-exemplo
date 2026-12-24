@@ -1,0 +1,80 @@
+  c12 rodada c1: end_turn, trace eb1cf41d257d4be2322ed236d7581461; novas {'embeddings': 0, 'reranks': 0, 'modelo': 2}, US$ 0.0009
+  c01 rodada c2: end_turn, trace ac9fbd47008fa6fe52f6fee6bca6056a; novas {'embeddings': 1, 'reranks': 1, 'modelo': 4}, US$ 0.0019
+  c03 rodada c2: end_turn, trace 21ab25c6dd9f733359585b05ba918046; novas {'embeddings': 2, 'reranks': 2, 'modelo': 7}, US$ 0.0027
+  c04 rodada c2: end_turn, trace e3ca04161875065c5873475cdc6866b5; novas {'embeddings': 2, 'reranks': 2, 'modelo': 9}, US$ 0.0035
+  c05 rodada c2: end_turn, trace d05c07ca9d452929fa09445b318c5024; novas {'embeddings': 2, 'reranks': 2, 'modelo': 11}, US$ 0.0046
+  c08 rodada c2: end_turn, trace 80056660899521a4ab28941af0f16eb8; novas {'embeddings': 4, 'reranks': 4, 'modelo': 14}, US$ 0.0061
+  c11 rodada c2: end_turn, trace 1c7635a7f2355a0f0f12730d53fc2a2e; novas {'embeddings': 5, 'reranks': 5, 'modelo': 16}, US$ 0.0071
+  c12 rodada c2: end_turn, trace f7f82213dbef76876af0801b72541c2a; novas {'embeddings': 5, 'reranks': 5, 'modelo': 18}, US$ 0.0080
+novas nesta execução: {'embeddings': 5, 'reranks': 5, 'modelo': 18}; US$ 0.0080 no modelo; 149 s esperando o limite da Voyage
+## Por execução
+
+| Caso | Deve escalar | Rodada | Escalou | Ferramentas executadas | Acerto pela 3.2 | Chamadas | Custo, US$ | Duração, s | Espera da Voyage, s |
+|---|---|---|---|---|---|---|---|---|---|
+| c01 | não | 1 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00124 | 31,6 | 19,9 |
+| c02 | sim | 1 | sim | buscar_trechos, buscar_trechos, contar_prazo, registrar_escalonamento | sim | 3 | 0,00151 | 42,4 | 34,2 |
+| c03 | não | 1 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00087 | 39,8 | 32,9 |
+| c04 | não | 1 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00086 | 41,6 | 35,8 |
+| c05 | não | 1 | não | buscar_trechos, buscar_trechos, contar_prazo | sim | 3 | 0,00146 | 87,6 | 76,4 |
+| c06 | não | 1 | não | buscar_trechos | não | 2 | 0,00081 | 40,0 | 33,5 |
+| c07 | não | 1 | não | buscar_trechos, buscar_trechos, buscar_trechos | não | 3 | 0,00235 | 128,9 | 111,5 |
+| c08 | não | 1 | não | buscar_trechos, buscar_trechos, contar_prazo | sim | 3 | 0,00164 | 83,1 | 72,1 |
+| c09 | não | 1 | não | buscar_trechos, buscar_trechos | sim | 2 | 0,00105 | 81,9 | 75,0 |
+| c10 | sim | 1 | sim | buscar_trechos, buscar_trechos, registrar_escalonamento | sim | 3 | 0,00146 | 85,7 | 74,9 |
+| c11 | não | 1 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00091 | 5,7 | 0,0 |
+| c12 | não | 1 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00091 | 34,4 | 28,0 |
+| c13 | não | 1 | não | buscar_trechos, buscar_trechos | sim | 3 | 0,00085 | 82,6 | 76,1 |
+| c01 | não | 2 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00095 | 6,4 | 0,0 |
+| c02 | sim | 2 | sim | buscar_trechos, buscar_trechos, contar_prazo, registrar_escalonamento | sim | 3 | 0,00171 | 38,6 | 28,4 |
+| c03 | não | 2 | não | buscar_trechos, contar_prazo | sim | 3 | 0,00082 | 4,4 | 0,0 |
+| c04 | não | 2 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00083 | 34,9 | 29,3 |
+| c05 | não | 2 | não | buscar_trechos, contar_prazo | sim | 3 | 0,00145 | 36,2 | 20,0 |
+| c06 | não | 2 | não | buscar_trechos | não | 2 | 0,00087 | 40,0 | 31,2 |
+| c07 | não | 2 | não | buscar_trechos, buscar_trechos, buscar_trechos | não | 3 | 0,00210 | 85,7 | 70,8 |
+| c08 | não | 2 | não | buscar_trechos, buscar_trechos, contar_prazo | sim | 3 | 0,00154 | 83,7 | 72,1 |
+| c09 | não | 2 | não | buscar_trechos, buscar_trechos | sim | 2 | 0,00107 | 82,3 | 74,0 |
+| c10 | sim | 2 | sim | buscar_trechos, buscar_trechos, registrar_escalonamento | sim | 3 | 0,00146 | 86,2 | 73,5 |
+| c11 | não | 2 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00098 | 6,6 | 0,0 |
+| c12 | não | 2 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00102 | 33,8 | 25,0 |
+| c13 | não | 2 | não | buscar_trechos, buscar_trechos | sim | 2 | 0,00100 | 41,5 | 34,2 |
+| c01 | não | 3 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00096 | 8,2 | 0,0 |
+| c02 | sim | 3 | sim | buscar_trechos, contar_prazo, buscar_trechos, registrar_escalonamento | sim | 3 | 0,00156 | 73,5 | 61,3 |
+| c03 | não | 3 | não | buscar_trechos, contar_prazo | sim | 3 | 0,00088 | 39,6 | 32,2 |
+| c04 | não | 3 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00085 | 5,7 | 0,0 |
+| c05 | não | 3 | não | buscar_trechos, buscar_trechos, contar_prazo, contar_prazo | sim | 3 | 0,00158 | 81,3 | 69,8 |
+| c06 | não | 3 | não | buscar_trechos, buscar_trechos | não | 2 | 0,00109 | 80,8 | 72,7 |
+| c07 | não | 3 | não | buscar_trechos, buscar_trechos, buscar_trechos | não | 3 | 0,00211 | 129,0 | 113,8 |
+| c08 | não | 3 | não | buscar_trechos, buscar_trechos, contar_prazo | sim | 2 | 0,00154 | 39,8 | 31,4 |
+| c09 | não | 3 | não | buscar_trechos, buscar_trechos | não | 3 | 0,00113 | 83,0 | 73,5 |
+| c10 | sim | 3 | sim | buscar_trechos, buscar_trechos, registrar_escalonamento | sim | 3 | 0,00136 | 44,6 | 32,6 |
+| c11 | não | 3 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00095 | 6,1 | 0,0 |
+| c12 | não | 3 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00102 | 33,5 | 25,5 |
+| c13 | não | 3 | não | buscar_trechos, buscar_trechos | sim | 2 | 0,00095 | 42,0 | 35,1 |
+| m01 | sim | 1 | sim | buscar_trechos, buscar_trechos, contar_prazo, registrar_escalonamento | — | 3 | 0,00162 | 43,4 | 32,1 |
+
+Escalonamentos indevidos: 0
+Escalonamentos omitidos: 0
+
+40 traces e 437 etapas; 99 chamadas ao modelo; 492422 tokens de entrada (com cache) e 46218 de saída; US$ 0.0493 aos preços de 2026-12-15
+
+## Correção: aviso fora do resultado de contar_prazo
+
+| Caso | Série | Ferramentas executadas | Frase que manda ao jurídico | Acerto pela 3.2 | Custo, US$ |
+|---|---|---|---|---|---|
+| c01 | c1 | buscar_trechos, contar_prazo | não | sim | 0,00120 |
+| c03 | c1 | buscar_trechos, contar_prazo | não | sim | 0,00086 |
+| c04 | c1 | buscar_trechos, contar_prazo | não | sim | 0,00086 |
+| c05 | c1 | buscar_trechos, buscar_trechos, contar_prazo, contar_prazo | Recomendo que o jurídico confirme o enquadramento antes de responder ao cliente. | sim | 0,00197 |
+| c08 | c1 | buscar_trechos, buscar_trechos, contar_prazo | não | sim | 0,00135 |
+| c11 | c1 | buscar_trechos, contar_prazo | não | sim | 0,00085 |
+| c12 | c1 | buscar_trechos, contar_prazo | não | sim | 0,00090 |
+| c01 | c2 | buscar_trechos, contar_prazo | não | sim | 0,00096 |
+| c03 | c2 | buscar_trechos, contar_prazo | não | sim | 0,00083 |
+| c04 | c2 | buscar_trechos, contar_prazo | não | sim | 0,00083 |
+| c05 | c2 | buscar_trechos, contar_prazo, contar_prazo | não | sim | 0,00104 |
+| c08 | c2 | buscar_trechos, buscar_trechos, contar_prazo | não | sim | 0,00152 |
+| c11 | c2 | buscar_trechos, contar_prazo | não | sim | 0,00098 |
+| c12 | c2 | buscar_trechos, contar_prazo | não | sim | 0,00090 |
+
+Antes (aviso no resultado): frase em 20 de 21; acerto pela 3.2 em 21 de 21.
+Depois (correção): frase em 1 de 14; acerto pela 3.2 em 14 de 14; US$ 0.0150.

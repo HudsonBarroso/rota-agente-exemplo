@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T18:38:01Z",
+ "segundos": 3.526,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHFTsHP6jiZ2NCWonXwS",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "{\"resposta\":\"O cliente comprou pelo site, fora do estabelecimento, e a lei lhe dá o direito de desistir em 7 dias a contar do recebimento do produto [cdc-art-049-p01]. Como recebeu em 2026-12-03, o prazo terminou em 2026-12-10 e, na data de hoje (2026-12-12), já está vencido por 2 dias, então não é mais possível desistir com base nesse direito. Se exercido dentro do prazo, o valor pago deveria ser devolvido de imediato e monetariamente atualizado [cdc-art-049-p01]. Este levantamento não cobre um eventual defeito no fone, que seguiria outra regra e exigiria análise própria.\",\"encontrou\":true}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2720,
+   "cache_read_input_tokens": 2907,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2720,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 522,
+   "output_tokens_details": {
+    "thinking_tokens": 266
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

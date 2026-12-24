@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "tributos sobre produtos importados do exterior",
+ "ids": [
+  "cdc-art-031-p01",
+  "cdc-art-008-p01",
+  "cdc-art-052-p01",
+  "cdc-art-055-p01",
+  "cdc-art-063-p01",
+  "cdc-art-012-p01",
+  "cdc-art-064-p01",
+  "cdc-art-006-p01",
+  "cdc-art-057-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-023-p01",
+  "cdc-art-032-p01",
+  "cdc-art-041-p01",
+  "cdc-art-003-p01",
+  "cdc-art-066-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-037-p01",
+  "lgpd-art-064-p01",
+  "cdc-art-004-p02",
+  "lgpd-art-055j-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.44135046005249023,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4073731303215027,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3884563744068146,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.38735949993133545,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3838311433792114,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3760104477405548,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.35993772745132446,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3537028729915619,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3492841124534607,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.33726343512535095,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3128945231437683,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.30766159296035767,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.2923215329647064,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2898843586444855,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2868172526359558,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2851349413394928,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2842433452606201,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2827610969543457,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2821643054485321,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2782254219055176,
+   "index": 15
+  }
+ ],
+ "tokens": 3779,
+ "segundos": 21.47,
+ "quando": "2026-12-12T23:26:36Z"
+}

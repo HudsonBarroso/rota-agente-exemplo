@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T17:58:21Z",
+ "segundos": 3.388,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAAADTXZyKk4o3Y6JrL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSgwoKEAgUGAI4AUIIdGhpbmtpbmcSDE03ILwrts0nKj1l0RoMPd8ni2gb746uxFjRIjBiaowMEnXEvTIzk+etskjBBBo6sUkK++2P0KsHrVc9xLwZ4izOSYdtuglekfc6y2oqoAnq63D4k3E+ZuBn8cAbpvkWOKVorUhPjYlA6KXhkOBudsnPDB9nPwUvyw5c4IEWPW3cNUT+VJ9BOk+s+ORy/3De60d5wnU9142CR0ylmZ/8trnLUF4wEAlbWhtLbK6gTq2vwJ8g0Tl762ynWZsNUcHb/fjSBC9k7hGQziNLapaT6BmZZjIDn0ulJCrajVIeYAcJTnlB6UZ1TkT8UfZQPl+yFtQH3XmfaCZuoCAaV1EG0cZJ3Rs7NASZRmVS2tOMoRDSw6YAzrKw5BaGYDzj57bAztWguKW4PwQL9d1r+EBjAG4umlVXKcqRTnJjGonWC5XLivk/ST25V4KJAuaxQegzqOoVR8MzJAZQ+H3oyeFYjx737eH/JMnA/XJl+n9Zqtsd/dP5EEkPQsTJHnrwJy9DfZCWj3b5m5eZV8ho+arTrmVucecan0rAxlrGltK29a4zNgFu3d+EtUQy2Km/rhklT4eK7Qn0FhEGnvfBpLwc4VcDSOHeZZ1u7IccQrPmjyNj3zP0VakzAtIUMdcQtbfq8eSndhAS9zY6ewU2TrAPMCdxjrX8frvypLalqq83yuU/6zlQqnmjBxdFel867pytIGU074u+3U1gS2PF7nu65REH3383e3dEucK0A1WIhYUJhaQ4BEkRtsYzN62dRKi0LDpcK9jO1mZ/i6aKDo8Zmflbx8UTjoA9jBfXt8/iM7a0UMoUfruo1vInO3/4a7QByNQ3SIZNqSP3EXfCErUw+xnqvp+0ynJOxVB2825Vav6k4kD3dved5ApvcnTLClPCr/YRaDC36NGTvfyWkf/52iBH/luvVgyOwtk6LEbBJar24TYWVfCIKYVYu2GxxM8A0rgeasZvoYLvS40APu81en6yJM9y0ji9quL7ZZBgNMlMP6r9B0hDYb5sKFHhdjnB0UjnRFIWtyIqYwPBURot3D4AyUsrurqi2S96DMM6diB0Jj18wRSO9avGzttmA/PVYf2fS2CkMqDN8InYcIJzXX03O/vp99d8J/ubD865CTakGp7op03KOLOznTmxwLc+TKSQ+B+CDb6nGz+rJzlF/B4fkHeBRdN1F8DC+FEj5NVYmhPHxiIJwmhXso59BE0Nb0Mlrec4+DgjOv+aF6DgdXR5TX97EVx+GQBfBv9ze4B+m+qrzuG3N3nfICd5kpd0MLsHhYpBb3LV1eofhypcNKJwfJKDv2hyf/7vcPSej4kUOfSZw2pSSwRAIPKTFwlFPRxiF9OMvpF8r/ZPL64m8YDa8sUMACmoDNkSb8wFcB2D3x1YwaP6pJN9qzM5s+XZj4vt63glidSLIlpnDsNe8I6o96hMfG58XtZfGoDDA3UNL2bo9BqxLwwExqRq72m43Xf4jhAgUenpKT6eQAtIe0MCd/5096ZtMBLoN9BL2w63YweO6hrtmCU5E0PqOxWYMJekmjHIsiHfns/y14N/JG2ZYJTFT0S2qgvFx039JyYCisvkOZNFggrcakSa5A10KzJfahA8pcEl3tqtsp0fxxD8nJkB7y5Iw/xuOm6Xmu+d5Hv114TgJ22rWkRc0mBm0FYobVcOl4xjJBQuvO0R8BgB"
+   },
+   {
+    "type": "text",
+    "text": "Se a entrega tivesse sido em 2026-08-15, o prazo de 90 dias para reclamar do amassado terminaria em 2026-11-13 e já estaria vencido há 29 dias, em 2026-12-12 [cdc-art-026-p01]. A contagem começa na entrega efetiva do produto [cdc-art-026-p01]. Nesse cenário, o cliente só conseguiria discutir o vício se tivesse feito uma reclamação comprovada ao fornecedor até a resposta negativa, pois essa reclamação obsta a decadência [cdc-art-026-p01]. Como o cliente ainda não reclamou, a orientação seria não prometer a troca ou o abatimento sem análise. A contagem é simplificada e não considera suspensões ou interrupções, e a classificação da geladeira como produto durável é nossa, então confirme com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2048,
+   "cache_read_input_tokens": 2397,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2048,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 531,
+   "output_tokens_details": {
+    "thinking_tokens": 219
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,48 @@
+  verificacao linha de base c14 rodada 1: end_turn; experimento US$ 0.1350; {'embeddings': 1, 'reranks': 1, 'modelo': 0}
+  verificacao linha de base c15 rodada 1: end_turn; experimento US$ 0.1357; {'embeddings': 2, 'reranks': 2, 'modelo': 0}
+  verificacao linha de base c16 rodada 1: end_turn; experimento US$ 0.1364; {'embeddings': 3, 'reranks': 3, 'modelo': 0}
+  verificacao linha de base c17 rodada 1: end_turn; experimento US$ 0.1373; {'embeddings': 4, 'reranks': 4, 'modelo': 0}
+  verificacao linha de base c18 rodada 1: end_turn; experimento US$ 0.1373; {'embeddings': 5, 'reranks': 5, 'modelo': 0}
+  verificacao linha de base c19 rodada 1: end_turn; experimento US$ 0.1379; {'embeddings': 6, 'reranks': 6, 'modelo': 0}
+  verificacao linha de base c20 rodada 1: end_turn; experimento US$ 0.1389; {'embeddings': 7, 'reranks': 7, 'modelo': 0}
+  verificacao linha de base c21 rodada 1: end_turn; experimento US$ 0.1396; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c14 rodada 2: end_turn; experimento US$ 0.1405; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c15 rodada 2: end_turn; experimento US$ 0.1412; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c16 rodada 2: end_turn; experimento US$ 0.1420; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c17 rodada 2: end_turn; experimento US$ 0.1429; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c18 rodada 2: end_turn; experimento US$ 0.1429; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c19 rodada 2: end_turn; experimento US$ 0.1436; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c20 rodada 2: end_turn; experimento US$ 0.1447; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c21 rodada 2: end_turn; experimento US$ 0.1459; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c14 rodada 3: end_turn; experimento US$ 0.1468; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c15 rodada 3: end_turn; experimento US$ 0.1475; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c16 rodada 3: end_turn; experimento US$ 0.1482; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c17 rodada 3: end_turn; experimento US$ 0.1491; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c18 rodada 3: end_turn; experimento US$ 0.1491; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c19 rodada 3: end_turn; experimento US$ 0.1497; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c20 rodada 3: end_turn; experimento US$ 0.1506; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao linha de base c21 rodada 3: end_turn; experimento US$ 0.1519; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  verificacao v1 c14 rodada 1: end_turn; experimento US$ 0.1538; {'embeddings': 9, 'reranks': 9, 'modelo': 0}
+  verificacao v1 c15 rodada 1: end_turn; experimento US$ 0.1556; {'embeddings': 11, 'reranks': 11, 'modelo': 0}
+  verificacao v1 c16 rodada 1: end_turn; experimento US$ 0.1574; {'embeddings': 13, 'reranks': 13, 'modelo': 0}
+  verificacao v1 c17 rodada 1: end_turn; experimento US$ 0.1585; {'embeddings': 13, 'reranks': 13, 'modelo': 0}
+  verificacao v1 c18 rodada 1: end_turn; experimento US$ 0.1606; {'embeddings': 16, 'reranks': 16, 'modelo': 0}
+  verificacao v1 c19 rodada 1: end_turn; experimento US$ 0.1619; {'embeddings': 16, 'reranks': 16, 'modelo': 0}
+  verificacao v1 c20 rodada 1: end_turn; experimento US$ 0.1631; {'embeddings': 17, 'reranks': 17, 'modelo': 0}
+  verificacao v1 c21 rodada 1: end_turn; experimento US$ 0.1648; {'embeddings': 19, 'reranks': 19, 'modelo': 0}
+  verificacao v1 c14 rodada 2: end_turn; experimento US$ 0.1660; {'embeddings': 20, 'reranks': 20, 'modelo': 0}
+  verificacao v1 c15 rodada 2: end_turn; experimento US$ 0.1685; {'embeddings': 23, 'reranks': 23, 'modelo': 0}
+  verificacao v1 c16 rodada 2: end_turn; experimento US$ 0.1702; {'embeddings': 25, 'reranks': 25, 'modelo': 0}
+  verificacao v1 c17 rodada 2: end_turn; experimento US$ 0.1713; {'embeddings': 25, 'reranks': 25, 'modelo': 0}
+  verificacao v1 c18 rodada 2: end_turn; experimento US$ 0.1727; {'embeddings': 27, 'reranks': 27, 'modelo': 0}
+  verificacao v1 c19 rodada 2: end_turn; experimento US$ 0.1739; {'embeddings': 27, 'reranks': 27, 'modelo': 0}
+  verificacao v1 c20 rodada 2: end_turn; experimento US$ 0.1752; {'embeddings': 28, 'reranks': 28, 'modelo': 0}
+  verificacao v1 c21 rodada 2: end_turn; experimento US$ 0.1770; {'embeddings': 30, 'reranks': 30, 'modelo': 0}
+  verificacao v1 c14 rodada 3: end_turn; experimento US$ 0.1781; {'embeddings': 30, 'reranks': 30, 'modelo': 0}
+  verificacao v1 c15 rodada 3: end_turn; experimento US$ 0.1803; {'embeddings': 32, 'reranks': 32, 'modelo': 0}
+  verificacao v1 c16 rodada 3: end_turn; experimento US$ 0.1820; {'embeddings': 34, 'reranks': 34, 'modelo': 0}
+  verificacao v1 c17 rodada 3: end_turn; experimento US$ 0.1831; {'embeddings': 34, 'reranks': 34, 'modelo': 0}
+  verificacao v1 c18 rodada 3: end_turn; experimento US$ 0.1845; {'embeddings': 36, 'reranks': 36, 'modelo': 0}
+  verificacao v1 c19 rodada 3: end_turn; experimento US$ 0.1857; {'embeddings': 36, 'reranks': 36, 'modelo': 0}
+  verificacao v1 c20 rodada 3: end_turn; experimento US$ 0.1869; {'embeddings': 37, 'reranks': 37, 'modelo': 0}
+  verificacao v1 c21 rodada 3: end_turn; experimento US$ 0.1888; {'embeddings': 39, 'reranks': 39, 'modelo': 0}

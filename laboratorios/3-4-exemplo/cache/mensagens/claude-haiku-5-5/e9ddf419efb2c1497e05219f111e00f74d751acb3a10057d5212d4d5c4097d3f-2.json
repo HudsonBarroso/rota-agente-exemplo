@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-16T00:15:25Z",
+ "segundos": 2.22,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci4SXnA9VGMc3QYbBdoA1",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS8QgKEAgkGAI4AUIIdGhpbmtpbmcSDEOJh/rQj8Ch4DlFgBoMKpJbi5CoU/3wB6/zIjAB6KzR1Gt38p0u0+pDUbJB9K/chJ8YBLl6P2sNOFWIBqyW9KhR605Nf9iNnyhlR5gqjgjWH30TrPef+mI/sSMIVen6GzXTnrvzaOuVBM13oCwtcflCZOnIymRoFYxirOGO/PYH6+u2bR0qJMDipYUF4a7DXbhi1ackWtrpaFki/J4o4gahmIVFvOSwpYSrrlUhBHhx8UvMuBDCmPTc9GG3wTOnXsc3FA9spvdOpVxPmIw0Y6/5hj5wUtcwOYG+uPs8acFqdKYB5zX3yzGm0TGx5SfZ2g501xjS4Eso+G8kx3GKePRaN9ItOFinxTd7KFmtdCKSGUM0rkUgteSzQ180lF5E6cFYGWRW9jMInCpwD8MuXF/lYsWab26Ks58UZz24H1S9/aZzzs9rcYe5WAYDTckXg/ger8bqbwFbuSLx1ETtd0DzT3hATMA2YMWqRbvwV5mmCa3ATE+DYJTnm3BQkB6qStjKxdTdSYU5eQ1S35GWB+NjPXjMcJ8nGE/Zu8crNPLbuWKiiKvAYjhKzU0zXmX4ejXKLlFRhe/EjJEoVeBz4qhSx5bcC5IbSd6Eu/SCrGWdo8kAP+0TGSqbJ8uAXbOsE5InjiSHjLvQhZiCn/8u77yf3Rx1PdquzVZ96hYvBQOemhSLsIWm6k3/QKFSLfh/FjzTr/gmm0Qq/5vtDZu+z2VmwPJLsBe+iHnU7W8fvZkxw8ILdpcQNFMZLUYJHFZtUUXi3aokRc/7mBGFkzKFvb7x2p+1SiJITroukqusaSacD7nEEqGUru5YR67qBiT6HAo+dt/OrQwYFKYyIbyFzgNxJDCESPeSdXVOygTfC1v+czE1UXP6O7ySSjZrvsFVDubhiHfvazOgf7pKnjbjpVIgYI7iNdtP69bEqDMsU5gClnztE4SWFOMrhp78qi/s6+fzXaaeN2U7K5pR6leibKubz11VFPG0pAFOVaTPZ77lTCL5oN3hZzkmWydzk6rTTgqe4cOc31iolMA2TEdPNrz6/d4xJyU/mgU9eJOCmIKZ0x2Skzy3UG71uCr0n+4ir9pfzVLSyGf/R2725EZAh3lPHO9NN3lJY3WEc6TZzQOnO7x+WP6eYO5VES4nufMaerA+69oGrUCMFpohwLYqQyxhoZLom8tTGL1vtFQZShbzysbD34fqV3tEf+kelVL7nQK/sS4plBO+FNqPNEgauocjjiwt3z4u/mttpjtPcvfz58tWknyTQADcrOUv6oG4fXArhYK7qabDyxDM9M7j2Is2H1VDn1WLMMORrbwbMT95uUhn2NmbwB7m7kbxU4MjvT5bUlkkCPNj5CYvd5JpyoJbpeT+AYRRtKBWSjCw1VxjE921OV36fwEK7AIvK10hucNOaE4RJm1C500QNyXHoeUhE0+6Z5OUx2R87gu/k3XLfFpw8gBdU932w0EH8wmAkKy9BSH4aoBCuTlAKnoYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0116D2SVqAu5YnrDUXqbGcgp",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo decadencial reclamar vício aparente produto durável não durável",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01GEPJr6YCu8CA1X6ox62tP5",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-10-01",
+     "dias": 90,
+     "tipo": "vicio_aparente_duravel"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 164,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 164,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 401,
+   "output_tokens_details": {
+    "thinking_tokens": 193
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

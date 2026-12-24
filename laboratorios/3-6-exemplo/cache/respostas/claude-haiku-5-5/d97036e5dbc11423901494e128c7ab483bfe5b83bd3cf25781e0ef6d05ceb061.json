@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"lgpd-art-019-p01\",\"lgpd-art-018-p02\"],\"resposta\":\"O pedido por escrito de declaração clara e completa sobre origem, inexistência de registro, critérios e finalidade do tratamento se enquadra no art. 19, II, da LGPD, que fixa o prazo de até 15 dias contados da data do requerimento. Contando a partir de 2026-11-20, o prazo vai até 2026-12-05, e a empresa estará atrasada se ainda não tiver respondido após essa data. As fatias não informam a data de hoje, então não é possível confirmar sozinho se o prazo já venceu. O art. 19, §4º, permite que a autoridade nacional fixe prazos diferentes para setores específicos, o que as fatias não detalham. As fatias também não dizem como se conta o dia inicial do prazo.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 5443,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 862,
+  "output_tokens_details": {
+   "thinking_tokens": 558
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 4.757,
+ "tentativas": 1,
+ "quando": "2026-12-22T19:19:52Z"
+}

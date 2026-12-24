@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "art. 49 CDC prazo de reflexão contratação a domicílio",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-054g-p02",
+  "cdc-art-054d-p01",
+  "cdc-art-040-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-046-p01",
+  "cdc-art-054-p01",
+  "lgpd-art-011-p03",
+  "lgpd-art-049-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-101-p01",
+  "cdc-art-048-p01",
+  "cdc-art-047-p01",
+  "cdc-art-027-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-043-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.899964451789856,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.39704641699790955,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.39565345644950867,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3804650604724884,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.37728869915008545,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3698410093784332,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.36905843019485474,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3634049892425537,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.36239221692085266,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.358073353767395,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3541126549243927,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3486776351928711,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3384784758090973,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3367741107940674,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.33488067984580994,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.33333295583724976,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.32889437675476074,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.31285160779953003,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3058762550354004,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2874065041542053,
+   "index": 9
+  }
+ ],
+ "tokens": 4313,
+ "segundos": 20.958,
+ "quando": "2026-12-22T19:48:22Z"
+}

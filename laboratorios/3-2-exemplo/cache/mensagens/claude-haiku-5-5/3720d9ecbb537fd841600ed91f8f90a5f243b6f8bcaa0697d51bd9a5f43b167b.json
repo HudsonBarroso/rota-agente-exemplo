@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:15:21Z",
+ "segundos": 3.174,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxgXHhVGTfir17vneo5f",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStgcKEAgUGAI4AUIIdGhpbmtpbmcSDNjzDbD6c9xOo2/e9BoM36HZTL0ig7rJfpiRIjAhFfzKM/M12/RTLY4Ie47H6Z4o4DhyVBtmKAoCglZAxQdmTnfokVM55/e2r6tlMKkq0wZuNZYWdjCtvLkJ68UMyFGCJq7/La86/RUpXvpDAySYyFqihG+O5e+YTzATd/AfnKZm0HpPlgkFo3ayw5Jqt8KCPSXIloYuvEjUUel7KOuh8ZNCTGxRtBQv+400Le8fzQ3hKqrjMyDzFfxwnKb/GqaeV/hN6BwRhUvVSRmIeDPzATMj107v3kUNmeGSYQz7m3FT6y1PNzk/q3JzObtOMn0w+u06YAT0jKOwzuElM07Qnhq1nuakqIByhNaKWf+Ko2Pp3VG4G9mmIOrEg/9ypSexsdkN0HouPZf48cXHgzmRFFtMHF93vIkdhAozaNsbDNidk7Shyh/W/FXVq11RKI8e24Nk9TmuUGMJba40le+blFL0jGnGAbooxCuLfhGIyaaCeHiqYrmPE4TsaeD5zAT5itYa0OcXk512NdtA+ZMjhldAOYqFqR8oFWuXxYJQhThL4qtxgIqyzNB8vAJLdjwUVDhYn1NeDR4RxihOeAl6AxQxMfrwE8p3+vuN2e6jkZIsoTt9QQW65Obra9fp60L3jf/Q/nr+YTuvECZv+Dcbk4/QKInsmZL3G5S6M0MlEEP7/Tmu+R4K/PvMIiN59QRdyr6LVmHMRAphgM6tkPjdrCJqwBuDpOYSaaZ1NKhCh4LGduSbiDR3NvaJX4zCdJz83xMguWB1b+Apq4VQoPoxiW63YyQVJGaMXOj+qoS5BNU8Vku+fIdztGMH3tm3bXOFRp9GXqb0fJDXvg9i08LPrMNHOFlP5SRVC3K8JALMcjI1aqJLyCD5DC2S7ZAsi181QfG2kh7LATD25sRbqChmOcYO/whf06lemr+4/bmwNRT2Nb//ItlwSt9QHIJMm+TKd5AQ/Kg3H6NQLJ16qbMhZzJwiq8rK3HCWcXbJJxrwbpwD1CuGrMdwnYWMhc7l+YiKdCQsoSmEo6jJ2YRscRIohN/kx/oiyxHOFZhqil1eD0R1pPuU4V7EgaHgzzGm5al1uQuppDq3KbZNhWAl/3nYPQ52gcG9lIo9Hz8DNqZhbNAC/kV+eWhVBBF2dhELINQ0VPdmAIbqSBzBNaFrrKnFNI50HQYzy5BjMggIlCPn6hghh2xAP/vdCrRQRxv0N/jwcCZ9XLE+AGrAPo7/YkCSYTlThgB"
+   },
+   {
+    "type": "text",
+    "text": "O art. 6º do CDC lista os direitos básicos do consumidor, entre eles a proteção da vida, saúde e segurança contra riscos de produtos e serviços perigosos ou nocivos [cdc-art-006-p01]. Também são direitos básicos a informação adequada e clara sobre produtos e serviços, incluindo quantidade, características, composição, qualidade, tributos e preço [cdc-art-006-p01]. Garante-se ainda a proteção contra publicidade enganosa ou abusiva, práticas comerciais coercitivas ou desleais e cláusulas abusivas [cdc-art-006-p01]. O consumidor tem direito à modificação de cláusulas que gerem prestações desproporcionais e à prevenção e reparação integral de danos patrimoniais e morais, individuais, coletivos e difusos [cdc-art-006-p01]. Inclui-se a facilitação da defesa de seus direitos em juízo, com possibilidade de inversão do ônus da prova a critério do juiz [cdc-art-006-p02]. Por fim, o rol abrange a adequada prestação dos serviços públicos em geral [cdc-art-006-p02]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 5031,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 507,
+   "output_tokens_details": {
+    "thinking_tokens": 103
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T18:07:33Z",
+ "segundos": 7.709,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzArWzUw32uAuFaMoMPN",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjQgKEAgUGAI4AUIIdGhpbmtpbmcSDFkoth3SZnGti9n4IxoM11BezItTxUi4dMpdIjBYtJfkuKmrIWB841hghqwoeBwx8dtu92Yiy5h1RxPczrdm2SPUF20ltRU0DRuP20EqqgexWlvgvzo1YeQslpCSvtePOXwOWPG09bGhk+0UBYeaML7tmy/dEdjBDQ9JQzxFkxLJkSYOdgy5SFdKxz19/UkQvAMtCIBsPUQ/nc5VZHVpM3So6fMTRm+aHWU53DoUEn1P9Xo8XsyQ4WcKFcKsNymJLhXzxITGVUpGp7dkj3cmYBWjOMoDFxuDf+n+mhmKhJVsA1lW6hpk3YS1K/z76/v1Dnka9LoYPbpAcRVDBnKai7E6DTDpVvFoC4++qQdoL5VREFLEher8FgCyMXNIPeGdeL7JtbzhRmK479BVrCVE28WIon5NuPASd4fLpmZTVH/DtCQQbNIC97HuPktX+QxyAwpgEFgsmh/UUcwUgQAidROkUG4IJV1jkcByFJCwHS4L9rUEy85SugPNhaGQCPcdOMcr6UrHvtc2dgSObMA5HWovzBciMcGYeCWHKsGcJ4ReZeKdQn+Mbw80929rsSiyi8HRz3R51b0BIPN9RbDjfcHaDCynKUzNfcFijsdUCpvunvWXAmoPxDMJOboZXnH7px/HOL0OcW1xBkdYH5jPR7NRh98Juc9DYvlOzKCuYRXDiZ6prLW4cC1Dkq1RUwTlC5IVc/AK1s71ZjvYOHVPnV1tdNQgkTVGMJSrpXFVYs94JYoLxBVQ0g8LpLWueAF1gYarZmNsFSmJHMtpf2LcgvJwWLV/nLR97hQfCfR7EGLwGXn90DnhYIgwccdwByly6XoT7E4mxMTZJwhl0ER3zuyQgKfcw9eTDvoNBrIIU6Se6zLytWH6/fHU4rzEeuLSG01VdoO3FVqLTAt8GNmhnETPCsYIcPPJR8VqBy84h87PZlwtrNYP8/0xg9MF3MAfhHGvXUhbiRgxeFlVk8tpUHZJx+JGfYaN0Oi8hTPniBGBQvqsXe5CI+onDcQCUNgCocVO3SKtEKiorYLzMnj6O4r0NWcuw2seU1R/Ulgi1qE5RQ5QLakCu17mylzZklQyWjYdvv+uSNh6U6/2niwDKH37gXV+b+bDaFZAJpS28JVi2Q2fHmBq7oZk1VKVuPYv8/wFoD6n96wMwDBW/XhVELOBjUfXkhdSWcZCXZ4wqgQmkNpcSF29sgCTTYE/TVsw852+L07V+kt8jtB3GEwYyMcsTnoGugaf2qat9zq4aosBnUUOa5OFzB+ZYkhQ3POR34lVlb+KRikROfxy4D4BBeNFzJOFmA5slGC5zwMChnZMMQuFcPa5Sy12fe4J59DcA53Owr12+U/JxxgB"
+   },
+   {
+    "type": "text",
+    "text": "O valor máximo da multa simples é de até 2% do faturamento da pessoa jurídica, grupo ou conglomerado no Brasil no último exercício, excluídos os tributos, limitado a R$ 50.000.000,00 por infração [lgpd-art-052-p01]. A multa diária também observa esse mesmo limite total [lgpd-art-052-p01]. Se a ANPD não dispuser do faturamento no ramo de atividade em que ocorreu a infração, ou se ele vier incompleto ou sem comprovação idônea, ela pode usar o faturamento total da empresa ou do grupo no cálculo [lgpd-art-052-p03]. A metodologia de cálculo do valor-base da multa deverá ser definida em regulamento próprio da ANPD, objeto de consulta pública [lgpd-art-053-p01]. Não encontrei nas leis consultadas nenhuma regra específica sobre a multa aplicada a um caso de vazamento individual resolvido por conciliação."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2718,
+   "cache_read_input_tokens": 2638,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2718,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 458,
+   "output_tokens_details": {
+    "thinking_tokens": 114
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

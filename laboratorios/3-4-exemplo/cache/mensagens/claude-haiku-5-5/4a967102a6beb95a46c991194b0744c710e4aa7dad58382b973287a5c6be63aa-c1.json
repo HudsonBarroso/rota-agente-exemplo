@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T19:04:42Z",
+ "segundos": 3.886,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7pTJF5kwipcvAH8zJQv",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSyAoKEAgkGAI4AUIIdGhpbmtpbmcSDDyWDzY4ebS7lSC4cxoMF4bzTyh2sBnz5qq8IjDEfPJyBjd4tVNSvefYvD0ARAL08z64LshVd4vKTwSGC5LGVFxaXZOqhsJGFbU4mEsq5QmNQPvvgc1rOeHE8pr1uOqGSrGiNQeFG1+ixGVUm4kUpO+thL08XR+hnQtV7WCa/+j/bacvHDhcBFkPxC4hHtHUWh993Q6nbva8Pe2ufy7zVG9EC3wssipcMkkkFfaTzFKWNRrIgAbbJBmxJtypmFocxnm8ooNGZUphqrViR3Ad70uxZPpeiORzNSBN+vK+oCGkpEmvoNNu9xgKT4kZPJN2zsfSmh81kvALNpPwxtjog4RdjnhwRSV4XVTTBDfLBt9KrkYRnrd+7xjbUmEDnN2M2zqiN1e88+4asvtAOq+9HIAqZYSal+Xp5RPtnEdTtkUN2FX86WSLTQNe/DWNVaqL0JrKZavFPT9O4ciocMXY3pxHeziGaGQJgaOntRZYXSnqfB0o1n8jrC9Qc/4vXBW1bKnv8ZBd4J6VWxap8Kt/Ug99N0QinsBcieyUZ9FDiN6nX5yeNIV0M5IT2Rmjq4KKBaZUszvYcRmZjSsBO1HMGQUBmRq3Mh38CwHznGjmSriukMgZ5nD9e3FjYJs/8kfTvxI4f44qCHUJAYwa0aB+oJCVEWcSgpJAovJDrJ2LpHTe9lvM19Yd8nJWkpoWCd8aszYP2EyV/iTsAhOSLO6FK8ogkFkEsKqp6ZwRmQEy/7mLJ/bl0yjuT0CTyuwMHJPOmu/N7aF67Le6n9vty+79/g3bMR2wdm+Pe2IYN61CiYV/2nb9dkIdvaD9UAzmMMSKZqyU8zf8jzebYhuJWoLRw/jdGdAJ6urQjbTId+qp5824E+IIyNkUnn9I3mz2OW14ZgiEuUCb+peTHooxurFhEoZwaWdDNqjMaz249y739JKNNgmgtbva2pxuT57592pFoPOFR9DRaqFAdzGKYnqKOTNA9RtdVbXoqdberkg2Tcq9gYFRakMUy9yyxid1G7FoqjG6+kWkQaJFS15xu/HgxyqwJX4ctHrONY6j4VtPjCYMPzVFbP4+yNmEWn12tE+vfx8H93Dw4m6CQ0b68mw6VW7DAdl7J0erA55Lwp4tA5XiBngjXqjW5/wLdStZS1vecmEeEBAWC/LT4YjEwAjwznsxZpXibeQyFaPKFjstwERAPozfTAj3ytBzseapmGnu9+oNnqolLKCFmOYWxSuC9iYADzwhQtYNj3WrwqUlIwAqPAH4EO0B+M5fWUA0hh1imX2wv1ywldbDqIRtBlwR3e0DvTqMs3C3+oGqxTcdqoAzEI6hhP+sdr7avlDhvWvrvoyARog+bOqK9PMDoC6CcQnh9TwNbN96xR8g1vTiwTZ3e8R6JZ60Sj+8Nf8l1qMLZO+Qo1phrzwHO5HAsItJST9GeuNHCgQb7t5ooF89TuO5pvB713kYV4P3XRUAMmmUt6SveEka9g7AHZZSX4QydfJDBFeA3xhkUNH9/CSZaKVKxHsALSPa2k3kZzUJl7dX83C1OVzfiQX1H3LojaXEIVaA1hSghoyy/g2f0I3zf/DTfKUicMrj0yPGMnCjfX2zVn6Gu4Lh6GyHxbn8uIIIU2pN6Y3bvWpkvtx9PvB1uApS34XLT/jpPMO4QKrvKYqOS1XILNYktrN6V5bLsfma5Z50x6B6kq6Fyh4GKugbjaJ0UWLy0qpnSR3QZ01jVRnzceG240UaOG/5D1owYIu7zzxF+pAjDvW6bzx/cCQIa9tt4eZzThgB"
+   },
+   {
+    "type": "text",
+    "text": "O prazo de 30 dias para sanar o vício venceu. Contado a partir da entrega para reparo em 2026-11-05, o último dia foi 2026-12-05, e hoje (2026-12-12) são 7 dias de atraso. O prazo começa na entrega para o reparo, mas o texto do artigo não diz isso expressamente, e a contagem vale só se as partes não tiverem convencionado outro prazo, entre 7 e 180 dias [cdc-art-018-p01]. Vencido o prazo, o cliente pode escolher entre: substituição por produto da mesma espécie em perfeitas condições de uso; restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de perdas e danos; ou abatimento proporcional do preço [cdc-art-018-p01]. Se a substituição do modelo exato não for possível, a troca por outro de espécie, marca ou modelo diferente é admitida com complementação ou restituição da diferença de preço [cdc-art-018-p02]. Não encontrei nas leis consultadas a regra sobre o caso de o notebook ser considerado produto essencial, e por isso não afirmo que o cliente possa usar essas opções imediatamente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2893,
+   "cache_read_input_tokens": 2372,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2893,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 623,
+   "output_tokens_details": {
+    "thinking_tokens": 206
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

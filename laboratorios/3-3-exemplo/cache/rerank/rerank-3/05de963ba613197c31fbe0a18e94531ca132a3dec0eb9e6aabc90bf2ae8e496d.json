@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo decadencial vício aparente produto durável noventa dias reclamação",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-049-p01",
+  "cdc-art-050-p01",
+  "cdc-art-044-p01",
+  "cdc-art-058-p01",
+  "cdc-art-018-p02",
+  "cdc-art-104b-p01",
+  "cdc-art-032-p01",
+  "cdc-art-104-p01",
+  "cdc-art-012-p01",
+  "cdc-art-074-p01",
+  "cdc-art-100-p01",
+  "cdc-art-023-p01",
+  "cdc-art-077-p01",
+  "cdc-art-040-p01",
+  "cdc-art-024-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-118-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9374464154243469,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6787270903587341,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.44094118475914,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.41685137152671814,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4128204882144928,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.40212398767471313,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.38638725876808167,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.36621612310409546,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.36366745829582214,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.36076560616493225,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3483353853225708,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3410455882549286,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3333187699317932,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3232099115848541,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.30769941210746765,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.29784685373306274,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.295823872089386,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2941685616970062,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.277808278799057,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.24762649834156036,
+   "index": 15
+  }
+ ],
+ "tokens": 3562,
+ "segundos": 20.878,
+ "quando": "2026-12-13T17:58:18Z"
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "devolução de caução pagamento prazo para devolver valor pago",
+ "ids": [
+  "cdc-art-054g-p01",
+  "cdc-art-040-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-104b-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-018-p01",
+  "cdc-art-049-p01",
+  "cdc-art-042-p01",
+  "cdc-art-026-p01",
+  "cdc-art-104a-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-053-p01",
+  "cdc-art-054a-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-041-p01",
+  "cdc-art-039-p02",
+  "cdc-art-052-p01",
+  "cdc-art-079-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-054c-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.5214859247207642,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4712832570075989,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3937811851501465,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3860345482826233,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.37739866971969604,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.37001752853393555,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3628788888454437,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.36275768280029297,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3623615503311157,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.36062681674957275,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3468804955482483,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.34060630202293396,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.33941933512687683,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.333168089389801,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3324611783027649,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.2887435555458069,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2821131646633148,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.27828025817871094,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.27712729573249817,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2681936025619507,
+   "index": 12
+  }
+ ],
+ "tokens": 4877,
+ "segundos": 20.948,
+ "quando": "2026-12-12T23:12:29Z"
+}

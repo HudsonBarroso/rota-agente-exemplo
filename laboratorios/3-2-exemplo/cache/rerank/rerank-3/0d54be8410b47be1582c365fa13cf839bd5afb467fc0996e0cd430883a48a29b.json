@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O cliente recebeu um e-mail de outra empresa citando os dados da compra que ele fez aqui. Ele diz que vai pedir indenização. Como responder?",
+ "ids": [
+  "cdc-art-054g-p01",
+  "cdc-art-039-p01",
+  "lgpd-art-042-p01",
+  "cdc-art-099-p01",
+  "cdc-art-042-p01",
+  "lgpd-art-047-p01",
+  "lgpd-art-061-p01",
+  "cdc-art-023-p01",
+  "cdc-art-100-p01",
+  "cdc-art-103-p01",
+  "lgpd-art-045-p01",
+  "cdc-art-019-p01",
+  "cdc-art-053-p01",
+  "cdc-art-022-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-020-p01",
+  "lgpd-art-050-p02",
+  "cdc-art-033-p01",
+  "cdc-art-103-p02",
+  "cdc-art-054d-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.5713887214660645,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.45369774103164673,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.43447375297546387,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4097004234790802,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4017762243747711,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.40111514925956726,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3940223455429077,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.39083582162857056,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3790615499019623,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.37464308738708496,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3690716028213501,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3662942945957184,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3660500943660736,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3467129170894623,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.33805403113365173,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.335461288690567,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3296297490596771,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3282444477081299,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.32559606432914734,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3083779215812683,
+   "index": 17
+  }
+ ],
+ "tokens": 4595,
+ "segundos": 20.51,
+ "quando": "2026-12-12T22:56:23Z"
+}

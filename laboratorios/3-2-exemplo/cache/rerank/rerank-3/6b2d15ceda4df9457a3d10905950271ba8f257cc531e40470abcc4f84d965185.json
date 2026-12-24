@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "portabilidade de número de celular prazo operadora",
+ "ids": [
+  "lgpd-art-040-p01",
+  "cdc-art-049-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-018-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-100-p01",
+  "cdc-art-039-p02",
+  "cdc-art-042a-p01",
+  "lgpd-art-033-p02",
+  "cdc-art-033-p01",
+  "cdc-art-052-p01",
+  "cdc-art-026-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-027-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-018-p01",
+  "lgpd-art-023-p02",
+  "cdc-art-032-p01",
+  "lgpd-art-019-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.4823843538761139,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.42584913969039917,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4133022129535675,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3189087510108948,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.2974168062210083,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.29627421498298645,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2945370376110077,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.27771952748298645,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.27483102679252625,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2731018662452698,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2685956656932831,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.26465046405792236,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.26040709018707275,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.2599996030330658,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2595985531806946,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.247992143034935,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.24790211021900177,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.24621321260929108,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2453824132680893,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.24478358030319214,
+   "index": 9
+  }
+ ],
+ "tokens": 4341,
+ "segundos": 21.004,
+ "quando": "2026-12-12T23:25:11Z"
+}

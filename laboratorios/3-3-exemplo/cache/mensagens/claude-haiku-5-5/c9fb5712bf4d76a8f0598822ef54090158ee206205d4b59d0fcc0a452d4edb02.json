@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-13T18:04:02Z",
+ "segundos": 1.729,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAbSpJ7qXspgmju26cv",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS6wYKEAgUGAI4AUIIdGhpbmtpbmcSDK6c88cz+nSw3W96KxoM7CZLQXDvy7f/McRmIjD7FRSkBfCwdUvGFw9lAoSbWCZG/EabVH/eNCdqcPEU/TO28y+hzj2eXYVahvAHenMqiAaa7hlbVAiHD668KzsvQbDGPHmp2nhLj+NIgNTDuxQxcJvZNBafOgb5hcb0rynRQVBNmB1p3LOKZ+uhSXUkWxMnvd94nUACVavtgMA9JBIlHjDVlhXoluyfkpqpWxlKWfTyHiMXRtOsqddHXnod6q6WEsH4eY5vvWGJwjY+cdEmzwYxqWDRxmYtvWeWUI5toYCRi08ee6SB96V6K1LdlILocwKXOq9PxH+rXLOdtKK9a1ul+GahIvNNy6oUI8m2ZvL+34fuHJbLfB0FUTQeRQyEJf+gV2nuSJIhvicR44rmdQ7vu2XaZd/ejBh6jGrAK1qhYfoITyKMybcoLS4jK5JfMGaOQZgsH0R6XQuuDmcYfhwQAxiJLN66+Wx9p5+ftWV26a+iLjD93SRKe75A5K5fvb5weikg2moIdP0bJ5Jb2XYv8YRvipggx8JPp13tn5hichxFdr6Vh5qjvc+xFqN+tBV7tNUIEEo1ovxQUONBkFTfJFEUSjLD4xIl/zV9jx8Gy5xrBcZcik5QEvsv/FaSRpGHA7Ngfa7qRWeBzgtGVPhcCAEDEsNJwJJg+vv/hLTQUOswSQgBeXRuWSM8e8fTffGOuGfvE2TzgKIgyG4lxPI4MTJ/kJHQKL4BA6qXEqWcwoh8RK7VlXHBTYFlGCiixG9bJ1Q5cHNaA0uqSRRfrRQa80s7Jumw6WzGSIFp6FygoVfCwAjnbPk0z9F/kMheEsnOO6esgg4pi3ApIwt0U8nMtGEYhkP8WYh8rX6P3IAjjqR+c27u9YBfck1l31z5YLs3+u0XVReqjgdO/iUxQBR6HUMni2JTIfEZXH6hGFdnAnNImiPyQ40PhfMp40wUGV9z61DUWntm7maMSkU3HcTZ0t35fGwc46Uc7LBaPqLnQICHIHUiN2tpEBp5s9XHZUtm6dEYI9fdgoY1q40uI6RSdSX67sK3t3goUhH5rQAPGZ0Ozl0kJx3iqx0ZYvvqQnx9F5ZL47+BI8hoBgQwq5c7gcQtyDMFfse9Q/msaav4cxa3IDRyixgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01TbEw3uywscYuc3juoW9E9J",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício do produto opções do consumidor abatimento proporcional do preço substituição restituição",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 124,
+   "cache_read_input_tokens": 1877,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 124,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 187,
+   "output_tokens_details": {
+    "thinking_tokens": 84
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

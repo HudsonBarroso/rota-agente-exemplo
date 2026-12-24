@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "responsabilidade do fornecedor por defeito na prestação de serviço e segurança dos dados do consumidor",
+ "ids": [
+  "cdc-art-014-p01",
+  "lgpd-art-045-p01",
+  "cdc-art-035-p01",
+  "cdc-art-023-p01",
+  "cdc-art-034-p01",
+  "cdc-art-012-p01",
+  "cdc-art-010-p01",
+  "cdc-art-051-p01",
+  "cdc-art-024-p01",
+  "cdc-art-026-p01",
+  "lgpd-art-044-p01",
+  "cdc-art-020-p01",
+  "lgpd-art-058a-p02",
+  "cdc-art-054f-p01",
+  "lgpd-art-042-p01",
+  "cdc-art-052-p01",
+  "cdc-art-022-p01",
+  "cdc-art-008-p01",
+  "cdc-art-003-p01",
+  "cdc-art-042a-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8408019542694092,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6639998555183411,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.6246674656867981,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.6242082715034485,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.6136615872383118,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5598951578140259,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5131199955940247,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.49957990646362305,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.49163955450057983,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.48471105098724365,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4774363338947296,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.47386571764945984,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4624732434749603,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.40698251128196716,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.39435940980911255,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3902267515659332,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.38743317127227783,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3754008710384369,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.36196738481521606,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.31661051511764526,
+   "index": 12
+  }
+ ],
+ "tokens": 4007,
+ "segundos": 21.025,
+ "quando": "2026-12-12T23:04:05Z"
+}

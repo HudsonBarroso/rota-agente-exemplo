@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 4096,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-049-p01\",\"lgpd-art-048-p01\",\"lgpd-art-018-p02\",\"lgpd-art-044-p01\"],\"resposta\":\"Pelo Art. 49 do CDC, o consumidor pode desistir do contrato no prazo de 7 dias a contar da assinatura ou do recebimento do produto, quando a contratação ocorre fora do estabelecimento comercial, especialmente por telefone ou a domicílio; as fatias não citam expressamente a compra pela internet nem a data de recebimento, então não é possível afirmar pelas fatias se o prazo ainda está aberto (se a contagem começou na assinatura em 03/12, os 7 dias já teriam terminado em 10/12). Se a desistência for exercida, os valores pagos devem ser devolvidos de imediato, monetariamente atualizados. Sobre o CPF, o Art. 48 da LGPD obriga o controlador a comunicar à autoridade nacional e ao titular o incidente de segurança que possa acarretar risco ou dano relevante, em prazo razoável, e o Art. 44, parágrafo único, diz que responde pelos danos o controlador que, ao deixar de adotar as medidas de segurança do art. 46, der causa ao dano. Para escalar, o cliente pode também recorrer aos organismos de defesa do consumidor (LGPD, Art. 18, §8º), mas as fatias não definem o procedimento interno nem dizem se este vazamento é relevante, o que fica sem resposta.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4389,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1969,
+  "output_tokens_details": {
+   "thinking_tokens": 1436
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 8.89,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:24:30Z"
+}

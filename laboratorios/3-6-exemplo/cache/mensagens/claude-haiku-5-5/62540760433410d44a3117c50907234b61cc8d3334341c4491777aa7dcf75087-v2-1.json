@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-22T18:10:47Z",
+ "segundos": 2.58,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHDPSKMp2gcmZmqjApFg",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "{\"resposta\": \"Para a declaração completa sobre os dados pessoais e sua origem, a LGPD fixa prazo de até 15 dias contados do requerimento, que aqui vence em 2026-12-16 e ainda está aberto (faltam 4 dias a partir de hoje, 2026-12-12); a declaração deve indicar a origem dos dados, a inexistência de registro, os critérios utilizados e a finalidade do tratamento, observados os segredos comercial e industrial [lgpd-art-019-p01]. Para o que consta no cadastro de crédito, o CDC garante ao consumidor o acesso às informações arquivadas sobre ele e sobre as respectivas fontes, mas o artigo não fixa um prazo em dias para esse acesso [cdc-art-043-p01]. Se o cliente pedir correção de alguma inexatidão, o arquivista deve comunicar a alteração aos destinatários em cinco dias úteis [cdc-art-043-p01]. Recusar ou dificultar esse acesso é crime previsto no CDC, com pena de detenção de seis meses a um ano ou multa [cdc-art-072-p01]. A data da contagem do prazo de cadastro não se aplica sem outra norma, então não há prazo específico nas leis consultadas para essa parte.\", \"encontrou\": true}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 495,
+   "cache_read_input_tokens": 8346,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 495,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 455,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

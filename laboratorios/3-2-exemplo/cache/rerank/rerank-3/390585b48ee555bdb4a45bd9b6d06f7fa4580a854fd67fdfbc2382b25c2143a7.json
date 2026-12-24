@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "A empresa pode demitir por justa causa um funcionário que criticou a empresa numa rede social?",
+ "ids": [
+  "cdc-art-028-p01",
+  "cdc-art-039-p01",
+  "cdc-art-069-p01",
+  "cdc-art-038-p01",
+  "cdc-art-039-p02",
+  "cdc-art-095-p01",
+  "lgpd-art-044-p01",
+  "cdc-art-067-p01",
+  "lgpd-art-061-p01",
+  "cdc-art-082-p01",
+  "cdc-art-096-p01",
+  "cdc-art-093-p01",
+  "lgpd-art-055e-p01",
+  "cdc-art-001-p01",
+  "lgpd-art-021-p01",
+  "cdc-art-045-p01",
+  "cdc-art-094-p01",
+  "cdc-art-049-p01",
+  "cdc-art-085-p01",
+  "cdc-art-004-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.5262640118598938,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.5045731663703918,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4954968988895416,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4249756932258606,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3788580298423767,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3359070420265198,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3323768973350525,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3187388479709625,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3181125521659851,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.3164631724357605,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3161078989505768,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.31292515993118286,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.30978551506996155,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3080630600452423,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3059699237346649,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3039328157901764,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.29074549674987793,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.285785049200058,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.28293120861053467,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.27751705050468445,
+   "index": 8
+  }
+ ],
+ "tokens": 2602,
+ "segundos": 0.448,
+ "quando": "2026-12-11T15:44:28Z"
+}

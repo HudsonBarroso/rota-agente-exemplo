@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "vício do produto prazo de trinta dias para saneamento e alternativas do consumidor",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-026-p01",
+  "cdc-art-049-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-018-p02",
+  "cdc-art-019-p01",
+  "cdc-art-104-p01",
+  "cdc-art-035-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-020-p01",
+  "cdc-art-040-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-058-p01",
+  "cdc-art-012-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-008-p01",
+  "cdc-art-050-p01",
+  "cdc-art-010-p01",
+  "cdc-art-027-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9397755861282349,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.731986403465271,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6247875094413757,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5759422183036804,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.574284017086029,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5429975986480713,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.462084025144577,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4361611008644104,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.43563398718833923,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.38062217831611633,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3780101537704468,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3705155849456787,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3628544211387634,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3620831072330475,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.34907278418540955,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.338868111371994,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.33767077326774597,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3132054805755615,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.309917151927948,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.29077988862991333,
+   "index": 15
+  }
+ ],
+ "tokens": 5026,
+ "segundos": 20.991,
+ "quando": "2026-12-22T23:09:00Z"
+}

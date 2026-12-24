@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T19:45:13Z",
+ "segundos": 1.688,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLbBABoQH5C2bKKnfVt",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS1ggKEAgkGAI4AUIIdGhpbmtpbmcSDOr9sOObm6o2veBbPRoMJTNcux9qFGr8W6ZvIjBAJNmlon4NUyYNBXcV8ndrMB5hyQyR8D4K/L3OQvpj/zOTTn409sVlvoLsEvERnb0q8wdWIIaImLBhy6l87PWPo8BszL9a4750BLYUR9fTu4dLsD6htr5FJS+mHtOTPOBhixhhpGVmuuL5ttvVfvub4XdF7sQxN0C0UNL9CMUuKN+xTYiAdQzTZbuXHgC5AvEf+yKek6idJ+XPgU0HAkYBgqEkSj4dJk0mxVPAy7p9o1gGCqK1PGQXrhttUkz01c8omtnkn+C9EeYJYME0iv88Pm6EUPR2uFAVUIEFL+mCXhI0laC2Lh1/8tahHh3poBzfsOzb65NZK4ROQ58GwSWcVlsuf7xuTPeE4QjwpQElyfbYCq3AvPUpb0qMSyeOdA2/7O7ZCiQeBsoPEyY+L1JQZolDQ9VNrTM5RMQY8THb6NX8MVwjHO2fCAx63ACd6X+6zwhHtCOuC8EBB31ZZvVMwK6sKf8M99B5dvHccy425DEAuO4ThQq4Qx8Vq+KH9u1Zr+ii6TcLrQmCv26HVCc8X34Qe+5fXQh4/8njRsNlvb8fej/awnsnBiCgaCh80CnmKPaT+PPoPDEJqY5cuKD7i+3+Fa0A2zefpKGqOFdTQfwFpCyqt5jbt4ReJSqK/cXdGEHNczN/bChV7EdonvLoIuo7V+WaoBqxYeSPsDRY9zdEWF1IVsrsUB8Xd0EZY756cHU1RmL7mnp+32F5X0RDjlZWCbVnxGexK0VFhepQzNHKATfgoMDxBgqfEv8sxKV+2uThkmC48Flu6Q6OgKETDUPzJSmg7pkZbki04rCewr1Peajj2tLrbe4SqFwGOz/dZ8u+CoXMjSksXNBMxrYtIjWXOCo+38qCsCKiPod2MRtRqkj8wo3JMo2w5ZEfFUyz0nb2ADlgZ1rJl5eQroQfwi+ecYX+N6fr4JvQzp5za0/UqgytsUQKk8oLK7JhXInw8g30+FzUoDvBx00moYcbrDqMhkwBRKCYiR/UPdAqV7Nb21p4442jdbXnE4aJFIWkgz6mtbmoJh8LlXYTaAzoZuyHF2yvlhFBlOADk9ycC2mPLZ+SsZumL8wYaROOHNXo6O6/NoQ4GqzjWz+P2N9dsHCLLg9bzBTXZoGDMiS8iEfGlqWHvzcXj5S8KiUnUhdlQuwkNNahY5sItIcKsBD1DbPLTx9PfcgI7C+mcynudhVcr7R0Tu0+oCF2WQ4oI+TrDL3EdBjwkxnDm3lFZA5o0bIRdYa4I0V6nkLogmRMwnd3SFYrGR9BcvosTv0lvOgPZ9qgbHppEYYz+J5WLlNqOu9MXm15j3m3EythcbwNHwK/bXG0wJ5B1lSHNJ9oyrJJgjF3NB1++6fcHKUoN04DrcvqM2VJTj5fIsCK3Mjr183g9jH7AB4Q4QSy5+jHoSPLFAbjQyUYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Npp5nvqyaZHJmsAhdcAaep",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação de incidente de segurança com dados pessoais ao titular, controlador",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2344,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 249,
+   "output_tokens_details": {
+    "thinking_tokens": 148
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

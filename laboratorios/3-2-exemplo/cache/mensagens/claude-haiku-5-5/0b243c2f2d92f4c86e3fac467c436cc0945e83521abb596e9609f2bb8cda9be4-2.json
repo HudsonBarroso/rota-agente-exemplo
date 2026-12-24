@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T23:24:35Z",
+ "segundos": 1.52,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxhEEQwSXScs8CGW7vQc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS9wUKEAgUGAI4AUIIdGhpbmtpbmcSDM4lw5/72aq8P9IvRBoMN41Ir46VLZErZ9SZIjDzbQd7hTsZTO8TIPBCLZeYWVRlEDAmndvDfJrVWJfjimkALy4L5ZyfceUZnZt/UwsqlAWDit75Ubqso/PjxQkhejeCbH+VUir+z3xYAkJXX0bc17RupPYVt2q+dKpwwxz/Un71870JdiZZvNLhvageG640Pj/Nz1qa9oD2C+sBOpXNb1YauBVpEtkh5PCDsu/5pQs8B0Tm0GRbR+2J8DUgHBc9W00K9E2dH8l81R8iThxS6//mAZuG4Mbq2J40xXwLLdFhxUneuKmKEZuaXINhH/L7G1qPr3zDD2OgpzvGSYJa8mXs/Tx5Xa2MkGfnqGsljtGXdgSRl5jw3OSvXaYXwI0VR/HyjQ/0QULZunGcO751DyH6YoccR8PHejqjhKY5uYI/pG5ObwA77sAkQ7ulz7sUmQkZdQ6fnQgkzoD2kxuO2EzFQ9ylO4uEtAgKjIr/UNuS7ekbqKwdVnOqx2RdUOMSjAkLdaTUaogV5IKD/mV056JisrpjYIm9GB6YUihSa/IXPcAXqxvCcIItV7GGXie7QBQFd6H33jNA5swGjClr6tkZofv7CVS5qLxsnIC7NCdPcjepmEee0H/BBdAWycg+QY+a0c1Wm5V1QXhZNKpBzbQLiufZeAyfhzV+1D9WLvVTfs+l+/YnYtPgECVYwbNyn9E9g7GgUrpMJQTTSg40248UsCM3QRuKXQCxvQ29CiecooUn0p84d5umaQR0AmIOFbcC8qyyIPwEL5m2R+zIX4rB4I4488JWau+109GBMTH/X1LVJUFNAM9dnddDLwSOIBRZnrzNNvI1N3eug4PqhCHa2oZfzXC6MkOa+mWrbOwbtw2Y4sAI+q6V9ieZUdVxu5A8Xz6HcrY6XBijJiLcBxWeE9FLXmO2j33q5U5xZhBG0zRsfYTv1VYbZzgSt/y9ugSyXR9lGJaJfxKupBWZLTd4wPMYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01PmAhYq2mBQJ72c6qoBLbgH",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "portabilidade de número de celular prazo operadora",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2004,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 136,
+   "output_tokens_details": {
+    "thinking_tokens": 46
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

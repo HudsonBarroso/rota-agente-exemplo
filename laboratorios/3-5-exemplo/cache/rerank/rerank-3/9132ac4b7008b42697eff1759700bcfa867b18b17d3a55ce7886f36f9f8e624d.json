@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "desistência da compra fora do estabelecimento, por telefone, prazo de sete dias a contar do recebimento do produto",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-026-p01",
+  "cdc-art-033-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-027-p01",
+  "cdc-art-050-p01",
+  "cdc-art-118-p01",
+  "cdc-art-035-p01",
+  "cdc-art-104-p01",
+  "cdc-art-040-p01",
+  "cdc-art-018-p02",
+  "cdc-art-056-p01",
+  "cdc-art-054c-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-020-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-039-p02",
+  "cdc-art-112-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9209056496620178,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.45797789096832275,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.40309667587280273,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3932202160358429,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3607982397079468,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3570265769958496,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3539482057094574,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3527858853340149,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3407939672470093,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3363116383552551,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3268502950668335,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3251189589500427,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3057108223438263,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.28965872526168823,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.28053346276283264,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.27847230434417725,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2774698734283447,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.25158584117889404,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.24822573363780975,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.24696509540081024,
+   "index": 10
+  }
+ ],
+ "tokens": 4700,
+ "segundos": 21.475,
+ "quando": "2026-12-22T16:18:45Z"
+}

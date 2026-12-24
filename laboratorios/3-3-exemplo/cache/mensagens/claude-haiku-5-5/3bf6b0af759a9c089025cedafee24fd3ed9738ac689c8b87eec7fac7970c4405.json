@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-13T17:59:11Z",
+ "segundos": 2.24,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzADx7JrTrktpY3X1dwc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSqQcKEAgUGAI4AUIIdGhpbmtpbmcSDKqwo0hxBDURzye+ABoMqpMJbDZiYERMPXQPIjCRr5/6jV8VJ9ytFTJzjGtEZ9ZRZC5g6sSVTueUIklbDIl4a4+rPNwmLgnwolT0728qxgbxrnk3TDWV5j7PtXDrypuGBCUjKtBgUZ9aQmA+HI8JmCLRSNBJQIeZZ8rTpdODRNMTOu3F1M5U0mIiwu0iEBzmmVLS6K7jSgGQ/8C1Bbfi3cxO0xZ0Zqz5nsXM6O5iAxX0/6dxSb2GI2Ipt3E9quOoXmuMm4ew79r5ofU3BjrpbI6K+fhPvZUMaxevIBX+Iz1YbI+m+dyFNdkh7dBcocnvGQsq1JP03XD38gHyNJeHPklVqHI8rOAirDAL9eJWN9gC37C23tVVOQo/lTjRar88tAZwqYW6tolUj0E1rR6Xi0jHFKwxbJPC2euUYKWZ/hDtmgD7HOUAMsyoySMXknB4e9+goi7uuLkg2Cvh2K2Pbo8SW9oD1gid1WYqNoY0v0DiQMC6eYq2TX+ZEe5PcnQliHL3zHuFV4/9MFY1V2THdmo63SORdbrUlPzo9kRu/MfoCyUB1lESw+qnvOhqJLs0lt/Y1VEM4OvrKaH4Hr0XNJanZ5qRGre4YLu2NzRf8DJ8ov2XbwQhGteWmdrF2ortvMgZtvNcMRN+6vp/KlhpKi67fHlhZ1eb3nK89l29YmwtCErKWNh3W+z9YlErPuzevKeO9612VWtX3KFthY1tgiPLv8AsYgbNocYAYFUt2sIbbTEIMcP1AI6GOsJIPRi0jymOnM9sQkBpaOkqKkNW3l9YlvDmCAfNy7Ht/cbRyu5SV2k5iCOJymn1Gzr4BGs4HywxQ0aSrjFW6xSMk10z7i/xmJO1ytIubVVK8fwgHSNl+7pz2KRBou3n5PXShE9Ry5iqloj0IydYnRDQ1NUnbOYI2NIm9ItpqAawJkP13xaWkHu96LSCjbM+mx2uFl8j+ek3TgqrkfQW7F1oTLRsSU6dr0IZb+AypGoMcEavItZ58zcIOokG5HH84WQo2rWd3xsvkBKCwMcQaeGPQkIb1hfp2rHLouXF0jAkwi5Xms/Yj+akK6ngsWYd8Bnv3ZF4Pa0TZ/2WS/kMm1TR50MQdFAN8SkZrf8wRECUYJ0nYKYXUWZhz0jI6pnC/cpdAcb95hs422jAKL+UWSP/ZORUrAoWUN91UsNB+7A0IN0xmbdXG1IWauPKvCSJb87yJgSbVGWPOBUcGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01St3XgrmqXxYDojAKVAWvjs",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo decadencial reclamar vício aparente produto durável 90 dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BEKu1qvW2oiXJ9prJYUaGi",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-10-01",
+     "dias": 90,
+     "tipo": "vicio_aparente_duravel"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2045,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 327,
+   "output_tokens_details": {
+    "thinking_tokens": 117
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

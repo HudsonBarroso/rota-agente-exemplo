@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "comprei pela internet e quero cancelar",
+ "ids": [
+  "lgpd-art-060-p01",
+  "cdc-art-051-p01",
+  "cdc-art-049-p01",
+  "cdc-art-054g-p01",
+  "lgpd-art-058a-p01",
+  "cdc-art-035-p01",
+  "cdc-art-054f-p01",
+  "lgpd-art-014-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-053-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-018-p02",
+  "cdc-art-033-p01",
+  "cdc-art-018-p01",
+  "cdc-art-041-p01",
+  "cdc-art-107-p01",
+  "cdc-art-020-p01",
+  "cdc-art-039-p01",
+  "cdc-art-039-p02",
+  "cdc-art-019-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7405169010162354,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5977550745010376,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5674378871917725,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5606280565261841,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5572685599327087,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5236805081367493,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.520541250705719,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5165084600448608,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5065973997116089,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5058680176734924,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4973812401294708,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.46345254778862,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4625472128391266,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4387565851211548,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4146985709667206,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.38637953996658325,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3673205077648163,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3573780655860901,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.30362004041671753,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.2965419888496399,
+   "index": 4
+  }
+ ],
+ "tokens": 5247,
+ "segundos": 0.466,
+ "quando": "2026-12-11T15:23:41Z"
+}

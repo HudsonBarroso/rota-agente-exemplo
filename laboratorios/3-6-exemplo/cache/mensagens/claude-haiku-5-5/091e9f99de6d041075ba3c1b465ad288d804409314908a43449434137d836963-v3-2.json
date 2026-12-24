@@ -1,0 +1,77 @@
+{
+ "quando": "2026-12-22T18:48:36Z",
+ "segundos": 3.901,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHGGeFrefGUkEHwAoC9K",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01RwMofwWsw83dqsGkxEeZDF",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento pela internet prazo de sete dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014u4NL8g3CDpAmxVUm16mW9",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação à autoridade e ao titular de incidente de segurança com dados pessoais vazados",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01RmLS7A2f9Er4yhgdKhxmuk",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-03",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 165,
+   "cache_read_input_tokens": 2734,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 165,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 697,
+   "output_tokens_details": {
+    "thinking_tokens": 385
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

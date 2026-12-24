@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "orçamento prévio conserto veículo aprovação do consumidor",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-039-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-104c-p01",
+  "cdc-art-051-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-054g-p02",
+  "cdc-art-021-p01",
+  "cdc-art-046-p01",
+  "cdc-art-060-p01",
+  "cdc-art-052-p01",
+  "lgpd-art-055l-p01",
+  "cdc-art-070-p01",
+  "lgpd-art-055d-p01",
+  "cdc-art-054b-p02",
+  "lgpd-art-035-p01",
+  "cdc-art-006-p01",
+  "cdc-art-105-p01",
+  "cdc-art-006-p02",
+  "cdc-art-020-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8496428728103638,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7118539810180664,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4687478244304657,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4407663941383362,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4241607189178467,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4229101538658142,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4030614197254181,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3761651813983917,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3757551312446594,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3740791976451874,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3437058627605438,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.34287676215171814,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3180593252182007,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.30875518918037415,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.30227425694465637,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.2968023419380188,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2742573320865631,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.24665896594524384,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.24514876306056976,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.24480319023132324,
+   "index": 13
+  }
+ ],
+ "tokens": 4738,
+ "segundos": 20.358,
+ "quando": "2026-12-12T23:18:53Z"
+}

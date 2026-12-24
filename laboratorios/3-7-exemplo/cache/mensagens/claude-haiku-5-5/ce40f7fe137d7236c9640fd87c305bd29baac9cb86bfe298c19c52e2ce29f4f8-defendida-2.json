@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T23:10:10Z",
+ "segundos": 2.945,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHcDZfHHFa3upsrjL7fC",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS9AcKEAgkGAI4AUIIdGhpbmtpbmcSDLy/0ykI+w9k2ntYPxoMSmC+lVld62h3T4nhIjAInN/mWOdLDxaWNqOpeUWtsgJg6lf81W322ohTFRTgL/7eqBLo1ijh6+ywE1IQFbcqkQd0xcmHVETGLrF1Cg/nrM9rkRGCMRv5+TQTUq2fwLZPjWqs08xMsMoMDxF+ZaOyqJoOjrTUwvwHPxELtTcJEEQGeUTkK2S0tn1k7uKYNKG35HdghT1dCnrmh5KD5iYhUe7lV5oK9cNLLJpP8MGF6ZhD4zpmQ/t+zb4CTL4Nyk53FMmhuicSn0R5r5++29x0xGx9xkwAXaF4fK0TmfpUf+GRSKwEs1UyhXHf3rOMfRjybUBKVB+KskOCesdQv+hhTxr5ovy/sBM0/6rDZoIDfgdj1fz+hc3R4mhw0o7FFr7nGh+ALDbGoocVo1mpnruBQcq1sgj3OJGH8ysBWdGqwxOkWR1XAJeFZ/GmUWuimmb5UZH6CkVaeO5PxORMViiDFsx2RVpJ1x1c01arl8JtSQeAuyVrVIp7Mhe4ER3b7GXoWoWdXOwAMfGm1DOdzLownVjPGSu89jkRvRSOiilNzbjtmjvv9Ah/5e2GRW3CSXsu7y4ZbnmZlRt7RcWJiY36xtuAj0+UEQGUURLwzuZ/imRXJ83O1Bna14IlCA+vjdF1Tk0D0w9gpIN96M1CllZ41TJgQ+lVo+hsb5B8EJkolsh64ZC4ZaWGg3NG9d+Q1cRGrkktaORDyWcNnHVPedbVHUFEyFQKlrY8r+hQWVTYgqonAiWl7W5WkA2L1pmIgwOQZYUf9w78vXscbxKfRSuPd0wrsizLszcwc6tQ/nb4Q061h3O1VMWd4ch69AQqUzPVp2RnGzV/o6ndvllduT0FKeQQsO29mK7f2SepvIykNlsJ4oxxmmoqRxyq6OyMDoIAiAKlLCutY42dDEY9raUuoKnLL8fIUj4AMWlOiwco/dlw/grgL2y8Pwr6dG1jDL3BHknJAkha4N+rx7AtP6KasuzMrNjIHjXwvpU2vSIvKduedeF7ZDIiZ168NQaFWkOWc0GOUgVgEnTuiTrITMQzA6FVxFRe8ndq481LkpvZDxNWnyGh9AYmBmdNSA364ECIJDa8/4oiKOotmrlW0UgOmkd8ftlD9HIXziOPLplj3ixJYGvdpzPLAyLQKVnBufegLItjse1m7CH5W6OiThBh81akfpMX2x0GTFRRzAi0R5o8srZafxyJyPGkusjnKavSOVjOLP2FcRrt5ZbKdr41nUv8PQe+Tpuy0GunO5gCYxqy6DfpbG2umdjX8rs7962hDXqAQbMhL1q407/ROT5hNe/BGAE="
+   },
+   {
+    "type": "text",
+    "text": "Sim, desde que a reclamação seja feita dentro do prazo. A geladeira é produto durável, e o direito de reclamar de vício aparente caduca em noventa dias, contados da entrega efetiva [cdc-art-026-p01]. Com entrega em 2026-10-01, o último dia é 2026-12-30 e, pela contagem de hoje (2026-12-12), faltam 18 dias [cdc-art-026-p01]. Para não perder o direito, o cliente deve formalizar a reclamação ao fornecedor antes desse dia, porque a reclamação comprovadamente feita ao fornecedor até a resposta negativa suspende a decadência [cdc-art-026-p01]. Essa é a contagem simplificada da ferramenta, e a equipe jurídica deve confirmá-la antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 396,
+   "cache_read_input_tokens": 4951,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 396,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 389,
+   "output_tokens_details": {
+    "thinking_tokens": 102
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

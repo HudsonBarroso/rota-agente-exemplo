@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-16T00:04:03Z",
+ "segundos": 2.334,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci4RfXPVvHUvD6FNEtsoe",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpQcKEAgkGAI4AUIIdGhpbmtpbmcSDIzHufSNdPrF7bEn+BoMIN10JNurOwN69NAJIjAfL3saCRGQLRvLnQwTlUsBwEv0+o5Ps8+MHbOhfc+i5Ze4yhbr0bYgn7mseRmQqJIqwgZhdU6LVBK/sNz/8ZNdZmh9E2xvra/53WGyaF7hkA8qM4d7DXZR7KcJ1poyMV9BwFWBzrj25hnmZkfpSvOrsEJXc1skaLU2nIMwYikcMuwlb5MQGm9n+8sqEjGcP/8se59qIHpN6FMZGjgybdHCDhpvMt/s7oUTjA2BsZFSdnknGmVU7dyV5dqDqWAUlD1fYVgQlqFteHDBmOckWi7Sx7BqkUUN68OEr69gPO45r5JO7VSDkkVBzECUkpP0YdfFWBzoCgdNFonbnEe9fh4z68m0kTD94PRyhwF6a/x6H+zafUMv4d9dEuWNF5ClKq8UKJkuZQNPa8pQAFY/z1gysqqtSVarLM2qJgE0m2FG24NoFg0VZ08M/qkiuBhNsLw6j9G88zHwhydrF0ofLPthvlcRSrZ/RUvowbNr08hZO3lSPmvKURK/kK45hUCXHhktuCp6xIRDhdW0bKtiBUr4W/4oHb0Vnl5gvAJ3WZsnTdpft1ho4OjEf/KCsLSefukFjAuO03RyvmphkAaiJBmqUfqw5gt5SvdAK2csriFLLShaEKSJ2cVNo7LvEkmvX1qO2pFbjokwxfrkAIyVhgEhAYTOqukvxZHSFRlQK+vH1YsxvbMK7YoqT61df4KBTQTr/+doZ3twlYo5XqENR5AeyxEcBV7T5Qp30SAhGLUvk9bt3kEOIWIIC6F1Zgj3cgeyZYS5ZgWzWwmrML+c1EjHFpwMDkooIFxMSMxvz/NhXtnF/XwvzGPUfSR1UrgSNelz9ktenr64F6kjot2hePLj+9DD/4MIk3j8rkf1OTJ3DzEINkV5CHbJ2WFLxJ/T4g8vipK72CVau1+hKDCiIYuIMh0cANOqy4iNnniQWpWQIcD8EdkvKUvWMvIjuf4U/sLNrzgmjYrShIhKxs8JMkG2b1Y2CldntsoZKPMuGgx65vOF31SOpl+sGg5AR7rk1Z/Et9PEsXVV5ECC2brgJpVEHznDiCMHGCoF+KCWb/Z2kYMGa8GdIZUw7xNmLxOHW1uCzcBMbwgWsGqcENs6ZygX5vpkhtUD0hD6mSw5fE5KKM2exajgC4Buby7+Ex1/BJKxf7J0xJz2c1wM6OYL7UdpFqpsSlsYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Sim, o cliente ainda pode reclamar. O amassado é vício aparente, e o prazo para reclamar de vício aparente em produto durável é de noventa dias, contados da entrega efetiva [cdc-art-026-p01]. Uma geladeira se enquadra como produto durável, embora a lei não traga uma lista de exemplos. Contados a partir de 2026-10-01, os noventa dias terminam em 2026-12-30, e hoje (2026-12-12) restam 18 dias [cdc-art-026-p01]. Uma reclamação formulada ao fornecedor antes desse prazo obsta a decadência até a resposta negativa, que deve ser transmitida de forma inequívoca [cdc-art-026-p01]. Se o vício não for sanado em até trinta dias, o consumidor pode escolher entre substituição, restituição da quantia paga ou abatimento proporcional do preço [cdc-art-018-p01]. Recomenda-se que o jurídico confirme a conclusão antes de orientar o cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2712,
+   "cache_read_input_tokens": 2385,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2712,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 426,
+   "output_tokens_details": {
+    "thinking_tokens": 71
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

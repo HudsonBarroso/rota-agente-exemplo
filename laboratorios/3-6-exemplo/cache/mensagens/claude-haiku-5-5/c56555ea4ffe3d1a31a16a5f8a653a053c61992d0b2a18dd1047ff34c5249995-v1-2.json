@@ -1,0 +1,76 @@
+{
+ "quando": "2026-12-22T19:29:40Z",
+ "segundos": 2.571,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKQK6zzpLtZh4QU5w6Q",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjQkKEAgkGAI4AUIIdGhpbmtpbmcSDH7VhsmE2QzUAga42BoMj3GB9r4B9v9+zhFtIjBOPTTfcyXugVDwskGB/AojWqUVTGq3+iJ/125SuQCcdgAblfzHvdYD5pTlTKEc2tUqqgi8xp+Hx1SAij45cWACR52NJEt8lf2398wcHYMhIYM9FlkgcfYP3u2w34wjw3xniSan8YxVVZvWgJsqoKj6WNQapHWugoA9JfnQb7H9sF65p+PlvbuF5HrmkxabgbLbPc2AIkxA0I59JeZGE25Lb03f2lnVWPWmUnt6SS9HcCQE6FsEhXZz+sZVNsQcUwB32JtyCaCHmL709XyztTEelqVQvxbpkOQJE/X+Sc0iishGXHRHSyrdqYlkABI30fxwcts0loEGk2NhD6fC3bJv80ryywquouJfdqLVDI0BWiLjbmqRJx0Ie0EiSyx+CESunZmP4jMvdI/+02UJSE0C5ze90GSZrlmu4MLTG2DNsBaFbyEZDZbgl1297/2NUWRbJKBbE2jU/z6eBQV5vJPYfh3yQwrvI23aqKa3VzcFeefztlGgu62SuFE5BK2eaIx9YJkstE3bDzx761/om5kAc9v8W9ikxXFLdGX6ut1Hpm4OeL15IGa5q6yVwZKeEmkqAc2GveF0cm8xWNOk4ksR2Arifxzlt6DMMR/NFqDdWfo8v9ayUrFExV+3+gqVyHcydxtjQZmZ92yKg6chMY0BPGRXb7vOzaTiZYQPOn4QGQqEfDgIz+Anwg8xuDaY0Hj4vVcqwvp8mJmPdzT3VSVKJslFdnRJKSDMl4TxtUzqSlqczxqB+A7UIQyke1c6RSVIp8+PLgfATbPM4xZDhu+EAS9KktMTLmLYg+Z98YVzZZZT7OYMrH1+KQ4aoYltX+KqRsJ9vH2nT+BfvyO4Q4oYjwp2QvXLFYaURMDzWJQA2K9ygrjEqIN0A9LNZWhxFAq5PAFtbA+TyfXgu3Uxl8G9QxejydPErCJ8Kcs+Ym+bUuI6PFUVAid26gWkBJs2cvFf1Qx3LRy1m1Zgc8agB1J1Op8qMZw9TqSb1qtjXQ1F42VXfRIgg+pSOY5tN7wCeAUw/ALWXBMXxBJXaTEc6K7FhlKQbAuziUboL09d1Ov+QB/VgGrlOSAwPLukvH62IaXssTUK2o3HFdpo/JzEBvzy2SzZUp/QrVe4Q2r4H7IfQa2Qf+9F4gEQI4tpklY9k1pkl+uAL8UFX2OimZrgxbOpnZe9ynVAOtcVTMlac/7TWat/4EM4KhFfTqtxy4xpcreqdVmJl/QmREoG8ZqJDOzOqrBHXv6ZDKvEf7rJXdW7vBB5zPPLrDMi3zJRS4TSXc1TJWUuEi9/KRuVl6HaU/19UFKcMU3pz5AxDF3EowsQky0coBk1VUd59n6LSAyRkOQt0tKQAle5qEnpGyRBUOOHfqhRltC1KEsZVX4eCTq6HGxCcroIOzFFqtAD727rMmHfn4tvAd/55iA2O+2H0/udpV4CVgoJpefii1GAVZ8P9Ui7U1ys9yE4SkoD2/cWx2hOuyYt0tM2jhoDGjEbGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01QBP6PbkcTkwet1GMSuJxz4",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento devolução dos valores pagos",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01HQgr6wpD4tyRj619ngc2rN",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "revogação do consentimento do titular dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Vvw9A3t3iNa49dACLPqkhi",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direitos do titular eliminação dos dados tratados com consentimento",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 171,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 171,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 462,
+   "output_tokens_details": {
+    "thinking_tokens": 180
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

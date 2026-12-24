@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T18:03:28Z",
+ "segundos": 4.115,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAYhpMi5GLn7ZdBZ8hz",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Não, ele não é obrigado a aceitar só o abatimento. Não sendo o vício sanado em trinta dias, a lei diz que o consumidor pode exigir, \"alternativamente e à sua escolha\", substituição, restituição imediata da quantia paga com correção monetária, ou abatimento proporcional do preço [cdc-art-018-p01]. Como a escolha é dele, a loja não pode impor a opção que oferece. Se a substituição não for possível, o § 4º permite trocar por produto de outra marca ou modelo, com complementação ou restituição da diferença de preço, sem prejuízo da restituição ou do abatimento [cdc-art-018-p02]. O § 3º permite o uso imediato dessas alternativas quando a extensão do vício comprometer o produto ou se tratar de produto essencial [cdc-art-018-p01]. Não consta na lei consultada um prazo específico para o cliente responder à oferta, e não há data de início informada para verificar se o prazo de trinta dias já venceu."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2406,
+   "cache_read_input_tokens": 2795,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2406,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 663,
+   "output_tokens_details": {
+    "thinking_tokens": 314
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

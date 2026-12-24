@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:13:15Z",
+ "segundos": 3.738,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxgMzhHhG7ybX7fB2fL9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS9AoKEAgUGAI4AUIIdGhpbmtpbmcSDOeBHAZoP+VGiHPoHBoMSyizpQjR8ur2fFJBIjAa1uMI7VKaiB5n+eATqO2y3RCk43SU2m90CZD1Ywj4Vybeom0XerxrQjJgdl6yrjYqkQrkUx1iijEM5s9b/fyChDWqruntmBNL6uKiSXZyBvYgtORFMuP1B1gJyH4+0ITlbnX93agXbbE6tzp7/Z+hf0y4Ez6jdLwDUeq2Gx6dJO6w+1tyTu/EKHUEr99Ou1aydYLBB8RMIBBwJ7n/TfY2pDqgIs+88h0Ijg8II+uKM4T2w3I1CsLeCPyhx1nWhECH+yIoeRRbd0NuddryZhP93WOCVgFhJAaSF99VSqwmo1Zngu/dxvT4AxYcxETBEEadeCmFE/FtaYPytBD4Ur3DI1IuS5qQIoNHdIuT2ETNIaKKYZME/kV5A5EmV8Uru3WaSq2EvbQ76IQVizaF1PPF0H19z7bzsSVPgOjmo8nYzoVx6zfvAxuZHaA3pUgsnrtIBzim5wvX9heqiqXjOUFlxToKncsn/Xg0DHreUXNgrjKsnWEn/A3h9HSfPe/jmIJAqkmz6CpLiLOX73WgR+YWKLmm5rD6NMQFU3GPQPJ9FweiONmBNLI6gAAQxuhsywQpfoEilkLw2/q1m6y4DRf+nAn4o0+od6Xj38CIBLr148GRyGAS7F/eIddCk3ANj1HC6x8W6H4QKZnCJjWRfL/VAHjkKAPMitafhmfNAzb6503GxmdzL76J7Um1YNC6kY2krcRDqBcC+ZC0zHoah/1p0bQi3Xy58J0eq+6lPk19fg6MNRuwcLweimWLnUdqYlYj65Tv2F3c0wJg0aNvh16zS+jMfSTcYsoRtlvklHcyw1jVOpClOotzqLVQ/+PsQ6koAGFAci3alfgVKmndd0pBMx9wntEV29u9n4FVFQL+OSd80ZHdQAf+wR/Jo8ODGVeOoGuMISLBvm8j/HXJD+TSlo9nfTu4JQu8PRiEpXIzfUNgWrnCKy99WXw9ZMcGpDXLN4dHJ0JexeP8S3OV+s7we78dHIsJCdReoHeIFofpzVhio6hbfWkEjl+4oQAFTWZt3Ult9z9vw/0ofBP+3TKNZpP9UqdXMZiVNRzvPeLJ+MoEHHRnbplrXcWNhUAj13aUvzorr6b0hX0wGmywzD7EUs3n2557krumjEF1Lsdqoq78MwrvvzyHgU+ipyfwgyUyB9hPoO1ZMkyoHEhRgSR1JuI55UxQrhAdsC6u/+I7V5bXWKa/Pxot38onFmSEQlSjmzm/v0Y0AGRAVl9nFP7mZXsh4TtrZdVOEfq0bHrFo+5iklWYO/d0enzqbNLHYDWMqLYnCVUdFNBrZPxCAnp7G+79FWshwoL7pXlzrfkuKEXnuVnUB6hDIjTv2iO+/LyHMmvXaojSOaVVg24jVrsLgtM5dm5Oau2c41e5EKuAIGozFmNywgsIabu3r4u9mbh42OSHKYzj8vlYEEWd4tA6TklkasFTgdlczQCKq5S0NtaA9kAYNBoVZcid9JY11bkHP+emtJBGTqCxCd0whoCIl7qsg0NsXPFiu69xkRXZ5Py1aHZpcFcXryBGaD3QDYXx8atO+GHNgxwkxMKX7AHYVlvzNOS4PzriXVU1lekl6iVd+xXt+ThZPaSAcSw18+Xeowt4qYmGKoTI8UiusUsYM57dYgqTFjQNDvHGRi5zRqjKIhoCoJXuqOz/E0tHwbbhLRj8JHUcy3VkKNE2K4j7iw3WXaWPoYLYjb1MahHL2ATRiG7pzaU5eG/G/B2qwx6OkPA4zude0PtntBzh8LHoTM1+4zPvam8OSIpBcfsZ0ZpI/dePgGh9BlbzPLuS/v705W+gGAE="
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei nas leis consultadas (CDC e LGPD) nenhum prazo para devolução de caução paga por aluguel de salão de festas, então não é possível informar um número de dias com base nelas. Os trechos mais próximos tratam de outras situações: o direito de arrependimento em contratação fora do estabelecimento, com devolução imediata dos valores pagos [cdc-art-049-p01], e a restituição imediata da quantia paga em caso de vício de serviço [cdc-art-020-p01]. Nenhum deles se aplica diretamente à caução de um condomínio. Para responder ao cliente, é preciso verificar o contrato de locação ou o regulamento do salão, que não fazem parte do material consultado. Se o caso envolver uma data de início, ela pode ser usada para calcular um prazo depois que a regra aplicável for identificada."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4066,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 511,
+   "output_tokens_details": {
+    "thinking_tokens": 216
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

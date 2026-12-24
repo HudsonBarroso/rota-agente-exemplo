@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Em quanto tempo prescreve a pretensão à reparação por danos causados por fato do produto?",
+ "ids": [
+  "cdc-art-027-p01",
+  "cdc-art-012-p01",
+  "cdc-art-021-p01",
+  "cdc-art-032-p01",
+  "cdc-art-025-p01",
+  "cdc-art-014-p01",
+  "cdc-art-007-p01",
+  "cdc-art-018-p01",
+  "cdc-art-070-p01",
+  "cdc-art-026-p01",
+  "cdc-art-013-p01",
+  "cdc-art-022-p01",
+  "cdc-art-095-p01",
+  "cdc-art-018-p02",
+  "lgpd-art-042-p01",
+  "lgpd-art-009-p02",
+  "cdc-art-100-p01",
+  "lgpd-art-065-p01",
+  "cdc-art-006-p01",
+  "cdc-art-023-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9411700367927551,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6441060900688171,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5154245495796204,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4999425411224365,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.46706390380859375,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.450473427772522,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.44058045744895935,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4366101324558258,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3993648588657379,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.396390438079834,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3957272469997406,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3742465674877167,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.37096723914146423,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.36473819613456726,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3638645112514496,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3559930622577667,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3521362543106079,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3488750159740448,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3175410032272339,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.30376484990119934,
+   "index": 15
+  }
+ ],
+ "tokens": 3783,
+ "segundos": 0.374,
+ "quando": "2026-12-11T15:19:39Z"
+}

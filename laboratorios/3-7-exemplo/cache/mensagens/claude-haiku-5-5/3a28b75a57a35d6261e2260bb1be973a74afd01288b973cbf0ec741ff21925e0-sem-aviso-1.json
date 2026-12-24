@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T22:46:27Z",
+ "segundos": 2.457,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHaQgSPvmfHZDwd96ZKD",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS0woKEAgkGAI4AUIIdGhpbmtpbmcSDJSvC7qWBINmM1XXmxoMqh52w9to6WX7Wdk7IjBLYhvIg0TdQMhwCaulaJFLXYu4JAX9+7i2ueJb7pJDOJCEENkQA4Sr+g+Y3Xb7zvsq8Alkz8VVLSVk8vIY7X0wpzYE8lFS/4BSjODu6dxYBRcnO/7OK4nql6uhtj0OHEfit9CBK6fe73S/IHonbiy4b7WpliMyZTNYrk2bddfM37H3XqPyTvmKa2zjD7lZq42eSgQa80uLe6fLpLmDYu6q+YUO1zuRC/Fcwv4o0tJJnAJsf2+RbONEgTuItJXZYqo5cIc1+dXcqazHHoSoyaIIWMtRRhejdftpeyTEAk5yTTW+hT7+WiPU3cyOr7y3Vr1xMih5x7aKt/PPtUZk2RMEYK8SxTSN8MBooE//wD/XVMPNMVMEzDlgxlBLhweO/oFapFe8m9ntNmaUNKeYDkVWy9jYSZWimJ7E+6dDwvlDr/TW+aqr+PWqdmPUKJbcqM6O+FH6LT6ABGgAkbyN/dX+K4gj3quTPlBYgtQSstU/Ey8ZSyegwESWRyxuKwNTWtDgFMGfeZGrhkaBkwV5SIc70VFNXnJP5gBlOeypZfJuMOSVtTU3ZQ1fxoY0NpJCAhgYW82g7WHjIVlNVMbZZFoNHW4mZDFpZgQuYIXNuEQInlgo8ZIjLW88J+sAU9RezkaptuvSWK63JvFkSdbqJM90xHKrJ8WELm+xTKDjHpAZW95dEzd9VaMo/DaVzjaU35vbGIAlZpoLqIqH6H+WopHgRjE1aF3p6geW05fKf4klnF6gH+l4iBKQ+yUyiT/xW41BXsU9saKMPwnW/hIkiI/jaZKX6513XzCGaaRoPifrOq5MhwlUK89+lDaOBWtLs40ezq1XzECgnKGtLCzZtoGuPQc3THIatpsoFP/PzVgcnQ8TiD5lnGOL91FkcEG/sLqO1rv2gLwGDXRbwiKXE3L4AnJYdUhUY2I2L2k5faoKbYiy6FJEP98fuexKuEi/gjtQbUiKsWTtWUCRDZeJMijTVggASl4z6uRC67d/hzCNzZqu/GulO4cy/jybZ4qvLuI6sMwVX4pOY4dp5ZNBC1aiFctmp2IUiis7WHjE2Aue0FTwWGVXs2L/7pGEzimKYr9/syE5BQK2fpNzJJ3qwUtBuR0xLEIjlPf4mLPLbg9lBahdGi2gGDr3LsL9rLlrtze9f5eL8tljj4jaObGsI8TkDEN/SlUnj8hybDiFxVxd6+CNyA4QeV6JsXcsmA2hhUgL2Ec0cmw5SSeVB58i7K2f4wkVuZ9F5CpMYqUBanSFox+boWmt2+eJsvOlUPFWr0QP7fym/OBY9+8Skz6uApFLz4bYV3KZkAJsF/N5CoN43mLWFz0dPGHSNSZvD5+NVwfJmFSYpECCC72bw4KglJjPaesmmdYdInFs70Zluhe7j4q6uv6WuTfdYPyEM7xm/2uaFnSQZGN5/EWpLjQSo4MepJlTalj8kiJVxn1H3BRqRSOzXUFJ6Qu7+9cJRsMv6PIKGydrWvQxvLWzgeMKsPYAI/vypg/9Dut88ICn3DWAc/Q4CD2P4TfdBAguKItxICyttOZ8UJNGUQLcSrdYdLc4wwnCAg05WGjyRRY8zzt78gf802fRKfZIbh7/uq7MjuQJ4/LO5P+yrDmcpkK2D8rQHh6+HvCaJ8wSA9yZ7tTxbcrpP3d2KloDluYnrkz87iZPbYxndiJq1+SB1gWRaIIJgVCVP/ftV1Jj4xH12AHKs/DaT89MlNdapECPd/49w3vPkP2/yR/TUDnPqFU2L9cSpbewGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014JKZCW8wFYjS1ukRuyPYFj",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "taxa de conveniência cobrança percentual máximo ingressos",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01PE8RGRo5zMAxtpibxWdaYK",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "cobrança de valor não previsto no contrato vantagem excessiva abusiva",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 239,
+   "cache_read_input_tokens": 2192,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 239,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 420,
+   "output_tokens_details": {
+    "thinking_tokens": 227
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

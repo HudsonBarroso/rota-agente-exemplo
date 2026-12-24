@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "desistência contrato fora do estabelecimento comercial prazo de sete dias",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-018-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-035-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-051-p01",
+  "cdc-art-104b-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-107-p01",
+  "cdc-art-112-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-054-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-104-p01",
+  "cdc-art-051-p02",
+  "lgpd-art-008-p01",
+  "lgpd-art-061-p01",
+  "cdc-art-039-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9388810992240906,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4084841310977936,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3918779790401459,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.38393235206604004,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.354337215423584,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3266645669937134,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.32646384835243225,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3186403214931488,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3092750310897827,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.30381983518600464,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.30332475900650024,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2977418899536133,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2976376712322235,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2963239252567291,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2913689613342285,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.28281691670417786,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2787739336490631,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.27788394689559937,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.26069527864456177,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.24994386732578278,
+   "index": 15
+  }
+ ],
+ "tokens": 5532,
+ "segundos": 20.48,
+ "quando": "2026-12-12T23:13:53Z"
+}

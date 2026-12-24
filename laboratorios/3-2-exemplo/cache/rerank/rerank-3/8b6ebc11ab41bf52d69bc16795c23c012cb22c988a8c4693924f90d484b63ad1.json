@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O controlador deve comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança?",
+ "ids": [
+  "lgpd-art-048-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-038-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-018-p02",
+  "lgpd-art-018-p01",
+  "lgpd-art-039-p01",
+  "lgpd-art-007-p02",
+  "cdc-art-010-p01",
+  "lgpd-art-010-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-055j-p05",
+  "lgpd-art-035-p02",
+  "cdc-art-009-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-012-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-051-p01",
+  "lgpd-art-054-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9409441351890564,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5148095488548279,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4917716979980469,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.47123125195503235,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.46225637197494507,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4571966826915741,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.44930967688560486,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.44524216651916504,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4415282607078552,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4143591523170471,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4095756411552429,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3984854519367218,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.38536062836647034,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3852260410785675,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3411389887332916,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3379887044429779,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3271203339099884,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.31729960441589355,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3167223632335663,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3110780119895935,
+   "index": 16
+  }
+ ],
+ "tokens": 4915,
+ "segundos": 0.425,
+ "quando": "2026-12-11T15:20:19Z"
+}

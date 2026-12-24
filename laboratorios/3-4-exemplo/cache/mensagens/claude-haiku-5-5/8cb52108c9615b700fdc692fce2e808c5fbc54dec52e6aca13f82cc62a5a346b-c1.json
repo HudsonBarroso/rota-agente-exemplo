@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-17T18:58:37Z",
+ "segundos": 2.282,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7ozVwHyz5AQkJ7JmVfy",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS3QkKEAgkGAI4AUIIdGhpbmtpbmcSDDhkmfRf6Ur7PWnQaBoMF7IWBEiix7PmNJW7IjC5A30kBQGfI6WQqxzzu5fC1QZlbE1vIYKhAZ0iv8Z5fMvkyTWvirJcjkO7l1nJwn0q+gg9sjpAQ7Duhpl5iQnrffglmENNBeK5ZOhtw0RB6iA/D4oGVIzY8wrRDcq/8ygTGfrZlHBs79WnTsZPIjOhRt5ziO4BSkApN3rQFfeVXk6ZhgT/QzwEDmnOW5dYWruQxgoyCfvel1sYpTtAqdEYM2po8Z2t2pUHI6XmHyok50QuOLMJl5ByPaA1AozsoBfFQHhcfuEpWmoW+LS3EHwLIfq7F83CrKNMmxVfmNC6GwYfbNtPlIYJJVOUHE+Sv2/akG5qVdiv9l79Gf5LUbyCZh9mGMWCto7+imlg8UXKc+LjgGA8OJ0arxtOiiaUQueQLwJ1khTCrEUls5ECa5hpYCr8HtUfGTzu5gDTRShqf8ybq6tdQqlh1bFhb2lGy1+Q7x5RBrATTgZ2mVpeHmOgaCX2vEGqFRCtxXdpoiSgyG9HU+0WOux/blbmasOuzN6tIS+x0psaamOIJAhCQ23mKl5N8Uzc+Qk7Zrn1UXidjDjcDrEz3ZTjQJxU+/nrwirOsej9GbAuO6Z3tAL7FLFFNIGCKE+9fqh/zlui0iGVU9UtHuEBbcMlGic3p+l7TYcq2jkRq//WYup/F3pTkxiZnSwaxnGzzYRuptR1WA0LQ+mg2E7XL01F2+iQsxtTBh1PBM+DtGrMZW9zaaSfsPrMv/C3BasdTCsb6it7craPwgYCn7KAQtzFX21tCk9rC/Jh+6Ut0ixemCZSszlfuEgg0CctTvJqks50RyTH8f23Ciz+PlrUyQeQEvrReqB5TWBHKw/ka3cecj+os0zSvUWEUurit3eLBH3X2X9oK9XyGpb8jQagNClDKVQGpWINwjsIl5vIFplCN4lzpSEd6OWx8Hch0acWOQoccRPKaSZR1IGNtz+QrDPwLJXrRK8shqrs8eeZ2W8lwwR/e3lU9MjuAs6HJZrKzI+ihCx3tUT81/89raGWiRw4sV6GK7WjYno09LCWVUvHWQNIF0ssqHXlH6rLSLNe8gtwjkE2QgBlVpozYVntbga+5mu/2x0doeIWDXAwVzF2VunGgABviaPhKRzzRbZh/A6Zbied5gjMAGC9QvKzB3M77eddO/IHnFCLQIcgV7M7ExvX/ecs0GnViPGZl549MrmE7oELNuf7t5JstRVGVR7pD5XVOCSVpUhfpK7d4fT8fJkjHJRwijWwSxdQ6bnNgJdHX6Hx19EDXzlwipC8KD/aPfnISyfKhCXXROEt8Vpw4w5vs/ZUwTH/IfR7hcU/e4oQJEqHvGTCbRHvbAXY/YBapXMfxWwiPdYhdqqNQG21ARtBk/gdAUZUkL5v+C3liRDDtu8XWHZ4CEs9O9oV8j0hSAjEgOe9N8kLb2ZjM+H/sjVqVIAMCpenuIXAyHks+2w+pqGQbj+O5BNjQuug6w8PAPHNqZflqYinZF27t0tRJb0JLgMP/jxEiRszOmPX3Zs+IVTAHzamcOiOTTckShksW/ahmR5LsJGLzVNxsqpjWcqyfU8cTTlNe/2IIPPZ492SN5NqDqB2TvISWh12xVqxgtbB3gsYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0187fm7mJrjNbRY1bwLT1U4d",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de desistência compra fora do estabelecimento prazo de sete dias a contar do recebimento do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 155,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 155,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 325,
+   "output_tokens_details": {
+    "thinking_tokens": 215
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

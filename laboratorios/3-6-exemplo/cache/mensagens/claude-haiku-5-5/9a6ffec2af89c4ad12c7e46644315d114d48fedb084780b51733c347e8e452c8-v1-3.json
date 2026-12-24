@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T19:40:57Z",
+ "segundos": 1.747,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLGJcdP9qpfcK8RiWnF",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS2gcKEAgkGAI4AUIIdGhpbmtpbmcSDCTq3p6o3JrezUPQnxoMlLdNmq019hVz7WTuIjA+J9rDs4745qtIr3BDNe7PtS8P/YEhYneVSO5QMVPrzBM0m7zuMX7cbZa/+D7owjQq9wby1irDDydDyvUMj20kWro5vudqC/VOEpInenYm0uniclE7RhU+aTTXMEcOL9UHICr34FOYowHy1gNZfbHvlUCvyIKaerYglKIrzpdbF2BrjcsfmmbyDWe7D1/h/tGwWVUyI+NHSWRqa9mILkwq+lElI75bNLfoC4ZR/h5lqrQ4vIilIcJZyidtlhG8bnDekw70H0aYfyVRQNH/YyniyC+U7XpYNr5OvgrgRyN8gmDIeOk9YecG0ym2S5R3Ku/PWT1QeZ1keq7q4tegVh7Z297HEVSJ+Uk5l4niW7A/EFUnRV+kIputa3knXkX7EISQ5VdDdDJXc+HqtCKMdLMpPRsWUPofT3vSMsSFmg7dO0ObebOs08r8iRkLRW01VPTGhVejvPLQJRiwcNZ3o1O3NHMbtBTZAflqsV/aofteNIx5gbIFvqC90SLAfWK66jeEYfg+qU0UpjtYYhTzpaZJ8qs4v0VSZy1oLSR2ce0LSE460oV7ldKeDkcAIg0cOcl/5Igikhneny8BLzmomDzzzzEUb8ZUwJ2WVUcQ2Yek69Lz2WJrXD1UwVMcjWtX6YMnUjHHbIfl3npk7shpbrkFlyPRxrNMCBbFiynXuBv36h6ubQGhzirBDFkcqJ17wIRaQOdCVNQl2WPtVLay/yQBZBTDcEhni/CA0tqslJD5IqXCdoBk+/TOJZSK6H9hN5GE2PQm8OBhhaOp0RVgE3wzcGo86W84G3Klk6AlxFP0GasMRxSyYu+mw+wvzYS1iKfqCrIBuu4VEG7vOU66ifBfj6I4kr9V5UK1bSwlLRX6Nf9immeSCCu4LgffJuf28wg/Ql8qDjW5DSHZnJ5RTfzL5BkfuHn7JCKeSFIUEW8SwQiIXeALRoLPs67b1hdXgZuCvmg0sE0QN0AvwMuiCrY2IGVzy70iSlnlTb50NhoGh/lElCq4IONSNCumo/K5mMRsOXWS7icw/DOVMboz0MK4QCvG442wjGWuo+efJCIqgI+diEeSna67VIVd4M4C1AvjQnRVTDC/cPdJGSk/SQogV07hRzFMboyzVZ1czE17GCTRWfY+YZNljIjDvjLizUSX4Czyra3yx9OvmIj055GfgiAZCv+Cvgh6H8RJdbdj4cAuWXVOB1QN0RtEMGvv7Zdd8wbUxRVihXXggrBXogTditik77Qzd6T9IxgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01C8Sj9N592Y3zB1DqFSyVFQ",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "declaração completa dados pessoais origem finalidade prazo resposta titular LGPD",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01NNPh2ZUjyD762nYxUPd6GP",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-20",
+     "dias": 15,
+     "tipo": "resposta_acesso_dados"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 168,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 168,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 338,
+   "output_tokens_details": {
+    "thinking_tokens": 125
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

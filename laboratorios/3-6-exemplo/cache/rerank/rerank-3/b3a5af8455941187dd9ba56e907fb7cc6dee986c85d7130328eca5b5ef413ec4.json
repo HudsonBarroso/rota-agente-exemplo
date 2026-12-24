@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Cliente comprou um tênis pelo aplicativo em 2026-12-05 e recebeu em 2026-12-09. Quer desistir e saber se o frete também volta.",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-067-p01",
+  "cdc-art-053-p01",
+  "cdc-art-051-p01",
+  "cdc-art-073-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-068-p01",
+  "cdc-art-035-p01",
+  "lgpd-art-055f-p01",
+  "cdc-art-033-p01",
+  "lgpd-art-023-p02",
+  "cdc-art-010-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-054g-p01",
+  "lgpd-art-023-p01",
+  "cdc-art-041-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-018-p01",
+  "lgpd-art-033-p02",
+  "cdc-art-039-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6364356279373169,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4314408600330353,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4248929023742676,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4040833115577698,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.39590343832969666,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3939400613307953,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3914375305175781,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3567705750465393,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.35278287529945374,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.31822019815444946,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.29475003480911255,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.28209060430526733,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.24798163771629333,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.24631933867931366,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.24464833736419678,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2440970540046692,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.24332810938358307,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2431308627128601,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2428416758775711,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.24279314279556274,
+   "index": 18
+  }
+ ],
+ "tokens": 4988,
+ "segundos": 21.045,
+ "quando": "2026-12-22T19:15:35Z"
+}

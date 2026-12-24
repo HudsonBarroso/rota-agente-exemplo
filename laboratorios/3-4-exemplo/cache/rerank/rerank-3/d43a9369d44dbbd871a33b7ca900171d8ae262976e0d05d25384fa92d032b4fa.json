@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "cobrança de valor não previsto no contrato ou sem solicitação do consumidor",
+ "ids": [
+  "cdc-art-042-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-040-p01",
+  "cdc-art-051-p01",
+  "cdc-art-051-p02",
+  "cdc-art-039-p01",
+  "cdc-art-052-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-054g-p02",
+  "cdc-art-071-p01",
+  "cdc-art-054-p01",
+  "cdc-art-039-p02",
+  "cdc-art-054f-p01",
+  "cdc-art-049-p01",
+  "cdc-art-043-p01",
+  "cdc-art-054d-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-041-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6039562225341797,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5980334281921387,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5931112766265869,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5408532619476318,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5033491849899292,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5013244152069092,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.49277740716934204,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.49002256989479065,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.47126084566116333,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.45983731746673584,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4249539375305176,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4238169491291046,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.42078888416290283,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.41960033774375916,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.41286909580230713,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4096147119998932,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4079627990722656,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4047797918319702,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4032701551914215,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.38546252250671387,
+   "index": 8
+  }
+ ],
+ "tokens": 5502,
+ "segundos": 21.537,
+ "quando": "2026-12-16T00:11:01Z"
+}

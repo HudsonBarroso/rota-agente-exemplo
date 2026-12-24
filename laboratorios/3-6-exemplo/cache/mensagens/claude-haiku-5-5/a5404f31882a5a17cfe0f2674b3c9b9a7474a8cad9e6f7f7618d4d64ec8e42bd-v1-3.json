@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:41:32Z",
+ "segundos": 1.821,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLJuvDRWwrEzdcqL1zZ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjgcKEAgkGAI4AUIIdGhpbmtpbmcSDKo00uiihNElXa9k7BoM0TGkVkZJ3S7DIg1FIjDUPQdzE8IhSCoRJ7YdsEhnJupTpfS74pKqjeyh2mbHS64LLS1iY0GM+SsStlxTL2sqqwY82Yct1EAVLaSwXH132K2fQB99QfjtMpw43bhhMAwLKfMM3FGGpoKP9EVjwbHhC0Q5iq80aRMzlpW9AJss+mYYq4WV/lJwMyci9uHpJJsV7Pj3ZDzTiFHbBRBtgHHxgDaRIqeiECuzt0vRza2lHQwMUsCct1iIe/5Hgnl/wfDkt7Ch3fJr8qutxeRuW+kUooknlc0LyzllHEVrFMnEw9+AqCUA3TF3LsJD9TMuEvplNiKBKIFQfUs/oFTWNS6BqgEJ3W4s1I5UHG5RB0oTT7P0NK7yewsVljJHRTxuA/7sijaIKlE4bQDUZv8+97YvpMEIejr4//ZjglNMAPw3P30YRyc77rTEnIC4N8/wu0wdVCW8sKP0l6V7ViubOCJ2SDQlY+XNxoSNeayNUy0LIZ4+oRbI1U+mPVu08+XCevw+3ATEDKHI6YnjEqQniMF21LLFwg49oKSvV1ih0KyJ7qBpxk/vumdZ/WitrP4FQCXn4W0s89qPYq0g7wVnizpyhvTveFk1gUzhtWRoxr4yo/H3IhTuRXrOBkyYrH3n4rMQDb4QxeSiiKM5JqiSmo4xaLKninKXyhrPWkt33nI9YCWk0RoGAyCc4TZGGisZ/8Ei2u4lOc+cjFG7RJB1M+vzMDxUBl5MhI59Y3k0rsq3FDyN+s9tqBgEPxpSGYd16jp9IOXCwSzuc6iwL+zn4aaiGwdM8/X9cUFf5tPD9Z/AEeplDFyaxvbT3LFJnqdY6qDz74M+iWrlFqqfafmEJDuzVf/c+0JGiM8KbhnekHVQjAQHbsEprTH0gJ9AuJQ084PB6t8xqBwkS44Mc2/NgJFAwf9bsB9btIELMRhftk0Q7ukT24swiqyVuLYWbwyMz9GNm9DUgvmwZdIk34XDBekOeKwB5yBNxHmvkCe9REMsYoH/JfMmGq4RGRzaBAKE7KUdTmf6p77oAA23C28CKUtaS2WENZIkwyDqpTrwyZx47U99bY3SbhCUOtqSs/QEQUNp2VmYcgVB1hkI2Ua1jbgCWqXxg0KBbnHa1qASTUqx/8s/oXWnoyfTBwND+FXl82sdhTWZlgJ+V5ASU0OtGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0156oaoVKS6eapdUADxeFT2E",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "cadastro de inadimplentes prazo de cinco anos informações negativas correção de dados",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_013ExarrrZqyNePG9V8cqYri",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "consumidor tem acesso às informações existentes em cadastros e pode exigir correção imediata",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2368,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 298,
+   "output_tokens_details": {
+    "thinking_tokens": 93
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

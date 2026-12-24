@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "controlador ou operador que causar dano patrimonial, moral, individual ou coletivo em violação à legislação de proteção de dados é obrigado a repará-lo",
+ "ids": [
+  "lgpd-art-042-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-022-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-054-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-050-p01",
+  "lgpd-art-048-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-031-p01",
+  "cdc-art-076-p01",
+  "lgpd-art-052-p01",
+  "lgpd-art-037-p01",
+  "lgpd-art-006-p02",
+  "cdc-art-095-p01",
+  "lgpd-art-039-p01",
+  "lgpd-art-018-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9407451152801514,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8159517049789429,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5655492544174194,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.564113199710846,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.563554048538208,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5562701225280762,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5395000576972961,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5168951153755188,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5159139633178711,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4691541790962219,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4683886170387268,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.46542248129844666,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4586503207683563,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.43857434391975403,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.43334296345710754,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.42976170778274536,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.41823190450668335,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.41800984740257263,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4148446321487427,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3413970172405243,
+   "index": 13
+  }
+ ],
+ "tokens": 4932,
+ "segundos": 20.516,
+ "quando": "2026-12-22T19:01:41Z"
+}

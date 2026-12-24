@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T23:12:40Z",
+ "segundos": 2.115,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHcQh8JckpfAKRUeDJv8",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSowcKEAgkGAI4AUIIdGhpbmtpbmcSDDN/NQJbN7oQtt67QRoMQRm3TghcUjbqKVIbIjDdjD/7735pGKeVgGWntjbmBp+Kp4qaVuNDjfbUFT57y7m5AuiafyZFcaaRLunxACoqwAaXqgiRZENZNdK5TOB2TSpputaN+sS/8fAoPXVMGKvQIE8DqyUvmcIhM1Of6xddM/M31PYW9Fv7jg9eMuXt4wDoWrzTUw+O+VNcbAgk57gVjaBkwiQgdktf89dbrjzzAkEBf0NY18I5aLeOP0G9ijjpj0ToI/+EM2+6XAwi/DAOg2JPlm0vzYWrs819G48y5GKiN2H8AkyZM6jtj/x6Pn1MjnGxP82uTAVPrQZdG/T08NM/asHtbOyl882hAqXAQc4roJDfggtP2286sbn/3ZjEXDmCtzzTQeMpK6tTk3AjBX7om9t6ZPClHF4YeTGms/PPLbWpVcM4pld9fjUEwxkJCvJ4iuMcUl9ESzoO8+QAHE6tmwYUza7xe5WIFIORSGyJT6Okjx/c+0nnQVRlOuh/2cA1mEKI2Lx/l/+kdxnVELIC34EFtrJ706mF2yQ4/lg0Ma7Arpe3n/c2gAPffaFfAmm77EJWq1XMcxvFFIsSJjdDcW2SwjhqUuJVAfN6u2iA9PfR/kcDHqxc0NGsd95H8QRJ1+5a0v81VZC/X4ZdsIDvA24MRjNhns6m8KjV95qPMerHvu8D2pD89mHG7zYZ1LPfx7LYOyU1Hr9LURiyVORRuuKgu12h/vQ6JOsq6NYmYpmnCHQeQytm8oR6X0gjlb0n84uRh43GcbV3rpYxRx1vMsvNKvBlSOhmoVZvW0xCFK9o5NMchLfI/KRIeicbz3V96GDxAI6XQE4y0ypWeL8bvDk5lhGPzvl52E7TXEoMSKkS/Z+mAsLOCO448bq05FgWOV0rnSGol+0YWcZdphwGeHC//GpdYuKSQ9QuT+XchWZo/FxC/ZatRpONfDOOXb4ms6Vjcx2fdkDEaCWVWNNsKVyL+Ty3jKCZ8kCM5oo/iGDqLXk+XTtKcFEbr2jD2SCHMtML1dw+bEMzxCH1t0yaAv/yjQXZFLiKcNSmPqiD9gXT4WSyov5sHxOkDhCKF9GpW14i2iSec7xIHM5ZH4oTdtZSalDszrtPy0+X+WngtrrEnj16lcq26UuwaT0/ri38aqXZUNi2DyjnbeMAgIE89JIVbtyBIwpZsd12mMmDUCR5aOpyP0/qXbFoxLBmGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01E9n6KRVCv274nGyo3Nf14N",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação à ANPD e ao titular de incidente de segurança com dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01MC2cXFGhWvGtFsVPhWuiuM",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "sanções administrativas aplicáveis pela autoridade nacional a infrações à LGPD",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 168,
+   "cache_read_input_tokens": 2468,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 168,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 301,
+   "output_tokens_details": {
+    "thinking_tokens": 97
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

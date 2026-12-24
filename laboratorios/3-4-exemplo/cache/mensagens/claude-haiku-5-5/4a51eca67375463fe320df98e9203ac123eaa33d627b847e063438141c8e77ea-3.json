@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T18:50:38Z",
+ "segundos": 3.403,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7oP5aMQv6ZVGAxJAFnS",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS/wgKEAgkGAI4AUIIdGhpbmtpbmcSDJhf66Jw+DD7NITbeBoMk8bLN0yqxh40W/eUIjDEeJgC2mQKP1V55WpdeRgl2fcQ0bB3Ch3MWiMp2eKpHdFtaY0kLse/7nzV9PBPS3cqnAgYn05dINFb4BlC3ITFpcgghlrds7nXyZ6aGaAY1FX9haS2axudjEMFV9SbltAStoFQkXj0mXtn3wBOtw2c85K7/UXmNB5e+QF5cwW9hW73JG6ep/s3ag9kS8tH5kkVh4kVCUsw3lp/K3pnh1ekS7nuDPKS3XCnIEjMdxc1nqMaysC5XCBoe1SyE/w0X+jECGbs8Leo9MMfCd+DlASCxyTCVHBuSGmzs/OhaCVL9MJwjlkbzdt5izK26qiWCWBFZzvp/Y4TgiE0AVGeqOXFkG2pBO8H2xxlqScLGy+0NmfJyQqS76y5Xwpa2IiIuKFIftXYEoC+22Z2AaB/cbzE/SXqOuzy8j3L1CUzRBjWSYHEjSrSShdrhNSzQuMHwV6oTIL8UnAOUZYGUCgxyb7JNaIv3XtXACTHY8U9IyUfeVYhiznxsugJHn5s+Ia0eoS9jzGaEMweJ1RUweLwi6HRjTVcIXoLHWKHCYYjZ801HaQqa0hiOVLqD8bsEknJgat803hwbnxuvh9akC34DnqNo9XABvoP4sKts0mGLOgr4U6B4wnH29SU5j11oR/u4qCsHdWWKskWXY+svaBQtHrvtxr/mC+kAyA/Wrd59FGxS8Ledgb+JoiA2o+iN01FoRqDGzB8YARXrskHhAImzv4hQt4MN5XuSCXgvSiEkC2Z3x8Kpzq4pKHNRU+WUi2XxyOq6G7H56kPyvQiKL9zBojgDucWjny4nf2BsTOwm18rRsS7uBsv9/HRvdOVtEOcCNgvO4wugYuTKKFalGvDwyMfe+bKSEEdnz3rCjGqUkv9b4vrz/BLA4F5XoFuETp2+N3Jd4Rj2vlYP5VRXHF/BjYvDlpG5y6/oGTqutnssOdmSm5ZqHBzQ4Sz1JZ9G23OEVwZwOSXwPZ8kdNi25r5sxNlut3cHSfS1cF6pWGrmHmHL50lnTdjaPJjjKtSdrUB75WO/Y7hiQqXZl8rz5zqwxsYcWm4cPi5K2PzvFeSs2YHvpuX+6QmFb7lZNhc0b5O5s9qMSnsy9RPgmA3pkx4rfZ6b8O5kFrrm7KlqvwKCy0Gokmevp6iInAlHBFl8cYgYPrhf5Cfuv8PNHAHQ6/TIXyJPDyT24u4+Lcky0O5DkYVEMjtOKDW6XmOq/7sy34E2Bb/VLecE2kbEj/IexFw5IuPHAqdijKuHMMbfdYUVuwjcCFF1WvnQQwf93IIfOmmrsYyU46k8/zjMCDRHp+UJFfoNfajKO/vWaJcfeKKdBBHqaQEBrXaoPpLviLOcYyiSUsfK2cJjP99J8ohDLJNHx6hqcLS5IVtDVtVh/Dy3t1tcYjAFzxxNGMAT6uWC2dcuXcO/X0X6SODFYLuJ4U4CjOyi+wrVi+FDSqzs3Tofv73fv7O68RLO3coMDP7LJme6BgB"
+   },
+   {
+    "type": "text",
+    "text": "Nas leis consultadas (CDC e LGPD) não há percentual máximo para taxa de conveniência em venda de ingressos, então não é possível informar um teto em porcentagem. O CDC proíbe exigir do consumidor \"vantagem manifestamente excessiva\" [cdc-art-039-p01]. Presume-se exagerada a vantagem que se mostra \"excessivamente onerosa para o consumidor\" e as cláusulas que coloquem o consumidor em \"desvantagem exagerada\" são nulas [cdc-art-051-p02] [cdc-art-051-p01]. O art. 41 só se aplica a produtos ou serviços sujeitos a tabelamento de preços, e os limites oficiais precisam ser respeitados [cdc-art-041-p01]. Também é vedado enviar ou fornecer serviço sem solicitação prévia do consumidor [cdc-art-039-p01]. Qualquer limite específico para taxas de ingressos teria de vir de norma fora do corpus consultado, que a equipe deve verificar antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2712,
+   "cache_read_input_tokens": 4280,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2712,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 528,
+   "output_tokens_details": {
+    "thinking_tokens": 159
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

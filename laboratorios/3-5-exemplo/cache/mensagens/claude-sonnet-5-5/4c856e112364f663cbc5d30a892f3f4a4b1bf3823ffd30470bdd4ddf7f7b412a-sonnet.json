@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-22T16:27:16Z",
+ "segundos": 5.0,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CiH5VUnvNckPmJGpZpb5j",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "Registrei o caso para atendimento humano do jurídico (protocolo ESC-5bd96aac). Ele envolve um possível incidente com dado pessoal do cliente e um pedido de indenização.\n\n- **Não admita culpa nem negue.** Ainda não se sabe como a outra empresa obteve os dados. A lei só obriga a reparar quem causa dano em violação à legislação de proteção de dados [lgpd-art-042-p01].\n- **Responsabilidade.** O tratamento é irregular quando não oferece a segurança esperada. Quem deixa de adotar as medidas de segurança e causa o dano responde por ele [lgpd-art-044-p01]. O agente só escapa se provar uma destas coisas: que não fez o tratamento, que não violou a lei, ou que a culpa foi exclusiva do titular ou de terceiro [lgpd-art-043-p01].\n- **Ônus da prova.** O juiz pode inverter o ônus da prova a favor do cliente se a alegação for verossímil ou se ele tiver dificuldade para provar [lgpd-art-042-p01]. Convém guardar o registro de como os dados circularam.\n- **Compartilhamento.** Se a empresa compartilhou os dados com outros controladores, em regra precisava de consentimento específico do titular para isso [lgpd-art-007-p02]. Verifique se houve esse compartilhamento.\n- **Comunicação.** Se for confirmado um incidente de segurança com risco ou dano relevante, cabe ao controlador comunicar a autoridade nacional e o titular [lgpd-art-048-p01].\n- **Orientação ao cliente.** Informe que o encarregado de dados recebe reclamações dos titulares e presta esclarecimentos [lgpd-art-041-p01]. Prazos não são o ponto aqui e não precisei calcular nenhum."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 266,
+   "cache_read_input_tokens": 9823,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 266,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 640,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

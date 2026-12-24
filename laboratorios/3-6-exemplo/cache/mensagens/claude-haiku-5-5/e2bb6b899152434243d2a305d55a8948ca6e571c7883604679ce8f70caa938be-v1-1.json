@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:24:51Z",
+ "segundos": 1.628,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHK3849dM77FQkUTjkoR",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSiwcKEAgkGAI4AUIIdGhpbmtpbmcSDHvQLAvqzxxC4wxfoxoMyHSOEUEKLhr+04yvIjC0Rl/MH3vRNSavloTW7RS57gDQD+co+1kT8ePR5Zf0x4B9ST2yIH9uF9N6WkgK9ysqqAaJTG4d7NCKzHfZt2szAiRMSda//SmWEqfd5rHam8wGR50gW4TbZi7uMKVZFJrA0kVCPknSE+u1xdgtqxsPPP7Y5J+dBLIKN+I84znl8w8n4FTfukU9mTY9eteUOtfqY4N7z2WNxT8iZl4THvf0FbTagk/lHVYB2W76QfhFOz6QgtcABKHiCWjKNiYWSvVIC+16DBPfIsexbqlboeodjmKCAQSoF5O8LO2qwFbjtipzZAs9F2YGIuOWgC3zET+bTa9aP4u3SNsT7XRP+v0/EDy6OqV3+vO2SjUbiif+6vkHp55NCAq97nnFLY8PsAQu95UdDrQfeLUNOdDeO2icEJ6O9s4pwz0IUVxr1wN6v2QH7qu7FkqX5OtpIG92282gHHRZGwxpJ5CgS3OWFo2yStvk9vg/mVpfeqj/iFjC2e8jUa9lOscsG1c/NuOCxoE0WBBm9/zwwh1v0O3/Xt2ewAVyyJe91Xa8oXvsXApSGKdtwvlCyW897/UmZvrraYr1rYVJQL71XobHBo5PG7hBcnDC4qaeu3xdJLyPXKNfYk/72A85KJMTepHisoU62sepXJ/HuwKHPvW2IOfTbhFn1hM6uA52wPkS5o6XyRyKo3WTNoroonDmaEZldFL866pVYfp2ihQ7nDGzSZWmRfA13yy21S+LSN0+yA3r0ap/EaSf/nsMQolhnX73VQtHsO1SMp9tAL8UclXWbtyiMUOhKHxXJc7bvn/Um52NOwGD9I3O7pIgklPaLZVIhgPGYzujf8l77mYOZ1iETKxjf9U5XhcXTuK3jYKREBzhZl82MOyw2iiLDB6VGjNL+noNQZ9VFBJC6j51Q3VsYmDKX9Gr3kfs2Avx80OZCU7c1HXQSOu7d43LTVJexIn8//W+NpEpvbFDIaeSRbCnGhT9ZlY3eUfqGlAPOr3d2GF30bQZv5DVuFzPapHFxRZwfg5uJor/rjUmdFPldUIpsaFuYjxiCCyOFm74QJGgPgMUK6tvkL40+kOFPoXCqG0KuQ22S8oX8ve8uHSpSUKEb9fXz+R1vHIdn53TBjQ6K26VCqBBusF1OvnOi+PunyP1GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0117XEF7o8k7TFHmBqUtuGmj",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "extravio de bagagem companhia aérea prazo para devolução ou indenização",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CEHX5kMbBjnP85EXzmF5wJ",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo de trinta dias para sanar vício do produto ou serviço",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 138,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 138,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 280,
+   "output_tokens_details": {
+    "thinking_tokens": 87
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

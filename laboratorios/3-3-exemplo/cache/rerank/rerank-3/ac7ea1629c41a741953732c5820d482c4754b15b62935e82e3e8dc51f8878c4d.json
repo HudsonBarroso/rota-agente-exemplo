@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "multa simples de até 2% do faturamento limitada a R$ 50 milhões por infração",
+ "ids": [
+  "cdc-art-057-p01",
+  "lgpd-art-052-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-053-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-077-p01",
+  "cdc-art-069-p01",
+  "cdc-art-073-p01",
+  "cdc-art-066-p01",
+  "cdc-art-063-p01",
+  "cdc-art-074-p01",
+  "cdc-art-068-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-055f-p01",
+  "cdc-art-056-p01",
+  "lgpd-art-014-p02",
+  "cdc-art-050-p01",
+  "lgpd-art-052-p02",
+  "cdc-art-059-p01",
+  "cdc-art-079-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9269581437110901,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5481716990470886,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.48146915435791016,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4793151617050171,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4410354793071747,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.39173686504364014,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.375227153301239,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.35840725898742676,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3480337858200073,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3479752838611603,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.34636104106903076,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.34599462151527405,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.33448028564453125,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.32288241386413574,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.31584078073501587,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.31319716572761536,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.30335137248039246,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.28303906321525574,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.25315484404563904,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.24407483637332916,
+   "index": 15
+  }
+ ],
+ "tokens": 3932,
+ "segundos": 20.952,
+ "quando": "2026-12-13T18:07:25Z"
+}

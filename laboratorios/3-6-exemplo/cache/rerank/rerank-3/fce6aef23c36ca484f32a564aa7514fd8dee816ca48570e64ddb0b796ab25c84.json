@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de arrependimento compra fora do estabelecimento comercial, internet, devolução de valores pagos",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-053-p01",
+  "cdc-art-054f-p02",
+  "lgpd-art-060-p01",
+  "cdc-art-033-p01",
+  "cdc-art-035-p01",
+  "cdc-art-020-p01",
+  "cdc-art-042-p01",
+  "lgpd-art-020-p01",
+  "cdc-art-018-p01",
+  "cdc-art-041-p01",
+  "lgpd-art-061-p01",
+  "cdc-art-039-p02",
+  "cdc-art-056-p01",
+  "cdc-art-006-p02",
+  "lgpd-art-055l-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-019-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9109311103820801,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5475022792816162,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5423659086227417,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5380858182907104,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.527535617351532,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.46501827239990234,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.46469858288764954,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.46446168422698975,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.46031251549720764,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4278276264667511,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3576926589012146,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.33738070726394653,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3332401514053345,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3058222234249115,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.294635534286499,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.28402456641197205,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2795947194099426,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2651457190513611,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.24720074236392975,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.24530629813671112,
+   "index": 17
+  }
+ ],
+ "tokens": 4850,
+ "segundos": 20.573,
+ "quando": "2026-12-22T18:28:21Z"
+}

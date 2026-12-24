@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo decadencial reclamar vício aparente produto durável 90 dias",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-050-p01",
+  "cdc-art-012-p01",
+  "cdc-art-058-p01",
+  "cdc-art-049-p01",
+  "cdc-art-018-p02",
+  "cdc-art-090-p01",
+  "cdc-art-032-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-104-p01",
+  "cdc-art-074-p01",
+  "cdc-art-023-p01",
+  "cdc-art-100-p01",
+  "cdc-art-077-p01",
+  "cdc-art-024-p01",
+  "cdc-art-040-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-070-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9328534603118896,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6790740489959717,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.47804883122444153,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4309985637664795,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4283757507801056,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4219401776790619,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.40904635190963745,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.37544959783554077,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3704531490802765,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3640962839126587,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.35056692361831665,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.34545257687568665,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.34154486656188965,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.33819320797920227,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.32753482460975647,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3124176859855652,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3031452000141144,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.30090004205703735,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2976406216621399,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2506535053253174,
+   "index": 15
+  }
+ ],
+ "tokens": 3509,
+ "segundos": 20.419,
+ "quando": "2026-12-17T18:59:54Z"
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:13:56Z",
+ "segundos": 2.347,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxgR5qSVnQPmMvAEH6Mp",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS7QgKEAgUGAI4AUIIdGhpbmtpbmcSDE2UbA5IOiTNH1tWahoMLWpDKRSQEPTQ+6+jIjBqAGr0iWr7HQ+8I9U+P5WT7HAVl/Que1kSPNyh9IgWJlDYEY73tvj7NYKJwnnJ1r0qighi1a0zW9JRQLshK0XMYuMJviv/gWd11TyKNl16vKHNQu1lr8ONxa9VbOZcbSxOOHE/Guhhr7thKKw0MxAmLBcs390o5CuvdWUyyFTs7iLiZeoCAYsGrqIZdCcVWSSjoLqZQIg4Yp4ECOIjBGMpJfa9+zIgBXJAp6xBWpTgRI8MLDe4mZo+XQQsCx2VIvEd8hz9j3v0XO2agZZV/lEfqWYvhroojCYQYfnwcdvQHcQuFDi1AadWIHuihSrwD67oUJ6pxjpUn5w1IrXL4wzTgWQiNXkL7Jgk5pCQCFBfYzcyoJwTTAVu7F/prZ5UtK9RYXr+TkLleON5CrF8fbHg0JaLpxoh8m0PHe93J3VESL9SXaCHDLahfSlK+v3/vMrnNxbEG9X+UlQxmwqh2yW2ppSbiv5ZAqHRIcFfzEo0A3jFVLsR/URw/tUNGZXVof00EJhQ7LENAUXZV2DN7smOB/5uaTDQ9OAAE0lHhdLYYYYMXGPAM9AbMyyA07gn9kNddouCoZeNC/zLNvOn0dIWfPmuyhzMWKzVSTBzX6JL+/tk13KLl6o7cJlx2EW1eOxAcu2HFt4nwHsRpSbpTS8o/JfGLnJS4clKo8opRumUoLeNYkQO7BReyqGRRNY0fExSZMhN/5dynzYVpihmFsQAvnfSZnUq8hKA+siqnETGgjafgXGpVUfjGSTPygGA2zbH66gtotoFmqA0wIpykGjFz1nOhgop8byr4rSLZOj6azp6Co37/2Z6IahkNoHZv1Z4xT93jMDxBT8MatY+ztziQF8qKgLdWuoYEAGJbHvd/92XnQ3BH2ZkCf/QABWcwP6E0m3QyDRlGvX06Uw153freAaW9Ex1d3SXu8V9RNVehViFlJ68wnovUQ69kJ1xJRqNx1iJpRVlOyS/aEuKtFBYmlE1skZQBCYqGE7HRFNjJymlrNxCl1z/4UqTdfs4cuz3BKl7Fvs4AXsLg5NRYIO7fC8pxsYVk1iku+qmjmG6Yq78RFmCo76xqK4h8mq1FmFRczCo/RjMk+Sdh3ZpW5HQM8l8k1cikDmFPt/lSmZ+jiTGGCRVi8XuxiYhpmymiDVBG+5TbD7Q+XsWOzwCMe9K0kucDy02V4MWmvXVzuzetRVDgXFIobZpBFFLAYhuD2UOEZu1EsZhvlz+FPciHPDZFmKrhzOmBuPExhQHvDmFWCkXOer0i6vyvX3CuloU1Ylkk/rLU5EoOYmDGVBGsRyULCEj9TOvSekRaw/528uD4eeEKwtFse6Sh13rpgpmotghP21SMJA0IKiZp92aGloiCvTkhhJZ06aoAn9e5ApNpdNDs/S5pogO7qQ0vCsXSCcWUPDDKcMaOdgUWXQW8wLCs3QNyLCatJtW9zMweBgB"
+   },
+   {
+    "type": "text",
+    "text": "O consumidor pode desistir do contrato em **7 dias**, contados da assinatura ou do recebimento do produto ou serviço, quando a contratação ocorre fora do estabelecimento comercial, especialmente por telefone ou a domicílio [cdc-art-049-p01]. Se ele desistir, os valores pagos durante esse prazo devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. Não consigo dizer se o prazo ainda está aberto, porque a data de hoje não foi informada. Para verificar, preciso da data da assinatura ou do recebimento do produto ou serviço, além da data de hoje."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4551,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 365,
+   "output_tokens_details": {
+    "thinking_tokens": 138
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

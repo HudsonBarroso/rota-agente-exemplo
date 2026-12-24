@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "multa máxima LGPD",
+ "ids": [
+  "lgpd-art-054-p01",
+  "cdc-art-077-p01",
+  "lgpd-art-053-p01",
+  "cdc-art-057-p01",
+  "cdc-art-073-p01",
+  "lgpd-art-052-p01",
+  "cdc-art-069-p01",
+  "cdc-art-072-p01",
+  "cdc-art-056-p01",
+  "cdc-art-066-p01",
+  "lgpd-art-052-p03",
+  "cdc-art-063-p01",
+  "lgpd-art-052-p02",
+  "lgpd-art-031-p01",
+  "cdc-art-070-p01",
+  "cdc-art-074-p01",
+  "lgpd-art-051-p01",
+  "cdc-art-067-p01",
+  "lgpd-art-055k-p01",
+  "cdc-art-068-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7273867726325989,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.6305292844772339,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5707348585128784,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4876616299152374,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.484418660402298,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4671922028064728,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4512242078781128,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.44269275665283203,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.44195470213890076,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4390655755996704,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4351142644882202,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.42857345938682556,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4262270927429199,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4219449460506439,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.41019535064697266,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.40946513414382935,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4089011549949646,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.39069828391075134,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.38816696405410767,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.38267311453819275,
+   "index": 16
+  }
+ ],
+ "tokens": 3211,
+ "segundos": 0.338,
+ "quando": "2026-12-11T15:36:32Z"
+}

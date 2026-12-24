@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:35:13Z",
+ "segundos": 2.806,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKpsvsmRdxVacpzohUj",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStwkKEAgkGAI4AUIIdGhpbmtpbmcSDIbysyO+EuWd05qkdBoMMQE36lU2x8Q01KggIjDATnaLD2JT8LEKGVC6PbnB3AObHVlDJeFqxUvk36WEsmb1BDS25SQh3Q/fzjRSGr0q1AjsFnCpVWq3pduiWfOrxA7HCWemhkLAR63UzTK4prE2fKcmpzJ3AgfuzPZCgPkZoYoi2oZYgynlMf1ryIhhhaz+DIY2JxjETodimUq/5X+UNhG/tsUAr/mpkdJr9FB4FF9RaTgEH4fC6MSCcV8vB1HNxzHil6XbEuf2WF2KhKeOoqszCIxWwslGSDf6FtKmX8K0Fh+BV8zZYiadseztlo/WO2wW7SnOwlqitLSoKgkOPsZbf5SyfK1N4Dk8gLs+U7Tszi4S0L6iY/DgSX1loIvAbWrGEhBmkxF6OBZ6CdSso3gNQi7wOwMMO40MFiOT5bMibMSik+GGxyz6XgkzvzpeCNv5o63VaYWh82NWjBN2a74t8mYEeRU0wneN/T0EI5mPN3vZqHTvJZQ+T+36QtZWdmRzZM8/WK0P+sdrcTkv+HK9KT6zLzbp2no6IqOxD/56u3N08yUn7bJhWt2QQu73PT7qmPwRcaCmJ2LhxNzmSIt4FbGNlXIycgdbD75r9+gpw1YEr22ycxvOjMR81nK716bwLnheOyckq1vfIeUPyfA0DYo6/vSG9K9doY/sWmYhl6f24454SJcO4F4Es+OAXdRQzu2apa0yJLBWeTlgt7thsTiC6y58XS8DyS1lHXL3kxtrKwZ5g4NAydTuf0tVD81+dpjK1WlJUXLfoS8rUlwvSw1xjfRnrdFQ5kpEMjVlyENYlUuyjQkybRdMqNL0bzIWw4N0PUrMVfFPaUVkFOwBaXb/L8OKuy6lXR4o8vPkLbiDsOhA/Lpluf7ZFBo+Tj122L/ORmONBB0IeQR3WBSug5hPf4v37b2jrswWTwOE7lRXvK1yUID3zCoVF2D5M66ESdtT6yqS+P/wu5IGUstwN87y426vD9zdg1+79kaw8cxh7KMExvipw17LVaqSRyw3t/eMZVgQty6JfDZiHA9kU5L5or518TDnOWHRwQiCat44qjrPjY5omRzuCRpRNQJA8sS91VyEGYFkJsfwEp1VOnDxbIQLY3mS76k1GVNP8fPA1jisVUq/69r5jnFJG91PWm+CAc32jin37zskF6ytJmoJjglNDiUW5OjjL+rhBN1kfVy6P58Dt2YhxJ1MBItQ71L5AyaqY5QSgls9Lrf5RPdj3JXMRYedTbC9GYjQcR6idRnIyQuvSL/CRx/XzJzGKlUeZ9dyfgOhS6+ufeohm5giqPuf+lhEuXd5fOGSD6/egOxaRj7mZq21dhsnUQx/aHlZMkTBn5ysp4iqnYgPgYYLJE6NHjifTC69FSLONWqStGo0uGAbmHmOl6hM8/kyVj0T2E14K5KJQWcjHxgWgulC8z812MxdalnTxUu8SZdYLWG8ymxATgVVN/AAHF4Z71oFlRPeAcngjjXEKiiOKpH0EQnbaYPCfty4XYH0abMj/iqWIijBvb0RiIU6nMCbNa2VbCle8DbAawsZkB1Tub7PwSnQdETajobM4uwY/AfBGAE="
+   },
+   {
+    "type": "text",
+    "text": "Sim, a resposta está atrasada. Pela LGPD, a declaração clara e completa, com origem dos dados, inexistência de registro, critérios e finalidade, deve ser fornecida em até 15 dias contados da data do requerimento [lgpd-art-019-p01]. Como o pedido foi feito em 2026-11-20, o último dia era 2026-12-05, e hoje (2026-12-12) o prazo está vencido há 7 dias [lgpd-art-019-p01]. A resposta deve cobrir origem, inexistência de registro, critérios e finalidade, ressalvados os segredos comercial e industrial [lgpd-art-019-p01]. Como o titular pediu a declaração completa, a empresa deve responder o quanto antes, mesmo fora do prazo. A contagem é simplificada e não considera eventual suspensão ou interrupção, então o jurídico deve confirmá-la antes de responder ao titular."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3562,
+   "cache_read_input_tokens": 2389,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3562,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 484,
+   "output_tokens_details": {
+    "thinking_tokens": 163
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

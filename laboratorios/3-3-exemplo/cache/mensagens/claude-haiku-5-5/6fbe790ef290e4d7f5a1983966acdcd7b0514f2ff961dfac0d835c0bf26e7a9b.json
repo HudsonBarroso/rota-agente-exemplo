@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T18:14:32Z",
+ "segundos": 7.017,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzBPVkSTLAYhKZGnvbEP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "O cliente pode exigir, à sua escolha, a substituição do notebook por outro igual, a restituição imediata do valor pago com correção monetária (sem prejuízo de perdas e danos) ou o abatimento proporcional do preço, porque o vício não foi sanado no prazo máximo de trinta dias [cdc-art-018-p01]. Contado a partir de 2026-11-05, esse prazo terminou em 2026-12-05 e está vencido há 7 dias, mas a contagem é simplificada e o jurídico deve confirmar o marco inicial, que o artigo não define [cdc-art-018-p01]. Se a substituição por igual não for possível, o cliente pode aceitar outro modelo, de espécie, marca ou modelo diferentes, com complementação ou restituição da diferença de preço [cdc-art-018-p02]. O consumidor pode usar essas alternativas de imediato se a extensão do defeito comprometer o produto, diminuir seu valor ou se ele for essencial, o que precisa ser avaliado no caso concreto [cdc-art-018-p01]. Se houver convenção de prazo diferente de trinta dias, ela deve estar entre sete e cento e oitenta dias e, em contrato de adesão, ser pactuada em separado [cdc-art-018-p01]. Convém guardar o protocolo da reclamação, pois ela impede a decadência do direito de reclamar até a resposta negativa [cdc-art-026-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2947,
+   "cache_read_input_tokens": 2028,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2947,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1272,
+   "output_tokens_details": {
+    "thinking_tokens": 770
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

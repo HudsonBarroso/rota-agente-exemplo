@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T23:14:42Z",
+ "segundos": 1.581,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxgUXRuAEPM2dg8EBE52",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjgYKEAgUGAI4AUIIdGhpbmtpbmcSDEo2D2mJEIki7uOTfxoMDERlewtddddfCtcmIjCYSUsh3XtaXYbB2X+6CRX4ezVXmQC65HR9lhKrouZ63xjSqXloLjbm8sN7xh6CCGMqqwWbIPxnx2MlTKtGuYlA5O/4rie5fDbx6w23iTZROpF4nkZ4guVs43qLH9yA1fkjFOEXi6cGPGmPTgtv2Iyi4Ab4GA8BFerw6BIDEooZeT2ar74Cz3ooCSpnb6SHfSR9MpMj/HOG/ppf0XZlVDX8H9WXYWXqgYoYbZoLTOkrPeeJ0pDHz9Nojp5UF0+iXCGdBKIJ5kUuoRyv/rQPbcxUL0lEtlLGrUWkImnvso+XkGa2IeTO0cNZhH2VBg0dNHh6Q/TVlqS8uUEFa3hDi25HxQaoIznm8bbMNWHVJ8P/fk5ICv24Y0B5RVLcTiSU6colHO2+/NMwnL6CYs/SwlTi2t0z17eTfsFuuPv+NA2nd6gPiyfWGQz6ZbnbXvZp22J1P94x09i888YGnbEPWfzv8du4eD1AGxGMe6XKZ5g58O/rqdUP+xyU+wbncT+otvno47h59WZWfTMTT/+WcNhqTs41COtpxrsN3JcaqLwAjOZC/VyRH86erN0lIU5yeYcMbJL9rLAs/GYpjzWCffckMnBX6LplTnFj42cwgikVYqV/mqOnU3AB/sjOB0YRIgO3w3E+k2S9hea203Ym6gmhE75DrpEAfFFVcREtNxzW8QU2XG+D1xCuRb/FN/vZeQGCR0Q0M1lpWRqOR93rQ7a2BTVsom8Ye/xRG4RmLNT/ihPRxlydYdWEz9q8I00x9EjofjzGrP108JbcakePnamDyHujxoA48lS+ICW7z2cdar4fChjKP1E463RmXbGb7tWoWjkkEg8kgWoUJ9v+gUwIedqga4RLkU+b0OmSy7hx8Kr3PpHLBI4Yuz1ilhrldJJY192BfOdx0VCNjnbbquZICDoaEWlRFmNtvthRHuWHNqGwR7dAXSWOjdGsY7mjymsmcGW/ylhbl3PuDqnM/hgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01SB1KfUgADcf6QbjvGSd4oR",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direitos básicos do consumidor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1990,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 141,
+   "output_tokens_details": {
+    "thinking_tokens": 56
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

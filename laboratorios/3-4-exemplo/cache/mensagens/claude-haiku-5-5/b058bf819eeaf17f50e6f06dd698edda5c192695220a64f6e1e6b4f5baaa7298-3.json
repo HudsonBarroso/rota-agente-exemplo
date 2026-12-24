@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T18:43:38Z",
+ "segundos": 2.473,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7nrDPHxJEDTf6gXQF9m",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSsAgKEAgkGAI4AUIIdGhpbmtpbmcSDG1jz/Iypk187QRYtBoM1lCeJH2a9zJ0QkVMIjAQFdt7RbDferSSt1re3T7wk6W9oe5ksigrvejiNrFMaJj6Ut8Bk1D8C9iYrI7l8R4qzQchVvHv4LbCMMsMxFgI8RnXFp17smroDRJb+USoWrT4t2mB3R8dnIOrnGq1an+sY9OuawBYuUCONECrKhXcXjn4xkw6XvqqjurBHV7NyOIsh0W0sKPVCxrJAlVgzS+jDUZuhcS+TSaUPKTBkPmxk/MtK4KxJEAtcAP7xFF8HHtWaBR09YjMZivEOiUiokVaOZwDiaYvQEYRGiI6dHpUBqt9a8pjAl+3Fgxmx2amNyRX/VOC6pcgLmFvMOIQi59SuDXUvV2pnACfOjfMJJU1NWb9SBR4SnJLZxoFAvi+0j5HwCGtrhpZ3xLoM+GjwPzmIIfqCRC+kMJ3jQ47nZCreOW46rEULBil3e4G2yNN5UJ5uFRPYUTTXojL90ZrNlRUUp5hMu0ZgtblLYhZxkTprNP8DYgDy9GXeqHkw/3u7Rtgmzs1A0zdf1hCFhT3GxM+9BJUcmGaCBXWeDOWPSUMd99QhCQCXB7fqQ+iNcUwjOzPJhmd0K6faZ00dbYwp4ky9OPNHFEi+Fbevcdx629yQFZ2y4QhayJvfM1um+batPXXbOulgUKXMmEOQ8rmquXNYNg6MeBqUKjqJtpPPrRcIB5v86bLYMe5HFcqgKgPGVQ1ul9pgfTuPhPZtBmTBZpitGKinCsumTlGY5qqqTbkIeG8iEabFqT+UkDVXmmOj3rqJsCZkJc/8kFacRUmddT8I4MGyT+3uU7eBmZ/RFGoQZg1YEcz8ZNDEwSUf4ZIvitNSLbDoILxhd88PFMJdJJFOoIQYubc5o8QEHx+fV0Efu4BLtG7HahlWm0QZa4u6GXvSOKroe6gElpiwsnoPc7awfwVfPmYNKgggt08oPu12ppVZcr14dTz4a8zLWfl0pZUCl8wvgJD7Kke3CEDmxHwmx3WDSTTfbMvmKFkqwxfe1wT6KIrrJnYZ/zsdz2h4RoNcL8VGsDfVlUY4njWtV6jNF6p4AQfukz2CZIJHnv+wCLNBp4dDfziKsNv7f6+mzypAZ/FWWGl5sei+FAhw5Isb475LAz3UiRJbwM9LytVMIJfbavffpq60hd8YXHWmM9u76lyI0NhO3Nffd2l75KmxmBVpPDIt4TEOqQT+Uh4B/kC2Q9W/QUXbKn6+1mRPCpQ6LCN9w9FnAPXEd24wt3MIhqO5cYj98YNnUpQVWuCSFyW0vBlOH0SDTJpiwR3Z1AXH1Q1Ig8qIuk4YbNBfcF5UuBDirlUgvaGvGwvsIvLNJnihh8eEfoH+smPUymGw2LISS6SXId6SjQagURE9Ov5FNtfyamj5IASE2Ro5sH/GAE="
+   },
+   {
+    "type": "text",
+    "text": "Sim, o prazo está aberto. O direito de desistir vale para compras feitas fora do estabelecimento, como por telefone, e o prazo de 7 dias corre a partir da assinatura ou do recebimento do produto, não da data do pedido [cdc-art-049-p01]. Como a entrega foi em 2026-12-08, a contagem começa nessa data e o último dia é 2026-12-15 [cdc-art-049-p01]. Hoje (2026-12-12) restam 3 dias. Se o cliente desistir, os valores pagos devem ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. A contagem é simplificada (dias corridos, sem tratar feriados ou suspensões), então vale confirmar com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 389,
+   "cache_read_input_tokens": 4804,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 389,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 395,
+   "output_tokens_details": {
+    "thinking_tokens": 116
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

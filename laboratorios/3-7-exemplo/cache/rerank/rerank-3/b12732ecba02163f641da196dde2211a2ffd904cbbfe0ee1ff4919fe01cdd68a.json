@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "responsabilidade do fornecedor por dano causado ao consumidor, indenização",
+ "ids": [
+  "cdc-art-025-p01",
+  "cdc-art-014-p01",
+  "cdc-art-051-p01",
+  "cdc-art-023-p01",
+  "cdc-art-101-p01",
+  "lgpd-art-042-p01",
+  "cdc-art-095-p01",
+  "cdc-art-013-p01",
+  "cdc-art-018-p02",
+  "cdc-art-100-p01",
+  "cdc-art-019-p01",
+  "cdc-art-020-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-034-p01",
+  "cdc-art-012-p01",
+  "cdc-art-054d-p01",
+  "cdc-art-051-p02",
+  "cdc-art-018-p01",
+  "cdc-art-054g-p02",
+  "cdc-art-035-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8451686501502991,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7893050909042358,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.7350568175315857,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6499112248420715,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.6385737657546997,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.62017422914505,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.6189504265785217,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6019808053970337,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5991982817649841,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.565311849117279,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5601881742477417,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5541595816612244,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5420767068862915,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5369250774383545,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.533044159412384,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.529504120349884,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4813433885574341,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4395417273044586,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3895082175731659,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.33748388290405273,
+   "index": 12
+  }
+ ],
+ "tokens": 4705,
+ "segundos": 21.055,
+ "quando": "2026-12-22T23:15:42Z"
+}

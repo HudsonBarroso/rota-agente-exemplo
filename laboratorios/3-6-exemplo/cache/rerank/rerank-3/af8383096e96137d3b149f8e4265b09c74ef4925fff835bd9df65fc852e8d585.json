@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de arrependimento compra fora do estabelecimento internet sete dias",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-026-p01",
+  "cdc-art-053-p01",
+  "cdc-art-035-p01",
+  "cdc-art-039-p02",
+  "lgpd-art-061-p01",
+  "cdc-art-072-p01",
+  "cdc-art-077-p01",
+  "cdc-art-056-p01",
+  "cdc-art-074-p01",
+  "cdc-art-020-p01",
+  "cdc-art-118-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-045-p01",
+  "cdc-art-039-p01",
+  "lgpd-art-055k-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.886026918888092,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4952912926673889,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4849221408367157,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.42065757513046265,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4107195734977722,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4016967713832855,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3689686059951782,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.34453055262565613,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3302067220211029,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.32095959782600403,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3192945420742035,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.29426607489585876,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.29209616780281067,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.280802458524704,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.2625596821308136,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.25222623348236084,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2504909336566925,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.24486517906188965,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2447451800107956,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.24346233904361725,
+   "index": 19
+  }
+ ],
+ "tokens": 4286,
+ "segundos": 21.252,
+ "quando": "2026-12-22T18:07:47Z"
+}

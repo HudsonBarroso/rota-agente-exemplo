@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:29:37Z",
+ "segundos": 3.12,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKQ5gcCQ44NhjQ3WrNB",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQShwoKEAgkGAI4AUIIdGhpbmtpbmcSDFf4Kfwr3Su2yIcX2xoMirnvJdZe8PZ213qOIjDrvG+yyHx4OKoh2xyI+QUFVDxu/u19xkmiZ2+TO9H2Cjy23Th6hN0ZKnaYBsCEZ/wqpAmjE6ib/B9MEJoN01xpl7p6/n8uF1dfJ7KkymYgnTURyxearx84dzlGLQ4WFgeTrgXwyxZndIOptQBhXU/XQrFmNboYAOrlinDyn0M/l0z1ZzsbLkcr7XXOqqaXn+0BU9ZJ6L5biyq04z/qLUEzt+eVfLocdgatFveGxcoFTpipNZ7BExMbCS7IqR4jNRK6p7g5Vf7hK0JLcKHyCOW5AWY5xYELJeaPshqpDyQAr2pVtDtuVcJ+qTr6fluqmXk2Roq2kDcSBtt6rA6YvOwxOpGykeWOsxLnWpt5gv/dnWbshmzxOQNuqas3emniRsYIJ2jAFH0//SDjKJkC+7VimrWdD5rNAD03tpkjZVLkVkuw7jqfE7QW+6666IOchfkSJ2Z1/Cuf/HNKwrPSZRSDwNHtpAhClUR9gGZT8dMcKJq3GoGdXJFXp9Flpekh1UAPot77YF1LXKTd2dzUPA2PItG/O1pjGPE7JB7LZQXtcqWsygusncyiB8EkgkyVIMqIhTyj1+pSYaAxqT3k/jfKYwLo1dPc8R5aVnPFnwdkUZND0qq977NODvJGQmyOm2ud+Ngzg3NxHnu0lFT5Dg9/68r+OJ96HspuKAH/R1jeXbHqVBf4CPw3+lxZmwiqzGX6hbTrQQe26fR/iD5Qu4qbi0yXNs/qi2RmXwMby6t+PuCVr3BdhDaJ7eULVv3NOAEvSLgOZaK0KHeTGAzQuR44SNN2bMM7pfvmzQj94mR2MGLyaICLbu6LF9M8VexrLeS3Scu1WYVhxOt5Q/s2KK1Kz71vdU3/XP2k4OH0KFXsQrawz5B6HQzwXfI/OgTPdD1JWPPGnenSAaXKdc1X8PO/DriiP5BZQsfYgPws9440v2hGAcUv3YNdxHsDZFLaVPZAfRj5jvCeYzxvWeouHJOoiRptK3W4NVakTABd5q7sAAy1IE9TIQbrKnwSZQIlT9hKD9gvYskS5Ux78snlTsJckXIQlzBMjIH88CGmRLH0s58Ss38P9OjJUf/VOecxgrQzrkxFISZ7ODeWTXQYOICrq6HSavnwzFFDGLB8GgweUzqWzH6sZ2LFYKGpdzM1qQ1ivFRKngp1zhTc2Z82vs+TBjfWwa9W3ulkH8IPfnlkDyFmqstjrpmEhJgNv7j62kgk/Z3PjyitMNr10kJEx6pE8VHocLbMcJlzZZ+Z9yH8nRKeqxGUEc8IJtGBvSEO2ALV9sl2TVBLUkPFEbGhyi7Xjd/PW7fMZmglQXIZ7NdnxjNNA4aqkMTsyMpydQvmbTMFihTrBMa8k6d7ZM/3+3SuRTqrdci4j1AlWHEBCb5u5gEVoPNwypVqA/ZU9UEnYCPmx0gpX3bLJZfvDTp0oF+JPEbXpwI+V73oCHKesfEHkVE2qxYQ5ln7+2vFK7cwJ8eOWxKaVjd+8VMO4ml28yilf19i9LTlbbK+vHSUe/b6iCCSe9HIk8vGIpb5wRxTDLHSklxdoz+kou8j8Dtw93rjsFK1uYyet7f0nFqjoEPS+VX12Oy+ItG8kBTN9qJsF9t0VVqtxyCRVd/PyPF4pzNn4CPdyS0knlpN/JI4//uj3nEJrKonbZAYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Sim, o cliente pode desistir: a compra feita fora do estabelecimento permite desistir em 7 dias a contar do recebimento do produto [cdc-art-049-p01]. Contado a partir do recebimento em 2026-12-09, o prazo vai até 2026-12-16 e está aberto, com 4 dias restantes na data de hoje [cdc-art-049-p01]. Os valores pagos durante o prazo de reflexão devem ser devolvidos de imediato e monetariamente atualizados [cdc-art-049-p01]. O texto manda devolver \"os valores eventualmente pagos, a qualquer título\", o que em tese inclui o frete, mas a lei não cita o frete expressamente, então confirme com o jurídico antes de afirmar isso ao cliente [cdc-art-049-p01]. A contagem é simplificada e não substitui orientação jurídica."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2913,
+   "cache_read_input_tokens": 2376,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2913,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 499,
+   "output_tokens_details": {
+    "thinking_tokens": 196
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

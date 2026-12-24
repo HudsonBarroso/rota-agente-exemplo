@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:33:16Z",
+ "segundos": 1.69,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKgJsKE4zKhebntxwEA",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjwcKEAgkGAI4AUIIdGhpbmtpbmcSDPVJOtT5hwHjUbP4phoMOYuWuFkPpfo+FncQIjDvm3bC+Z3io8JK0r0sIzYQ3HaDzjb1wCyvoHw96fzOEcWKW1CdP+k+scf6BJ5NB2sqrAZEITFbrrsQJfn3dTuygbjVQV8jN0KQFp3jmS2fM15AaNwsjRFIQ0hDilJePhRtjETverkjapw5UKOecLmbJnMK8DV39sTad/+gA9juPgq8dTTZUE+xBYwj0azviuFszEOhSQ3aIUXipnxuI7GCJbTx2416hUV58bTzkmP5XeX2A7qb03t7Re8cs4sF6qUhlaxNQuJ+kwXGDmzHJq+UZproqRvlnu+fleEt6uRhJOz3Za0c6awso9GheswuRz8JXQjYJUqVlNa1xV+z48nM19uzo3TV0ATg0eB++rIDr7Dn19co3WToUFbxAH9tJy29aCOKtwK5qCsrsm2ZFpyQmzOb+Acc5ckNWfdKNsFXiZcI8Vq+8MQS4pxfZ3rrwy4vu9aiP/1ZDQ7I3zP92eoh4EPqFiFEsoH+gcOHZMdsL09/ziR2Yv1RMhPQI+KUgIUNU3bDhRKgTMsvMy/5J12hpG/W0v9uai6tFEtTjY1fnzxHgebGD888oFjUpVr4sY76IkbgTpNqKdWjBBh9eysGDM+yG3MbjGpuzIyVS9y9dttT1UqwnBer/lHq2YxJX7L8qNxrMqndRyr0lQdpbUA9LwY+/AaUuNVGL7tdDkL1qG8CAb9jarmWxgaRnBKDiogj68Y2PCxUl9I1Y009rDd19R2pghVEKtTA8ce1l0rmKlpnccXrFzbhT9V/mVnMWPfTQFiHGLYfh4J+em0qxN0f2bGbzmK8ExL1Cg0mLuz8o66qToyFuJ96GXkTmds91lTGW37BNF/fiKYvVUCOlMiTHKazaM6D79EHfYPA8B/rnFx8brC5icgP4tqY61Cy58usAROOj/NRlYM7hJTKhyKLFqZq4I3byv8Ij9JtZRrYSNLMTQuwyEOm3qPcqQvMOBLtZldJ8v6nmxikhJdTGGNwTNK423pLIH68VZQtp0mvVhqwqXX8KmANv2S8tHe+rNO7AR1E9bneGJHlrFPRbGdCe62BqN4NdFIXAKSVamC4aek/ROufc09eK1PiV+DOF/17lNE4if8mpSZTPVrfcCTs46KNUltQckTn2ihTKsWSs5KmNVt2oFZNa7RH37nBtBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_017ZF8cS11CmXZjRQMhup8Bh",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "extravio de bagagem prazo para devolver ou indenizar o consumidor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01N1jJgGK15ivCo7wV4DTfmH",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo para o fornecedor sanar vício do produto ou serviço e substituir ou restituir valor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 138,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 138,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 289,
+   "output_tokens_details": {
+    "thinking_tokens": 85
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:43:35Z",
+ "segundos": 1.918,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLTypcSieE1pLFxQQbP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS0gcKEAgkGAI4AUIIdGhpbmtpbmcSDLPCbMXtB7ydb+uWqxoMa7pbQSmRWnQIFLRUIjB6GFtEJn6eDMOSiY0k1mTKPTpcYDH5FOeQh9IbvulIyRqnjqoKn7hm4FDkn2H5bZIq7wbuSXdekPa5PqDvmpa++H/aRa9kVrFQ0aX+w4atbcMZ5ZCBg+oIH+CROBAWFsDSOZ0cASFBPsIk2W4QxDdm9eNbBCFQzieKD4/aK8tU0kITX4luTtFyCMh8RMDAYffTBEqR9AtVFxbEz+UoojIYR9Kn/FtNAJjrPgYljCjtDk8iQAcXgIvQF8c5u0qf6wMUMzzsU7RTSbGbkiq6ozCwqgEETTHMI5BbqUKj3X7zcqT8pmH52jFh6ggGSzq7Zxj4gbhha+2qHS3uv0DRMQ7jNDdr1+WzD842tCMXcKgqfs/Nb56Ebtax+8jE9PWuqREKowAAcypI6sTgnf7wlbUsfhCal4Dfe9VOyN8AKtLhRhulCit8wY1IavDKTMQjdkErHNxECMg6f9NqoiMwHR/HrEVSNSrKO41++xVlyzIZc+Cq+qsd2FSAare3BaMYiF4Yqnk1GX1XRhQPtPMaxG+fRq70GuccBcb5DVkJ8zMPU87wqWqjav1PNXmx6k8BxFgnNDuoomiqew3DCGK+Fsl1nf1RLl7Cdb9YcHOJctooUdEd6SItatmiujWMouY5AzDiwK71l9sPnyf3Frp1vwyHqHt+jaAYAukAZkuqhjmSdGiyufKW9aq/9+53uLSWkR8++qU8bIBmkFbNn6Kv6uc/FmvaSpsK88bkndlbsn7qmpPD7ss7cDq/n/4IEul/EEchDJDiZcFrfXJ9ycYSIr6co/KUeH3KvAcbJ2iefZKanEDbHh/4ijT5Tsu04RgQK7n2joJ1UFgfRxY2jxjCtwgBDLrp6S5dmYZwa75Rntu78UaQvSSHpyA9Jkn6Zrlkg7xaGyJDNzVbW9jcvZYG/gGiJQXruubRtXNVFHJrUHktgHdkk4elN/g3ktcywBhtdkeZKCLJiM3s0nzluM2A+miYE7Q+EePfsl25GShAWheloVa4+dsc7TSxIpagfTr6czQts+CVXEUYeXFrwg3nElIsTQ74XkvWzEKytJvOhcmKkQpa8aoIiWVGBrZ0HyRh7aS8id67ZcbhXAm3Zjaog/CqTrZhL/mzhc7jHvjpX6RoRC2+X6WWMS0TyTUgItfYJiw5wqJJ4g3buMnCbtJKTWUuio2iUkKod6quMBSeERlAccaO9fDW1xae6Zq9F97EjFa+unl9Ik4k0KkIoQlC9Mq9mjIYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01WwCZcX3NyWooSFv1ZZBcHw",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "orçamento prévio serviço sem autorização do consumidor cobrança conserto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_015qUuGhGpGcpiniWLABz3ej",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "fornecedor não pode exigir vantagem manifestamente excessiva ou prestar serviço sem solicitação prévia",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 124,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 124,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 334,
+   "output_tokens_details": {
+    "thinking_tokens": 122
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

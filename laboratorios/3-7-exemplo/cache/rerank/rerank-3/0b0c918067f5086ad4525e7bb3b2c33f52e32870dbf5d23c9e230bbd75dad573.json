@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "comunicação à autoridade nacional e ao titular incidente de segurança dados pessoais",
+ "ids": [
+  "lgpd-art-048-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-032-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-038-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-005-p03",
+  "lgpd-art-041-p01",
+  "lgpd-art-019-p01",
+  "lgpd-art-004-p02",
+  "lgpd-art-018-p01",
+  "lgpd-art-033-p02",
+  "lgpd-art-046-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9412341117858887,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.733985424041748,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6489439010620117,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.6207872033119202,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5934883952140808,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5926527380943298,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.5892521739006042,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.580053448677063,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.539413332939148,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5357568860054016,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5319288969039917,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.5256261229515076,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.525059700012207,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5245252251625061,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.5174648761749268,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5104326605796814,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4925067722797394,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.48523005843162537,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.47086119651794434,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4420948326587677,
+   "index": 4
+  }
+ ],
+ "tokens": 4712,
+ "segundos": 20.968,
+ "quando": "2026-12-22T22:44:44Z"
+}

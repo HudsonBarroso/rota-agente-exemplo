@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "responsabilidade do controlador por dano causado ao titular em tratamento de dados indenização",
+ "ids": [
+  "lgpd-art-042-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-010-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-045-p01",
+  "lgpd-art-050-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-008-p01",
+  "cdc-art-025-p01",
+  "lgpd-art-048-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-100-p01",
+  "lgpd-art-006-p02",
+  "lgpd-art-007-p01",
+  "lgpd-art-022-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9363388419151306,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7939651012420654,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6314711570739746,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.594342052936554,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5933622717857361,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5472827553749084,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5445287823677063,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.522585391998291,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.49798670411109924,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4824329614639282,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4729880690574646,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4607439637184143,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.451605886220932,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.44965437054634094,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4458908140659332,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.44217053055763245,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.40546339750289917,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4014289677143097,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3939812481403351,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.36387547850608826,
+   "index": 15
+  }
+ ],
+ "tokens": 5320,
+ "segundos": 20.763,
+ "quando": "2026-12-16T00:12:25Z"
+}

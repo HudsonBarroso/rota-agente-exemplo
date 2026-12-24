@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O celular do cliente foi para o conserto e o fornecedor não resolveu o defeito no prazo. O cliente escolheu trocar por outro aparelho, mas a loja diz que não tem mais esse modelo. Quais as opções dele?",
+ "ids": [
+  "cdc-art-018-p02",
+  "cdc-art-026-p01",
+  "cdc-art-035-p01",
+  "cdc-art-019-p01",
+  "cdc-art-014-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-050-p01",
+  "cdc-art-012-p01",
+  "cdc-art-020-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-021-p01",
+  "lgpd-art-044-p01",
+  "cdc-art-032-p01",
+  "cdc-art-080-p01",
+  "cdc-art-044-p01",
+  "cdc-art-070-p01",
+  "lgpd-art-017-p01",
+  "cdc-art-049-p01",
+  "cdc-art-051-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7312871813774109,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.6868586540222168,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6567728519439697,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5474806427955627,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4856449365615845,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4816480576992035,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4609578251838684,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4267800748348236,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4264476001262665,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.425112247467041,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.41320887207984924,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4097956120967865,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.39974677562713623,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.38535597920417786,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.38371607661247253,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.37684279680252075,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3076495826244354,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2993762791156769,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2669160068035126,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2642914652824402,
+   "index": 17
+  }
+ ],
+ "tokens": 5067,
+ "segundos": 20.988,
+ "quando": "2026-12-12T22:38:10Z"
+}

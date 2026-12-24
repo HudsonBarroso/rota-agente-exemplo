@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-22T18:35:24Z",
+ "segundos": 2.17,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHFGPi8qtjhxek32QZgc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "{\"resposta\": \"Pela regra supletiva do CDC, o valor orçado tem validade de dez dias contados do recebimento pelo consumidor, salvo estipulação em contrário [cdc-art-040-p01]. Como a oficina entregou o orçamento em 2026-11-30 e não escreveu nada sobre validade, o prazo terminou em 2026-12-10 e já está vencido na data de hoje, 2026-12-12, de modo que a oficina não está obrigada, por essa regra, a manter o valor. Ainda assim, a oficina pode aceitar a aprovação e manter o preço por negociação, e uma vez aprovado pelo consumidor o orçamento obriga as partes e só pode ser alterado por livre negociação [cdc-art-040-p01]. Também é vedado executar serviços sem prévio orçamento e autorização expressa do consumidor [cdc-art-039-p01]. Vale confirmar com a oficina se houve alguma estipulação em contrário sobre validade, pois ela afasta o prazo legal.\", \"encontrou\": true}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 349,
+   "cache_read_input_tokens": 5338,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 349,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 367,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

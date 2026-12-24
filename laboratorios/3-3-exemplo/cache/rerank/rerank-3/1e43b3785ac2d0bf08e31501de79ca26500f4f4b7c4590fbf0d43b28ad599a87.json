@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "orçamento validade prazo dez dias conserto",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-026-p01",
+  "cdc-art-049-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-027-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-031-p01",
+  "cdc-art-070-p01",
+  "cdc-art-021-p01",
+  "cdc-art-050-p01",
+  "cdc-art-104-p01",
+  "cdc-art-077-p01",
+  "cdc-art-020-p01",
+  "cdc-art-118-p01",
+  "cdc-art-074-p01",
+  "lgpd-art-055l-p01",
+  "cdc-art-024-p01",
+  "cdc-art-114-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8642998933792114,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4462049603462219,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4284859895706177,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.41109177470207214,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3818992078304291,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3519255518913269,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.35159963369369507,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3468058109283447,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3396502435207367,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.33445197343826294,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3119811415672302,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3089412748813629,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2923484444618225,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2741807997226715,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.27251556515693665,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2627335786819458,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2584550678730011,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2527192533016205,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.24895711243152618,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.24448947608470917,
+   "index": 13
+  }
+ ],
+ "tokens": 3628,
+ "segundos": 21.007,
+ "quando": "2026-12-13T18:13:43Z"
+}

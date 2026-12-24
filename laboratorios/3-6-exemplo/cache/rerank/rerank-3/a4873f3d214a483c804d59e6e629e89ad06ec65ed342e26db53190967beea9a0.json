@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo para devolver valor pago pelo consumidor",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-049-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-040-p01",
+  "cdc-art-042-p01",
+  "cdc-art-026-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-020-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-052-p01",
+  "cdc-art-104a-p02",
+  "lgpd-art-054-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-041-p01",
+  "cdc-art-035-p01",
+  "cdc-art-018-p02",
+  "cdc-art-079-p01",
+  "cdc-art-039-p02",
+  "cdc-art-054b-p02",
+  "cdc-art-054c-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7883614301681519,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7173290252685547,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.608661413192749,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5568533539772034,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.555161714553833,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5241132378578186,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5162269473075867,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5007427930831909,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4843631982803345,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4821404814720154,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.46824222803115845,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4518120288848877,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.449094295501709,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.41525739431381226,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3851308524608612,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3599870800971985,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3529093265533447,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3405214548110962,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3231128752231598,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2565550208091736,
+   "index": 16
+  }
+ ],
+ "tokens": 4722,
+ "segundos": 21.0,
+ "quando": "2026-12-22T19:14:17Z"
+}

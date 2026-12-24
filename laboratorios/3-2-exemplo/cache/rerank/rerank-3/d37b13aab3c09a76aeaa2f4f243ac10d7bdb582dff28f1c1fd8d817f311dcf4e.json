@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "A empresa pode guardar meus dados num servidor em outro país?",
+ "ids": [
+  "lgpd-art-034-p01",
+  "lgpd-art-003-p01",
+  "lgpd-art-033-p02",
+  "lgpd-art-005-p02",
+  "lgpd-art-018-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-033-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-061-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-014-p02",
+  "lgpd-art-019-p01",
+  "lgpd-art-014-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-044-p01",
+  "cdc-art-076-p01",
+  "lgpd-art-029-p01",
+  "lgpd-art-008-p01",
+  "lgpd-art-005-p03"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.791602373123169,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.6799971461296082,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6773242354393005,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6736223697662354,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6413946747779846,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6374236345291138,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5478387475013733,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5377461314201355,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.520357072353363,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.5029498934745789,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4870089292526245,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4642760157585144,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.45598626136779785,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.44165417551994324,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4410557150840759,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4380083382129669,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.39729541540145874,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.39540696144104004,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.358043909072876,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2806868255138397,
+   "index": 16
+  }
+ ],
+ "tokens": 4549,
+ "segundos": 0.431,
+ "quando": "2026-12-11T15:28:24Z"
+}

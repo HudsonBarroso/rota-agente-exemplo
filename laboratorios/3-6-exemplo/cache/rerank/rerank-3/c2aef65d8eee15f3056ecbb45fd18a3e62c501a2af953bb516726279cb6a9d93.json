@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Uma TV foi entregue em 2026-08-20 com um risco na tela, visível desde a entrega. O cliente quer reclamar agora. Ainda pode?",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-020-p01",
+  "cdc-art-050-p01",
+  "cdc-art-014-p01",
+  "cdc-art-044-p01",
+  "cdc-art-049-p01",
+  "cdc-art-027-p01",
+  "cdc-art-018-p01",
+  "cdc-art-018-p02",
+  "lgpd-art-044-p01",
+  "cdc-art-023-p01",
+  "cdc-art-054g-p02",
+  "cdc-art-082-p01",
+  "cdc-art-025-p01",
+  "cdc-art-002-p01",
+  "cdc-art-024-p01",
+  "cdc-art-012-p01",
+  "lgpd-art-016-p01",
+  "cdc-art-021-p01",
+  "lgpd-art-062-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7721767425537109,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.668667197227478,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.667680561542511,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5656771063804626,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5600382685661316,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.5510326027870178,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5461483597755432,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5265309810638428,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5217165350914001,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5173669457435608,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.47291019558906555,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4712490439414978,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4624553918838501,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3905044198036194,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.37408140301704407,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.29849180579185486,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.29837852716445923,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2944492697715759,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.26228994131088257,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.24284009635448456,
+   "index": 19
+  }
+ ],
+ "tokens": 4150,
+ "segundos": 21.025,
+ "quando": "2026-12-22T19:17:41Z"
+}

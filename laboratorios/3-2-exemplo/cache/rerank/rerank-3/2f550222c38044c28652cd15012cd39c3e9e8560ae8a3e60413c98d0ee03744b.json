@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O notebook do cliente foi para a assistência técnica por defeito em 2026-11-05 e ainda não voltou consertado. O que ele pode exigir agora?",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-014-p01",
+  "cdc-art-026-p01",
+  "cdc-art-035-p01",
+  "cdc-art-012-p01",
+  "cdc-art-049-p01",
+  "cdc-art-011-p01",
+  "cdc-art-021-p01",
+  "lgpd-art-044-p01",
+  "cdc-art-027-p01",
+  "lgpd-art-011-p03",
+  "cdc-art-020-p01",
+  "cdc-art-082-p01",
+  "cdc-art-050-p01",
+  "cdc-art-002-p01",
+  "cdc-art-074-p01",
+  "cdc-art-025-p01",
+  "lgpd-art-055a-p01",
+  "cdc-art-024-p01",
+  "cdc-art-039-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6788206100463867,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5843981504440308,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5325347781181335,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5050420761108398,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5005990266799927,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.48422279953956604,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.48179322481155396,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.45320525765419006,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4440249800682068,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4114113748073578,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.40558895468711853,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.40422701835632324,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.35600945353507996,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3276727795600891,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.32513928413391113,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2944606840610504,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2692568004131317,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.25184765458106995,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.24375465512275696,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.24355508387088776,
+   "index": 17
+  }
+ ],
+ "tokens": 3953,
+ "segundos": 20.968,
+ "quando": "2026-12-12T23:07:35Z"
+}

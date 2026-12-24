@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "cadastro de consumidores inadimplentes prazo de cinco anos correção de informações inexatas",
+ "ids": [
+  "cdc-art-043-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-104b-p01",
+  "cdc-art-073-p01",
+  "cdc-art-104a-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-042-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-027-p01",
+  "lgpd-art-055d-p01",
+  "cdc-art-104c-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-064-p01",
+  "cdc-art-038-p01",
+  "cdc-art-072-p01",
+  "cdc-art-031-p01",
+  "cdc-art-044-p01",
+  "cdc-art-004-p02",
+  "cdc-art-008-p01",
+  "cdc-art-054d-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8512352108955383,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.575108528137207,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5052446126937866,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.48256972432136536,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.45603010058403015,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4353421926498413,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3846508860588074,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3845638036727905,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3707856237888336,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.366576224565506,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3636416494846344,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3521853983402252,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3362789750099182,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.33365657925605774,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.33230721950531006,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3142632246017456,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.30222976207733154,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2701563537120819,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2648586928844452,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2559107542037964,
+   "index": 12
+  }
+ ],
+ "tokens": 4728,
+ "segundos": 21.646,
+ "quando": "2026-12-22T19:28:10Z"
+}

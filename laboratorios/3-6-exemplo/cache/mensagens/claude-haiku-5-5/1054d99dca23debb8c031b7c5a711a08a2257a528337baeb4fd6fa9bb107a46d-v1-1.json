@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:43:34Z",
+ "segundos": 3.184,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLTk77aV5E3gwcMp4FD",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS0QkKEAgkGAI4AUIIdGhpbmtpbmcSDDT6lbzeBRsBizJFqhoM9eUYy8wFlbiDrIMEIjCU9PKtKd4zt/b/jiJuwPGk0Bf9caUovrYghqXvsP1yOz6I7u9kPoRDEiTDaiYlGM4q7gjeFbMjMvh700sAZ+jdUi/2Y0Bar9R+cNLADIhCvWHv+NyZ817oILVYvDKtP2FQNSID9q1D7QLnEE47nuYFzLBlEjU2gZPjJuCaX5o5ruZhKdu228R2zKZ40FJ5QgKB9MeBVKJ/OQVnGjQxDi2np81NRv7saw/MVtyZXIL3E4uxSRnfofvGu0YEtc5IOq+XSHW27viXDqRuKu6N8UnXeKKfah+5YRThinuFfs5YYqSfQ7EGLmh2b3zwmVBODXtva0Z9nPBhlkqJCZsWmd6jrX/EdGJpxvxkD3v1m4SM38unehE6KJ9PSfG+njuYUdN6tqI/tiU1N/zNDnNA8fnFhHDS95FLEoif0w4OGgV3wUsi96KDJXvLZQU9GSKjVN0tn58Joc2MkL6WY14B/hMgPsxoDzbuzfXhIQNyAVzcWVdHG/cL4zxqUu6VAxaauKSx9aVzOY1g7GKojde8rJ96iJvIbjXZmyW63lKzhrUZohY+K6Q9IX9e1S+QWYw+Vw4FiQ3WdXbGmSchRd/AbwEM+sRtGjlH8QS30cnas9f8ugW6TtNBfpHcWaCqtzNdQrL7vi18496lL57v4pb93kiR8Q6ehcaBFWnmozMH2qUgh1PkMMoDcWBJ6s0VvY/2vQ5gjMioDUM1TWiU8iN1Nz43dhtD3fM+CSJ/lJCwpCZdHViSzi1tgbW/H+i4to4xxZBJh+QXraqwl+pypgxfv6uh5JqENb361/vtkOVNHAWqlVuAieVH4hLEgbVV39JndMr6px01eDh/co/3cZYKUyLR/G5QnQKx7eTQX5+Da+P0L8JJILop2dN7r2chk8l60Xr5r5GVVDOXurrmZrJHCTZ3WN33NzIUQeLCj2zNkvdIFwzoMufJZLSgqgf6H+LtQSNV9wCOXFNzvb+yf0Bk9ukME9iuAXKT0C2An865H/+kaHScuym62ZDbLRxmzLuLq58VwV0mPcuEHJxVQJkcuSdFKvWFOJFJOzWWHTBLamKBJORdVamI9ezsg3iXjtHHV4kWeqyxrL/fELdfyzxhyLZ1lldyTeAWfYf9a6g/3ND1y3yoKI//wkWlGcJbxLZh3FV6sCc0T2lrAxzzVyekAPmvcTCB251wRXfWLWJ2Te5gA9WVjgKvfcBTaQorNHZQRC9ivIEIiV5PgRwCYbEa5lq/G3B6yItINxIvIwf332u76y0bI3ZFvbu5/oXLfD1VL4P0ed1+l7ki6kRLu7DyMhMFzNMjK1pRKQqMHJKAOsxeffeTQmfoUjJ9th9CDUveTBb4d0NZTVbocDbxlaZGK4ZCkKilkEw4JBQ87oU6z0HnOrcN+uOao9nSf2epj712xk9IoRZ6ktBEeR8sIyP1fJqZeYvPwgSZGxzEnv0oYS6CJqRV2A2VStyZhaCtPUis6AhLheH8leTw0vGF60YAsHyUV3ZxLsgApv9smxWAKtvVsWVL73T84ks3QKapwxxp6NUornMAkWiFhuYUR0Tu89uDO13RPQkgDW8M2NkppLYzeDIYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Sim, em regra a empresa deve avisar você. O art. 48 da LGPD diz que o controlador deve comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares [lgpd-art-048-p01]. A obrigação depende, portanto, de o vazamento poder causar risco ou dano relevante, e a lei prevê que a empresa pode deixar de ter essa obrigação se tiver adotado medidas técnicas que tornem os dados ininteligíveis para terceiros não autorizados [lgpd-art-048-p01]. A comunicação deve descrever, no mínimo, a natureza dos dados afetados, os titulares envolvidos, os riscos e as medidas de reversão ou mitigação [lgpd-art-048-p01]. A lei exige que a comunicação seja feita em \"prazo razoável\", conforme definido pela autoridade nacional, mas os textos consultados não trazem esse prazo, então não consigo afirmar um número de dias [lgpd-art-048-p01]. Como a data do incidente não foi informada, também não calculei nenhum prazo. Registrei o seu caso para análise de uma pessoa da equipe jurídica (protocolo ESC-32fe7ce8)."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2714,
+   "cache_read_input_tokens": 2344,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2714,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 623,
+   "output_tokens_details": {
+    "thinking_tokens": 179
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

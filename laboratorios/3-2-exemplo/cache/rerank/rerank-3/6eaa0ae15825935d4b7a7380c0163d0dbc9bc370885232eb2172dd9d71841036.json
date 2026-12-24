@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Quais são os direitos básicos do consumidor?",
+ "ids": [
+  "cdc-art-006-p01",
+  "cdc-art-004-p01",
+  "cdc-art-051-p01",
+  "cdc-art-018-p02",
+  "cdc-art-051-p03",
+  "cdc-art-117-p01",
+  "cdc-art-039-p01",
+  "cdc-art-043-p01",
+  "cdc-art-083-p01",
+  "cdc-art-004-p02",
+  "lgpd-art-009-p02",
+  "cdc-art-001-p01",
+  "cdc-art-035-p01",
+  "lgpd-art-001-p01",
+  "cdc-art-006-p02",
+  "cdc-art-028-p01",
+  "cdc-art-042-p01",
+  "cdc-art-002-p01",
+  "cdc-art-082-p01",
+  "cdc-art-014-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9411095380783081,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7289963960647583,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.7049408555030823,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7026961445808411,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.7025744318962097,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.6945768594741821,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.6805112957954407,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.6652513742446899,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.6092095971107483,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.607550323009491,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5959326028823853,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.5911864638328552,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5703515410423279,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5531260371208191,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.5298559069633484,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.509606659412384,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5045985579490662,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4625472128391266,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.43929311633110046,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3925306797027588,
+   "index": 18
+  }
+ ],
+ "tokens": 4238,
+ "segundos": 0.415,
+ "quando": "2026-12-11T15:21:40Z"
+}

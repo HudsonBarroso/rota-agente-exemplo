@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T17:57:38Z",
+ "segundos": 2.651,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzA74Z4YUAMoFrNcCxyQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSoQcKEAgUGAI4AUIIdGhpbmtpbmcSDAwQoDJcEnKSnZVF3xoMbUlN2TFGqGuxhj7MIjDjacccPs12YOL+Y4yCuG9yckiJmzlsjLsnuwJ5nFjv/pE61eXGd3EFwsV44AeGo/EqvgaKRuKBS21MjrSPnwgz2SgapdmGLxbS3QVMrFhwRHCmsRKdX7ilU9sM2vlhdSc7Od4baaovDbQxLSY2FzGWUcRLxLkjpIXMns/D+iKknTyQwECh7Q87eMIU3Mi4QSrdq0LnIujH73unA0QTnLRePqaZqeztAFxXh+GxZG7qCBXzs/FrV/AIWEMcGdxIGdY+mEAo4is2XW0YjsVq0LAWxPDHQmjLYWlcIP8yLvfoib2MZUvzji/Wbbd85M1+LS+9OSNhcR3N2J0HSJ5Ydz3scfMVoZmg8E6VjIml/ak+BxI+PlUYvir1h67OUsn2FuDXXfumiXJ90T3F0ww2KRwR7U6ueBTXheQvj4q950YwstM6TS69z+mVA3yqpJTdbZmlXDL71WBQtMzf7GIaa93cwaLwLAC1vW/2V+uOX5AAz7UKQY9pPvebhzAkcXtQBC75BKkUmod36qgUvgNd2aWLp29nOUaGb6Fin3maPSL3EVWOrftYQ+de1IflMWrmgyqYmRr5bUuyoRw4e++VuBsOhyEdK2f51d7L3gS59rftAaeCzENsXywsBedCPpzGV7b+C8bo6ZXWNOkoS9ZdIekDJwNDBzUAwoigY9eIQ0eLyswEAjzK5RoA8Gw6YbT4iVfD3e3Sd4MgiEJk4oYiYNWo7fpwvtyFI/MNgBA/QzpEpDOXLxtkZVkiARcx8D0MA3hor+B+3VY8C+/hK76iziAtQLK0hOo5ZQsR0GTG9lKhAF+jQO8niLN6RW9P5HlD/V1KPN4NiPOM1ZZaGcj2b9SvmYcQwNpXZnQx96OIBCpNLdIU/LbHpPzs76QqPkx/vryVfYi/QpzPmAbt7Lm0gsN74140XTFjBivpQl8X4apIIGc3M2lg4E3XdJTGZzkwQnMZHfkcXsGki0tOqqTK96lp+DdFIdPNsYQ4Wayq2hW5yoE3j6Vwukj8ZVyapPDGQ0QbQbuKgFIjIkNig8ugOdYZaitpG9leWzZ3KGqYn/KSH4S3nrXmpqtDssLl0VJKs9K3wa3b9yw4WAChVjG1x3aYLMnLBtns2zUOoWq8XrLaFMlIZ7anDOnU5K2MBogxYMLOrCv4DO9gGZWDVSX1cExcchgB"
+   },
+   {
+    "type": "text",
+    "text": "Sim, ele ainda pode reclamar. Como a geladeira é um produto durável, o direito de reclamar de vício aparente vale por 90 dias, contados da entrega efetiva [cdc-art-026-p01]. A entrega foi em 2026-10-01, e o prazo termina em 2026-12-30. Hoje é 2026-12-12, e restam 18 dias [cdc-art-026-p01]. A reclamação feita dentro do prazo ao fornecedor, até a resposta negativa, suspende a decadência [cdc-art-026-p01]. Se o vício não for sanado em 30 dias, o cliente pode escolher substituição, restituição da quantia paga ou abatimento proporcional do preço [cdc-art-018-p01]. A classificação de \"durável\" é nossa e a contagem é simplificada, então confirme com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2843,
+   "cache_read_input_tokens": 2041,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2843,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "thinking_tokens": 74
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

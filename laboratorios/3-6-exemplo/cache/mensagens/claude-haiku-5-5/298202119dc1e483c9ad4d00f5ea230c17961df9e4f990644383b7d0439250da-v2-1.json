@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T18:17:11Z",
+ "segundos": 3.09,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHDskjv36vmrTcZ4TT8U",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSlQkKEAgkGAI4AUIIdGhpbmtpbmcSDLAs11S+TPoTKUCptRoM2HyuBTwfExZkXzZcIjATBX4LjeBvFsDFD7zCN7wWZq2W+f5ReuL1D47J8gk2qdPf4KXhdoUMPFTnkKnVebcqsgjtgUhs3dE2ekI7/8/As+7EEXV/wHIuDrceyex09H2yErh4/QB6kzv7rquGuHCVKibN6Edc8LBW8JMCeYasVqNg99Ck2aSXt/20pHMJFpZ2cK9kaobJwlvWGP/cEQfbXNDp2It9zdN4IbmsTPzpwpQefDNGBM05q1vj0WGOflYIMg2rvE+I2Mfj+PdEgv7SE8qmUUJf7mOobfYQ6Dz0u2XyUo/Ack00xCnCV5/TG0WvhUn4ACn7MUbU/HJP++/OnTi6yhg+IJxqBtN7PcvlSIw9UL6kyhcn9Fkk0KEUuo/b3TpXeVz9QhMoDfgLvfldsMjNIhRdpDMDgKUY76Ls9k+k83RvPI6r9GrcUeeJKSPtm3xgPkYGKzgubXXiICZJbJE9H9eX4ZLxEcoGeRXcNPBVqR6w8koENwhV49JGWkOW+DZFAVP0WaLIcDC2Y1o8+TIwKxKfwyjYs1UegB7p9RgUbpjygTNhDbBLG0+7wKEQUVTO3ke5LnjdrF6pxExtz8Z8Epen46U7akj1kh5EvRZUwSBQOy29f8NB7w0nIrO+ycc8aMnwqfL8Ix/efPLC+zMcEKPfiR7IZG0lQDiQmnCJPfaQEHHmGgBCF2mB6GYTu9cAfur0w/YBuHm1jqYByudLqNDUSxKMiAfGEiP1mWxoP2czEPrmy1xMsrafF1CL+n9ZYUDnJ6w1Kflboy56507GqP7o6ol5ixM3G5hLiD5Oy5wXc7ji7D+2VbBr2oj9KFZ0T8MYRIAmobg12BcrT+raW+4TKpxW6hUiiNaE2oSgwkPo98MS9ACiGDTJKJ0gij3vtSwF9giPqe1yUUB+9oDd9cTY7/RcNHaOlryZuuulItg25+DFs5oEryuzOhEfyytG30xLFxOqvEg6+G0gWf7c1QxD9e/U1YojHphuqEOj2zeSdcV0fo+0JBBLo3YWm0X34XhC6u1+eD0g9SZ0KBHfSWemFWk8NL2JSXPyVxWVf+ashT+WLKso6uiF2ReriwhIqpBAi7RUjOCd+m57p8RM447QkR+KVpgnlqXsM3haCqDQXxJY7yEl2iD8CRdokYV4sJEPJ0vxZEUX40SEGod4L8cr72uHBQyqDLUHWA2+iR4Vi2yYwc4XGLYq6nbsTzmsQ9lByT2vp1/153rx7sA0VSJkEgoaerCBKskooy/HIFZX56KbYDPKFxKZQ7xXXDczRIB1mETrkwMS2sU30+vCzeEVnmrMln/3yreNN5Fkpor39NPpgJuXxJoYJf73uPeBqLWIu+SQPi15FNiet+gWoZUpkDzq7x4V8qIjSpnKfApv93Pn7rtEBLRYU79irp20NwawjrQOeQyKS6zXHKpwkQFWviuhTIw4JAl0gjAArbWy/7lwlrjTj5xD0WuxkEgDuLUoKqpzgWhz6kkoEvcPyytJHIDA29/EPEly29wHaJIYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "{\"resposta\": \"As leis consultadas (CDC e LGPD) não tratam de caução em aluguel de salão de festas de condomínio, e não encontrei nelas um prazo para devolução desse valor. O trecho mais próximo é o parágrafo único do art. 49, que manda devolver de imediato os valores pagos quando o consumidor desiste de contrato feito fora do estabelecimento comercial, mas ele se refere ao prazo de reflexão de 7 dias e não se aplica a esse caso [cdc-art-049-p01]. Para responder com segurança, é preciso consultar o regulamento interno do condomínio, o contrato de locação do salão ou a legislação específica sobre condomínios, que estão fora do corpus consultado. Se houver dados sobre a data do pagamento e a data do evento, é possível verificar outros prazos, mas não o da caução em si.\", \"encontrou\": false}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3786,
+   "cache_read_input_tokens": 2731,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3786,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 456,
+   "output_tokens_details": {
+    "thinking_tokens": 147
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

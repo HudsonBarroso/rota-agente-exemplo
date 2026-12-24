@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-13T18:00:35Z",
+ "segundos": 2.047,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAL6fBGdCjgnRgX7Sy3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "Se a lavagem tivesse terminado em 2026-11-20, o prazo de 30 dias do art. 26, I, do CDC iria até 2026-12-20 e ainda estaria aberto hoje, com 8 dias restantes [cdc-art-026-p01]. A contagem começa no término da execução do serviço [cdc-art-026-p01]. Por isso, o cliente deveria fazer a reclamação até essa data, e uma reclamação feita antes e não respondida de forma negativa também conta para impedir a decadência [cdc-art-026-p01]. Esta é uma contagem simplificada, então confirme com o jurídico antes de orientar o cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 404,
+   "cache_read_input_tokens": 7522,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 404,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 228,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "acordo ou transação entre controlador e titular para resolver reclamação ou dano por tratamento de dados",
+ "ids": [
+  "lgpd-art-042-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-055j-p01",
+  "lgpd-art-010-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-008-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-036-p01",
+  "lgpd-art-007-p01",
+  "lgpd-art-050-p01",
+  "lgpd-art-020-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-022-p01",
+  "lgpd-art-048-p01",
+  "lgpd-art-045-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6606250405311584,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5837833285331726,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5675640106201172,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5249729752540588,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5158379673957825,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5108752250671387,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.48352837562561035,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.47488608956336975,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.46397557854652405,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.45446717739105225,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.44484812021255493,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.44267743825912476,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4369989037513733,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.41797974705696106,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4021557867527008,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.39987263083457947,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3961159586906433,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3799870014190674,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3621014654636383,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.34584683179855347,
+   "index": 19
+  }
+ ],
+ "tokens": 6045,
+ "segundos": 20.798,
+ "quando": "2026-12-12T22:46:35Z"
+}

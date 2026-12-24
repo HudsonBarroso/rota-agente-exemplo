@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "venda casada cobrança de serviço não solicitado vantagem excessiva",
+ "ids": [
+  "cdc-art-039-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-042-p01",
+  "cdc-art-053-p01",
+  "cdc-art-039-p02",
+  "cdc-art-054b-p02",
+  "cdc-art-054g-p01",
+  "cdc-art-033-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-041-p01",
+  "cdc-art-051-p02",
+  "cdc-art-071-p01",
+  "lgpd-art-055l-p01",
+  "cdc-art-040-p01",
+  "cdc-art-052-p01",
+  "cdc-art-051-p01",
+  "cdc-art-075-p01",
+  "cdc-art-107-p01",
+  "cdc-art-020-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7475237250328064,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5361700654029846,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5068787932395935,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4418777823448181,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4281040132045746,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.42694076895713806,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4239630699157715,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4026961326599121,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3885592520236969,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.38173750042915344,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3779837191104889,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.37385863065719604,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.36466506123542786,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.33659887313842773,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3354235291481018,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3340500593185425,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3274971544742584,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3144662380218506,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.30236637592315674,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.24845506250858307,
+   "index": 13
+  }
+ ],
+ "tokens": 4492,
+ "segundos": 21.055,
+ "quando": "2026-12-17T18:50:34Z"
+}

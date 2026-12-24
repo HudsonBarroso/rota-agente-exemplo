@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-049-p01\",\"lgpd-art-008-p01\",\"lgpd-art-018-p01\",\"lgpd-art-018-p02\",\"lgpd-art-015-p01\"],\"resposta\":\"Desistência no prazo: o CDC (art. 49) prevê que o consumidor pode desistir do contrato em 7 dias contados da assinatura ou do recebimento, quando a contratação ocorrer fora do estabelecimento comercial, e que os valores pagos devem ser devolvidos de imediato, monetariamente atualizados. Revogação do consentimento: o consentimento pode ser revogado a qualquer momento, por procedimento gratuito e facilitado (LGPD, art. 8º, § 5º), e o titular pode pedir a eliminação dos dados tratados com seu consentimento (LGPD, art. 18, VI). Após a revogação, o término do tratamento ocorre nas hipóteses do art. 15, III (comunicação do titular, inclusive no exercício da revogação). As fatias não tratam de forma específica da continuidade do envio de ofertas após a revogação, nem de prazos para atender o pedido, por isso essa parte não ficou respondida.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4896,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 416,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 2.137,
+ "tentativas": 1,
+ "quando": "2026-12-22T19:21:07Z"
+}

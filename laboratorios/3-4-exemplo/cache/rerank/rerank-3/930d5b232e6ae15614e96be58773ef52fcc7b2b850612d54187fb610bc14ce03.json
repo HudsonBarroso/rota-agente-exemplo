@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "acordo ou transação entre controlador e titular para solucionar reclamação ou reparar dano",
+ "ids": [
+  "lgpd-art-042-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-091-p01",
+  "lgpd-art-035-p02",
+  "lgpd-art-041-p01",
+  "cdc-art-025-p01",
+  "lgpd-art-044-p01",
+  "cdc-art-113-p01",
+  "lgpd-art-033-p01",
+  "cdc-art-027-p01",
+  "lgpd-art-055j-p01",
+  "cdc-art-095-p01",
+  "lgpd-art-009-p01",
+  "cdc-art-033-p01",
+  "cdc-art-104c-p01",
+  "cdc-art-007-p01",
+  "lgpd-art-043-p01",
+  "cdc-art-104a-p02",
+  "lgpd-art-048-p01",
+  "cdc-art-100-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.5985263586044312,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5152318477630615,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4992929697036743,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4750559329986572,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4607603847980499,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.40280061960220337,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.39198794960975647,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3759056627750397,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.36620602011680603,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.36433330178260803,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3552021086215973,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.34205931425094604,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3364689350128174,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3328578472137451,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3201296031475067,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3181270956993103,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3165029287338257,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.31338760256767273,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3107190728187561,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.24543382227420807,
+   "index": 13
+  }
+ ],
+ "tokens": 4664,
+ "segundos": 20.995,
+ "quando": "2026-12-17T18:34:54Z"
+}

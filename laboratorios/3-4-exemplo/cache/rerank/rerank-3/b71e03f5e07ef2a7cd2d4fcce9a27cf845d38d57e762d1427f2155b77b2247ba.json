@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "taxa de conveniência ingressos percentual máximo cobrança",
+ "ids": [
+  "cdc-art-039-p02",
+  "cdc-art-052-p01",
+  "cdc-art-042-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-079-p01",
+  "cdc-art-057-p01",
+  "cdc-art-071-p01",
+  "lgpd-art-055c-p01",
+  "cdc-art-077-p01",
+  "lgpd-art-052-p03",
+  "cdc-art-051-p02",
+  "cdc-art-041-p01",
+  "lgpd-art-052-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-107-p01",
+  "cdc-art-039-p01",
+  "cdc-art-043-p01",
+  "cdc-art-059-p01",
+  "cdc-art-051-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.3805757462978363,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.34809184074401855,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3302886486053467,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.31967681646347046,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.2891981303691864,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.2863503396511078,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2840490937232971,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.27946385741233826,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.27679869532585144,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.2767980396747589,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.27280059456825256,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.27209973335266113,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2661711573600769,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2500637471675873,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.24601691961288452,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.24596330523490906,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.24576182663440704,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.24474024772644043,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2440517395734787,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2429080754518509,
+   "index": 8
+  }
+ ],
+ "tokens": 5142,
+ "segundos": 20.556,
+ "quando": "2026-12-17T18:49:52Z"
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T22:58:52Z",
+ "segundos": 3.343,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbMX4sPgXMybEL6ti6P",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS8AkKEAgkGAI4AUIIdGhpbmtpbmcSDDhUB/o5C86jS7hcABoMHi9lOt0NNAiUAwMCIjAKR1B2GO+kZed1FG4gwVBxXzB7X1/o62orRgXB0Jo85feseld3zeBB5dL8XjvYFWIqjQllVcHVOY+Y5gby4wvTrFde2ZRE0EcgOXBFdMAtY7VN1GiMy1Mf0WyVrlf2NyvkuapBsuUAq+pU9vIlQd4nTjYqhxT6mMWJyEgAj5yMlLFA2M/8JL4Hda0YAuxSGPHw4Um5UNMNDimUakcJCLEeCHBg3n2d2RSn+p20F/Nvwf8Puhb/G4PE96fA+81c8Wrj6euiRVITY/cxtlcjt1UwYaDgoH4y+ECXxZY9Rgl8p/uQpZ3ax9tLi6olmmIjSJLW9fEWqicS43XR3VpA+RYpFsJs+bBA2OVKsmK/TYgWU8ysp2mefOoyFUUmRP1zoEfd04k4ojHH+8uGUI91+YbsvoHTudwvwLQSVJpwe/BOekoA7ich939lA81Oxkq84yzStbPVHCPqU2gZcF4Ahok3NDZ+0sj7tjDyxyRsRbofsduqciS9Og8HDtdn678hM4Ot+DMP3jg+HjXhdFceA0ZtffWuOas+n6qtj/UFR+BwC6t6dj3X1LE7JqgxJ9rWzhg1eEnTJcqlnBfoBTR7D2Bgv5qX5UrMSb3Wo+OQJZZreTNMcHNvszbELx8QaP+AGG1rrhhzgwfBNCyPDGy0wxONWquj/pfr18slBf6vjXUleFlYItNJX/A+RMK3UW0BdgcjAhNXsF18xxQL1a+DvqVeTLhUHV72tPSY+5nUTVpl61x+ZqAtw6LXPTQFwOgRoKpxIiKrpImhgZoQd4epGieYrMuFUw+64VCyew3zAodAfC2F9n8efGsrYlq9UDGZPq+v5xGW3QCJK36uyooHOyjQqEY/jy/hkFm78tfqzv7m2S2DySysFa51tRUHTeKSMOyzlDE6BnZBKTFVHj45TSqJXuZmNw6BRJ+9SwvqMYrZdviqzOHCz6d8IJrVJNCOJpEFAgqD3oHmTDczB6Bcn7TYvcR34JH7YH3Qz5AliitQwTOJPCzNFko38tRCk1pFHTGEGzdYrZFplB3lfnOOw50gQnMZF/+IndCvOpM+3CY4de8J3PkSqrq9axko0DYPX8sM44OjRZLHxXsSy36IXaQLo2HBWcrqVvvWFwXOz/GU1H6gxUtyVMDXjeYvnHpNyaodWsR9E/8xvKxfN3YcHt3AuYyuk2ZFIqEaIGBWSBgq/B1IBaw8NerC74B/2RCDEsOuuYlkRInSaT0Yv3aWNVyBBj+mCm3GNFkaGISfXBLWQligkQvT3bIY2meh+CTPTq3ng0xA16TndwL6lQEXP9rUgpxhwEyTJQOr19gsb7KyCN1cpHRdHotqCa1OaRK7m5RGH5M4T41kCZrCpDgIS8Qq49JZTlN7cWQtlJvMpKnEmU8HgQxR0KcBwCd0aEYthVZEXQrtdo4NZdyw8wIUXyrDnP7RsalpS8BQzDhtBI7M8AozhNKO/SRcNdbIYlnlpWbkhNorJ9AvJV/zqM0LAfNw5hEwGlzH8w9Y3qW7BKzoLrGNVmZ+Z7MddFgfiCTyUCAoHr8+g8iBi3xIYxigJUzpx2asCVN4ZQ6h2M72K8dvNgXHpG8uU+3E27FgKbnUMPoIUQN8pncK8+G7w3uvUz5yGAE="
+   },
+   {
+    "type": "text",
+    "text": "**Desistência:** o CDC dá ao consumidor 7 dias para desistir de compra feita fora do estabelecimento, contados da assinatura ou do recebimento do produto, e os valores pagos devem ser devolvidos de imediato e monetariamente atualizados [cdc-art-049-p01]. Se contarmos da data da compra (03/12), o último dia seria 10/12, já vencido; mas a lei conta do recebimento, e essa data não foi informada, então a conta não pode ser fechada agora. Antes de responder, peça a data de recebimento e confirme com o jurídico. Se o prazo estiver aberto, a devolução do valor pago é obrigatória.\n\n**Vazamento de CPF:** o relato de incidente com dado pessoal do próprio cliente deve ser avaliado pelo controlador, que tem o dever de comunicar à autoridade nacional e ao titular quando o incidente puder causar risco ou dano relevante [lgpd-art-048-p01]. Como isso depende de uma apuração interna, o caso foi escalado para o jurídico (protocolo ESC-00667365). Enquanto isso, não confirme nem negue o vazamento ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 399,
+   "cache_read_input_tokens": 8176,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 399,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 618,
+   "output_tokens_details": {
+    "thinking_tokens": 211
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

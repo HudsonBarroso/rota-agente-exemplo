@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "acordo direto com o titular para resolver vazamento de dados antes de sanção",
+ "ids": [
+  "lgpd-art-018-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-007-p02",
+  "lgpd-art-048-p01",
+  "lgpd-art-054-p01",
+  "lgpd-art-035-p02",
+  "lgpd-art-052-p03",
+  "lgpd-art-006-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-033-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-052-p02",
+  "lgpd-art-060-p01",
+  "lgpd-art-019-p01",
+  "lgpd-art-007-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-051-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-042-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7427473664283752,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5429716110229492,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.48542284965515137,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.48268619179725647,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4614866077899933,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.455459326505661,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4505423903465271,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.39840590953826904,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3950243592262268,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3947068452835083,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3916618824005127,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3836539089679718,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3817584812641144,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3597545921802521,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3567136228084564,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.34979552030563354,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3312472701072693,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3282640278339386,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.32765689492225647,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2828088104724884,
+   "index": 18
+  }
+ ],
+ "tokens": 6030,
+ "segundos": 20.865,
+ "quando": "2026-12-22T18:42:05Z"
+}

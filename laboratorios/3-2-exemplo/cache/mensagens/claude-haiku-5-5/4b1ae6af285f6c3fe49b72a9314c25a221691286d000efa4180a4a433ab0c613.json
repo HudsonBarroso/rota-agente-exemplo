@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T23:15:40Z",
+ "segundos": 1.843,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxgYqHJc4RUE1BDmGhmv",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjQYKEAgUGAI4AUIIdGhpbmtpbmcSDOR8sfe0F0L1ga7d+RoMfAikWHDGa+oSFZ+4IjDzYhG3xZuN7WQCTrhVUCPFpodBut4BIkVkUgSTT3a060016UCAIKbjoIqyMNXgUQEqqgWtknm3OgIHj8gIZ+NyPHah1M7QU0s+Y+0XYB6Z8+NdPK51+0pEuKZmsu0zAcRdc5q1Zb6Xmbs9ibHNlAwrASC/4tATF0y/jkcTHMseJd/PdwPsaRsoqRcg/YBsxmyQyS+pckZv/NdOx04muySR9/llGAaHQ5DiL6gwAIjgeIeaHjzsXkY+v4B7VB62y56jMWF2KZb3baLgbFBTFMegB/QS5devigQ9CkJr+gSlUQ2RFByeGDf6RjfyIYKrKfhAmlSxIx9oE9a+COlUBoh0qTVEzxnwrKBfXA1FakqzZ3Tf5q0Uzp4BW3ZbsuN7NI5XicYXV2m0iPJ8MfmhMvFZs3QWKG8oPujri9pDrsqWfKNLFacFAsNdgan79emXxLPOI+pPLyxeEkkTLtUL3UzaOY/+2pZap83Mhf9qpQbctVvrmgMtNZMs3adGgmoZFVgXvT2Q1lK0lanYkeuu7apC7ir9Sk/VlnZBy75R6VoRQupWAgYxV+6bHL40Hx1XQlV93yjLdAhABWmViqhIwwsTG7fHOMSdicRUIOl2VRMRPwJaGFO6YRREtEiMVqvK6QB/7SOLROibcU33mYuXcIJJpy33/quyxRvCLQuJtYIM0lTKiJH4mjNYkmNPyrRaZFXz9Jr985nBAFJjKwxkz+yHjvGShe2jrX2FI0wd942q2ks80OENBerY9ayxJBN7HhXd6FH0A5lDLIeg/+ZOF9tZtSzNpKrLl9mG1qSrxxA87r6AXPos3VigOeCHgxEiWKs4DqJiZ4nx1uenM5b2YvjEsW75Sd2wco5etWnoBB8DiSQyLZYfywXXUFt0JXhNLaQ9ESvPmEDMz07LyPhnf4VhnSjIY/dl5/sN+tJQiG8P3qym3ZN0A0VcFVIGikRi5tJINsu+i8Hp5HHLzTSYGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01YYsSSvseNH2DZ8vP4Hf1cs",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação de incidente de segurança com dados pessoais ao titular e à autoridade nacional",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2004,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 155,
+   "output_tokens_details": {
+    "thinking_tokens": 49
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "quando": "2026-12-22T18:54:48Z",
+ "segundos": 2.235,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHGk8Jq4GrJYU75VkQxC",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStAcKEAgkGAI4AUIIdGhpbmtpbmcSDABFTLjL7w8jDN7kKxoMUmcIowtSRWmeCx2BIjDgu929F4WQVhkqI0hWG8u3MsMXPPVU9REOKueTHrONqxXhOfgslLPiw7j0JTXs33Yq0QZa/OFmjV329+lGDE0LCdqt5Q0UXZ+9spCu3u7Au1s0cqqENElVphGdzAtetAPUzIndQAR0Qs0C67B8i1i6o255YBRHrGV3KVwrl1NWxn8QBtGdsPvAOFSeBDXJFSrNs9ra6Ugc6b5PdvqEA01/LvpIVL/hW+cDL6WqaDDlVqaxD7+63lPlWI3J85FueA2ndzqDZkh3deEJly0FC/DR/80rwC1SwkoXW/Rd1IxLYX1n+VuAfSZurgcXoF1k4zjyRpd7gQpCSxgHNKEA5KwBvc0AICctcS8oX9i1e6kxiEybzpEPmlBoXebRaT9hsnq6WiWZuHJjgcp3YQfMOfVQsxH4FdtluFOe0arJxcGvvFCXo1Ln60xh2/MckBplRPL5cQbnsVfXgSU8cIsKfDLNhWBsliaBPDCx4zvtij2xjtgg1+Cpo24Ri9X+eMkTfAiZX5jUPaZYGRG5G3cItHi5myMt6AGP8VWjR4t59wRktRIqqUdVE06RQVORopJIqEP27gtjNMmnwCwwuOLrCWud7rYNL1p2q8GdE0m/HqgMxwFw2z1o2z1bE9fK0k/fILgjG6B5ZbrUOgqkFSDOTq53/Xs84VSrpOPW4AiHEpWierjyOZJqNEMbiK4Kgk8+ZPMoVijXC/iwCPHkFYfUbvSj9zuw7zTrrX6gFmubKy0rjBLHyJBgdec2LFsFQ6TFiIrIHFMgAp7H2MqFQcTi0zuUfeB4on5XJxooIUZMdogyghqjad+a+EquiMBQ+esA9UiM7zStXrPSkv/tIkaj2zKW6wT5qObnDVuAMYXB9zB/hAsWs10Db/9YlKC6v0pG8ApCu550kqgdSiVSdtdMtyNysMVjGB+ZMReeHFKyJXaLyuFBGedfIsHL235S0vMa9W0RGyaLZBzftqTubC5aT/2CH9NpYnQ79T0VzxV38l+ppg+BAcHepmxZDD8MNUc/EpYO7lyu3DdaTdfGDH+aOBTwCgpfbkjzdQamKe4f9RayzqYj2Lv5pJXWj95dIipRImSatlz6m0uxlNx1rdk8g9PGHL4Ty4JxUNj4starOYT60qBkR+QOi64871udEPDHRE4Ug9Odh0MzRxTDqFnbyppOcRtAEIr6q1qCVvk2yLQ/HYZug0gYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Nzf5S8HTn1CFhUqFuy5Lgf",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "incidente de segurança com dados pessoais comunicação à ANPD e ao titular",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01H59UjpXCqL8EaVkxDgAEdB",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "sanções administrativas aplicadas pela ANPD por infrações à LGPD",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01WuZaN3Zwh6Z57cpSFXRzPz",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "acordo direto com o titular para resolver vazamento de dados, transação, conciliação",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 168,
+   "cache_read_input_tokens": 2734,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 168,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 399,
+   "output_tokens_details": {
+    "thinking_tokens": 102
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

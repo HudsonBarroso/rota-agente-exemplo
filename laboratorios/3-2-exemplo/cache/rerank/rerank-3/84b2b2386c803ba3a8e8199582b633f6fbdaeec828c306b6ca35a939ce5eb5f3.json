@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "vício do produto não sanado no prazo de 30 dias conserto substituição restituição do valor abatimento",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-026-p01",
+  "cdc-art-019-p01",
+  "cdc-art-020-p01",
+  "cdc-art-018-p02",
+  "cdc-art-035-p01",
+  "cdc-art-049-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-027-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-040-p01",
+  "cdc-art-012-p01",
+  "cdc-art-032-p01",
+  "cdc-art-023-p01",
+  "lgpd-art-030-p01",
+  "cdc-art-058-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-024-p01",
+  "cdc-art-104-p01",
+  "cdc-art-021-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9376413226127625,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6657291650772095,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6145830750465393,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5616675615310669,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5451980233192444,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4674554765224457,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.45652177929878235,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.41778573393821716,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3853374719619751,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3822453022003174,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3711775541305542,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3596997857093811,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3589092493057251,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.33982694149017334,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.33278146386146545,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3114415109157562,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2986084818840027,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.26117610931396484,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.24607349932193756,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.24326147139072418,
+   "index": 14
+  }
+ ],
+ "tokens": 4138,
+ "segundos": 20.951,
+ "quando": "2026-12-12T23:08:17Z"
+}

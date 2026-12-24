@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-17T19:00:01Z",
+ "segundos": 2.536,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7p6hz1DgZFGUixexn3H",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSrQgKEAgkGAI4AUIIdGhpbmtpbmcSDFSa+y+FAhKPXNpwZBoM1tpDPq6UmM8aXCb6IjBB27uus9NJOa/kk3CH4y/K5xp2zUUWCmw1fEWoLC7NRpBfh1JBocBsNobvV17modsqygcBTqUoLZzPm9BDoTR2/qGk+I42AFjLTPin7jU83jPW1dcJABgII1QgD++g94kS9B3QBtz8UtcAhSvZrhgRrmJJUfV/G0fT/q0h1B9osbu1jFD2jollTfpvXWZbbSFYqSAhBjvzPZmZpxe+dTowFOjowZIe59Ee6CyA7rz1ZZOMPSwh8n+2Jt8O37Oa70Iw3ud6zG/G3huDTnwHdUXrCCIKlb0sdcyWq7l3trAMifxjo1meo9vAVImvpt0zSFvWaTniF9aQMlR2NZKJ/rMsoo1vogVv1hXR7l1w3N9acqPttMSwqnHG/AwmlLDy/iySyqOUTXS1OCCMJTNbMJ0TIWieCFCE/Kkmewh4xTWtQB9s7tX17i0Q+DnSxo84X6Dr/4qr6ZYpI8kQd0kO7iizrzSxVSFfOVXmquIzvYGtBxXKZtX6snsVJ6eH2ev38inbqx+dHAJFDhaBDenA27ZmEloeJy21TfnHpUt3xfO4WP0AMWQZeYnB2Y4/8j2TdS9WUOVK7jpBPVFUfRpg8u82SL7YoW8ihga7eDfG3IQZR6XXxH7s8FHrh5DSGlbtdbf2lYODoYnUMgzeRJWuzPJ35bNnV0X23sVKnAQ6iV+HpLqIvGyNMKcsXdDU0zuIkEwR0+JIeRIu5x+XDfosKrWNQDG4RIlNhVqSZJseLuWUIqAx56uAxCEftrc82gRfQsem7JFTwh3+RSYmPLdjY09jg9qVrv3hylmmNoCgGYJgF2i+JF0EOJwU3VknhDc9zJGXCQtSgiwM6LhDXWLt8Y4G2SxyJWx+bIgtjkqyBd4bJ+jU9M/H4CxOGbh3L0jAW78gKiqvBgKnsinX2HTUf4Soxdc3zf52XXCOVCIB7Wh4haWSPMYwSeEfndgBbUOYdr+WFe9hgoGs6Y+haYK4d47WITkLtVzBZB+BUvNkrRnymCEtWcup6TUOOr5su2UZdOtQ/GogcjqT8nrpfJLNQo+RmTfBhygomNr9uxCo1zu0WzWiiid+GpF4ykoj6Ti6j1gT1hlUaXrmawVAFLRSv/TpozMWeuvBvtbCsGlhiIyO0LbWDSH2w+AYAVxQHrSeOO3S9w5kE8c10dqN39nCUT2QE7NLWTBItpGC5x0UFwkRPhqNRwMZP7LeiA3UKUfMNj4bdtDLqZFD668BRAmDb+9ZA0fpapI+KzoRtLwZm2X+F8ktWpyoShSQ5PL09MZs03ICk0DxYT8lESxlOxfvq/XlrCHmWGtxhqgFHFKDQWFMsdgT6lfaVTyPfEWFmA2iOPCnSH9OfueXH2ykr/CMGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01W3JqQpfnmAmowtqA3pCBSS",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo decadencial para reclamar de vício aparente em serviços e produtos duráveis e não duráveis",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01AudpXedcttMJbG7SVSefpN",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício aparente de serviço, obrigação de refazer, prazo de trinta dias para reclamar",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 163,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 163,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 371,
+   "output_tokens_details": {
+    "thinking_tokens": 158
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

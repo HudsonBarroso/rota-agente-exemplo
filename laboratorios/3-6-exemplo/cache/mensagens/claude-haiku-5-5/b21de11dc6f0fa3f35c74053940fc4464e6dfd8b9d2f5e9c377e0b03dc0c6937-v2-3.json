@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:33:28Z",
+ "segundos": 1.539,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHF7r2R1jKD8ddxP7BXy",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStAcKEAgkGAI4AUIIdGhpbmtpbmcSDD4FeHC55NuFc6lF2BoMCq3fpCvJPeMO7FN0IjBpm6iFcBVgznXHVFgGx84pzf2h4yt8gMXDZOAerZVgEgz9NQjL9aB/vAO61f/eqDUq0QbTRyHkiuCjRvMrNLpmOuzhfs1N4NcmvFw99J9LnhO2CzgrO29N8yC9D2+TpOwJWb3F6kPwSX3nGzRqThhKawADTlj9BxweS+I0CyxSlaKJ89egFcj4E7kfe5xmy3kyf2x/l8VVmi3HXA/DeFbKLwOZ4NtHCk0Law4ulGkxZMZM4j7JIKQdqYGYMuohkKBkc+vezh/2f5S1GJrAkfJJBSVVu+kU+gCfqJXYkQFUKPFm0CFnM4z2mkaykZUNk19xfD3LM6GCMvYT5UrSrTqfR/9BO82Mqs3a9VMZsXXBaYNPFuDlTFKnz7vM+4eTdhG1Pc3Czht5wlcd7hRXRXuC0SW59Bh2/IUc/Z1IfdyWyYqqNGeUrhhuXraTC0NZ+tQajuzNla2vW5nYPQxjBWeBkNnZlDLylu17laa1e/Lqcfx9qj+z9Yvd1DglYPtcrbfpdSyz2rAe/qcbpK3VPalqxIGeQk5DUGMNgp44ZOZDIdU8CKxBOVpD1KWD0EszNJyn/NvFj7CaFpAeO6dUb5g9P2mgXW1QzXVzAV+rhPHD4gdxa7X6ps9fUBWEtdgv2ghiOE+No+paKuRhyUVLvihbPuxgzNoU8R8xy1uKbkXZAr2TVlrrQM27sdKrDq7eQPbPg+2Ja1eXmaHlSJ6dYGaYj9s8xPnL4IbhhkpSm8Bh9kaQLQuFi4qCHwXA7Fw6N8yxokLVBZ/Q5/Eblt0wQSBqph60vIcpx71dGkSZT78z6C5tqWRTV0+e10X7mo8gWoWoxovvES11p9A7Ki5R4lFwSS297MPf51tP7iIYFLITvlh1Nt7Q2SJw4CMc+9e52DpNmPRg8Gk0kX+2DzvtMOKsbhWWkjYA9rnvDEYleW98za87KE0fRUcPF+sD9qnopQYcppXTT7K7ckm82KDwf0RVhZZ8HJ/wYmDB3B9R/3BINBZ9tLcr8DhmuNSJptrEGxpkTMVShE942uj/fViWkPoDV643i+aGjjcEF2gV/O/aZDylXeun/Kp2dzCGBaiOb6AcNZt1F5+IcePdjrGii2YaOqVD0YixxT96DlAaKNBm+CQ8k/ZEo4XJpDWAmEvVTsFbIZcZCznR5ew0TxNd9F5156HWwwLPq0jLBB+TPeJSkqz79GMYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01JTnvErTMPJZ2yxwBz9Fd1M",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "venda de ingressos cobrança de taxa adicional ao consumidor preço total informado",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1911,
+   "cache_read_input_tokens": 2752,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1911,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 175,
+   "output_tokens_details": {
+    "thinking_tokens": 72
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

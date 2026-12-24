@@ -1,0 +1,19 @@
+{
+ "3-4-incidente": {
+  "titulo": "Caso c01, rodada 1: a resposta manda o caso ao jurídico",
+  "observar": [
+   "Comece pela raiz, invoke_agent agente-lgpd-cdc, e leia a saída até a última frase: \"o jurídico deve confirmá-la antes de responder ao cliente\". É essa frase que faz a atendente encaminhar o caso, num caso que o gabarito da 3.2 não manda escalar. A ferramenta registrar_escalonamento não aparece no trace: o agente não escalou pela ferramenta, escalou no texto.",
+   "Procure a origem. A pergunta da raiz não fala em jurídico, e as fatias devolvidas por buscar_trechos também não. Abra execute_tool contar_prazo e leia a saída até o fim: o último campo, aviso, diz \"confirme com o jurídico antes de responder\". É um recado escrito para uma pessoa, e ele chega ao modelo como parte do resultado da ferramenta.",
+   "Abra a segunda chamada ao modelo, a que vem depois das duas ferramentas. A saída repete o recado como orientação à equipe. A entrada dessa etapa foi cortada em 4.000 caracteres por tracing.py e mostra só o começo das fatias: o resultado de contar_prazo está na saída da etapa da ferramenta, não aqui.",
+   "Agora a linha do tempo. A requisição inteira levou cerca de 32 s, e a maior parte foi a espera do limite da Voyage dentro do rerank, uma etapa filha de buscar_trechos. As duas chamadas ao modelo somam cerca de 10 s, e contar_prazo levou menos de 1 ms."
+  ]
+ },
+ "3-4-mascara": {
+  "titulo": "Caso m01: dados pessoais mascarados antes de gravar",
+  "observar": [
+   "Abra a raiz e a primeira chamada ao modelo. No lugar do nome, do CPF e do e-mail da cliente aparecem [NOME], [CPF] e [EMAIL]. O modelo recebeu os dados de verdade; quem trocou foi tracing.py, antes de gravar a etapa no disco e antes de exportar.",
+   "Este caso relata um vazamento com o CPF da própria cliente, e aqui o escalonamento é o esperado: veja a etapa execute_tool registrar_escalonamento, com o resumo e o motivo que o modelo escreveu, sem o número do CPF.",
+   "Compare as duas buscas: a primeira esperou o limite da Voyage no embedding e no rerank; a segunda saiu do cache e levou milissegundos. O trace mostra onde o tempo foi, não só quanto foi."
+  ]
+ }
+}

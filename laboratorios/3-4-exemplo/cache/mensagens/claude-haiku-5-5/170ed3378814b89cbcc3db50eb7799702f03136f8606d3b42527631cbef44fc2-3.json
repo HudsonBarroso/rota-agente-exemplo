@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T18:43:44Z",
+ "segundos": 2.612,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7nrdBX21Ndt2Mc1WJJ2",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpAgKEAgkGAI4AUIIdGhpbmtpbmcSDKh5bMzCi2QlgJ/XNxoMBSLB06k363PMQ6K4IjAmqiGnmJJeal+hzq+y0v9hJHD2DiVv+yul4x2op3gzQ8oixYWSPAUgz+aG1ihFfNcqwQeh30SRztru/KIuiGodZ21OFUptptfHgdhewfwP+Sq96CkXR4DGK+Q5X/tWqj/LjMkLJltbLZJWROy/65YWxxyEBhOU1C8GBJdAuE0UIZeXSvUoLBvgdwnYJjkk4yLWpqHT07qkeErxNQg+9Pi19eNexY1EFQnqF93WQKHfkMiNRDCNd1CbNKMxO8PRtp6kUHxKezgwEDkOsEBrqfXn6D9LQN/XD7yzQNX9rSOOcMhodGwRZzMiW+qTuSNT5fKpre5enKmYsFcIyL2i7MN2ShqEBpSY+TZIwSJbk0/W/roB9JyirLTpxYxHHZxYV9NlhVu0BTA2xMLdWe8vb9QCoEQtIh+VDqPkiUfi8T0sz+g7Fqc/IZtNbZyLofLyD+2Hl6FijUQzT26OMugzbzOYtdl1r4/j375Td5fRCyQD9k/Su5d0eOQtNc6jrLI53cwWzrwmHwkNDMi4GH1Npmt3L6V7usJ462xPZg6UhCpVQiRHwhmnLGjxubo3uIItVgrebysLaNUmsGf4A2XxJu8a1MgWcmpFralIv95bWgvPz62yF+StU/0NnepKFceMjAnzj7N2q+nwE0SEJLROV1Z+O5A9lAbzmfT4b0aZdHZ7mNjBsS7QSsadWd2fkoTxEilxWW2V2On2a22GdlZGVPW7I6Khw3RsX67pr5HWGgPDb2iEGiAnmWM+C3XtmKX2YITl1g5d/+YMHrFYSBwpnMerEBV0S28CPSxvAT9a0MhxqtbcYu4ppMtmrjZvLczK5LjHYI8G2pvHPMBBLxz//9RTisvBVg2ZIa+ARBalkgY7tg+Fq4Sh4vVi384mgbxS4jFrN9kHgLEt49IPQOMM6t6+cpBnRfC56F77Cgj9l++LRNt9Loda7varpCDegQr0KcYnuMOAgZPnHZNzPaxAdbJDHDcoey+u9bXP4zk4r1GQjmpmIj8llgkpbjcbogNp9ivrkMKrqyR7XDOG6Ifd3NvAQJORMEmJYPNijFVSG6AFACzaW9MP12LQWkndrxfZ5KX1Ht18j8jsBCcNRAZyRuF9F5KoCe3cKJCjlOzuuVA0CJ84mbl/j3gpjRB+ni4r94yCKB8u5Nty1iPnOSALgjHej8LTZQNHQemt0eqCjBOT+GvAs3PSZuE+WW4x4vN5IwJeinjLUgoFONjvFWe743vrxuCp0fawv6f2ofntpCb5f8TJPfTDhh9VoStTnjFXPIjun39MKUz8il/YLx4qzH3lxrqRleoXt97rIaIkkat0qJipIpMJJh0OA71X/Fge1o8aJzA8GAE="
+   },
+   {
+    "type": "text",
+    "text": "Sim, desde que o cliente reclame dentro do prazo. Um amassado visível na entrega é vício aparente, e o prazo para reclamar de produto durável é de 90 dias, contados da entrega efetiva [cdc-art-026-p01]. Considerando a geladeira como produto durável (classificação a confirmar com o jurídico), a contagem a partir de 2026-10-01 vai até 2026-12-30 e, na data de hoje (2026-12-12), faltam 18 dias [cdc-art-026-p01]. A contagem é simplificada e não considera eventuais suspensões ou interrupções. Uma reclamação formulada ao fornecedor até a resposta negativa correspondente obsta a decadência, por isso convém registrá-la antes do vencimento [cdc-art-026-p01]. Se o fornecedor não sanar o vício em 30 dias, o consumidor pode exigir substituição, restituição da quantia paga ou abatimento proporcional do preço, à sua escolha [cdc-art-018-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2814,
+   "cache_read_input_tokens": 2385,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2814,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 458,
+   "output_tokens_details": {
+    "thinking_tokens": 104
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

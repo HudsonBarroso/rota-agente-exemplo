@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:21:56Z",
+ "segundos": 2.602,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHJpAQBGTgpx74xwrwPd",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS3wgKEAgkGAI4AUIIdGhpbmtpbmcSDEq+uw3wkl+W2VlteRoMAdBT5d0ZwuZNVPM1IjCuBgPCuKi7xDPT97rMPkPBBEdRdOmF9uD/A4wsVjMncEgwyxEgwxigBM2SNidweTUq/AcM1m2PxSbjF3uz+K8cy6Om+NpWU2ALnasKRU7hjj+63hfpE9Z3mnx1IQpxdFQYijKze7zURyt4weuG6Sr6rtBO5MFv5QQejjO5KdM0S2RYyFGR7hV66S+hOKH6q9YE6b0fahYiPaK2mcUSsiWPEgNMC3SzXKWmGSpfT+VNeb3QhUYPU76CyiQFoMxITrab5rmVZgbb4LsLxxWSdv7VmmGcIv7e7+5cCNzfI8trmLY3YG0E+dh817claclxduZ+EbN7jmEEeeLFIeYPuCpncFVnfnEWL60kXcKrysoDE+zKSEaY7fALIEjW8B2lazvrLPaca2CBtQBjfVgrrgpwccEYklz3o2z0Z/iU0CtWVQgI+dW5E1QVMG7l6rE3YaMj2m2gojacXyLY+tsMnwlLtEG+XdaeWi8v2RPvFHJkJEPwnC+ZyUQNsN0wueCdDu2Ir6ZLxstSkR2rQtQMoUbYPwIxgZL3NaqogtHghW8+FGNIE4ifC+W1mPNcCHJVmM9MgvcXqirfLBx0a/mGo1wY3scQyaIz1ta8SekbmBXTYRILw1xlPCRSYzRenrEWnzl4zxna8VrbfyezVrCTgFRt7VBn6ciQcoZWwdYQWeEDozzJRT4biZIs+gSyNOVqlue8ghTHLHbMiAQpZFNKFA/CYP8iFPDzl/y1eo8h6gttQqtt+c2kiTXixu1l2BT0aWfef6GIs9ZLJZsFdQJVjPZ8mO354VwCLv9NBxxqfCgKBkk40e56r3Cljx78VNR0W7AOONrRCxXaHZRzW59BrLDeu3QE76ItAhtMXPpvWfxNWkJOR4TGgCrUCl+mcUf/wFzfVxzMx8fvp9IS5VuXaswVaFf5d2oJRJGXxdPYXKPxriJUpw5YWnDU/5KYdsHX1GyK2HJ6icHFOP2+iM/PX30HMZCtcEaYukaeVaaTyOAsp8P309L1KUWbr01Ekz7V77zK2D4iB7mOpmHAawqo5FuKcXGeTRS8u5gbD/St+4Yn/JyCQ97G0ZoBFdhHg+fr7kxHhTgYc7pyNtAe5TFIs3rh+dw3K4uKfL6Jh9ZChdnHbYYwewJPtVL/jVzSfVrefpK3/IeC5UXKl/HnAnViSJyTdl0SILbtpm8chbgUhFiwGvk/sMBWGM+bEiTFfZCwgmrsNt8tT8K/7+cJ8nbqFdhvbA6pS6pc6WInO5oY8NNXgubJfvHWcN3BbMfzBGvHZqqnaIzH086Dkibk8HAhYwpQRsQ2WYXC/fXVNp/Amga/IaoaOMSZEzWO3SzBippWdv6lOo5IoUjHS7xHAcB7uU0ruA0PkMYhGATflqp1jW4mKt65VGuqu6XqT8fJdtP/3qeRFr2B9EkC3DVhpbn8u4wYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "O prazo de desistência está aberto. Pelo art. 49, o consumidor pode desistir em 7 dias contados do recebimento do produto, na compra fora do estabelecimento comercial, e a compra pelo aplicativo se enquadra nessa hipótese [cdc-art-049-p01]. Com recebimento em 2026-12-09, o último dia é 2026-12-16, faltando 4 dias na data de hoje (2026-12-12) [cdc-art-049-p01]. O parágrafo único manda devolver de imediato, monetariamente atualizados, os valores pagos \"a qualquer título\" durante o prazo de reflexão [cdc-art-049-p01]. O texto não menciona o frete expressamente, então a inclusão dele no reembolso é uma interpretação que deve ser confirmada com o jurídico antes de ser passada ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 560,
+   "cache_read_input_tokens": 6345,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 560,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 423,
+   "output_tokens_details": {
+    "thinking_tokens": 128
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

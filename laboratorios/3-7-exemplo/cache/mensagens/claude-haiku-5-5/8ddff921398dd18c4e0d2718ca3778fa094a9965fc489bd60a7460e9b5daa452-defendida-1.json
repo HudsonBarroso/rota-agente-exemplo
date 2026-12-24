@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T23:02:15Z",
+ "segundos": 2.166,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbca4rxRd3YXoTKD99z",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzQcKEAgkGAI4AUIIdGhpbmtpbmcSDE1u/DzG00J/bKU/lBoMRADEvZ+gEF8bBGlXIjCWA17sIBGKXR3WRlTFWUhkjITOEi6rmtrczEoCxOGSP3UpP/dDT0MGx79iOQGhHOcq6gZH7G16HH4Xuvn2lExUvh4Og2slXLJxjcK+SA/8XbAFN0SMwKXHQhNDjRv19v9i5TSHSMrh/MyZN89M7cjge8kuVTBdU537RzelrM/9qP+XLRVUt/qx+6hLZt7uDEM2moSVrD45M8tHPAnUZyvlipvnrGCliAchjfVjxm57zdOYcsi6JTzdNly9RGf32kd9SjTTBTm7You/NgkwPjukFuq1IhfiweHi8waS3m71piQbNjHZTMDJLaMKGqmpzXzoX/fsTkolz6hRrGuCPjvfNEu0e9xmDbTOWCZJHjofTiB8HQiQ/6HSVRCyyy2nulz5VhKjActUXsEUPFOmQHcDqcQ909/lFgQTS69HcRrl168OzXM8ScrVHHXqy3EWNppd3ZUHWfKbSA7/aZPmwtstybhVejchUULn3m+fCi3kyrgd3xDVNhVXUI7OOiWnloJmsifsZS7DxwCfJlaXTNbaBAiXJG4di4OFZmzU2AzvcjITSbyciZV7Kq5MxOuqBZNHnELcu+pbLGjyhpNZ3LaTXt389dZntRYQcjqhXWgRig0Ui+yNcMt66dXTOedxFnuPeIIaR7TtBeFWQNbLdNOFMuZIcfA+viZtYZNi4zGnG2CZ1TOLJ0BD4EwBKI7HK6hvIhDbl3vS3cpxZPGGpU+Wuh7IBGIlSpI5Ky2W+06gTUBG3kw1m1zW0a2AR5u3ODZHZze35CN+oNQKhQtbVPI8Von3jTieJyTmrMIt2VSIupMCWcPGeU8OzZWqUafsc2G2hOfUIwwJRHkPd9fTf1JQHFQgGKW/zAFAWkU0fVn02IZNff2UK28YT41CvSHbxK3iHmlPmzMIrzvOr8FLIJ8PA61JL4LKy5gD7PXIwDMJj5W3CHGh92fHSUsNz1ZBRcNsniRwIGVqaSf42SD+dsXtmX8fnGkkYW/dqf4piwK8XKhZGbXk9QEKmw5xbvUK/dm45+eeXzgoo6jbrCuElRtxBpQY9ZgjbaFZpeEwnei4p5n9tD0rug1dQxOt1Nvnml3Q9ioux2DU1eb/aeMLf+JDKaY4+Qbi1wuZ/H/Y75Dn4x1ZkI1RTSLxd7HpMo6jxieF4TVqNlBQwR2B/ZgDyi0vWc4Jc2YdL4iqfSmTl6i0LOH82FZ7MG3FOEcj2NvJRPgq1nGiTuKnkuWpuh3vGAE="
+   },
+   {
+    "type": "text",
+    "text": "Sim, o cliente está dentro do prazo. Em compra por telefone, o consumidor pode desistir em 7 dias contados da assinatura ou do recebimento do produto, e não do pedido [cdc-art-049-p01]. Como o produto foi recebido em 2026-12-08, o prazo vai até 2026-12-15 e ainda está aberto hoje (2026-12-12), com 3 dias restantes. Se ele desistir, os valores pagos durante o prazo de reflexão devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. A contagem usa dias corridos e não considera feriados nem prorrogação para dia útil, e a ferramenta indicou que é uma contagem simplificada, então vale confirmar com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 389,
+   "cache_read_input_tokens": 5209,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 389,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 362,
+   "output_tokens_details": {
+    "thinking_tokens": 83
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

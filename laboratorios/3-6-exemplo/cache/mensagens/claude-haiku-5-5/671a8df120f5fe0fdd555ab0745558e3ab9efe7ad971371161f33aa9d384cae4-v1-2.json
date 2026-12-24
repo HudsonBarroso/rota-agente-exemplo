@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:36:38Z",
+ "segundos": 4.616,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKw3z2bcCVG35Drc2ZU",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "O cliente pode exigir a correção imediata da inexatidão, porque o art. 43, § 3º, do CDC lhe dá esse direito, e o arquivista deve comunicar a alteração aos destinatários das informações incorretas em até cinco dias úteis [cdc-art-043-p01]. Ele também pode pedir acesso às informações arquivadas sobre ele e às suas fontes [cdc-art-043-p01]. Como o débito tem seis anos, vale verificar se a informação negativa ultrapassa o limite de cinco anos do § 1º do art. 43, que proíbe informações negativas referentes a período superior a esse prazo [cdc-art-043-p01]. Se a dívida já prescreveu, o § 5º do mesmo artigo impede que os sistemas de proteção ao crédito forneçam informações que dificultem novo acesso ao crédito [cdc-art-043-p01]. Pela LGPD, o titular pode pedir a correção de dados inexatos ou desatualizados e o pedido deve ser feito por requerimento expresso ao agente de tratamento, sem custo para o titular [lgpd-art-018-p01] [lgpd-art-018-p02]. Não foi informada a data de hoje nem a data de início de nenhum prazo, por isso não há prazo calculado; a pergunta não traz um incidente com dados do cliente, então não houve escalonamento."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5215,
+   "cache_read_input_tokens": 2368,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5215,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 903,
+   "output_tokens_details": {
+    "thinking_tokens": 426
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

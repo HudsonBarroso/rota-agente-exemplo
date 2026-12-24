@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:50:34Z",
+ "segundos": 3.224,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLziKKcwdEV8nCqKz4R",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "O art. 49 não se aplica a uma compra feita dentro da loja física. Ele garante a desistência no prazo de 7 dias quando a contratação ocorre \"fora do estabelecimento comercial, especialmente por telefone ou a domicílio\" [cdc-art-049-p01]. Na loja física, a compra acontece no estabelecimento, fora da hipótese do artigo. Se o produto apresentar vício, o consumidor pode reclamar pelos vícios aparentes em 30 dias (produtos não duráveis) ou 90 dias (duráveis), contados da entrega efetiva [cdc-art-026-p01]. Não encontrei nas leis consultadas um direito de arrependimento geral para compras em loja física. Se o caso envolver um prazo, informe a data da compra ou da entrega para que eu possa calculá-lo."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2239,
+   "cache_read_input_tokens": 2338,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2239,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 606,
+   "output_tokens_details": {
+    "thinking_tokens": 317
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "venda de ingressos cobrança de taxa adicional ao consumidor preço total informado",
+ "ids": [
+  "cdc-art-054b-p02",
+  "cdc-art-052-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-039-p02",
+  "cdc-art-042a-p01",
+  "cdc-art-042-p01",
+  "cdc-art-031-p01",
+  "cdc-art-020-p01",
+  "cdc-art-041-p01",
+  "cdc-art-051-p01",
+  "cdc-art-057-p01",
+  "cdc-art-040-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-071-p01",
+  "lgpd-art-052-p03",
+  "cdc-art-007-p01",
+  "lgpd-art-009-p02",
+  "cdc-art-030-p01",
+  "cdc-art-053-p01",
+  "cdc-art-033-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.5074065327644348,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5029023289680481,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4527515172958374,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4509602189064026,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.41372624039649963,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3919062614440918,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.38987231254577637,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.38591697812080383,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3793167769908905,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3744182288646698,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.36629781126976013,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.36248522996902466,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.35756802558898926,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3228625953197479,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2982894778251648,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2814486026763916,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2750902771949768,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.272492915391922,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.26994529366493225,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2487524151802063,
+   "index": 14
+  }
+ ],
+ "tokens": 4239,
+ "segundos": 20.855,
+ "quando": "2026-12-22T18:33:57Z"
+}

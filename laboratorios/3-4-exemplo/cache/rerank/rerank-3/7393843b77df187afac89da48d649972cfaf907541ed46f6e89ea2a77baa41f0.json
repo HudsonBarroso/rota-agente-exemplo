@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo decadencial reclamar vício aparente serviços duráveis não duráveis 30 dias 90 dias",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-049-p01",
+  "cdc-art-027-p01",
+  "cdc-art-030-p01",
+  "cdc-art-043-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-020-p01",
+  "cdc-art-018-p02",
+  "cdc-art-044-p01",
+  "cdc-art-090-p01",
+  "cdc-art-040-p01",
+  "cdc-art-024-p01",
+  "lgpd-art-030-p01",
+  "cdc-art-032-p01",
+  "cdc-art-104-p01",
+  "cdc-art-023-p01",
+  "cdc-art-077-p01",
+  "cdc-art-021-p01",
+  "cdc-art-039-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9406474232673645,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7036187648773193,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.43284282088279724,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.43110865354537964,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.38466930389404297,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.36197471618652344,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.359048992395401,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3518032133579254,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3473401963710785,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3170942962169647,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3164393901824951,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.31461265683174133,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3077448308467865,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.30773887038230896,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.30379343032836914,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.30118459463119507,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2982771098613739,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.29553985595703125,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.24612842500209808,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2443685680627823,
+   "index": 17
+  }
+ ],
+ "tokens": 3731,
+ "segundos": 20.976,
+ "quando": "2026-12-17T18:44:16Z"
+}

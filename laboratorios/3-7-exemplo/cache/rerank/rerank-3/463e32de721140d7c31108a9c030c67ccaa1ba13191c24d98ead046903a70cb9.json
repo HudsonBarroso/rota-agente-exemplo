@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "acordo ou transação com o titular extingue ou afasta sanção administrativa da ANPD",
+ "ids": [
+  "lgpd-art-052-p03",
+  "lgpd-art-054-p01",
+  "cdc-art-059-p01",
+  "lgpd-art-055a-p01",
+  "cdc-art-104c-p01",
+  "lgpd-art-055j-p04",
+  "lgpd-art-055h-p01",
+  "lgpd-art-055k-p01",
+  "lgpd-art-052-p02",
+  "lgpd-art-035-p02",
+  "cdc-art-113-p01",
+  "cdc-art-112-p01",
+  "cdc-art-033-p01",
+  "cdc-art-056-p01",
+  "lgpd-art-055g-p01",
+  "lgpd-art-033-p01",
+  "lgpd-art-052-p01",
+  "lgpd-art-006-p01",
+  "cdc-art-104a-p02",
+  "lgpd-art-018-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.5169405341148376,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4442819356918335,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.40776360034942627,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3963016867637634,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3807741403579712,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.37108585238456726,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3662056624889374,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.36383989453315735,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.357520192861557,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.35733792185783386,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3459618091583252,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3452071249485016,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3266889452934265,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.32250458002090454,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.316972553730011,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.309668630361557,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3004091680049896,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2915279269218445,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2687133252620697,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.24710576236248016,
+   "index": 12
+  }
+ ],
+ "tokens": 5215,
+ "segundos": 20.993,
+ "quando": "2026-12-22T23:05:09Z"
+}

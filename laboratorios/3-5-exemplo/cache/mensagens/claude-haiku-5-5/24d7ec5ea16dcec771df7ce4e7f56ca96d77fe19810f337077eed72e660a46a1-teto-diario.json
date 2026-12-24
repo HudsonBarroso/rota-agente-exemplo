@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T16:14:43Z",
+ "segundos": 2.744,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiH4Y6G4ebDerDRNdWm5K",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS0ggKEAgkGAI4AUIIdGhpbmtpbmcSDADTUb9ZcIqmEruztxoM8UeuOdy4aqbzMgfLIjD6J3Bs1G3DkfsUYBbGbXIwRfTmSopZ4DUFKXmd5Fa3CwfFWtM65DIwJVoRq4BHRUIq7wcbz/TFx8Vv965BR9BRQyP3yrkTDDJEECgvu2BSHuknhActz394f0qk7DyDlDEp5SKojeWis1kbM2L9uD6YdXqSbX+51JI+JbuqVgUkQ3Qg3ysPoRSd3UNKeGTSgoYaKRI/W+aIWTJ41CHMNl9FyuMaBmfUIyqZmw3xcFJuH0z9DAb7JqNJT0fSh9XBaNTHYn4YrVNLij0iD73qFZbB+V46UP+yU13o/RbqDYUzsWeoY4a6VCQquB0vmoTQcMb8I3SaxTQaWe+OY1G8nOZDKCyZmE/fcDvsLba4l18M2E7BT2P81QvXk78zoffeS+as+drbOSqqazT/9nf8+wf0MVCXawVoJ1NkHOLWCEyNpqfo8ckTx2lT9GPtbzVjL8ggKjb98UtzYW0fFx1NlAzM08Y0MDZTPrsyBcI++gDAHyvlqX3K6GQmerI1AtyU4BjBGaMu9UdzDHbIBdZ15nF+ERbX6p7oruonyHMXLLiA+V4+kuof1+ySZXUoHfiral8VP0n4BTaM3C7t86MLCvZSSd6jXQdewIHLWE0F/wGNsRS9LNWtX8cPNcuCHEyGB3cbWbk9T81IYe15hSmRiy8oPXKwT6QKywAV9fcuO5bGHte8cQDBcHn4QNMbCmp2WxT7wAK9UJd5LlHoMOcO21jozGYbeALTELUElw/oih0gjd4W8HlHv6FNiFqVfH0rMtNqf/npQQPx6+Cq0AItR5KsjUVhFmVaSHmy3IRfmXpNE5L6BlWTJ/49a01jDhZ2WrcY+91nPKdW0QiA/415kBwZlW0s/ptgKe5qsjtCb6s0AUCukfMWEZ2J2IxcQJ6aHHQEOpM8643EAwBunWD0pdoYKHKMiwcbhMiM5j7VgRINofMKH4WmFIDdG2MEI5KvdbwjjNW2jCzrQTCdEnqMeIM2btsZP4r8rQfPbzB9IO/Vylbthg2KATYT+E1zojtLeh1dyjdyS2tBw7kfbiBB9RiRChHhYk0EUCUWwUq65nUpc3vMbWKu8vtrc3W1cahqRfeRcxz0QxLcjO7LMzGSBSVPZpitawEpKH0MtEyVMt1izo1i1/w48Zsl9+Flh6QJWEZm7P3V6v6EX1x5k5TO9A0SJXf6rcO08BKfWSLh281gYr+xUX42p0e0hPxQjqOAsYs0pHnrM88qk2Luv916C0kkYtdSt+ThIzs15xb0JhS8Q5LPjN3Wzd4emMHMJZ4lo6wjku7opNUupV/TjDr3VytyR5SVG1lc5ptbeTX4JvH7x3dTn1tFHiK1zz8SqmWmgxyFbs5FnLgqf1+d95QIzKvmW7sv99mJLE4Gxb5FrmRE6gbJN4W6oVS9co/4CyuXHH3/KBgB"
+   },
+   {
+    "type": "text",
+    "text": "Sim, pelo que as leis consultadas indicam, o cliente ainda pode reclamar. O defeito é aparente, pois foi visível na entrega, e a geladeira é, em princípio, produto durável, com prazo de noventa dias para reclamar [cdc-art-026-p01]. A contagem começa na entrega efetiva, em 2026-10-01, e o último dia do prazo é 2026-12-30, faltando 18 dias em relação a hoje (2026-12-12), por isso o prazo está aberto [cdc-art-026-p01]. Recomenda-se que a reclamação seja formulada de forma comprovada ao fornecedor, pois ela obsta a decadência até a resposta negativa, que deve ser transmitida de forma inequívoca [cdc-art-026-p01]. A classificação do produto como durável e a contagem simplificada da ferramenta devem ser confirmadas pelo jurídico antes de a resposta ser enviada ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2664,
+   "cache_read_input_tokens": 2385,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2664,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 453,
+   "output_tokens_details": {
+    "thinking_tokens": 121
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

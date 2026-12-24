@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-17T18:39:09Z",
+ "segundos": 3.144,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7nWKzrFj28XPGNbq7tX",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSkQcKEAgkGAI4AUIIdGhpbmtpbmcSDGaW2TQEEKVm/3NqnRoMgiVlSoqbAH/AaXLsIjAl/t3/eWUFzRNc8/j5CPgeBJaU0wN0f9k68xhnUvrbPKGN891GJubo1HNH1VJhOB0qrga5vdNUs/imagUWtpkriKboXSHVhq5Mb5WxHrA+8e3xfd22xnS2bm2jV6rwVt2NDqUY/wsqSEj/tmPsEYEFRYo1/b1mdhtHzm2pW/iRe8TGsThYsoupHJ0AuU35KIEkSk6mBD0MmxDgCA0sPOz6GbaVC8u2PFYdv33ElD304IYvwy/dGVFCNPSJIkKF8UPqBPX9+C9btVojaDPKLuf0W3TqE0f+ld6Qq0qxgzJuQ+9BAFcTOjJdY01QUXQvf1i/6qtqNbytGJNxjLKO3B5RaxkjYWqXstoFVn5vrCKSekXKonE087pLugq9UwPaw/aKaZjKQ8lFgHHSOZRsREq8u3mCSSNrEL0m/OJak3hIW05tjLmFRuM46gPzcWvtA9/wVRzTZhvPQAHrWd+GecEf+0h5HQEkH4azYYHxElcm2TPaLGxvKcSNsLIVJr0PfqABmXqJY5y7R1V3VnKsjBOeJgzjII4cDWOYWitV84GeeK/j9diowBd3fqgzTRKC3Nqx+eFw63eZRnCOYNu92zTiScdIC//ThBu4/noEhRbB0D3sVHy9qcSjHG28z2sOQiGnJSNJjRUN2B4oflHCSHd9CpYtgmgdHXPBKurYRsKLWwdG7YEulUu7ZNXlkhyhUIXZzupKQaFz4uQApidwf9s2HludbSBanOHNQk95mplgMNxX/b/JG0E2Hs9CksgFuRN/EPgSlksJSbSTVthLYFOOlsESO2JOu59E5vw76wKK3XrGnVvcqsfBqxlSjK1oTYCDsAlYlWrfCQgNgJ5DtksX1iN2pGsMQDZh7jrQE0SPravAx1fA9AiQTEfcv9VlnY1cED/C1/dFQMXsb4ZJxkL2XlUOUoDs3WJ8LytrLWFTcStSS4abYR2hs1xLLp4rS9XEmB7zvGboq74eMZ6MRDAnrk6ojjf/tP+tuVeBVn7cvbzhxP3G4lga2BfE5vVyq7zJaGU4QOQrL/rpwJV5yviX0V3LZUr1nuYIVblcbVJ7jGbCI7pvtSLj3n9g29PiIYGCiHLE9YDtT6VujrXy81m6TJaOhFMWaoq7fXiYXzCNo1h293pGC5soPPcNi3k4uAftGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01ErnWnG3LSUgi6iSNNDUJZ1",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente recebeu e-mail de outra empresa citando dados da compra feita conosco, o que indica possível vazamento ou uso indevido de dados pessoais dele. O cliente declarou que pretende pedir indenização. Data do fato e do e-mail não informadas.",
+     "motivo": "Incidente envolvendo dado pessoal do próprio cliente (LGPD, art. 48, comunicação à ANPD e ao titular a cargo do controlador) e pedido de reparação de dano (LGPD, art. 42)."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4869,
+   "cache_read_input_tokens": 2369,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4869,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 294,
+   "output_tokens_details": {
+    "thinking_tokens": 47
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

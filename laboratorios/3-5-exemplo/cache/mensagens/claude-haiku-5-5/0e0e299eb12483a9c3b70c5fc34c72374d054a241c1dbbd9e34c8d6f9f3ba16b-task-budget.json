@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T16:28:00Z",
+ "segundos": 1.967,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiH5YtU3ZFgNqLQTpJnbu",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS/QgKEAgkGAI4AUIIdGhpbmtpbmcSDNG0w4NvEDV7Ec+HShoMwDDpA9NG14S1kfFKIjDK3hliIZ88hVc6UddXzHGa31cF5NwssdQKLuWqmBKuEbBfgJLpkUPKAgQLFZ3LlccqmgipHawqYwHH2C36n6CeRBW7LWitiZmtFK41Vhlk0Glm/QEWVpzAgaZHedVGpNRE6Gz1d7mg/5x8Elm2gbszMToAWIVU0ZSbsu9ZfoDKnRBqs1dksm3+GhqhYPwjfBd9rgfbJe/Wl73V2s+Mq49vaxc0zGk3pVAbGz/P1RZ8GemUf1f2PXWV7zeSOWSfSBCAM1/QtgikHUp2JkCJIQkI+E+EUaCrwSyRYWkxj02/nvoDKOzfqy2DWO07/cMs1zZCdeicBraAxwcEtHn/cI9mDvZ+d3YSTG3dRfwfxzD0AYkI7o4kyvB5AlrB2eYuQTGiYiC2J1Aa8UwQrLQysEu6t1V6A/mkQWCyMN/gJiLrMUUZUD//mC9pFN2S1rDKYKtdzI9OCsKOQEbOEC8PT8u2vjQvAU0UtDi8I0PC6OuPn5OxzhcKLDhbDruczgIsc4CxU3JX3YMhTrwzFlTv061OhfZkfPrVEjs3wzA8onmXm8yKFQQIIQ/aOgsRVdMqj+MYvczBjZXQsqyEDS1qrDO8pz3oQzPA2SvtettkupTwjdD6thSiFUXq/OoGc4M7XoR76IGSQvxB+SLZZQt6AerHcFbNNPGZv6/ja33z9dEsp1XmTI2i6wWFNYkjTF30tcwNxaWBJ9tvwJgEmXyESHBi7X1debGk9QrPcI5tyDNWr3dCXYvqDMYD6eZkSZo41AwPL4zHpKRJzfCXiOAmEbDtVSvsoHSOxdM/v6ftB9mADZuw4kx9qhRy6cmNe9GWyqwfbbeAOtOiC/0gwha16qE56aWC65xrc/m7MJr4+eJ0zTRQf7NkyEnAkp6qxk7CLyMcvbiB+1X6JYJfzWoF1FVovAhcPVQR8oSfxEbpQvfFr8q9EGOhjrnGk0ilmRF29Iy5iInX9Xpm42jGrduS40BgEYlEKudIOmVxVJxbfjKAboi9T8H1O9Qub5y1ka/znViMxGYla+8MWdPfGRQKEtukzIsUREwiz5CLc5qihyi1rFdju1lnDkc0LfL98wuErUe7sjUPiY6fsG6jHm79GHf5AChpol37XvrI0BvZ3TPEUTvDBcUQv3CTdP/RyagKv311xmtV2Y5Ftb7S5FyZKzrn+1zGr3Ep1jpPXSOCjrxlVJx22LecOyf4YDf5ocm4JlQmLOD9A/l/w5nlkE5oNivVrHg3ckTPTuqhprqzwkymR+duDuqqQKvLiAfFGEAxbObggEP2Mjls+AxM3OJkPo+26qG0Wzz1uhbLZIgFiB2kBP/FnxpRfvkbPGYv1BAwIqtU2h5IbaIi+ynE6LTDzAXUI9EFCiDhtiIH8ICGAd1noclVbMg+Yb7DCrPlcPyw+VqY3ym7cEAnpHWlzqh00m378MOw72+neWmWPSlTWOwi4xSEnH357KOVchyY9voYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01UUQUbQrbYqVvwofJHo4uTM",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra por telefone prazo de sete dias a contar do recebimento do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 26,
+   "cache_creation_input_tokens": 155,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 155,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "iterations": [
+    {
+     "input_tokens": 26,
+     "output_tokens": 302,
+     "cache_read_input_tokens": 2221,
+     "cache_creation_input_tokens": 155,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 155,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "type": "message"
+    }
+   ],
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "thinking_tokens": 195
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

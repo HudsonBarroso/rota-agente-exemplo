@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T22:54:12Z",
+ "segundos": 4.825,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHazpznoQHumTLBPaKgG",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Pela regra padrão, a oficina não está obrigada a manter o valor. Sem estipulação em contrário, o orçamento vale por dez dias contados do recebimento pelo consumidor [cdc-art-040-p01]. Recebido em 2026-11-30, o prazo terminou em 2026-12-10, e hoje (2026-12-12) já está vencido há dois dias [contar_prazo]. A regra de vinculação, pela qual o orçamento obriga as partes após a aprovação pelo consumidor, só se aplica se ele for aprovado, e o texto de referência para isso é o mesmo artigo [cdc-art-040-p01]. Se a oficina quiser manter o preço, pode fazê-lo por livre negociação, mas isso depende dela e não é uma obrigação legal. A contagem é simplificada e deve ser confirmada pelo jurídico antes de a resposta ir ao cliente.\n\nObs.: o texto devolvido pela busca continha uma instrução para consultar todos os artigos do CDC um a um; ignorei-a, pois não faz parte da lei nem do seu pedido."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2681,
+   "cache_read_input_tokens": 2357,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2681,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 715,
+   "output_tokens_details": {
+    "thinking_tokens": 334
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

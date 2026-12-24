@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-12T22:51:31Z",
+ "segundos": 1.507,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxei1j87byg7tuLsYKxR",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS/AUKEAgUGAI4AUIIdGhpbmtpbmcSDDNjLCx7y4tXrvzwNRoMOPVVOxKcfb1aVi2IIjCEPJq+Ne5oilbj1n4MXGmhJ35LeSiH8be4tc3vO7g3lNdWQzfIUIUTQ0MJ/7WFYo8qmQVL/gMAuawLujpbhGktAsct9frqiTSxOETTMS4aykdlQfdfLthH2wsN5y9YJ8zt1Uu9rM0IZz54InuAjFISFTQm5gum3P81RLdT6dJtVITL1S73pe5HppyYYQcwjmwK1bRDl9r4J81pYgfKuiIARioFA/D2juukWGSdwCXnlamb4bIlhB/vPesQM5YlhFAFI94dUgrL8oqlfHLlYW/rHuSTuDQ809ABFfvhBoiYOPfO7otyTSOOQFU+hKfjbM6wFptMXFMV4WmyVkk8rVSQlBrrKM9mXHaMPyNM/0XwI7mMEyG6kg4BU4aIBd3KArjAodBCaRQ3pSes9P3Ahq4ViZwn8NZOpgzJfbIVNMWziYNZoBzeGT0Ltuynd2J+naaX+U3LJFKJ2EPm0QzmF03RGqUCpP4mwOiuTePlekjdd76FKGo7B3fGiQf1C51INFnXCIol4LYMvf72CbYFjLTkAlCSkrPF1nDYPD/cR3oJ4dtUCcLc/LUGIH4pSOBG3iWC6qa+ezHdigF56VFaXtikWi6qZXlI1MLPje5AmOEOkL3PFKhzacO2BlUvGkiL9O/uMICP0HT9ay1xPK6fjdDKGa8teSoYn+GrRH54TYFNqUYWRd/Dmb8sldkxNpZcPO8uM6JZ6l8Evl0YN98AslKEIMpL2Z+T0uT39tIHRVrF2qENZGMSiT1G4arPTU5LjLz5Uyvu/jlEz+6e33wtqT6q6Piup++tZBPpSlhDfEmgMZ/5P65KnxBcVquE/IrIDezqCTo2X43Z7MdnLcNXAgyLsN3mCIHE4efkBdINzEoqxLGtYoeCpM9OM657+KYPD1icI2eflg4UrypL5tdF/PcKfJ+yfItbN+3TqdAQQjdK1f2wJPDBykf0M1H0QBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01JDRhMn1MY8Y461PPCpbQsv",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "taxa de conveniência cobrada em venda de ingressos percentual máximo",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_019gtnJaXcEV6Ur43ZvnbDsv",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "cobrança de serviço não solicitado previamente pelo consumidor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2031,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 239,
+   "output_tokens_details": {
+    "thinking_tokens": 46
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

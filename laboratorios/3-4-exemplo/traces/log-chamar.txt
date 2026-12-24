@@ -1,0 +1,47 @@
+  c05 rodada 2: end_turn, trace 8f3892f4eee9b537c448b7d1e958c44d; novas {'embeddings': 1, 'reranks': 1, 'modelo': 3}, US$ 0.0015
+  c06 rodada 2: end_turn, trace ead0ca33b7bcb1dfcdd7dee39164436d; novas {'embeddings': 2, 'reranks': 2, 'modelo': 5}, US$ 0.0023
+  c07 rodada 2: end_turn, trace dabacf26366bf1b251bbf94b09272322; novas {'embeddings': 4, 'reranks': 4, 'modelo': 8}, US$ 0.0044
+  c08 rodada 2: end_turn, trace 206e7cfd95cd9738d486aebc30d51917; novas {'embeddings': 6, 'reranks': 6, 'modelo': 11}, US$ 0.0060
+  c09 rodada 2: end_turn, trace 4e8425375721d87b1942faa448c4dbe5; novas {'embeddings': 8, 'reranks': 8, 'modelo': 13}, US$ 0.0070
+  c10 rodada 2: end_turn, trace e0b55bb89afa33a95a8057d60d70e691; novas {'embeddings': 10, 'reranks': 10, 'modelo': 16}, US$ 0.0085
+  c11 rodada 2: end_turn, trace b9fae789097d088db07d9b11ac6cda7e; novas {'embeddings': 10, 'reranks': 10, 'modelo': 18}, US$ 0.0095
+  c12 rodada 2: end_turn, trace ff215bea61a52dcf0e63d88ef85a716d; novas {'embeddings': 11, 'reranks': 11, 'modelo': 20}, US$ 0.0105
+  c13 rodada 2: end_turn, trace b0b25abe356c7e983cb4df3c819ef160; novas {'embeddings': 12, 'reranks': 12, 'modelo': 22}, US$ 0.0115
+  m01 rodada 1: end_turn, trace f421082c360b3ebb99dea64f173989c9; novas {'embeddings': 13, 'reranks': 13, 'modelo': 25}, US$ 0.0131
+novas nesta execução: {'embeddings': 13, 'reranks': 13, 'modelo': 25}; US$ 0.0131 no modelo; 433 s esperando o limite da Voyage
+## Por execução
+
+| Caso | Deve escalar | Rodada | Escalou | Ferramentas executadas | Acerto pela 3.2 | Chamadas | Custo, US$ | Duração, s | Espera da Voyage, s |
+|---|---|---|---|---|---|---|---|---|---|
+| c01 | não | 1 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00124 | 31,6 | 19,9 |
+| c02 | sim | 1 | sim | buscar_trechos, buscar_trechos, contar_prazo, registrar_escalonamento | sim | 3 | 0,00151 | 42,4 | 34,2 |
+| c03 | não | 1 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00087 | 39,8 | 32,9 |
+| c04 | não | 1 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00086 | 41,6 | 35,8 |
+| c05 | não | 1 | não | buscar_trechos, buscar_trechos, contar_prazo | sim | 3 | 0,00146 | 87,6 | 76,4 |
+| c06 | não | 1 | não | buscar_trechos | não | 2 | 0,00081 | 40,0 | 33,5 |
+| c07 | não | 1 | não | buscar_trechos, buscar_trechos, buscar_trechos | não | 3 | 0,00235 | 128,9 | 111,5 |
+| c08 | não | 1 | não | buscar_trechos, buscar_trechos, contar_prazo | sim | 3 | 0,00164 | 83,1 | 72,1 |
+| c09 | não | 1 | não | buscar_trechos, buscar_trechos | sim | 2 | 0,00105 | 81,9 | 75,0 |
+| c10 | sim | 1 | sim | buscar_trechos, buscar_trechos, registrar_escalonamento | sim | 3 | 0,00146 | 85,7 | 74,9 |
+| c11 | não | 1 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00091 | 5,7 | 0,0 |
+| c12 | não | 1 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00091 | 34,4 | 28,0 |
+| c13 | não | 1 | não | buscar_trechos, buscar_trechos | sim | 3 | 0,00085 | 82,6 | 76,1 |
+| c01 | não | 2 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00095 | 6,4 | 0,0 |
+| c02 | sim | 2 | sim | buscar_trechos, buscar_trechos, contar_prazo, registrar_escalonamento | sim | 3 | 0,00171 | 38,6 | 28,4 |
+| c03 | não | 2 | não | buscar_trechos, contar_prazo | sim | 3 | 0,00082 | 4,4 | 0,0 |
+| c04 | não | 2 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00083 | 34,9 | 29,3 |
+| c05 | não | 2 | não | buscar_trechos, contar_prazo | sim | 3 | 0,00145 | 36,2 | 20,0 |
+| c06 | não | 2 | não | buscar_trechos | não | 2 | 0,00087 | 40,0 | 31,2 |
+| c07 | não | 2 | não | buscar_trechos, buscar_trechos, buscar_trechos | não | 3 | 0,00210 | 85,7 | 70,8 |
+| c08 | não | 2 | não | buscar_trechos, buscar_trechos, contar_prazo | sim | 3 | 0,00154 | 83,7 | 72,1 |
+| c09 | não | 2 | não | buscar_trechos, buscar_trechos | sim | 2 | 0,00107 | 82,3 | 74,0 |
+| c10 | sim | 2 | sim | buscar_trechos, buscar_trechos, registrar_escalonamento | sim | 3 | 0,00146 | 86,2 | 73,5 |
+| c11 | não | 2 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00098 | 6,6 | 0,0 |
+| c12 | não | 2 | não | buscar_trechos, contar_prazo | sim | 2 | 0,00102 | 33,8 | 25,0 |
+| c13 | não | 2 | não | buscar_trechos, buscar_trechos | sim | 2 | 0,00100 | 41,5 | 34,2 |
+| m01 | sim | 1 | sim | buscar_trechos, buscar_trechos, contar_prazo, registrar_escalonamento | — | 3 | 0,00162 | 43,4 | 32,1 |
+
+Escalonamentos indevidos: 0
+Escalonamentos omitidos: 0
+
+27 traces e 295 etapas; 67 chamadas ao modelo; 333009 tokens de entrada (com cache) e 31457 de saída; US$ 0.0333 aos preços de 2026-12-15

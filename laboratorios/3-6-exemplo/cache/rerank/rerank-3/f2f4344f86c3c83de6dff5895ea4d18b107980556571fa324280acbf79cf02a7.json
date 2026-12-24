@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "caução depósito em garantia devolução ao consumidor",
+ "ids": [
+  "cdc-art-074-p01",
+  "cdc-art-050-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-024-p01",
+  "cdc-art-053-p01",
+  "cdc-art-107-p01",
+  "cdc-art-049-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-075-p01",
+  "cdc-art-035-p01",
+  "cdc-art-031-p01",
+  "cdc-art-048-p01",
+  "cdc-art-026-p01",
+  "lgpd-art-006-p01",
+  "cdc-art-004-p01",
+  "cdc-art-042-p01",
+  "cdc-art-018-p01",
+  "cdc-art-104a-p01",
+  "cdc-art-020-p01",
+  "cdc-art-066-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.47316884994506836,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4662688672542572,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4468042254447937,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.43712756037712097,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.42363545298576355,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4221869707107544,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.41471830010414124,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.412570595741272,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.40920791029930115,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3880905508995056,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.38633450865745544,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.32709985971450806,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3270806074142456,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3267304301261902,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3202710449695587,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.31107550859451294,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.295195996761322,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.28557223081588745,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.27142930030822754,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.24839672446250916,
+   "index": 13
+  }
+ ],
+ "tokens": 4037,
+ "segundos": 20.973,
+ "quando": "2026-12-22T19:03:05Z"
+}

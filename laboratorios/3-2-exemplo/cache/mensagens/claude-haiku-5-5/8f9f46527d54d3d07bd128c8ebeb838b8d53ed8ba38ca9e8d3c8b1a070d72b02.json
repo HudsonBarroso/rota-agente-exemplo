@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-12T23:21:54Z",
+ "segundos": 1.766,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxh2RLBZ8FNwccapYAhJ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS9wUKEAgUGAI4AUIIdGhpbmtpbmcSDK1Z3WHM3lw6VLo81RoMl734A3oUzcJy11ypIjAGeyLEcRYDr8K3vEZpeHAIm4CJz7CFuweIy11v/DZ4JUmuqwB355fEaXFclRzmb1MqlAXCLr/FI8VJL6fVjOm6cXmhy0tb98V5n08utMZFgyYlYEDHB6vZKBo8+aqjkt2G/5QcJA1/As8yCJYR3hmBk2FriWTi/uWt8y2MH/FJdLSsIifYZEMfcHE02TexxLUueQMRkWwXQ9GGEHJE+1uaBzxpzsRAaCnuxa7ob0cFQ0qmGGNHA8Kbjzcx4v067b8yGYvWFTNDufqLmplsMqzPaPksdBYvIy2GGTCMJzZhFCuM6yhHYZdPnVz2nbq8pPpw2mgBxJRTNb2AlKQtLgLTABkGFC8C58ltVWUlVJDxV0SJE4Er7NemHoJaQzL0FS9GxI9Hj5hippXw0FtgzEaR6lRX12KL2o4j33tidRrD1LRxvIHd81bQiwSjJdQjQTbt6wDj0H9qxZiCRrt3LzHx9mZljbUEBtBwgbuCsVSC2warNXpP+FequVTeRXOR6qR2MHHJemdy60QnoIW5bWIUIGLhmHoStCrjiaKSH9WFcBeQwSg3G0xga+TrMLh8MMo/0eiB/F4PSzeNXanjiyuWYUz+jXqFeT8ptUJo26NwO5IJI2+fAwO+C8oqQHePhAG9uqDa5w3ivBlZ60X0hFU8ch5UThx5oGRT18AZqkm94J7D+fK3afiAlWZ2sa9JE/9/vIir5P07d4uCW/RJcP6dWRs93oQ2GTpUN2aJjY2JfUvluz326HwVGroZypEgjUHbzoc1qyiztKlzrl1UfhiZf5x4X0fgoQ8oXmz2SAcdfE18iF/86Sw7kv1S03EDoIC53rE44ZfKZtCnpHsj27piTjoXmGT3v3YZy5RRiCNIEfTaXZdnzehVJQ8Y21xyCSDMEA7GLijUJ+jpaiYBq8g04EmC5oidcUtJv3hF/Sn+4ZJ+2xjRLvIYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_012n8mCpYnvQcBNw6q7Q83Ht",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento comercial",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014LsKaycdCrkoahxXmuoAZ1",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo de sete dias para desistir do contrato, reflexos da desistência",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1998,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 234,
+   "output_tokens_details": {
+    "thinking_tokens": 43
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

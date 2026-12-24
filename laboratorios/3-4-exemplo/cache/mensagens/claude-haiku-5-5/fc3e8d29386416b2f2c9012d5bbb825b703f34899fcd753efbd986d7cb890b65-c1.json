@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T19:02:47Z",
+ "segundos": 4.499,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7pJmipGEpdL97FG4kpZ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS5goKEAgkGAI4AUIIdGhpbmtpbmcSDOcdhmomp2FOfFkE1BoMuo1w33MTxLbDuQv1IjBu18C3MZao9/PvN4zADrWgdjiY6C09kNFBND50R1Em31AJAZ6k6rUtiIPWfzBrNIIqgwoKCyQn6+aa36THThtVELQ3JYV9ZCNl7WTxTqlq8QQvDojx0SRc73j95UKsdfsuu9Ga32p4kWDhu9KuZeO/7EoUGaOOuhmtChHtp0ty6lSI5Pfj+rVB/n22pap5A2ocX/IGu6FruSn3dhqkeYoO0KOeHGN3mNHr87fWsrAkKDnJHjIwqVmw5xh7HAjjHFw72rr7an/8W7jshKeWSxHN/SsZbF1CcTZHiYTUm6qnCIMvyKumGiBelJy21V2aDTs1Ng+a5OCZZhdZ1z1YkP908JFRHwjZVHfQYCnO6HeofE6dshxhM9fojMeHUna18BLiAUTL3mBGtMi2cC2q6zXiqMySeaz6tQisMYcmwSvR7HFTUqXchff9vOkYYF2LmegFTuVXGg65vJt24RmxTKcp6F1XxSGQPIffXiIrRDfiepn26MeMmkFDkjDSO/+RBT1ValYP75ObyjV560SLGNn/H9QKkHug/5dEQzjFDiQkfdEtR2ML6x5unJKpR5yEZbHrhIu4CBl8dj6GpFKuzN+3rqBOcrPANS2P0Hbc6w1O8jXhnF9wvn2+5qzt3XL4G9foLSCjnOhg6FK9HXG8sex7ULbcFf7B3umM+bKzNzvseiAii/fu1vbUNcxDOPqObrLy2YxZq47SPXA7w3Qbj3b5cVKoRCqamRcQ987rjmVqb+siKeQL3kTplwUZfmCSCyi4wxwUwfohKwq2auSjNHijiOkMwNdxDe+jBtitEYBeYM+gJ6lqJSGY5ajL2+G3DTrifXQuWaUadZgoLLzEdnSqQ1UuodHM6cQpjb0MJtihTe6HMKGQqNliUkXmOTDUsSz5gn2A/x5gUPdChqmRQ/s3w7hrcNUS6oQZZcGs0GS5j+Ib/THNjNLKESesELxgbHhxMmO872VVP8EazBHFT0OgDLzgavV3c46ZMXb6J8S4bt444C5HAnIsVZlQo3krhKP3wIHc9dFr7uYp9XQd2JfmnCQ38YJRhWSJbtCBOR4ARjZwq5QupnmeVICdlgcrGjXFAhuBEZOkUFP+JShZBHP6ki8EJrVacql3XzhrPqhq5C/5buTZcDQDfpx4tKIQ8R48P3Hy2QIRCLIdrhV2muW+lYcRIvmmqUX/nJ8Y2QZxZcElKZRz6FGjX/2eVY5ge0eRySa0TrJMWCilgdTzYgsv2nR1FKnPXEG6zrHgVhWEbD6CmQ6CuB35e4+yLtWoOZV/6HPvu/iA6lJVKruD2/2uNhDEepcSfxziMc12WWC84BR6ZRSJrU8wq9K1EdjwjivZB3ZfEEeiw+jj4SQua7FaxwqEIWB/3F7hNCaGSUvUVYYaAHPpL6HfC6UvO4K5FpO+BDNeWYbOZghpToCMLWHBQ9kUZW7TIAr4JNqxk9dSK1yj52PmcH7nK8egyH0T72V0RuP60coTycYWHNs7qSEfZDn/2/UyFbET5oSxPHfJCmGOzTjVcre2ePc1/WvesKAaCeBLnUDToC9jPb85MR0+2g+eZOUeUcq2LphNifHbNh3176ufmbPz7j1YYvGrHLV9vvYMq1REEFpx/wEl0PiVvZLvv6EaT/bCuQh45xkLtlif/M0mEjRq3sV0S7v0+DZbt17q5iDTtvBmeXkPJ4N6Hn674ODxuZOVWKfMbFx5yHIrxrdaWACXcz0qUaDFymhLIraZDzsuv7NSrQ21xz+iN+yS4rI827csgd6RBt70f/RBTzU46RgB"
+   },
+   {
+    "type": "text",
+    "text": "**Declaração de dados pessoais e origem (loja):** o prazo é de até 15 dias, contados da data do requerimento. Para o pedido de 2026-12-01, o último dia é 2026-12-16 e o prazo está aberto (restam 4 dias, contando a partir de hoje, 2026-12-12). A contagem é em dias corridos e não se prorroga para dia útil [lgpd-art-019-p01]. A declaração deve indicar a origem dos dados, a inexistência de registro, os critérios utilizados e a finalidade do tratamento, observados os segredos comercial e industrial [lgpd-art-019-p01]. O direito de acesso e de confirmação da existência de tratamento está no art. 18, I e II [lgpd-art-018-p01].\n\n**Cadastro de crédito:** o consumidor tem direito de acessar as informações sobre ele em cadastros, fichas e registros de consumo, e também as respectivas fontes [cdc-art-043-p01]. O art. 43 não fixa prazo para atender esse acesso nos trechos consultados, então não há data limite a informar para esse pedido. Se o cliente encontrar inexatidão, pode exigir correção imediata, e o arquivista deve comunicar a alteração aos destinatários em cinco dias úteis [cdc-art-043-p01]. Negar ou dificultar esse acesso é crime (art. 72) [cdc-art-072-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5354,
+   "cache_read_input_tokens": 2408,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5354,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 731,
+   "output_tokens_details": {
+    "thinking_tokens": 242
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

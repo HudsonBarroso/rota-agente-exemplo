@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de desistência compra por telefone 7 dias recebimento do produto",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-033-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-035-p01",
+  "cdc-art-053-p01",
+  "cdc-art-040-p01",
+  "cdc-art-112-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-018-p02",
+  "cdc-art-054f-p02",
+  "lgpd-art-018-p02",
+  "cdc-art-039-p01",
+  "cdc-art-077-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-020-p01",
+  "lgpd-art-009-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9117640852928162,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5001620650291443,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4623616635799408,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4599516689777374,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4595670700073242,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.43560683727264404,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3977406620979309,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.39518240094184875,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.38759174942970276,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3726586103439331,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3673396110534668,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3603896498680115,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.34990206360816956,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3474181890487671,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3419758379459381,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3313700556755066,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3242606818675995,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2878433167934418,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2732812762260437,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.24481341242790222,
+   "index": 16
+  }
+ ],
+ "tokens": 4690,
+ "segundos": 20.932,
+ "quando": "2026-12-13T17:56:53Z"
+}

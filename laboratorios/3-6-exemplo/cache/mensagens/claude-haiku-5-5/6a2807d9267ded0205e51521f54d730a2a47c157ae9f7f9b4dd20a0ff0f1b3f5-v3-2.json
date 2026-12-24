@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:02:28Z",
+ "segundos": 4.514,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHHKufG9fA3FHhu21ohX",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSoQ0KEAgkGAI4AUIIdGhpbmtpbmcSDFGA2e3f49QPnBiuJhoMB6F3NlGFWLzaLGvjIjBsgQa8ldBpwULXVXjlabt/ewLUeu0z5QiQLg0uoeTaqyzb79agYq3Spn8K86bCNGgqvgyp9lUElD4RpM9jm5y1DxRQP/pRcXM3lZjAdWqvLJPACKjax9vs/TmaepejuqzeOrGQ1HEkOBaN6X3rU7dQxkAD5oVyutb6umzT2PAcl/VJUlhe8Np03srVEPzJxWQNfcZTUBJN41WDPhhQnQF35JIC/Qx3zu/Ii3Ap4AfvgoTNDFglKOBWq4Dc5GA8cxVY3Scbt3GjyHy1C7py/iN195LknHVs02jvU38L6Re2IymfG73p95YQXZEUQMuunLuaiUC65EfTz6mjdkiKCHb+/B2rJCUoxjawDcXuFkSSd6IOLJGxMrSyOGSMjbud90hoBrbF1GBPe9qevgF3QO+nzDanN1XA3npfS0qtNWRV942fNr8Y2rs+Ak+1RwWiNL2iwQbwyn+hvaXInWrf+MtvUsemzypUYwCjiAyqRuwnWbXOl5KRBMey0VK+fcCtAAbLlGz4W4XZL7k9S4gDAnggI3P20qKEUscSct3RuqtwFbsPeVpROwwEBe4XYkMqlMzV1YsD6pqEREpt71v+LopIK+z5W4kYc8e1itp9lhgkRwQxZJeue3HaamXlyqehU42Qe8zorznzCRiDn7WeTAyXIfdu3k1MCieEz56U7G7IE0ciPYrX8sIYFsjT5DxRRnQaO+zDBPe6/YMLs9zzQpJZtwk6ngNAnS0mR+nWCyLGbY00zUCzDhvl2xMj9TGDhfTb+18oFuCMkPnFycjyM8ZG5n9Ht4mTLLMwFlW1KzO+VGIjRduYoAlh/gWYbo4x6TKUJAbJOJ8nlVdUNq0d4hCBkRG6Oj0WPQcsWxO6pnntxT5TvMxIutBz1WudWIzoaeN/qQ/nQtK5DRIn/SOmmFJtIYZOeBfaZZnE8CywIlvapT/AG7745wrI6IoOTux5QZkG/DdqH0X5j4FzTWFhsiqr0ZuiSJP3qrnLLID+cc0kye3qBTIF39cvP2FeXi4njNFGJIHZCBQSQlP3YFW4duei3YyR5HDzAchbhyeFw3/aVyGnQeDRvewf9LMgU++oe3N5MDD2jFD/WI2hd3YGxTEHcmh/M6VAC041CUVOqnxyfDTwA4URkA9h0OTfwNEtlPitW0e4W0I3shnT+eP2UTNWL59rXWutTNlarda0fJ2QunDazoqRZgJjDBVT2YD52CYi/4UfoIkcaLnUDnFSrOv26+tW+Jq2jiavSP31ZZXMRuDAz1Rg6dBV4KFfuMOIGi34fVAEpdHIoemfHIlCyjdGbQHq1FDMKdzQxBLPjtAhNf7Wt6HLr0RScTawRpM921g9mac4AVTWhQkM8K3gStAm5UknR+U+fkowa39fl6PnhJ8Y0lOWA3TcRZ7C4Qx0QMyWvgBFmgfVlrbETJ/FsME2HE+MWPWUIKIn2+AY982WijflmBwzKeEYh6E7T7m4KCI5Nt/iNfOOnWOsqZJcxMxCiQIxD66AK2OU34VlNz6+EBR9URz0pFiFeRCbgSWQSX12fMEDTZiHokWqMaU39qNDKMQ8/0zfhe3D7gA0mL7DstCB3WonqGXtR22Ffp0vchws8DhXv2h3v5xHc/OK9L8JVv3ybiiLQrm3/MA0MzTboTKkuQo6OjG5VW+8+8bcVFOPS6aNqGB/4e/mLVR5ZLriigmQekZvIyMDHb90jS3yEp5Phz6OhVSnrdstsAf9ujiLn5LzpfCx25quFwLLFx44ZqVg+JKuBY0wPtO9g5MtXHz17O2//D7/AAjfkODg/KwLrsAU2nt08nqkpAtpXx0eq+TKfrmeORF/ntACEUcDSThlTnb01KVFjUT8EQKE/fO6bABnbr5ONGqytZjwPbi+P/+gMSYWpTOTaHqSMbgaAYonp5omFFqP8dq4aWSlML7xN16b7ur8eBUlCaXgahKS7mGp+W2GimObz+lRAASU3OjAybcRaXFFkVCwAtml5XAx22gXg7KYhb80zwU2jqmjo65rY5K/G0wEqFFZ0lyf2cNilhXbPS74XZXJlXf9zPs6LHRhrZmbGpCeyLkDp2xJb+dgw6MpW47NHa1bmJ9n3piveEL9kL7OIugQ1KnRHK5r1Lr63/SVMH+fBvFjDlgqyX5SscFOIWD/DfZkn28ymRfR9FtykUyQcDYPqPew3Z7J/eFcjPNOVbyeo2mlkacAqRgB"
+   },
+   {
+    "type": "text",
+    "text": "{\"resposta\":\"O CDC prevê que, não sendo o vício sanado no prazo máximo de trinta dias, o consumidor pode escolher entre substituir o produto por outro da mesma espécie em perfeitas condições, pedir a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de perdas e danos, ou pedir o abatimento proporcional do preço [cdc-art-018-p01]. Pelo contar_prazo, com início em 2026-11-05 (a lei não diz de onde começa a contagem, então essa é a leitura adotada), o último dia foi 2026-12-05 e o prazo já está vencido há 7 dias em 2026-12-12, o que abre essas alternativas [cdc-art-018-p01]. Se as partes tiverem convencionado outro prazo, de 7 a 180 dias, esse prazo muda o cálculo, e o caso precisa dessa informação antes de se concluir [cdc-art-018-p02]. O § 3º permite usar essas alternativas de imediato quando o vício comprometer a qualidade do produto, diminuir seu valor ou tratar-se de produto essencial [cdc-art-018-p01]. A substituição por outro de espécie, marca ou modelo diversos só cabe se o cliente a escolher e ela não for possível, com complementação ou restituição da diferença [cdc-art-018-p02].\",\"encontrou\":true}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2995,
+   "cache_read_input_tokens": 2885,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2995,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 819,
+   "output_tokens_details": {
+    "thinking_tokens": 333
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

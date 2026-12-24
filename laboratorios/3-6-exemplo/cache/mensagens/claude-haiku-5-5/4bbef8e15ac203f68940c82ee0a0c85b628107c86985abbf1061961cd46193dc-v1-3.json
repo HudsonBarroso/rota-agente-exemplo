@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:50:43Z",
+ "segundos": 2.159,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHM1UAZBpbFYfAhnCDSk",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS/QgKEAgkGAI4AUIIdGhpbmtpbmcSDB+vrO74hktW/22iFxoMJQseG42GG8sO6G2HIjB7+TS7I8eq40c/MHRm67jH1QaDb3MjKrRj7mKQ5hq0NC93gTzvMucB9AeCu7ybSgUqmgiYS0/p6INOPgdhoOioejpNRx/k1Z7QzrjfA4+lzWc1lUmQYOqAI6Y0Qy3I5G0sbgxUkOaUKZKYfqpqs9/qNRzPvm6aInD61zY0RDawn8j8KsqvKVHeYF/hUAbXrYgRN0tlrjoQ4XF43s+34hmQwa10kgYzrnxoVimv+uAkS5yj1ap+k6eohWatXIsztVpV24hYzfAmBIhjq0oVEfpyY92o1M7pVkJjU0Hxzuz2M8gA7zJ36VWDL8JCc42nWepzxjC7eiLEkuKyP9X0zX4ROMw3YrSoZVyoN875+e5JUO7Tai3OWR80yK7EWSJ0ALDNuunhZRLcmOskQ7RCKMZKrt0DavpqENi6j0xhq0ZLp2XFW2GadwqvkIOON2H2WQ8ftzrCwHjQ3QspXWvQ5RWVSdZa9uw3buL/zkL72dKnT7EyrGzVmlM+gyGtZ4k/ILcUNHs6RfDeS+dCNpx8XFmBtIeCHMte7wz7uor+D5z5tXiDqCB4alnuvMlFlhxpYAsUf/aYNpdxgopm2snmZ/9B8pXBd0pqycigvGd4gEJsFQCMWRXOTQqpImDL+HdTsqetmWY8w5caZRdoJPVovfGRI4OpU9fQCoT9IDFRUHDNAxXz5OjC4nhzu993mbqE6dQndlQ28jrqvr93feQ+HVByrdueJIjairGYaq58FgGe3gbqvvsRFh0xbRDN3Xk+GCEdE59kD+DJMOVoQo2dP98h5o22u69Hj4srLLmo7WsME7tDnXv32oEcZgosdho5TDB0vg25RB/hlrAqVhgQWDGams0ba8DEeba3lvYLIyU2z5jummIlI8JrsWaFAE5I1DuIgbjIWxPBfoQWGv9wzdyFv1o3jzoy+Bzhj/sL/mN4zAkqqtW1MzdcM+zrtfvp9k6Tuhm1tewUhPkP/rT9PIAI+wrrspHp6XEeSVNL1MCs6WGwhTlFHJubMpLIx9OwiTUQNZ5K7YEynj9GeY4w3h//2+3hrMGDl2WYDCy9v+EQwEeGh5ekg+qeAA2SFa8BZRFCf0ekrF/HPyEFZoS83V41Hc+DpV/6VZQi6/YpSwe6RAH92anDEhbscYs0D/YogWhxkQicVwRxbKOFjXiXepS875wd99Hn+RL45YUMF9I5Q+Tqrt2esg+YKujtqW6IVMET0bqq0Eq0/vZAx8HXTIh48RKt9m+DFsrE2Gt38JyFRc99Bg/sff5OAPxxIlkwaEjYL+pDjwtJhZw2IRiUxkDpn8l/4gLqaOorsUaB86nHIEmR5mb9DVnLRClkLer9ZS3ZKJX/ztc7Tutw3IHJi039i04KR9dErvWr6LGRH+UtqxrHO1ULTaKY4acf9jMvdP3Scv2EKLXyX6GZpQ2TM20Jh5eGshwagfJMCl/sh0olIMwn0gLaLb8erpeqmz8YAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei resposta para essa pergunta nas leis consultadas (CDC e LGPD). Os trechos recuperados tratam de outros temas, como a definição de fornecedor, que inclui quem importa produtos [cdc-art-003-p01], e não trazem regra sobre imposto de importação ou sobre o limite de 50 dólares. Por isso não é possível afirmar o valor ou a regra de tributação dessas compras. A consulta depende de legislação tributária, que não faz parte do material disponível aqui. Recomendo confirmar a regra em fonte tributária oficial antes de orientar o cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1497,
+   "cache_read_input_tokens": 2342,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1497,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 365,
+   "output_tokens_details": {
+    "thinking_tokens": 153
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

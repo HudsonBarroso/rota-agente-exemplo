@@ -1,0 +1,63 @@
+{
+ "quando": "2026-12-13T18:03:30Z",
+ "segundos": 2.085,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAZ1PY3TL3FUrrsYhW9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS/AcKEAgUGAI4AUIIdGhpbmtpbmcSDLhXTtgwCzVBK0FV9RoMgCOmuL4sEBuqAHCdIjCUoG0Zsjd8fwlbFLnpzrKMeEnRU+jyucTa+dJ47v77TVqnxpbTjH4kpcwmGAk3CPYqmQflgAAsiubEeVLfuUjgVvnogoaL4I+iulnAugD30iLvzNu8zBNBpx46ukicXpoi2/JXwGvxybysx0jbJG7pDg97LpLfQ4nHK9Oq2yBkkbceTu2Nw2cGDfQYA3kkB2pp+yxPdq/f8eLdl+t6m0n9PC5+v9yOLW+dgne3o3Fb8q3+1fhDtl+2dlqH43FXi7keCKNRiEErMFDvlIfqRDkPny1wn9NuIqhlgWPYoGpUj+v3w/Tx97p95qBGjsCh7utrpreENT6caMIBSkYIc3h+IGNIGwZKOGO/vCWuJSc8muQzv9Xb4/Tpw/4b7O5XMAPxa+S54WAV0Ugev/XDcpoCIgf4AvCbjircwhq+QZzRBYxBZBNt+WymNIAfrlsKB9J6wh+nSYweaDckATlSXCILZ8R7krtmQeBsdLF7K9UK5D2/zVSoCCBp9NWU9gCy19vrkP9+CG9WTktnZg4b94YmdLDPwLTC0iCkAC99S2B9kYjfiII5RN4L8/qbn6rw1w+ilokvIywFefLF8Saysx0K+D7TLcjCwUq7OrX+oFSuWL+hCm+6v3wvv4GZuCW41+vxtrAFT3wAHOT2Qvkv4zg0GWtudbMcmbh9YR78U9qPv51PI9k17D6v6MNqkl6jsSW0ommHbuDK0QebziIvmgDNd3F3c39RM81JfQda2hZY99VrziP58mdr+IUnSdpWvvv+fv99ff93LDjCkoLTM5Qivl6EVHnBnQ8Dhpm9GMpmQG0T65GaC2D1bG05C8MSjAysOqcX/CThRWZ7MewPaZnsZKfrG380EkGmM8BdMdwk4GFLkrSbYRzce/6X4P4ZeNuiCtOmLKenzMIyTlRdltXdxmPUrX4d+Xq1IsrJg9HOe1x1iJ4pFxVPNdl505729EDhnKlG7EmIketWwsKHEbcHbbMWof6z9XSk2oNfvwxNB5jclDehTPm0mf/BiurVRjMjf+4jRzXZ/k6Ngw6CEP9b4+VnxqoWGW6rM3SzIZT2bC65ovusNHOZJtROJxnv+BTgPyQtunmAd6fIsDf98T2i6nZyzopgHvQ+BZbTh9qlfablY9D41ykrCpgYkXtwo5/op4oxyx+6ci9J7jX+zUrUmL/q9xKjRzySmdmFpVF9D1v8XPsgAHEVp2S6KvnS6SUqTLWsg+cWl+qvVTVkEbR1VXkzx1Zkl/ZVnILGhyMoFTheR9xljPWUDQwrgzxZYsy7/ypZGpLzeVp6hS4YAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01P2JioPJdNyv8sMD4gAcNwn",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício do produto substituição abatimento proporcional do preço escolha do consumidor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_013UgFKeBmNAAbVa1UQUaubW",
+    "name": "ler_fatia",
+    "input": {
+     "id": "cdc-art-018-p01"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 527,
+   "cache_read_input_tokens": 2051,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 527,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 285,
+   "output_tokens_details": {
+    "thinking_tokens": 128
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

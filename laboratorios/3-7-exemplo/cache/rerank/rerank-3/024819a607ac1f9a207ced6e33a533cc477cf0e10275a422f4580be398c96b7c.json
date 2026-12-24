@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de arrependimento compra fora do estabelecimento internet prazo de sete dias",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054f-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054g-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-035-p01",
+  "cdc-art-053-p01",
+  "cdc-art-039-p02",
+  "cdc-art-074-p01",
+  "cdc-art-104-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-072-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-061-p01",
+  "cdc-art-020-p01",
+  "cdc-art-077-p01",
+  "cdc-art-007-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8862987160682678,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5034000277519226,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.46462708711624146,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4067825675010681,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.39744848012924194,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.39489486813545227,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.36789199709892273,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3601820468902588,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.32438573241233826,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.31106576323509216,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.29995977878570557,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.28953033685684204,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.2874009907245636,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2866268754005432,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.28321531414985657,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.27595171332359314,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.2610158622264862,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.24849933385849,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2469049096107483,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.24378050863742828,
+   "index": 18
+  }
+ ],
+ "tokens": 4556,
+ "segundos": 21.061,
+ "quando": "2026-12-22T22:43:20Z"
+}

@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:44:56Z",
+ "segundos": 1.867,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHFzXmjSvFZtcDBrmRHP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS3AkKEAgkGAI4AUIIdGhpbmtpbmcSDM9T2skE4FA6FKzLPhoM4J/rS+6W1ptbN9RfIjBeLekDfPnTqTTPxtPe8b/tq9LVYSWkgmEGUOm5mMjr57ahGI+0un6FurbT9NfrDtIq+QhB/A0/MQdWlEEifiG4R6K/7637i2J+pD3Vx0Lx7ui+GpHvs+9Eo+y+x2BRaPMLMh6kcxsMm1HUM6b1LpcdSsRS3YIvnqpgcvEiUxxHsnNkDdSNp6hHMym4sY/vnFXEtgrLeydpVVsMDzH1DQm90Fcy8idAJ4aNe+vUQtg3kv1l08FyMGhDcQwBCsFJ19+Tm2xpPvIPMklr+W3iKp6pVdXD02myQT+PLlhAPnMdl4odruPYpLmE0XfULKiNwZ/myuXAFmmitf7cwOjtA3eMb8Cws63h6jVVpCzuwEpi+DYQ8mdhsytMENbChRa4yfp4X4z41ZanYpIGqqGxxUwfXU7p3bagFtTA2AS3xrTGOkhDM4rFiDg1dYG8cBwfHafLSUeq0nFud4yyDm/VPMPV/wBtlVS83L6D26mvK4SqNhVAz2SqcF+tiVgW4jNbbqEKUy/u91JmTeOTMCJwNi1rbEXzz4x9Rb3dAdUQ6o8D0XVfcZK4PMXw7SnhgjKJ5zvw3Ha9pHyE/QJv3J6L0hYQ1EctfORfCLGaiJu3XFAeodMJOh0MMWw7ibDlKU6QIKW/JJohm/75RA/w0fgrvTw08pEktZzVYTd1JQLqRYX7odsKwvKo/oF6WvjMsp2LSSpc5RnIgWTxjMfq6luAIoCGWtx7LSWob+7+5IkeDhSbMMO74jn3y/Mfza4W0Zph2TxPve1TS5bDd5XQyj3TmDXJrcA0625W+BYZYW+5yYfhdzz+hkxa0X2qg3GWdfknT6X3hILY06po/+P+sDYbWcKss9Hh1Jr96HeFCL1hTwha8WO3a7WJPssqGBsugYc8cIu3V6y1pcxRpHgwgYrlSIfgKF0lm7ktvMpB72dW8CoSiT7A9lwrG5ZHHztCNKibg1r488f2psOkL6y4PHuLBs1L2tIyIbfNPEEB3uj/hM67DUPeERyxIJnEs/OGSbkIPzV1rPPYFZrfeTIN+k8Oe/WJuWcFFSEyMNGk4+XaPlGFTxqwIspyIA/gE0GLHv+etl8v4ux/fxizcVYPx+R1QEWfIl6vUCYWbENUzLW6+PwdVHG3MLi+0wZ7hqQvwrtUJYuGDDTXUYV88Tt79yYD8oRlOR8RKBNBYFrPgO9cGK31FIyExdhFhaRdos2ZH4n0VF7qKixhzGUyrkWM+D48Z6FmQcZV60cuBlCTfgmlYtVBFVOya+EvfnPxgjnESF/r4ojKrTWE6YbdVh9RFeY05erclt71u5jx225w6M1iRCvWPW0yExeICSW/ZpPHjEid3pYtftF++h7zUjNM5c0lP9+AlHXyEv9yDJfKAotx28fZ/5fQekT4DEdNrEq4bBzLy8W4U2t4fc3ZUZFdn4v+pOPum3e1dLN7B6tNicOb70LFUI81jWIhl6fg1e81DFappUvv8wzjqnlXbzO7DN1OtsDNHeNhglwHDuq9wxSvvecSIfCeE7svoxKpZtu+oTG94JZEmrwmBJUh7vD9GJeWDV8ycOHwyQHcrRTyU06Oz4Tgifb9tgSyOixX8loJthgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01KLpbEQDewP7WeehXyzfBrf",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "cláusulas abusivas nulidade desvantagem exagerada consumidor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4296,
+   "cache_read_input_tokens": 2884,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4296,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 290,
+   "output_tokens_details": {
+    "thinking_tokens": 190
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "acesso do titular a dados pessoais confirmação da existência de tratamento origem dos dados prazo",
+ "ids": [
+  "lgpd-art-019-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-005-p02",
+  "lgpd-art-016-p01",
+  "lgpd-art-007-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-009-p02",
+  "lgpd-art-010-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-015-p01",
+  "lgpd-art-033-p02",
+  "lgpd-art-008-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-023-p01",
+  "lgpd-art-055j-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9387780427932739,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8333205580711365,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.727365255355835,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6552129983901978,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5465027689933777,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.503004252910614,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5027894377708435,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5007176995277405,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4976898431777954,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.48459160327911377,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.46268925070762634,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4473649263381958,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.43949058651924133,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.42920616269111633,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4168015122413635,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4136401116847992,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3985905647277832,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3940986394882202,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.39021652936935425,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.35526373982429504,
+   "index": 14
+  }
+ ],
+ "tokens": 5872,
+ "segundos": 20.876,
+ "quando": "2026-12-22T18:32:33Z"
+}

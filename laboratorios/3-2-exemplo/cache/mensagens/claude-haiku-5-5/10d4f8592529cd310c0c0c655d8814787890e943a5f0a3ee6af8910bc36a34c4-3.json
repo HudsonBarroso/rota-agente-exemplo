@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:15:36Z",
+ "segundos": 3.456,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxgYQtrXxd1qo2HHaqDT",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS6wYKEAgUGAI4AUIIdGhpbmtpbmcSDOqjvof5sdta6vAg6hoM/7KojFPNOHppSjFuIjBc6XUNhouUmlHNYzVoszjJO6tEaeya8oFJ1GVsBPPtSNHiNUFfmIeekHtnVykmKbQqiAYmcPpP8hKBm+kZUOBrzKytYuISGClXJ+jwZKt+Pn1MMVaR23dXQjTmQ6/uNyK/zCEZpuV+FT5YF4g2e7lWZjTVmRHVJnn8kNLmRDjc9jtKlIuoEYk85KG7GrEYSVhIM8R7foGW7hvRupb6n2XUzQkUhK3q9igRAG24wk9YbEBAOPpwP7gh4eDOfqrO1xEwwnkK2rE+VKtfwQ9beJcN6C4dmZXGA/928Hh3BtdW9+x7anPVobbABLhpAxasLtlOWaE6hF6xIqlM/5FeajbpKzS2TactkayXXUpXqLlKvCdKCzvd6lY/5jYI5IDzX0ir9Vbq2byjBWzDAyWeeSewwwwF+eDl6rGpivcRoaM1ERjCebZNdidWrPqC/W1C8D0MMLESRtVu/BS+QtYINc8KaKE3kK917o/9gsRT2Sn/95XEuDcpT7O/FYpOiopTK4vDvlFRJGQx3hhezmr7+jfjhjhCzFjOVJQ9PzzKuMqYlio3TFxlp5DOHYcPeyB7+hDdmHLHcu3FWi0UCuWdqMuFO+2i5rwFETfyX6EwRNVnMk9zsDGRhebelsW/gQqy0wFwrSpv9+zs1BmNMRsn2+Lrur9s+CgyJcKjP3zjgZUSjXePz3jiDWN9WPRJjpRvZIn9jnXz/OyhdlcPdJuxhLQvNTdY34kmfm0CioYv1DqnXeD2gFWf3NFT1b+Q9rqPd10/0XZifbxtr2RQJNEG97b91WthqhWTwaVCPneKuKOdmVJ+S/0n2Gw3JL6V/zeL8BtW2vz9K6BOiDMRIGPr8OOPGsbB23E6mrbLQAshtye9uMTmbg8THF3so30nO5F54GqRxfoS2MrGRYcOLBlNr0yF+GPNL5VaajKZUGBX8VvlFgsF9Jv7EuQ/IGLkfXGMsS5sjCaUE5lGhIlAUZvIM0v4W7GffukUzeu9NC7EM1qM0dMKJ4vemk2UYi7HadR0FKg9wyq5jhFqXQu7sh1aqJz6iMLowiIdwYyzyvrqvY8jN6Pvzeudq6U/Y4h9Uf2p2SbN7N3fMm7iI6lRYRgB"
+   },
+   {
+    "type": "text",
+    "text": "O Código de Defesa do Consumidor lista como direitos básicos do consumidor a proteção da vida, saúde e segurança contra riscos de produtos e serviços perigosos ou nocivos, e a informação adequada e clara sobre produtos e serviços, incluindo quantidade, características, qualidade, tributos e preço [cdc-art-006-p01]. Também são direitos básicos a proteção contra publicidade enganosa ou abusiva, práticas e cláusulas abusivas, e a modificação ou revisão de cláusulas com prestações desproporcionais ou excessivamente onerosas [cdc-art-006-p01]. Incluem-se ainda a efetiva prevenção e reparação de danos patrimoniais e morais, individuais, coletivos e difusos, e o acesso aos órgãos judiciários e administrativos para essa finalidade [cdc-art-006-p01]. Na defesa de seus direitos, o consumidor pode contar com a facilitação da defesa em juízo, inclusive com a inversão do ônus da prova, quando a alegação for verossímil ou ele for hipossuficiente, a critério do juiz [cdc-art-006-p02]. A lei também garante a adequada e eficaz prestação dos serviços públicos em geral, além de práticas de crédito responsável e a preservação do mínimo existencial no superendividamento [cdc-art-006-p02]. Esta lista é a do art. 6º; para um caso concreto, convém verificar o enquadramento específico antes de orientar o cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 5014,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 591,
+   "output_tokens_details": {
+    "thinking_tokens": 67
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

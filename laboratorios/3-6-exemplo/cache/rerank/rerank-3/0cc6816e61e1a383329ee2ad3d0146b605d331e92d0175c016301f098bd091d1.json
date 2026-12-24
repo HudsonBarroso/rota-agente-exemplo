@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "cláusulas abusivas nulidade desvantagem exagerada consumidor",
+ "ids": [
+  "cdc-art-051-p02",
+  "cdc-art-051-p01",
+  "cdc-art-051-p03",
+  "cdc-art-047-p01",
+  "cdc-art-039-p01",
+  "cdc-art-054-p01",
+  "cdc-art-006-p01",
+  "cdc-art-053-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-042-p01",
+  "cdc-art-046-p01",
+  "lgpd-art-035-p01",
+  "lgpd-art-033-p01",
+  "cdc-art-039-p02",
+  "cdc-art-105-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-040-p01",
+  "cdc-art-107-p01",
+  "cdc-art-002-p01",
+  "cdc-art-004-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9205478429794312,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.8709259629249573,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7554035782814026,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6987637281417847,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.6841961145401001,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.6346131563186646,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5872207283973694,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5691807866096497,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5516993999481201,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5478227734565735,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.539781391620636,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4374794065952301,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.42202049493789673,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4056062698364258,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3961501121520996,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3919937014579773,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3859809339046478,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.373812198638916,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3583666682243347,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3016798496246338,
+   "index": 12
+  }
+ ],
+ "tokens": 4523,
+ "segundos": 20.978,
+ "quando": "2026-12-22T18:45:35Z"
+}

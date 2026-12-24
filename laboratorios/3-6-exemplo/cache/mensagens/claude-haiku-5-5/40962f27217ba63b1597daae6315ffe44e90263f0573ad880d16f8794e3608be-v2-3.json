@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T18:30:03Z",
+ "segundos": 2.105,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHErgiQfsqsjQhwLZKyP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSvQgKEAgkGAI4AUIIdGhpbmtpbmcSDNphEwo2n32jSMRR5xoMRSDmdyWFF55L2wReIjB5+the92fr1B0maby2k95R7SiNuZOuGTLqWvwD03Wyer+G4yL8QitTAjPx4orynhUq2gedkcdVuzvnkaYjj8a7jJcoDYhJHvMi3XA17gHZdgu5xWfLmd1oPjHuH3hUqFgpXC7nQB6wLoSypJO9R3ggmLCXI0YCMd+VFs3yN74bswP3B6yMgf3VbH2hE8Vjyn/t85dPtgF1Kicrp6pVofvP9r+PFFAEJWV2Y3uGwzHQjY05n46ghwNv1g+z4GpfnKxdtkl3fmXdzv/DE0xIE1o8uDaPMyEcIpaL24v0CTveq+YtvSmb+re5MeyZt4iCMauUAvpiEpCj12X9F3ETBmys5LhAm5MDQBYGHVXSExvTL8ZC60GGoW0USZ96jTlq00xB1iucuJ/qphNTAknm15GDvgYLx3BItKeU2HcajGA6Ds+nUpUjXekw7tj30ZnRiI1h4Beo+zvPF7r587T2IZU7YwVvb3s9MvZIPpJ02so7c+3ULUPAuwureY60cLmi+djzzGdSARAWQqImCn9v2kZfDDL5281ckxoUSseCASUDiwRvAKm8HGko9D9rOiTZnmPXWHiSEosrATGVXpPFFC+30Hcs5vSNgdOKZZd7JYIknp4ZKdsI1vM34xQCRY98TrXnLyv5fjk8MhCmOTEksM8eAu87uy/MJcJFyUNxOOHBQf+l86XXtMHanc+fYeeKxIzGEoqlQpN1PVAiXirJ2FGlfclzWlUFQwRwtR6RGY4iLWpUlEqaCJ+wEhTjdTSKzMxyvQhk61oxe7yc42hoDFy9PberFfF/Zvj4yibAqMn4IUuaiC8vmI1MB1KRRqhses5UdpY9qCpOirvPfppi8rc/g7j15RwE9zby3qaDAKqBMJyd3d4V4LTGflBNDKmXDONvZd2QsvuQqhR5JoxBo+qW8F5cEvmsIfEecigDIfjIGb1hBEURLxY0upOgBr9Y0TQa/C0Ac2O6AbPQyUB20oMVUcLTf6AICZqCEsyDc9kCuYdVrUrX/M/3qJylUAbtnsv7wh21si6hC9UZsYEQ+4nkt55WFrxNaj56fiji3QLK3lsdLCnMnqcmTJbjP6/3JAGmL0MZ56rx4YeGGFuMmD/paU2Sz14Fn94tyfgimBNooVTAR0uz7hnyEFjvRRx/Au6GQVCJH+Aoxd1bPVWwIL8+iFBy2OtwYdn2qh1mT4BqdjpP5Fnb4h7chLxogpOfH0hCRrdmZXGI8isL876pIbKxXVNaR753F7zmZI37aPMuKJVXyPHQ1NWA11HWO2dkquunKhAwscphGHnp47f5kM29fV4XsIfKd9GNXrKWv6pdimSFry3W2gkGM9b52RuBT27AoKzajljjs0iLb+WLc+F+IxgXyUN1VFiFmgT9NxgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_016CyJy8o9HTZ52mxCRjBRvt",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo decadencial para reclamar de vício aparente em produto durável e não durável",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01R4bqXjErS527crhM5reoSb",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "início da contagem do prazo de reclamação a partir da entrega efetiva do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 164,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 164,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 370,
+   "output_tokens_details": {
+    "thinking_tokens": 171
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

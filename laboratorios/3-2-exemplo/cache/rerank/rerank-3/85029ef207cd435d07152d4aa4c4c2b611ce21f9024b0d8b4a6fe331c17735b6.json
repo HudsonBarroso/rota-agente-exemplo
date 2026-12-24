@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "orçamento prévio discriminando valor da mão de obra, peças e vinculação ao orçamento",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-032-p01",
+  "cdc-art-052-p01",
+  "cdc-art-079-p01",
+  "cdc-art-039-p01",
+  "lgpd-art-055l-p01",
+  "cdc-art-021-p01",
+  "cdc-art-046-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-025-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-070-p01",
+  "lgpd-art-053-p01",
+  "cdc-art-030-p01",
+  "cdc-art-054g-p01",
+  "lgpd-art-052-p03",
+  "cdc-art-039-p02",
+  "cdc-art-042-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-056-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8596388697624207,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.41729477047920227,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3542461395263672,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.34537962079048157,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.30562952160835266,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2997945547103882,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.28560519218444824,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.2825034260749817,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.2721957564353943,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.27029895782470703,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.26485759019851685,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.26096001267433167,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.24794957041740417,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.244368314743042,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.24422568082809448,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.244174063205719,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2441038191318512,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.24395285546779633,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.24342204630374908,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.24333533644676208,
+   "index": 15
+  }
+ ],
+ "tokens": 4201,
+ "segundos": 20.681,
+ "quando": "2026-12-12T23:20:17Z"
+}

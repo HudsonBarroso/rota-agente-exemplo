@@ -1,0 +1,77 @@
+{
+ "quando": "2026-12-22T16:35:03Z",
+ "segundos": 1.505,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiH66921jhamK7vG4dr7z",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStAYKEAgkGAI4AUIIdGhpbmtpbmcSDFRaWfWdZPYoLFbcURoMQcjVloG0Qbv2kKjoIjAglV04XEy+6ZmhYtnhNV2AEDBZSEOWsbM0el1DwxDacdraBxQBAKxmV0J/8leKJgUq0QU/PQuNAmwTUJ27bmxZnwxT89SuNgep1JxuHKK7Khsjz/Qs5Ol066LGHn/XaQXolcAjICWaBMI0U4mgBjW1KAWFdgfEWKc1LYvFXFcb/KGvsiFuwT4/sBnG+KkgeY9Mn/iOG26k7mo7OECvwhFYRVy5hzm2qNspEosdHfUgQsFDKCsOBMw3ACGxuebFNFt/Jcs39FsSYAHyUzlEn8wY01vKFs2zRrrBWokME5gWl9K5Wnb5CLNvLqXb0rybAFXEX5VWsE49BNF3WhQf9l3R+0oQPezjLSnV/pUEWvJGo7nRc/X4l+HvGyg18UEhZRmmZUFTi/TFa6qAvX2MFwERAmqOLimtldPVBqzTPv6/4rfgzadjnscS9+5fpYglGfMN2CgQ5bgeqUTj9Lb7e/A/23WrBNkAPCvZ882YGW0Q0kCexOG3+Fi1loJtvtXscOXiLQ7LiQN9xr5a2HCLKP5Q+ooSki3/31vCdgkhh8Xk2ZEe7jZW1zcAFWT0nnOds/LBu8pBYQdurE9GMUcCdnNo2YfDiycvf2hoxDF5ZqBJOiMlPJJrFUrVpyuAgznhPc79tae+1VUcSLBi+pMEoLNf9Cr2zaRHmvJfFyLL03+79XM0/9NdOoP33BEW9UlFOzcByHU4BMWnyB8sWKSx2DVR3jvF9t6fU/DyLBmbXcGW6lkkQQYSG/vTFlhS66dVtvV7Nc+Rznfi7gybyOvhxhFDT8d0yGl5IFNfi8CTcQNEH7+U+Te8tN70EIxHpl9yFk2TegBxJfAP0pfsymLfVyUIreJeVSx7kL2/qd/3ZH6Uqq7ytTDq/JDntsdK0xExKXsTjjbflidRclfghCNRnGWq8eMYRrQJviOEvzjftcQXiRZ2pOKESo8uulXYRsA8lyWSpz2IXESqD8ljsUK9lX/hU54D3wy9/NGN/cSzb4SN6oGGvSdbpm8bbFBQCgYGWSqOJCUpGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0176QFDM7YgHRfUzDBUbonBU",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "devolução de caução em dias pelo fornecedor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_017dMTfJPcoeQkSpVPhxkA32",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "condomínio aluguel salão de festas caução",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 26,
+   "cache_creation_input_tokens": 129,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 129,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "iterations": [
+    {
+     "input_tokens": 26,
+     "output_tokens": 228,
+     "cache_read_input_tokens": 2221,
+     "cache_creation_input_tokens": 129,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 129,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "type": "message"
+    }
+   ],
+   "output_tokens": 228,
+   "output_tokens_details": {
+    "thinking_tokens": 52
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

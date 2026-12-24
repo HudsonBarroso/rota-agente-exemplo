@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T23:04:10Z",
+ "segundos": 4.681,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbkv95PTKrsiMtUQncD",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Se o defeito não foi sanado em até 30 dias, o cliente pode escolher entre substituição por produto da mesma espécie, restituição imediata da quantia paga com correção monetária (sem prejuízo de perdas e danos) ou abatimento proporcional do preço [cdc-art-018-p01]. Como a troca pelo mesmo modelo não é possível, o CDC permite substituir por outro de espécie, marca ou modelo diversos, mediante complementação ou restituição da diferença de preço, sem prejuízo da restituição e do abatimento [cdc-art-018-p02]. Assim, se o cliente aceitar um modelo diferente, a loja deve ajustar a diferença de preço para mais ou para menos. Se ele preferir não trocar, pode pedir a restituição ou o abatimento no lugar da troca, porque essas alternativas continuam disponíveis. O prazo de 30 dias é o padrão da lei, mas as partes podem combiná-lo de outra forma, entre 7 e 180 dias [cdc-art-018-p01]. Para confirmar se o prazo já venceu, preciso da data em que o celular foi entregue para conserto; não tenho essa data no caso."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5549,
+   "cache_read_input_tokens": 2642,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5549,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 895,
+   "output_tokens_details": {
+    "thinking_tokens": 483
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

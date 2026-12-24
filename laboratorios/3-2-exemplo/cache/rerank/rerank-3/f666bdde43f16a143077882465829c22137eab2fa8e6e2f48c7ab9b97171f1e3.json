@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo decadencial para reclamar de vício aparente em produto ou serviço duráveis e não duráveis",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-024-p01",
+  "cdc-art-010-p01",
+  "cdc-art-058-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-018-p02",
+  "cdc-art-044-p01",
+  "cdc-art-049-p01",
+  "cdc-art-074-p01",
+  "cdc-art-023-p01",
+  "cdc-art-034-p01",
+  "cdc-art-032-p01",
+  "cdc-art-039-p01",
+  "cdc-art-053-p01",
+  "cdc-art-012-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-002-p01",
+  "cdc-art-043-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9408680200576782,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7308916449546814,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.602802574634552,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4398004710674286,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4160013794898987,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4099505841732025,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.40208467841148376,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3762003183364868,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.37376877665519714,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3534337282180786,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.351505845785141,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3496023118495941,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3488750755786896,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3364071547985077,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3329879939556122,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3308011293411255,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.31761839985847473,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.317550927400589,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3091471791267395,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2929278016090393,
+   "index": 17
+  }
+ ],
+ "tokens": 4071,
+ "segundos": 20.479,
+ "quando": "2026-12-12T22:37:28Z"
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "sanções administrativas aplicáveis pela ANPD por infrações à LGPD",
+ "ids": [
+  "lgpd-art-052-p01",
+  "lgpd-art-051-p01",
+  "lgpd-art-052-p02",
+  "cdc-art-056-p01",
+  "lgpd-art-055k-p01",
+  "lgpd-art-053-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-055j-p04",
+  "lgpd-art-055j-p01",
+  "lgpd-art-054-p01",
+  "lgpd-art-055c-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-055g-p01",
+  "cdc-art-059-p01",
+  "cdc-art-065-p01",
+  "lgpd-art-055h-p01",
+  "cdc-art-073-p01",
+  "lgpd-art-055i-p01",
+  "cdc-art-058-p01",
+  "lgpd-art-055m-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8687880039215088,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7815166115760803,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.7438183426856995,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.7431011199951172,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.7136915326118469,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.6905941963195801,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.6785131692886353,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6169963479042053,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5669232606887817,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.556946337223053,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5477954149246216,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5441889762878418,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.5263303518295288,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5244256854057312,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4369446337223053,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3884265124797821,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.38630566000938416,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.37870678305625916,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3405475914478302,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.33976247906684875,
+   "index": 17
+  }
+ ],
+ "tokens": 3969,
+ "segundos": 20.978,
+ "quando": "2026-12-12T22:43:05Z"
+}

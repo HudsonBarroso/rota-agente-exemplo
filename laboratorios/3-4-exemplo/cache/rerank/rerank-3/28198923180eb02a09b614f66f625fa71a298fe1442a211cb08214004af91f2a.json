@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "vazamento de dados pessoais comunicação à autoridade e ao titular incidente de segurança",
+ "ids": [
+  "lgpd-art-048-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-055j-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-004-p02",
+  "lgpd-art-006-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-019-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9284736514091492,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6184325218200684,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5600535869598389,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5073497295379639,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.5029773116111755,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.49884769320487976,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.49843648076057434,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4849436581134796,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4805740714073181,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4800511598587036,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4603019058704376,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.44511327147483826,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4431068003177643,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.43784192204475403,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.436070054769516,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4309826195240021,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4045966863632202,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3952752351760864,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.389249324798584,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.348324716091156,
+   "index": 7
+  }
+ ],
+ "tokens": 5109,
+ "segundos": 20.481,
+ "quando": "2026-12-16T00:15:13Z"
+}

@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T19:34:35Z",
+ "segundos": 1.871,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKn9VRXtZB9rVaT7rbY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSrgcKEAgkGAI4AUIIdGhpbmtpbmcSDJHdfjBn+jrl/BXPFxoMV7O5m/SZ4pBqWCo2IjCV17zPhdK76950YXK4Dkpc8Vi4t/UTuYWNJoo2exvft4H1yThj+mS6KQfGjDUPbaMqywZr5Bhdoz8T0shpV0fV1fZtdq4ZfD7fg60kCqbIObNvWCMXAlCDeTq7cVBMqDuDpAY03CbzVkE6ai4ixNGWkXxeKbx2kMSMYEa8D5NQwLIa9qQyY7G/KQ395tfsFWpIAVXWt/97NK/N5sfnbfH+llTqQsv67W9Vh7mLfWY5mtHSopgd7ocFIwb7VV8nR8+PiMKkB3wtq/JUbPYtBi4tQbcT5UDrGCYluQ8lcw/Jr5hcjasEWwIHLGpxneBztOra1uw3LJcQuxcvqDyyQqNVXQTYdnp5nxo1TyPAl57Zn8n3TGnA0BeQ9z/LhQo9JLr3t2bcNwfkoiLu9clYAxnWsZ7shdazaguxzWZmti0mv59aDietcs4Ay7WonBgE7uqNMJuHNU/aJ87NJ2O8F/H/Nk6i6Cvj6kN6HWQTQ5r9oHrZ/YAHP3miA9J9KgISBVC8FnVAWGiVc8nSiTOJ1l+D/w0wiG6Vk9UXNTF8PS/LBW5vg8x2rCj5CIDfJL54pGo4sjbR81Cc4IgWm8g1orGEi6rLcEx3HfGO9s0GLyBeciPBo0Iymf96J+QIJj0ary0cATBmZUTZNYv+40kXk9789CfjXLuDJkK8m9EHkikUEd6kHtvnQWhNEfLgQ0eGrGM05xH+1bOAwlUKVzOeQjE89/Sn+/yJYu+uxHHsY1LbrOAffxhL+2hs/HNZ0cTpMprx3vpJsSzB+xE7HVLEnu+8PTBfLzmFYMAVFxlXjRcyQC5KvKshC3O0Zzz7vVQSEC/KSzZ41XDBza7+FpqXRqRdJSwh+79qSyzXvcvoijBw+vPn6bqR7sW4XDzPmw11YW9kYGBq8TmAGdJi45v/9yQpztMir18mLVvQC/SFv2LUpxZGKs2zj0sJliFEgVSNdo00ak97D0HaNvNi39XafxGbCxVi30q9F+9OSvhXbzSmRfnaEBrIDvWkR8/G16Hr3ygBVl7xT2kK9HQasfBvp/tzvi5Nj5igzKNiMJ52huxRiBaWSEW9AWlSWZ/oD58+NDNWObtJNVs7Qp9QsYaQPIRVZmGgYWjiQHddGgHLOpqGiu0BHzg4Hfj9jccqnm3C6vPwt6li3V4sYR747dWdPtzVBMYR/MqE5cjacium1qYYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01MHxqyJRc9zL2FsWKx3DxUC",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente recebeu ligação de golpista que sabia o produto que ele comprou na empresa e seu endereço, indicando possível vazamento de dados pessoais dele. Cliente pede que a empresa comunique a ANPD.",
+     "motivo": "Incidente envolvendo dado pessoal do próprio cliente. A avaliação de se houve incidente de segurança com risco ou dano relevante e a eventual comunicação à ANPD e ao titular (LGPD, art. 48) cabem ao controlador e precisam de análise da equipe jurídica."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2402,
+   "cache_read_input_tokens": 2377,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2402,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 312,
+   "output_tokens_details": {
+    "thinking_tokens": 54
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:26:03Z",
+ "segundos": 2.964,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxhLfcfddh6AJU9mtRU3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSsQgKEAgUGAI4AUIIdGhpbmtpbmcSDF4CJN6geNB7HqnOORoMbj30FX7lZdgiz3G3IjBCcYBz558ap6YR7HtWi/J+B/2ZKMnMqIXiFjNXajy+/FZiAdy710KcZO+mw5WaTvwqzgfvVssINXN0EarucYi0vIWxyjFq67Zmm74t5tm1Xc7b+oKdJYZbOMjqNn6gNXfcEGS+vPHSkSENDTCroHHwlu4Kd9yBnR5THSZy1wV5OI5wk7Acqmj4bshd5GgPFQa8rPtxB0VcbaB+qpIFVHtzAbW+ju4QlpfUHma/l4ipsOCSpPm902gjmqrs+CCurfil/y3u3nlxKuz4gQnMFwaRbl+xujPgkUkJOmYAMuAsu4Tj/a5ZJyE+JC8JXguhbHZSsx11yTOfQ02XR/wXzsPLRd44dIrY8jiLW9Q3DGDUKH30Gd71HnD+9xLtD0K6SeV0irDfdahkJLgz2wCZ6c5o2PucU2nHvX7w6L2gVKAIRsWzW0CPvyYbKTTPhLSz2c/CCGh4mev2Z0UgBnFjyvVHtfuHA3MMN3eZ5lPfhpecP9jhV8hhZwVoU1ytbNyLwRxxzU/NxIzPNg7UJHoItQVCMigmMNgLHe3QJvjT3iFctwzMbnKb0PbUkUZj1zo9DwJuaWDmgNCy1ySvslafunyO2WOw7u039wUV6FmYyzG/oQKpnn83PVCJf38XK4z5P3Jt3vmRd93nEkUfgiEjbH6lKcb/OwS0uaG913huGs7cJtOfxe8yToSQ8rsa0DE33UxYrRYzHPhVfBvmdrzsBFr/+nenAuNE9OjpsHg5GCMJdvEtNy5l7+rgitd1QWbZ4nAQiY+TH7PJarVeS3w/KJ9zUIG4EE9k2nsGflAOwo8n9TDJ/r5SbMAnHAfHGpAk3IRAsvAiTsVcG7q3ZW6d8iL/ezucJqyKCLWaQPdjGOgcoP9F+02L3xGIcsNwV2ZOUh6rskgVx6rNyXC6L4lE0nYg8EvAeHPwhX/HiTSRXMTRkCMKdHZIvG6RVmEvVmPXoQk5GcBbpE1qESA2zhUutV15o36kV5RIXUYnBLpA5Qyr4oyaXRFGRVaPJSPt73/Hm3h5b5FvtB/0yG7YagjaYl48Vk/siw2hR0iMnOZK8I2f6oKKs0bz1AC0kLsSydPdZHqAze8Ugz9ZuyvmHtOaoenGgOdCYzFInq8TaTmS+rDDDJWDrypwfqRVhyqcVmVEv9a+JWsEpwC76NpbUc0qZX6xnam38Uvf3R9IU4hNgTz3axMoNmVzumZCQTk8jjMlavY4syziRA2ivGH/5z4YkL+PgmJkzfZi5zW6XJevytTtoPpgUV17y0tJo6zQrcYSZQCQE1skeZjNkMedWkh1n1WjdoSnSAnlMv/xf8JiLytTj73Cf8yg2v8PUgCEoeRUKayz9l35QOxLaS5HsS4xkDKhjhgB"
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei a resposta nas leis consultadas (CDC e LGPD). A busca por imposto de importação e compras internacionais de até US$ 50 não retornou nenhum trecho sobre tributação. O único dispositivo próximo é o art. 3º do CDC, que inclui o importador no conceito de fornecedor, mas ele não trata de alíquotas ou isenções [cdc-art-003-p01]. Para essa pergunta, será preciso consultar a legislação tributária e os órgãos responsáveis pela tributação de importações, que não estão no corpus disponível. Se o caso envolver um problema de consumo, como produto com defeito ou cobrança indevida em compra internacional, posso buscar os dispositivos do CDC sobre esse tema."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 3495,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 394,
+   "output_tokens_details": {
+    "thinking_tokens": 133
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

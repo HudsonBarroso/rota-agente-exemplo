@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "consumidor acesso às informações existentes em cadastros e dados pessoais, direito de exigir correção imediata",
+ "ids": [
+  "cdc-art-043-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-018-p01",
+  "lgpd-art-009-p01",
+  "cdc-art-072-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-044-p01",
+  "lgpd-art-020-p01",
+  "cdc-art-042-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-021-p01",
+  "lgpd-art-023-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-073-p01",
+  "cdc-art-018-p01",
+  "cdc-art-035-p01",
+  "cdc-art-006-p01",
+  "cdc-art-020-p01",
+  "lgpd-art-009-p02",
+  "lgpd-art-017-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9408175945281982,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.787957489490509,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.7643760442733765,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.689977765083313,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6661065816879272,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.6598078012466431,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.6054506301879883,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6034766435623169,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5100176334381104,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5025594234466553,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4844164550304413,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4715408384799957,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4635964035987854,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.41509735584259033,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.40014928579330444,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3989145755767822,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3921370804309845,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3743650019168854,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3673820495605469,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.35493794083595276,
+   "index": 15
+  }
+ ],
+ "tokens": 4946,
+ "segundos": 21.038,
+ "quando": "2026-12-22T19:36:34Z"
+}

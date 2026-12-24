@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "acordo direto com o titular para resolver vazamento de dados, transação, conciliação",
+ "ids": [
+  "lgpd-art-018-p01",
+  "cdc-art-104c-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-104a-p02",
+  "lgpd-art-007-p02",
+  "lgpd-art-042-p01",
+  "lgpd-art-035-p02",
+  "lgpd-art-033-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-033-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-048-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-019-p01",
+  "lgpd-art-007-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-011-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7168184518814087,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.47935473918914795,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.470449835062027,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.46699848771095276,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.45647498965263367,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.43715840578079224,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.40078645944595337,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.38367336988449097,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.383109450340271,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3811352849006653,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3787226974964142,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.37605446577072144,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3560633659362793,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.347728967666626,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.330641508102417,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3197200298309326,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.31533947587013245,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.30974826216697693,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2676551640033722,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.24459093809127808,
+   "index": 11
+  }
+ ],
+ "tokens": 6141,
+ "segundos": 21.405,
+ "quando": "2026-12-22T18:56:48Z"
+}

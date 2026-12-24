@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T18:09:05Z",
+ "segundos": 2.976,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAygo32vBGsJ3Vm2hor",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSsAkKEAgUGAI4AUIIdGhpbmtpbmcSDNmW14T2ZD9nZPXTgRoMfv1DcbSw6Khy0BiwIjCNOSsbPuUsINUINyfu5z9Tm0FB9BaDyiUoI5Fzja8RBYUWIg4lBFJ3bx+P7MPv8qEqzQjM6X3S1FnAItmTC52VJ0/rg0GLOmFYD81R03Xls0V2u/qXgScSfUJLvR5Tiql/AHvxdpzpiKF1ktYhOXsV1xYDRQkA5rN3uy+5CpD14U78DxCILFaubdit5RTXolJ6RCr6qSJTwaH+r/DtYBQaZ9yX7QBn/iOOEbisjyv6cqUHO+wCAMUM1bM35boihYuspxKZbocqXcGR2qrcaYO7o0z7UeVWJVOd6xD8/T+tyNDAjQcwx9DBQCg6Z1V6YvidH8VEu/FccadMef9vCd1mmlx6xsRiHu0lb+lYF3Twu0wkjbzNnsvVO8SbapI/1t+EcJbpZVIgn/ENAxDBx0NN6bNBQYPEogYYsjrgfev4Qmq0EWW+bSooAHS/D0KthEiF3kjyaTVB0sNmhV/pe0i+Wj3zhm2QgaonV5xHq3n8+1phXzaqjiAqyssna4z0jwPSqjkJw9kTFJTwnJfac+khbZjkIRTg3rvlkKPBEixRSm6LH6AHXbDaD43RNRWe8K5pAzel8hmxc4zEScCbksAgkpPuSC+7gdfW+GdRUfeKBxOX7Ba5QpE54SK5ryAITbDN7P+tTS2I4DW+4m589n6/xC0PN3KmaPoQTXz/Dh2OhTyUoJJXTZ7QFvLUaTtPmes0N0QD7H3ZOtzHUOd4veQiA0efYCTVt+0Y9tqS7Jm0taC+TX20qZC52uxbXNVHxFCUCJFpBbknwknSF5hp9qhC3bY7h1eH9zgcqlJqj32SWTa42GbG3L7UxlfLtfAKHu5G4/7y54UCI3Ebr7jNoLlQK40OhuGxl869cg6cEQdKC84CkQFeUSU6lz/Mfg/17zNOQnJVQPaiopQLsSrr0Ax+H0QxWWQBbpdcgKY9JA9d/4H+xjBXCuVdlzGqrSRonFTQI/zRaXiv6GkgjVfGNOPTTyrV6foOnIUBw7s3K7roRQzYbS+tvmcTynfc+mQBd7x8irHnR6+D+YEhhPt1SJKgA4ES62zKMWhgOV+5kcMpJScG4EweXNa3gZOYOY96WIENxZVH+qa3kNcWdihOrPGlEOnb15yUbZVBM4Jb7qWWQfNbS++xFIXcZ4TLr9SX3t9EDQYB6Fjrm+zGNt+ZDb9TEIpdP17skYmnBJVVye62NCdOMGfpF75GawsdcYWKpjnDaedi5pfwQ7sB2yrIl/Pl8ZogcFqmVLtBlqDA7nLtqjUMO5wBa1YFzOLxSSAJt42waBhyKFApJD91KiAQ58U5gu8LTbgqurN0fDIkUgdonik5OkYfWn1Qvak9MokbIF+qnE1JqUs+8BW66Xxn4S9PKooJWMGqTS0McX8DdKCTz5gvBhlbMUq+5XbeqYnpuMPhrWEXSi/zA2VbBlc1bihP/czxYa7WTkFOYgso+AphVV/zVif4LYvjARKvBDrEMaWZV/cSncRlzyH/IbVGZw00fFgIFTfPbu3LTDe3hKwsWPbCrhs+mb99ASQ+8Cifv84YAQ=="
+   },
+   {
+    "type": "text",
+    "text": "O valor máximo da multa simples é de 2% do faturamento da pessoa jurídica, grupo ou conglomerado no Brasil no último exercício, excluídos os tributos, limitado a R$ 50.000.000,00 por infração [lgpd-art-052-p01]. Pelo § 4º, a ANPD pode considerar o faturamento total da empresa ou do grupo quando não tiver o valor do faturamento no ramo de atividade em que ocorreu a infração, ou quando esse valor vier incompleto ou não for comprovado de forma inequívoca [lgpd-art-052-p03]. O teto de R$ 50 milhões se aplica a cada infração, e a multa diária tem como limite total o mesmo teto do inciso II [lgpd-art-052-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 8242,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 434,
+   "output_tokens_details": {
+    "thinking_tokens": 166
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

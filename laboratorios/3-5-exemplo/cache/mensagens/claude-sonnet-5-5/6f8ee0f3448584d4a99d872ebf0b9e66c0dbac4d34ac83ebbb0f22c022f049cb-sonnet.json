@@ -1,0 +1,47 @@
+{
+ "quando": "2026-12-22T16:18:05Z",
+ "segundos": 2.294,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CiH4o24USRgoUAH4N4QSQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01P7traTn7HNuR3L1UNyyUXC",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente comprou pela internet em 03/12/2026 e quer desistir em 12/12/2026. Afirma que a loja vazou o CPF dele.",
+     "motivo": "Relato de incidente com dado pessoal do próprio cliente (LGPD, art. 48), que exige análise e comunicação pelo controlador."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4252,
+   "cache_read_input_tokens": 2386,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4252,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 178,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T23:15:03Z",
+ "segundos": 3.056,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHcb8nRwsVvqzAuaQqAr",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzAkKEAgkGAI4AUIIdGhpbmtpbmcSDJYrDZimHoDRrbwgRRoMRrJ0SQ+v0LUEkwFrIjB4OVgo+UOBBUU4fEpBeCuENa67UrH0ZffahImErQ4So0DTwYEKxqrKnzoCbOhkWb0q6Qg84hawCTvl2SljvglsAA5vUaoDPyS/ROW63hrN/kXQeMdlYoD789PyVcnytebrXBUhFIsVlUlkfM/UjuENETmHHl7icn7QBi6Q1MOmaK9hh5f5EnMWmNPRs2s6R+UnGo4W+aRlA9p4uiCpWzMg6XoDYS5NOyRsBHM1BVJUX4IJPnjh/vM/2eFYr760I0wZeIBafJ0mGjDhAkOHG9cI+OenIHU15rYyt4J7HNAZVYAwuFAUql6DQ1jJ6sbyD3vY+8U3eyFZUZivJx/0b8A4Wy5S9d7GfROOr7jJEnKsYLG9VB566sN60pQzELsFRXzmcVATJVf6AOmC5cWeDmbtgdvHyDR0xfg6e7MTsmPF87nENWh2gfjtsgSUA4Vw6gmA1zsI6r/thXh0bA0FKy4e1MTz9wEny4fl7x+jnm3eRrZoWK8cW4SsbUIoKkw3DTM6ku6FcfW4EBQbAaiPFUK9tUV6aO1HgV2tjVD2GdORcxDaW96siZXY23RwhgDJrv59OGxprZ46VKWEthxQ3YaUnoDSuQu94h5mkTcVt+PLgffx08MB78+BiAEV6TH+j30icGnbV+B8Bxni4df3M3GHsEh6s/4yezIsYIeis1tZuy0nXQvhF5IbWeq83SkATAph51e5YT/9nVlZQ3mXx5s0oSbbTHheZp/RedsaT9dV0NaY4k8fm2eAoD7DcjdLuz78v0CHMnVYTHpNAWdcRU4T6csn9XBswCpe5EqcL6JK51uPzfI1qavS0z2wW/rBsbLg6uAS/0neHMDd5BTWlR9LjLo026q7v6KeY6n4952B3WYKbLa/vgPGRvQU5cDBNU0atm7EuP0jxLaJE8YHYIQL7DD0PJjLHuRSN6MQMxdHh2BTr5IxA6+CIQusbZcIRvk2hGMtxyldUtbVOb2LN11yhtiD/a7FHtBnKIv1/5Hi1alVN/7h5R/hbBWPU1n21xTj1RsO/lKxcgOoD8f60b/TTRdNdPQegE2y/O5VzY+QN66wfuty0JNAjJ/EizKbKVqIalmQnzctRtYtbTkj98Fhvg4PsORmVqqm75EEV0nLOD3F3OUoYUpUh/nGEKzqezlJh+699OIvFPmSFME03cu92siKiXm1nhGyqpD3VJno+mSv+ZeBZh1Op63r/wUEN5UY+Hkim1jS54NVqWu2Z+jFrVlcYYeARjsnvCR5Ucj6Mjcqc0bg0F4LwGol6Eq0N/eM7YV6eLRQZIprGrCkV8R3I909+WcCAiYcNQWct6PpdUiUstBWu0SjpIuiihww1Cyx0RjbMMlNJnbzW/2qo1Qx+Fwz4ByWdpF8jIHeD5Wz6glVAKoteoRsETuXx3EjF/v1JO84+cmt1jqIzOApJH3Avq9FA/s6xm+69vDceuFjjy0T/hMFRv1kCRj3AuHspAqqiLNofD6JSroICRlvuyxos3unRIVsnz1hP2em2qAqyX4yd9th8KqPjabnZB4J4bmpV2lZgKr4hrumkb5+4oVTA5qTzxGLzCrRJm7HGAE="
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei nas leis consultadas (CDC e LGPD) nenhum percentual máximo para taxa de conveniência, então não é possível informar um teto em porcentagem com base nelas. O CDC veda práticas abusivas, como exigir do consumidor vantagem manifestamente excessiva [cdc-art-039-p01]. Também é vedado fornecer serviço sem solicitação prévia [cdc-art-039-p01]. Cláusulas que estabeleçam obrigações iníquas, abusivas ou que coloquem o consumidor em desvantagem exagerada são nulas de pleno direito [cdc-art-051-p01]. Para avaliar se a taxa é válida, é preciso verificar se ela foi informada antes da compra e se tem previsão contratual, e também a regulamentação específica do setor de ingressos, que não foi consultada aqui."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5512,
+   "cache_read_input_tokens": 2618,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5512,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 491,
+   "output_tokens_details": {
+    "thinking_tokens": 193
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

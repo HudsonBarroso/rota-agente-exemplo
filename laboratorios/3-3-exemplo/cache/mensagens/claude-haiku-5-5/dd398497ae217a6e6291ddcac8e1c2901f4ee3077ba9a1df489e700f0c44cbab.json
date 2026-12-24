@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T17:52:35Z",
+ "segundos": 2.747,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chz9iffHvQiKo3Gr8ndsG",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS7QgKEAgUGAI4AUIIdGhpbmtpbmcSDDVxH2B8p1mzkRMt4xoMwHrLyGe9abO5EMlCIjBfntS+T0V85D90STdGts8qSD7V1PZnEi9LdXTUkYKmc2SYL+WxAJ/ApfdOVc3ysP0qigg86muhVADoJ3LirHZepdD2vzst0AotcAXHruf2Ci85lLcH4I4nhcfn4/Ieh29dlwkz66ftvpSJDR3rGOT+QGmG8QJVyRAwsxzSQu8hI3llsH5+RG1o3Lg8Ra/sSeS2uGanIVsJK1ozysyfLlPnGKGoutu9oxNlIUFjm2LVEvPyWd7Ic/VPa4OmBBIq3XdAm7RqN5wJhA2UX6odxUfzpk2eJWoUiIV9RyUs4shhyNv/TKD5i96bZ17TEYu0Iu9tkxhIBG363bdXX6rcHhXUIj0YixJdLbdMKs3bY+agD/+xBI3gy69e/S6jdKEKktujkPZCt88n721lyh0oQ2kcB/Vx9oAaWAe97jW1dBtNTcPGxjAhXYqI0kwoyRJzfKkHDWOyBTqz4JCoZLoMwEfjf5gdPG+XveUzKihnTJWaT+j3wTTl0ZuyESxvTwOLVnHGaulJcu46JNh16a/1PBKW7WXiWbNvg9OlscfVd4786cL7QwwQquqHkKa56oyNxfRmAzP/86fZDRevPq6vzXiJl0kv+DZ4k/XWfSuiZK4YJFpfbt/4k8Us8bNb9y4AEaGp7Er83nFc3gzWbepoaVbeaD5buM9WSbnAPcXr/CcprDs6tvR1Ma/KJlji4eQWVr0utI+OQIsjkGBrycOhnvIxO9oXvjJqXp/RU22/ZEe9k/yr7jjfyMAis75jTt47fBuhMAZJTBD25qZXZUfMI4XPvoQkmR++fmzLOnZLCru/mfIjupyc8x2+dIQ5q/nAbajHV13n4yxuKVMEw89foObhWevVD6s3ko+RravbNri6IDGwhvsFaJhkjBR3na+KFMjFJ8v6TMTPKKAhd32x/86m8OTHsXjEfyltuBYMechdnVWdqj+5ogEzKzwwJb6YWHfkw8vSupwyZh42gKIoVx5uwmsCUe90JRasmAkctzbiNzqqYcFL9gbZgC23F2ECQL6b7XS5QSdKUmQux4Oo2Fdi3NYQEKphGJ92kFSeh060g/dSYu90ghzN/FIBKN43yI6U6xnouYldaSPTRpLG+bUxa/+6h7990aZh1DSy6d8R6Jzgbshd/IyQWhLeduoeIDHotB5WxA/1ot7hDIvpPHd3wgRfGlnDWg6kgqLq27Q2IqAmKCoqrNviUS9yjyE6WH7tknxksj+hHUWMZFdtstqcFgebaVzBbDlW4rqZoyS7M/pohPQPUM2O3zYSfHrXfMGmi0/Z/YE3Kv1ZqMeHu49REF0G1pjgVGkEhwXVgQojDDBMmCTN2QBgzCUnWSiY89qrHQnSYX0Ay57zpvsHQWJC9iewDiGAp2voQpuYi5JEagWRGQKXvaWEBJQAnlzBxegwieYFVw3fJ7Ou67IFGzkjSzkS0RxOyiQnBA4lRhgB"
+   },
+   {
+    "type": "text",
+    "text": "**Se o fone foi recebido em 2026-12-08, o prazo ainda está aberto.** A contagem é de 7 dias corridos a partir do recebimento, na compra fora do estabelecimento, e o último dia é 2026-12-15 [cdc-art-049-p01]. Hoje (2026-12-12) restam 3 dias [cdc-art-049-p01]. Se o cliente desistir dentro desse prazo, os valores pagos devem ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. A contagem é simplificada e não considera feriados nem prorrogação para dia útil, então convém confirmar a data com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2291,
+   "cache_read_input_tokens": 2505,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2291,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 412,
+   "output_tokens_details": {
+    "thinking_tokens": 167
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:50:38Z",
+ "segundos": 2.915,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHM12aBFDNxcAXGr9zBH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSmgoKEAgkGAI4AUIIdGhpbmtpbmcSDFirV2hNAhsYmpIquxoMMmAeMrivj2EeGVyIIjCI/ysqcij5ubJ0QU03SfUBcU8d1adpiIJcaoNXhfdXVxHN66ER6SkMwT5BQHZd38kqtwkyQkB6+tMHrDiK/dGsnVvbYE8a0t+05hr5y+S7NuEPsPPn1RUZg2bOZf1SsonCLWfWDobrLkx0v6FebN4i0L1jsXRhKPbZeFk4OoPzuHaU/pHq1Hx52VKiNY1jDUBwrS06mQXBkVEXqKv3vGGLWdDR+GXSRq0sV2oPLBV2wJ0HZxcW5igfjpt0huKVnmolL9XaEkPedJn8GZSBS7IuRRuHmTQ3kiBJsGlL4JgqTMJsoiOsZdBNV7kv+SBGcTQkzcgYUD4lwWLAcvynkuO18k1Vko0LxeEM0Un5GsnRM1k+rWIp8kDCnT5qpaJHS/i0ZgS3ILwQSWw1ozn/Tp35ckk0Hu1xOk6w9hzUbeipgF2rKhWnSXQeWjUwzzI7ZUy4Iv9fGYGkqSeTEJlyO9Z0OoR4msIpZRWWq4zvZh9Z2zblFB0aJynJsrpePsRwvCnop8eFtEh/Oi/r2xltKNpNrtUvipvoHNrc0zpXmw3pWS/8fADsSPAHGwzLZ+NBkiv5fVaiTzPSh4UDsumAh7NfLPJ0Ol3Q9A/QycSRWXN1zJtyUOpLh7k5aIexumwnR53RRTpra2h26A9tEVYzaq1Fd0ES/3RgpwG0x4ibj+V187lqTUFUje60aH4nuRBR9EmOorCyBQKc53ZvjK7+irah5vYxqB3Eq2wnp9adUuNuG1aNm09myQ89dt5KHFLC67vyV3byXIO5UQ+xnJ7nrLiS4egreuorsBSC4yYGRTO9tGPpZq1L/FHvlco64CKMaR9yjcSgf+Dx4xcB9xu74xHeGUrhbvyd3qzo6T4cKXerF9oEoFuiVqoTHKC3PPy7lIxF2CFVzKGHLSR5uZIWDouf/5SWgGmVKrEy0aSZrfJPangDJE1Z+iVwgA/AR7dX0Zx0+viQ0mUooa0lZ1Q8o2JGJtmiMYag3GJpwYNSx6PadH63szP80gsbPmtOmK7u/3YBCxdrMC46R3AeUYe0jx7/AIfM3vDZs/hnVD2cqcoKe7gGdXFLtkCPpkoBDmTPfEM5E95uCc15W71toqfkL6aTCP6a36elW3iwvJJgsgA1oD9bwPrRmGnlaoj+/Zf/TsGPpcjDCh5MkaSI0HVMy5ADfEXTNH172IZAuT6VoBWOh+mlellNiSOqrFInkeAU2epcMmB+Hiw+2IgOW/cTGFzTompfrhkT1olORVbmqRisoJh59MktjuiNq6U7BEvdEbRUEEXXM3DWgg/P4DdGjtUSGlTOKw4hTAgtqkUdwvQp93whxv3ryqi2SQ14B7JcUMyw672+nUadXiJcHlA6kdAfTGWiS/Z/uHVYfMyDjSC9/uUFQc4rRABo9fcF6HUfXbZOS8h2UyDytVpn1gXMje7wvv3BxMiXvfqvcJggMGaoo1B+mBHyzY5colJMRf282YZQuFEcBVRCQTW4PwgDDoR7MuudGrM7vJ8EWjhd6RSdqHOVBLWlGMgn5yd91aEK9w/uUYGpSC5jy3+tlTVVSE9dQYTvEX/3UlNuwDktqIOWhEdQSK5+4wgU5yf8dVYZcDyfNyr8p3XC/PbzU4wYdK5EHBYVuGF0t8HIgTnCS4yvBOM+yspeiAUKIHox1aqqavpSkslHEgn1SuU/GAE="
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei nas leis consultadas (CDC e LGPD) nenhum prazo para a portabilidade de número de celular, e por isso não há prazo em dias para informar. O único trecho próximo é a portabilidade de dados pessoais da LGPD, que é outra coisa: o titular pode obter a portabilidade dos dados a outro fornecedor mediante requisição expressa, nos termos da regulamentação da autoridade nacional [lgpd-art-018-p01]. Esse dispositivo não trata da troca de operadora nem fixa prazo para a operadora. Para essa pergunta, será preciso consultar a regulamentação específica do setor de telefonia, que não faz parte do material disponível aqui."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2078,
+   "cache_read_input_tokens": 2344,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2078,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 430,
+   "output_tokens_details": {
+    "thinking_tokens": 185
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

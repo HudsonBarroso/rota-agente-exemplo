@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:26:39Z",
+ "segundos": 2.984,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxhPKuai3LYd421fi7jh",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS5QgKEAgUGAI4AUIIdGhpbmtpbmcSDPJ1pA6P9kuw6eg2sxoMG4Wpr+c+tomcMQcdIjD79bdJjkZf9Hd2iZmVZFTtyRXsHGBgyZ/TyKrxKpM0cZulyN1kN0+TxglAfg7sDzMqggjUVfbUKzWVVPm0aT2p8rXSUWop5mwn8Yi+Vl2BepVi/tUlKDzmbv/jzYdq3G8dDx0IJfPQS+1IvGY4+DPzAuy0P4QhzatdvoSyGbCGwcf7HHBbo+49/6WvmIh/DsUuySaH1F2FSwnIYiAi3zxi18crCNGHrCN9OK5q8xg8HGxskqhik93JC11yV4i6//Moytv6DqP5CH6JkgupG6UIsx+cOyttEilNYFzr9bMcCw0dxawQ+dxfi8uKY1T6Ui/EkK+I6TrEGD8kVOc0x/kSfEPowNGo/wv0WSFEkiD9FeVdcueTUrB3xhCvOwgksqTbNCxqwZYaXO7r8o4VkXlEtU2Dqewcr0N5JCQBl4F5jS028zXqK/JYN0I9qRsIN1swPD5Fb2VLxCXqeHa8iGMwAaifQ/OUEtU/li0cD0YZ9D5mauiBajLeZti25MMKysETTXWdcwgZ/sbqrk/xKarXzYWT0o528LpQn4AhxEDOIBKzYLUK6Ee+wu+5qddtnnFCLdpHC0yGuH6I1mjAS1QgO+XTQlctIR4bzJ+I2k9kGDFulLXxkU8sw0nU5tPXxGp6p6+zIF6byDMsnO59E12wShDkIOF5PNqUQrwUl5sosMndNDiQAye1ywusWtcvK+/K7H+rrjF9EyMQg/023VMjwtzkS6X1rDUux36zcgPYgmCmSfR97zrylZarsRB3JL+s88gfwyl3mpWB9F57EUtkGeMlMgKAhdOKvaIgMUiuvlamEEvv4/POnxamYsuYHdFOxZ+EzNLyuszhZ4m3D2Kfshglsx8HjDOBVdSs9wfQXjtzkQO9ZOWl9P0BHp/e/ZLGzjnB74P6CRz+5TAxFTzXY0vcyQ5uUyoMfUI3kVQKyFkE4ECZS/jLJhB48fjOGVSJZZue9otXFFZrkUsCr3N/7hgyNvFSJioWZHhoNdCBb/y7ZMlgCf9g8N8XKhX7u+jq6k+L2p/z/wn2JZBRFi9rE107FTJGfBL4mEV0/mZzJ+yytM/XSxJEl7amxqlsqOpv6BdZ07VibYx+Qla5VRXmBmk7z2ATUfrFlNN+ob+I/zpgI0ATEiT/QSdiwi3aDmzFeszuJXW6HU/yczRwv/BCtc8+V8fI7RBdx1rDKq8KGhAvPtkX1tPWetwJAuZrnYFxZW5GpE0Gz6b+LrhNrvw5Hm6frRBMVFw0vSiBycIMFYUCfLJlw/vG469+zdwyaoqpdxwwxgjTqx/OuaO3aQneIlb1fPr/zRJecRC7Qjqu4rE43QzAgkpeb/uXulLiH15paz9nv9P4Fq13RMc+8M6I7Hxmp0G0KKv5jMyZwhEyuFICLAgUrZ9dD3qs5Lna+VRXEUrUSZ5l3O+siUc7ozy/xI/MaqkYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei resposta para essa pergunta nas leis consultadas. As buscas no CDC e na LGPD não trouxeram nenhum trecho sobre imposto de importação, alíquotas ou o limite de US$ 50 para compras internacionais. O único trecho relacionado é a definição de fornecedor, que inclui o importador [cdc-art-003-p01]. Essa definição não responde à questão tributária. Para esse tema, é preciso consultar a legislação tributária ou os órgãos aduaneiros competentes, que estão fora do corpus disponível."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 5264,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 345,
+   "output_tokens_details": {
+    "thinking_tokens": 150
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

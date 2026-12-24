@@ -1,0 +1,77 @@
+{
+ "quando": "2026-12-22T18:17:20Z",
+ "segundos": 2.224,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHDtVPi6N7Fussbx2b3v",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSuQcKEAgkGAI4AUIIdGhpbmtpbmcSDPfOsK6BJLsUZ/48RRoM+Rcpg4ASAGGdI98YIjBB3fcLQ3J8FG72AYUyrMcL0glweMwq9w4evoKGHry3CnPpkfyu58oG/ydswDxlUVwq1gad8wIkGnb1PJ0F+kUN6f1U/5ZPIbh9BZ1iP3SENVHyEzCuZBNJkGJ+W/AiN3otjPe7BCoJNMpRE/30FWGnrWiN8ZV/ydHNrYF+il/iS8f0sBaH2g37aJ5yTEepbqs4rZqFAZ3jMrwSOOjV10IJ+KsAvg3LTlD4tGvYCa0uYG+LVNSemNpU8BhcKlP18lgxcQJHGlQiauunTMRRGyB/ZU9tUfTMloVkWrFDSCz5zuHH75zPI+29nCvIC72Y1Jo0yPVWsgFWu6Jxb4Vm6nq0XjkAgazonpzTjGEuQHk30IQM77VGWP1+OxWjG97ubUTxhwaQqpwcppFofEElTSydcwwHMOVa/0dDPSssZnh6iNiOFmOrUXM0zQ6eK6ipz26mIFCR/vxngc8YvB7Vo7NgVOwhL/pmMmQizN5gKHGsQgOkVcCrM4Q8/4/6Ncy4jkFWLDUTp7wSnO3O8yxYPDXPEMD0hk5vzLgOHmNYWMv5KQvtf1Kd7Afu/j4RIqju8OkjMHUb6+Q/1QKz9ctQOPAS9vczNHhtzFX6deLrHCU0bbsa9QoXC5pj6HEU/SWKMCnJjDVIfaH0LR7TdnoVJ/7ztHATCbtMQiQ/YLg9X2mVUMScyrREQDp8z2HWDN7qNHwLaFR3wcdKMcAlij0G7AKd250po32H2c54gKbPm8My2Ulkr+oJzfoy1FheZXGVvhDyaH95wWo2I+c8VDdsKSLuSbvdoMxOG9aniAbbGcXpvtiB5EcZDUqeU4qdYqHZM4qKnEzZMY9tcqi30SvhqigPEeGSjRAZXzLpO4RY1tvPqOi1BuOinIXexlpQAhBdS9zBa8hxIDAw38y22hjlEv+WvDOU2dv7ol28hMUETjICJXX1o3pBzDHxNMjwjZ9Nl6iW5zcpqzkcdFKQfcUqU6J2ebOdYYqUSaPRjNctewXE/a2lRJVFQrKzK5OGi5Qbwr110hrSygjf+slZNlIdDJEiFr7OHtJtKZvs1fK9DjtiHMA+qF8nZZj1iz43V4msihSaqu/ku4DQLGMX8eew+4UFhxcGiKJupsJJdoN0AVVQ4QPNdbLKcaNge7/Z6+RQlmG+jjtLo93Z85GwVbPfAIah/VvQfO3n2EfpHFNuwpqChVVrUrfH5HxbCxgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01F8DzNaP38RcPgSF67nFFyR",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento internet sete dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_016nDymgbXgQaHL2tfozPbqi",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-03",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01UPY96rY14vhow9jY1cRsed",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação à autoridade e ao titular incidente de segurança vazamento de dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 165,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 165,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 425,
+   "output_tokens_details": {
+    "thinking_tokens": 119
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

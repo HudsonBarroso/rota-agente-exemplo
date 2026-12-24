@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo de sete dias para desistir do contrato, reflexos da desistência",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-018-p01",
+  "cdc-art-026-p01",
+  "cdc-art-051-p02",
+  "cdc-art-112-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-035-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-051-p01",
+  "lgpd-art-008-p01",
+  "cdc-art-054-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-104-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-107-p01",
+  "lgpd-art-019-p01",
+  "lgpd-art-015-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8867921829223633,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.45266273617744446,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4287278354167938,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4169973134994507,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3675239086151123,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.36431950330734253,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3595775067806244,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3523704707622528,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.34106576442718506,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.33713120222091675,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.33319249749183655,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3267349898815155,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3206021785736084,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3196152150630951,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3092557191848755,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2979367673397064,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2923690676689148,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.29171860218048096,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2805899381637573,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2741091251373291,
+   "index": 15
+  }
+ ],
+ "tokens": 5497,
+ "segundos": 21.067,
+ "quando": "2026-12-12T23:23:05Z"
+}

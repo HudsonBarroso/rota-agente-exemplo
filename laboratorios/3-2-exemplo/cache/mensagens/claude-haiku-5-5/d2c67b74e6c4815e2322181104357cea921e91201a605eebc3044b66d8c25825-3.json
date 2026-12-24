@@ -1,0 +1,76 @@
+{
+ "quando": "2026-12-12T23:02:19Z",
+ "segundos": 2.909,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxfXh44TBiafwDERsTSL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSoAcKEAgUGAI4AUIIdGhpbmtpbmcSDG+b7zXE39hVFdcbUBoMxCu4hpJQ3bmECKZzIjBvrjuu5isZGekcmVRW0TDRbka2tocu9JFotaVAXsrRXYzO3ZIkYDj6whvEtN0LV/EqvQZW1jZU9Efm1PHrttnURpasAjO5JCvteBOPWUUpjTwiejrFfnBnNHtKqhhr/FGhqqrHMMqknHPOnFOyVGvAUkBqNRLfChRgrpA6COhtZQp1eDtA7IHQa3GAbvwb5DfiwLiFlXwQYbJya34ttPp5nrs5Sy1oZpW9KEMKTjSMnaOtAePdoc/RLEQX/KpDWRpfDj1GPscwRC/3+VinYj+Gy6ZgvbioSNaTdeIl4V79ie6U9fGgXc4p3YmNfDS52C9ywBjRqWsrJ3JoECMg9WWkJWLfkkE+fo/TvUYgOnJaXJABpnu4iaeHsJNSFPl9G4kWUTo0jHxQxYySQ7eCGmSqYnu53WCWNEuvYN2QMBj+Rs4UtElsUh0qQFEKTeueIOKDC+lxB7CofPQZeWMaZgCouXP/FJg57k1NQyz98Aj4b+fcbjyvfqR76ooU8Z/UHOZgErj6BC7d1sZhclYBIhXMZ4j1IqHcScVc5IXwAJA/8nlWyL+yIELz100Ap/vYmtR8+mxwAfhjO/vOp0eOq3wdEEsqDdjW+RNa6cN0sQGpyK18PliJ1NCX5OdgEWIYGLKgQbgHgcBSOnIKL3rrRAmPo9xN83wcvrrHpH/jVTfXRhEbjBuVmUuFIh6XOugnWANAw5c3wbsKtpVG6RLDi0z55X5kKtpWtSvRHzs6m7fWS8pcr/DfnAxX7Y5SwF1ncSz8O41T1520WTcvv4vN+UN1OQBGJPbP4dujSkgwFQb5lGTjJICEPWQ/5SMgDoh85QN1hcXXRrM1RviS36NE0Qpo+qviXD3vZcIXPAaZ49sxqdlxGzdo7mxoI8/7WXMxJYzkWsPR2kJcKP6kNXnJIUdEZs9LYQ2Z9Y8MtflKmStnH+dnr55DPDCT10UJsI8MYSqgmvlelBt+HfefSaF8akmHFnt7hG7r5b5/jbuAKzkHz6AOAr2qxdbIBzNaIgztpf0tI6D2zcqr1OvmZwOlh4Jz1K4HHTgdrXGaSskKObWvhQB30s65Ap0TZx6irTYvqiNNUx95443xhhNOoEKFSAj7z/v21aNTFCXNl34LER7PXr7n5vm/K3FyAm9qClCfHl5wHYGh/flZuPQ3fw83UlydGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_012YzvQNuHEzdqgzE4fCJH8Y",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "responsabilidade do controlador por dano patrimonial ou moral decorrente de tratamento de dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DwYz2skqEBXSqzs7rnxof2",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "incidente de segurança com dados pessoais comunicação à autoridade nacional e ao titular",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_015KRxBETJfp47EjAV2giRCk",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "responsabilidade do fornecedor por defeito na prestação de serviço e segurança dos dados do consumidor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2029,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 419,
+   "output_tokens_details": {
+    "thinking_tokens": 99
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T19:01:02Z",
+ "segundos": 2.08,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHHDiBnPfxUWrkRCc1Fd",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpgkKEAgkGAI4AUIIdGhpbmtpbmcSDOtR8Yu4MctyJsadHBoMpcHIcwvtBbn5EXcgIjCoGu77fK6POkBSi4WANxZ/JNyehiwzgaxDBImcj0m4EA6Gkg3v43eHS0OIWdtMkP4qwwjDSclZmPCu6LdMFd0sxmNgDB7JYj4jdWsuDJulrybXd4vp2S4LbEB+2C1HOJoJKILdxKRku7fhLMr92VY/wlEHwQjNaifWjNVgkVP4StHswVmsdIej8rZliacwlG/vowayItVrQtphqk9McN3/Xg+H7EPAGHess8/zW1gMn4JJsmK+zCnvvyh5Z8Nk81pDWLxbbXhKrwxWVLAIhJ2Hquox2kZC/gwTs39UXXMTIzceza/aZkhNkxe7o9hg947aofiZNYhrhtTGVQsqWTcTmte/VKs4+kEDmxxMnLsyCPclgKCAktP+Oij/e6Hslyv9s77Y2Hqs75mqC3EsSGiQz1XM909EfjOSBw8IhNpQBNcGJmrAmgPKCHUG0Xay67mpRhz8vg5+TG6mdU8/o0JzQ1S35eEgbHrswWXLQtbim3YJA0VaXsc3/PiDOMtyLLOsU0hlrwyElOAL/HTUM0CyQBfSVDRQgjJwWqNPTAKZJlp8vSeTxfdwWJRVgvc41q91JSQU0E2GM/fK2c5e9OQ3+ymwAKOBXjUril08uTdr4eTHi59AEkc5tp3+aFmrYwQByQWnsbjWSVOFJmMmsM1xZKAzvXgHecMZVgmYnBZARD/jGONStDI58K3SYaZNMvPLm39l9e0lsoq7ACZAy4vpbLCEVH1kQbP5ZVZxON4nJjTZkCfvURkpi/Tihr12WLKpB8dLPfUsaP3kp0eihEED+btFl4Yr7wB5eHMSDBYzmvnTJrPUEXk5lZkOVEP5wxZonaT3hRlyqdRyMK1HT8WRBw7RFKz+7HZImFYT+M9t4f8LbWb8G3bK0zBjsi8kqbPQxowOajM8EKJavuHecjrfpQHYm3T/AuLDU5tlBHdrbEPeYECVJrNdgTO6dqD94Lk91/YghZEomPt7CvGgxZKJmT1FN5og+lYQGx3fT8XCeT9jl8ZHD3P4w9tlomfJSB00Q1vbdTSVqn0UpFFrAPem/mxhWBkEu3NYdM5gF0tc14yN0GNVZ6h6Mo0svLtzAdGBuXjnDC1Sl3SQvk5fDqVCMxIOlGZNrUeYGdro07weBgUKQNJqyEIsT7PN559Od48tHjtsXqmJVJ5FnXBusTr+v6tnilKRJZ2yuZJ7Xrq7Gs5ubuZ42bpMOf79nBlt35d7uchmv464eD7SAULapdwp68RGWV/b4Re+Op1E9WGrOJbtxj2FCjejWVg0cwA8uyc2WP/+BHLwnao5tSRXG5/vwlUUcaItWvQBph18OofbbJa+5iJVsOIfQCG59Kw+LBO0G4LQiVDAnqYyDntjAOWcFNEyKRC7PMYi0x0uy406PudtvyK6GiLaT++dIUgscfHJEV1khTOdQAM/GHTxH+Iq/OwUi+h/01ZoZ1QmzfAVa6qHz1M3jiv1CLSFubRElu0WsJK7Gd9sznyjqGuRdfVVj6oPgAtSeFWshH+dKBg3QChBAy/YLRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01VVyiW1upPFaYnXCdaTEdTd",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "controlador ou operador que causar dano patrimonial, moral, individual ou coletivo em violação à legislação de proteção de dados é obrigado a repará-lo",
+     "k": 3
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4647,
+   "cache_read_input_tokens": 2882,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4647,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 286,
+   "output_tokens_details": {
+    "thinking_tokens": 158
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

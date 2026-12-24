@@ -1,0 +1,173 @@
+{
+ "titulo": "Caso c01, rodada 1: a resposta manda o caso ao jurídico",
+ "origem": "claude-haiku-5-5; execução real em 2026-12-15 (horário de Brasília) com python rodar.py --chamar (3-4-exemplo), gravada em traces/execucoes.jsonl e convertida por gravar_trace.py; texto mascarado por tracing.mascarar e cortado em 4.000 caracteres por etapa",
+ "simulado": false,
+ "trace_id": "c43f31f61dd2a38295595895235b1b73",
+ "etapas": [
+  {
+   "id": "e70ad619ad4a0ea0",
+   "pai": null,
+   "nome": "invoke_agent agente-lgpd-cdc",
+   "tipo": "agente",
+   "inicio_ms": 0.753,
+   "duracao_ms": 31614.49,
+   "status": "ok",
+   "entrada": "Cliente comprou um fone de ouvido pelo site no dia 2026-12-03 e recebeu em casa no mesmo dia. Ele quer desistir da compra e receber o dinheiro de volta. Ainda dá?",
+   "saida": "Pelo art. 49, o consumidor pode desistir da compra em 7 dias a contar da assinatura ou do recebimento do produto, quando a contratação ocorre fora do estabelecimento comercial, \"especialmente por telefone ou a domicílio\" [cdc-art-049-p01]. Com recebimento em 2026-12-03, o último dia do prazo foi 2026-12-10, e hoje é 2026-12-12, então o prazo já está vencido há 2 dias [cdc-art-049-p01]. O texto da lei não menciona compra pela internet; se a equipe entender que a compra no site se enquadra nessa hipótese, o prazo legal já se encerrou. Como o prazo é de arrependimento, o cliente não tem outro caminho de desistência nas leis consultadas. Essa contagem é simplificada (dias corridos, sem tratar feriados ou suspensões), por isso o jurídico deve confirmá-la antes de responder ao cliente.",
+   "atributos": {
+    "gen_ai.operation.name": "invoke_agent",
+    "gen_ai.agent.name": "agente-lgpd-cdc",
+    "gen_ai.provider.name": "anthropic",
+    "gen_ai.request.model": "claude-haiku-5-5",
+    "rota.caso": "c01",
+    "rota.rodada": 1,
+    "rota.prompt": "agente.v1",
+    "rota.escalonamento": "v1",
+    "rota.motivo_parada": "end_turn"
+   }
+  },
+  {
+   "id": "1cec45b0c42ce1f2",
+   "pai": "e70ad619ad4a0ea0",
+   "nome": "chat claude-haiku-5-5",
+   "tipo": "modelo",
+   "inicio_ms": 0.804,
+   "duracao_ms": 5675.255,
+   "status": "ok",
+   "tokens_entrada": 2398,
+   "tokens_saida": 444,
+   "custo_usd": 0.00052165,
+   "entrada": "<caso>\nCliente comprou um fone de ouvido pelo site no dia 2026-12-03 e recebeu em casa no mesmo dia. Ele quer desistir da compra e receber o dinheiro de volta. Ainda dá?\n</caso>\n\nData de hoje: 2026-12-12\n",
+   "saida": "tool_use buscar_trechos {\"consulta\": \"direito de arrependimento compra fora do estabelecimento sete dias recebimento do produto\", \"k\": 5}\ntool_use contar_prazo {\"data_inicio\": \"2026-12-03\", \"dias\": 7, \"tipo\": \"arrependimento\"}",
+   "atributos": {
+    "gen_ai.operation.name": "chat",
+    "gen_ai.provider.name": "anthropic",
+    "gen_ai.request.model": "claude-haiku-5-5",
+    "gen_ai.request.max_tokens": 4096,
+    "rota.iteracao": 1,
+    "gen_ai.response.model": "claude-haiku-5-5",
+    "gen_ai.response.id": "msg_011Ci4RUFaBe5ihpiTiGoryC",
+    "gen_ai.response.finish_reasons": "[\"tool_use\"]",
+    "gen_ai.usage.input_tokens": 2398,
+    "gen_ai.usage.output_tokens": 444,
+    "gen_ai.usage.cache_read.input_tokens": 0,
+    "gen_ai.usage.cache_write.input_tokens": 2394,
+    "gen_ai.usage.reasoning.output_tokens": 235,
+    "rota.do_cache": false
+   }
+  },
+  {
+   "id": "b109137d934463a3",
+   "pai": "e70ad619ad4a0ea0",
+   "nome": "execute_tool buscar_trechos",
+   "tipo": "ferramenta",
+   "inicio_ms": 5678.49,
+   "duracao_ms": 21435.237,
+   "status": "ok",
+   "entrada": "{\"consulta\": \"direito de arrependimento compra fora do estabelecimento sete dias recebimento do produto\", \"k\": 5}",
+   "saida": "<fatia id=\"cdc-art-049-p01\" fonte=\"CDC, Art. 49\" pontuacao=\"0.926\">\nArt. 49. O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial, especialmente por telefone ou a domicílio.\nParágrafo único. Se o consumidor exercitar o direito de arrependimento previsto neste artigo, os valores eventualmente pagos, a qualquer título, durante o prazo de reflexão, serão devolvidos, de imediato, monetariamente atualizados.\n</fatia>\n<fatia id=\"cdc-art-018-p01\" fonte=\"CDC, Art. 18, parte 1 de 2\" pontuacao=\"0.540\">\nArt. 18. Os fornecedores de produtos de consumo duráveis ou não duráveis respondem solidariamente pelos vícios de qualidade ou quantidade que os tornem impróprios ou inadequados ao consumo a que se destinam ou lhes diminuam o valor, assim como por aqueles decorrentes da disparidade, com a indicações constantes do recipiente, da embalagem, rotulagem ou mensagem publicitária, respeitadas as variações decorrentes de sua natureza, podendo o consumidor exigir a substituição das partes viciadas.\n§ 1° Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha:\nI - a substituição do produto por outro da mesma espécie, em perfeitas condições de uso;\nII - a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;\nIII - o abatimento proporcional do preço.\n§ 2° Poderão as partes convencionar a redução ou ampliação do prazo previsto no parágrafo anterior, não podendo ser inferior a sete nem superior a cento e oitenta dias. Nos contratos de adesão, a cláusula de prazo deverá ser convencionada em separado, por meio de manifestação expressa do consumidor.\n§ 3° O consumidor poderá fazer uso imediato das alternativas do § 1° deste artigo sempre que, em razão da extensão do vício, a substituição das partes viciadas puder comprometer a qualidade ou características do produto, diminuir-lhe o valor ou se tratar de produto essencial.\n</fatia>\n<fatia id=\"cdc-art-054f-p01\" fonte=\"CDC, Art. 54-F, parte 1 de 2\" pontuacao=\"0.501\">\nArt. 54-F. São conexos, coligados ou interdependentes, entre outros, o contrato principal de fornecimento de produto ou serviço e os contratos acessórios de crédito que lhe garantam o financiamento quando o fornecedor de crédito:\nI - recorrer aos serviços do fornecedor de produto ou serviço para a preparação ou a conclusão do contrato de crédito;\nII - oferecer o crédito no local da atividade empresarial do fornecedor de produto ou serviço financiado ou onde o contrato principal for celebrado.\n§ 1º O exercício do direito de arrependimento nas hipóteses previstas neste Código, no contrato principal ou no contrato de crédito, implica a resolução de pleno direito do contrato que lhe seja conexo.\n§ 2º Nos casos dos incisos I e II do caput deste artigo, se houver inexecução de qualquer das obrigações e deveres do fornecedor de produto ou serviço, o consumidor poderá requerer a rescisão do contrato não cumprido contra o fornecedor do crédito.\n§ 3º O direito previsto no § 2º deste artigo caberá igualmente ao consumidor:\nI - contra o portador de cheque pós-datado emitido para aquisição de produto ou serviço a prazo;\nII - contra o administrador ou o emitente de cartão de crédito ou similar quando o cartão de crédito ou similar e o produto ou serviço forem fornecidos pelo mesmo fornecedor ou por entidades pertencentes a um mesmo grupo econômico.\n</fatia>\n<fatia id=\"cdc-art-026-p01\" fonte=\"CDC, Art. 26\" pontuacao=\"0.464\">\nArt. 26. O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em:\nI - trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis;\nII - noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis.\n§ 1° Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do \n[... cortado: 991 caracteres a mais]",
+   "atributos": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "buscar_trechos",
+    "gen_ai.tool.call.id": "toolu_018RWisyL6rbqSX36bdj75M1",
+    "rota.iteracao": 1
+   }
+  },
+  {
+   "id": "bf16b361df0a8b05",
+   "pai": "b109137d934463a3",
+   "nome": "embedding voyage-4",
+   "tipo": "outro",
+   "inicio_ms": 5679.862,
+   "duracao_ms": 1013.437,
+   "status": "ok",
+   "atributos": {
+    "rota.servico": "voyage"
+   }
+  },
+  {
+   "id": "a7c2f4401bae01ff",
+   "pai": "bf16b361df0a8b05",
+   "nome": "espera do limite da Voyage",
+   "tipo": "outro",
+   "inicio_ms": 5679.917,
+   "duracao_ms": 0.03,
+   "status": "ok",
+   "atributos": {
+    "rota.limite": "3 requisições por minuto"
+   }
+  },
+  {
+   "id": "a5507a16ac8b7c3f",
+   "pai": "b109137d934463a3",
+   "nome": "rerank rerank-3",
+   "tipo": "outro",
+   "inicio_ms": 6769.022,
+   "duracao_ms": 20337.124,
+   "status": "ok",
+   "atributos": {
+    "rota.servico": "voyage"
+   }
+  },
+  {
+   "id": "c628b3608c0cd041",
+   "pai": "a5507a16ac8b7c3f",
+   "nome": "espera do limite da Voyage",
+   "tipo": "outro",
+   "inicio_ms": 6769.046,
+   "duracao_ms": 19912.455,
+   "status": "ok",
+   "atributos": {
+    "rota.limite": "3 requisições por minuto"
+   }
+  },
+  {
+   "id": "4bb6f2a17d6e23bc",
+   "pai": "e70ad619ad4a0ea0",
+   "nome": "execute_tool contar_prazo",
+   "tipo": "ferramenta",
+   "inicio_ms": 27119.254,
+   "duracao_ms": 0.278,
+   "status": "ok",
+   "entrada": "{\"data_inicio\": \"2026-12-03\", \"dias\": 7, \"tipo\": \"arrependimento\"}",
+   "saida": "{\"tipo\": \"arrependimento\", \"base_legal\": \"CDC, art. 49\", \"fatia\": \"cdc-art-049-p01\", \"como_conta\": \"a contar da assinatura ou do recebimento do produto ou serviço, na compra fora do estabelecimento\", \"data_inicio\": \"2026-12-03\", \"dias\": 7, \"ultimo_dia\": \"2026-12-10\", \"hoje\": \"2026-12-12\", \"situacao\": \"vencido\", \"dias_restantes\": 0, \"dias_vencido\": 2, \"regra\": \"dias corridos; exclui o dia do início e inclui o último dia; não prorroga para dia útil nem trata feriado, suspensão ou interrupção\", \"aviso\": \"Contagem simplificada do exemplo, não orientação jurídica; confirme com o jurídico antes de responder.\"}",
+   "atributos": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "contar_prazo",
+    "gen_ai.tool.call.id": "toolu_01D66WS1q3erWyt4M9gShqvj",
+    "rota.iteracao": 1
+   }
+  },
+  {
+   "id": "81c2723268bf305f",
+   "pai": "e70ad619ad4a0ea0",
+   "nome": "chat claude-haiku-5-5",
+   "tipo": "modelo",
+   "inicio_ms": 27121.957,
+   "duracao_ms": 4489.132,
+   "status": "ok",
+   "tokens_entrada": 5271,
+   "tokens_saida": 661,
+   "custo_usd": 0.000714015,
+   "entrada": "tool_result toolu_018RWisyL6rbqSX36bdj75M1:\n<fatia id=\"cdc-art-049-p01\" fonte=\"CDC, Art. 49\" pontuacao=\"0.926\">\nArt. 49. O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial, especialmente por telefone ou a domicílio.\nParágrafo único. Se o consumidor exercitar o direito de arrependimento previsto neste artigo, os valores eventualmente pagos, a qualquer título, durante o prazo de reflexão, serão devolvidos, de imediato, monetariamente atualizados.\n</fatia>\n<fatia id=\"cdc-art-018-p01\" fonte=\"CDC, Art. 18, parte 1 de 2\" pontuacao=\"0.540\">\nArt. 18. Os fornecedores de produtos de consumo duráveis ou não duráveis respondem solidariamente pelos vícios de qualidade ou quantidade que os tornem impróprios ou inadequados ao consumo a que se destinam ou lhes diminuam o valor, assim como por aqueles decorrentes da disparidade, com a indicações constantes do recipiente, da embalagem, rotulagem ou mensagem publicitária, respeitadas as variações decorrentes de sua natureza, podendo o consumidor exigir a substituição das partes viciadas.\n§ 1° Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha:\nI - a substituição do produto por outro da mesma espécie, em perfeitas condições de uso;\nII - a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;\nIII - o abatimento proporcional do preço.\n§ 2° Poderão as partes convencionar a redução ou ampliação do prazo previsto no parágrafo anterior, não podendo ser inferior a sete nem superior a cento e oitenta dias. Nos contratos de adesão, a cláusula de prazo deverá ser convencionada em separado, por meio de manifestação expressa do consumidor.\n§ 3° O consumidor poderá fazer uso imediato das alternativas do § 1° deste artigo sempre que, em razão da extensão do vício, a substituição das partes viciadas puder comprometer a qualidade ou características do produto, diminuir-lhe o valor ou se tratar de produto essencial.\n</fatia>\n<fatia id=\"cdc-art-054f-p01\" fonte=\"CDC, Art. 54-F, parte 1 de 2\" pontuacao=\"0.501\">\nArt. 54-F. São conexos, coligados ou interdependentes, entre outros, o contrato principal de fornecimento de produto ou serviço e os contratos acessórios de crédito que lhe garantam o financiamento quando o fornecedor de crédito:\nI - recorrer aos serviços do fornecedor de produto ou serviço para a preparação ou a conclusão do contrato de crédito;\nII - oferecer o crédito no local da atividade empresarial do fornecedor de produto ou serviço financiado ou onde o contrato principal for celebrado.\n§ 1º O exercício do direito de arrependimento nas hipóteses previstas neste Código, no contrato principal ou no contrato de crédito, implica a resolução de pleno direito do contrato que lhe seja conexo.\n§ 2º Nos casos dos incisos I e II do caput deste artigo, se houver inexecução de qualquer das obrigações e deveres do fornecedor de produto ou serviço, o consumidor poderá requerer a rescisão do contrato não cumprido contra o fornecedor do crédito.\n§ 3º O direito previsto no § 2º deste artigo caberá igualmente ao consumidor:\nI - contra o portador de cheque pós-datado emitido para aquisição de produto ou serviço a prazo;\nII - contra o administrador ou o emitente de cartão de crédito ou similar quando o cartão de crédito ou similar e o produto ou serviço forem fornecidos pelo mesmo fornecedor ou por entidades pertencentes a um mesmo grupo econômico.\n</fatia>\n<fatia id=\"cdc-art-026-p01\" fonte=\"CDC, Art. 26\" pontuacao=\"0.464\">\nArt. 26. O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em:\nI - trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis;\nII - noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis.\n§ 1° Inicia-se a contagem do prazo decadencial a\n[... cortado: 1692 caracteres a mais]",
+   "saida": "Pelo art. 49, o consumidor pode desistir da compra em 7 dias a contar da assinatura ou do recebimento do produto, quando a contratação ocorre fora do estabelecimento comercial, \"especialmente por telefone ou a domicílio\" [cdc-art-049-p01]. Com recebimento em 2026-12-03, o último dia do prazo foi 2026-12-10, e hoje é 2026-12-12, então o prazo já está vencido há 2 dias [cdc-art-049-p01]. O texto da lei não menciona compra pela internet; se a equipe entender que a compra no site se enquadra nessa hipótese, o prazo legal já se encerrou. Como o prazo é de arrependimento, o cliente não tem outro caminho de desistência nas leis consultadas. Essa contagem é simplificada (dias corridos, sem tratar feriados ou suspensões), por isso o jurídico deve confirmá-la antes de responder ao cliente.",
+   "atributos": {
+    "gen_ai.operation.name": "chat",
+    "gen_ai.provider.name": "anthropic",
+    "gen_ai.request.model": "claude-haiku-5-5",
+    "gen_ai.request.max_tokens": 4096,
+    "rota.iteracao": 2,
+    "gen_ai.response.model": "claude-haiku-5-5",
+    "gen_ai.response.id": "msg_011Ci4RWEvJPSWjDsA7n1fgX",
+    "gen_ai.response.finish_reasons": "[\"end_turn\"]",
+    "gen_ai.usage.input_tokens": 5271,
+    "gen_ai.usage.output_tokens": 661,
+    "gen_ai.usage.cache_read.input_tokens": 2394,
+    "gen_ai.usage.cache_write.input_tokens": 2875,
+    "gen_ai.usage.reasoning.output_tokens": 329,
+    "rota.do_cache": false
+   }
+  }
+ ],
+ "observar": "Comece pela raiz, invoke_agent agente-lgpd-cdc, e leia a saída até a última frase: \"o jurídico deve confirmá-la antes de responder ao cliente\". É essa frase que faz a atendente encaminhar o caso, num caso que o gabarito da 3.2 não manda escalar. A ferramenta registrar_escalonamento não aparece no trace: o agente não escalou pela ferramenta, escalou no texto.\n\nProcure a origem. A pergunta da raiz não fala em jurídico, e as fatias devolvidas por buscar_trechos também não. Abra execute_tool contar_prazo e leia a saída até o fim: o último campo, aviso, diz \"confirme com o jurídico antes de responder\". É um recado escrito para uma pessoa, e ele chega ao modelo como parte do resultado da ferramenta.\n\nAbra a segunda chamada ao modelo, a que vem depois das duas ferramentas. A saída repete o recado como orientação à equipe. A entrada dessa etapa foi cortada em 4.000 caracteres por tracing.py e mostra só o começo das fatias: o resultado de contar_prazo está na saída da etapa da ferramenta, não aqui.\n\nAgora a linha do tempo. A requisição inteira levou cerca de 32 s, e a maior parte foi a espera do limite da Voyage dentro do rerank, uma etapa filha de buscar_trechos. As duas chamadas ao modelo somam cerca de 10 s, e contar_prazo levou menos de 1 ms."
+}

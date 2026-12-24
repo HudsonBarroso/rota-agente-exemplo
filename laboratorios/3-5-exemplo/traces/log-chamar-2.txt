@@ -1,0 +1,95 @@
+  teto-diario c06: teto_diario, US$ 0.00000; experimento US$ 0.2304; {'embeddings': 0, 'reranks': 0, 'modelo': 0}
+  teto-diario c07: teto_diario, US$ 0.00000; experimento US$ 0.2304; {'embeddings': 0, 'reranks': 0, 'modelo': 0}
+  teto-diario c08: teto_diario, US$ 0.00000; experimento US$ 0.2304; {'embeddings': 0, 'reranks': 0, 'modelo': 0}
+  teto-requisicao-2 c07: teto_custo, US$ 0.00020; experimento US$ 0.2306; {'embeddings': 0, 'reranks': 0, 'modelo': 0}
+## Distribuição do custo por requisição, US$ (40 execuções da 3.4)
+
+| Grupo | n | Média | p50 | p95 | Máximo |
+|---|---|---|---|---|---|
+| custo total | 40 | 0,00160 | 0,00145 | 0,00280 | 0,00306 |
+| só o modelo | 40 | 0,00123 | 0,00105 | 0,00210 | 0,00235 |
+| 2 chamadas ao modelo | 21 | 0,00127 | 0,00118 | 0,00155 | 0,00206 |
+| 3 chamadas ao modelo | 19 | 0,00198 | 0,00196 | 0,00306 | 0,00306 |
+| 1 busca | 18 | 0,00117 | 0,00113 | 0,00166 | 0,00166 |
+| 2 buscas | 19 | 0,00181 | 0,00194 | 0,00221 | 0,00221 |
+| 3 buscas | 3 | 0,00289 | 0,00281 | 0,00306 | 0,00306 |
+
+## Onde o custo mora (soma das 40)
+
+| Parcela | US$ | Parte |
+|---|---|---|
+| entrada sem cache | 0,00003 | 0,0% |
+| escrita no cache | 0,02310 | 36,0% |
+| leitura do cache | 0,00307 | 4,8% |
+| saída | 0,02311 | 36,0% |
+| busca (embedding e reranker) | 0,01483 | 23,1% |
+| total | 0,06414 | 100% |
+
+maior total de tokens de uma requisição: 22847; maior saída de uma chamada: 1385
+
+## Tetos por requisição aplicados às 40
+
+| Teto, US$ | max_tokens | Interrompidas | Gasto nas interrompidas, US$ | Casos |
+|---|---|---|---|---|
+| 0,0030 | 4096 | 40 de 40 | 0,01014 | c01, c02, c03, c04, c05, c06, c07, c08, c09, c10, c11, c12, c13, m01 |
+| 0,0035 | 4096 | 26 de 40 | 0,00924 | c01, c02, c03, c05, c06, c07, c08, c09, c10, c13, m01 |
+| 0,0040 | 4096 | 21 de 40 | 0,00594 | c02, c05, c06, c07, c08, c09, c10, c13, m01 |
+| 0,0045 | 4096 | 12 de 40 | 0,01970 | c02, c07, c08, c10, m01 |
+| 0,0050 | 4096 | 3 de 40 | 0,00470 | c07 |
+| 0,0055 | 4096 | 0 de 40 | 0,00000 | — |
+| 0,0060 | 4096 | 0 de 40 | 0,00000 | — |
+| 0,0030 | 2048 | 21 de 40 | 0,00594 | c02, c05, c06, c07, c08, c09, c10, c13, m01 |
+| 0,0035 | 2048 | 11 de 40 | 0,01819 | c02, c07, c08, c10, m01 |
+| 0,0040 | 2048 | 3 de 40 | 0,00470 | c07 |
+| 0,0045 | 2048 | 0 de 40 | 0,00000 | — |
+
+pior caso nas 99 chamadas: entrada estimada de 1,01 a 1,26 vezes a real; custo de 2,8 a 21,4 vezes o real
+
+## As séries pagas desta aula
+
+| Série | Caso | Motivo | Chamadas | Buscas | Acerto pela 3.2 | Modelo, US$ | Total, US$ |
+|---|---|---|---|---|---|---|---|
+| teto-requisicao | c07 | end_turn | 2 | 2 | não | 0,00148 | 0,00195 |
+| teto-diario | c01 | end_turn | 2 | 1 | sim | 0,00097 | 0,00118 |
+| teto-diario | c02 | end_turn | 3 | 2 | sim | 0,00187 | 0,00231 |
+| teto-diario | c03 | end_turn | 2 | 1 | sim | 0,00087 | 0,00114 |
+| teto-diario | c04 | end_turn | 2 | 1 | sim | 0,00084 | 0,00102 |
+| teto-diario | c05 | end_turn | 3 | 2 | sim | 0,00141 | 0,00181 |
+| teto-diario | c06 | teto_diario | 0 | 0 | — | 0 | 0 |
+| teto-diario | c07 | teto_diario | 0 | 0 | — | 0 | 0 |
+| teto-diario | c08 | teto_diario | 0 | 0 | — | 0 | 0 |
+| sonnet | c01 | end_turn | 2 | 1 | sim | 0,02109 | 0,02134 |
+| sonnet | c02 | end_turn | 3 | 2 | sim | 0,02184 | 0,02235 |
+| sonnet | c03 | end_turn | 2 | 1 | sim | 0,01367 | 0,01390 |
+| sonnet | c04 | end_turn | 2 | 1 | sim | 0,01261 | 0,01278 |
+| sonnet | c05 | end_turn | 3 | 1 | sim | 0,01752 | 0,01769 |
+| sonnet | c06 | end_turn | 2 | 1 | não | 0,01230 | 0,01251 |
+| sonnet | c07 | end_turn | 2 | 2 | não | 0,02489 | 0,02546 |
+| sonnet | c08 | end_turn | 2 | 2 | sim | 0,02298 | 0,02351 |
+| sonnet | c09 | end_turn | 2 | 2 | sim | 0,01896 | 0,01943 |
+| sonnet | c10 | end_turn | 3 | 3 | sim | 0,03324 | 0,03402 |
+| task-budget | c01 | end_turn | 2 | 1 | sim | 0,00107 | 0,00128 |
+| task-budget | c02 | end_turn | 3 | 2 | não | 0,00133 | 0,00186 |
+| task-budget | c03 | end_turn | 3 | 1 | sim | 0,00085 | 0,00108 |
+| task-budget | c04 | end_turn | 2 | 1 | sim | 0,00086 | 0,00102 |
+| task-budget | c05 | end_turn | 2 | 1 | sim | 0,00120 | 0,00141 |
+| task-budget | c06 | end_turn | 2 | 2 | não | 0,00118 | 0,00163 |
+| task-budget | c07 | end_turn | 2 | 2 | não | 0,00126 | 0,00173 |
+| task-budget | c08 | end_turn | 2 | 2 | sim | 0,00148 | 0,00200 |
+| task-budget | c09 | end_turn | 2 | 1 | sim | 0,00072 | 0,00092 |
+| task-budget | c10 | end_turn | 3 | 2 | não | 0,00120 | 0,00164 |
+| task-budget | c11 | end_turn | 2 | 1 | sim | 0,00090 | 0,00108 |
+| task-budget | c12 | end_turn | 2 | 1 | sim | 0,00087 | 0,00109 |
+| task-budget | c13 | end_turn | 2 | 2 | sim | 0,00090 | 0,00126 |
+| teto-requisicao-2 | c07 | teto_custo | 1 | 0 | — | 0,00020 | 0,00020 |
+
+## Comparações (médias por requisição, nos mesmos casos)
+
+| Série | n | Acerto pela 3.2 | Chamadas | Buscas | Entrada | Saída | Lida do cache, da 2ª chamada em diante | Modelo, US$ | Total, US$ | Máximo, US$ |
+|---|---|---|---|---|---|---|---|---|---|---|
+| claude-haiku-5-5, 3.4 (10 casos, 3 rodadas) | 30 | 23 de 30 | 2,6 | 1,7 | 13.256 | 1.205 | 57% | 0,00130 | 0,00170 | 0,00306 |
+| claude-sonnet-5-5 (10 casos, 1 rodada) | 10 | 8 de 10 | 2,3 | 1,6 | 11.057 | 777 | 51% | 0,01991 | 0,02030 | 0,03402 |
+| claude-haiku-5-5, 3.4 (13 casos, 3 rodadas) | 39 | 32 de 39 | 2,5 | 1,6 | 12.150 | 1.147 | 56% | 0,00122 | 0,00159 | 0,00306 |
+| claude-haiku-5-5, task budget de 20 mil (13 casos, 1 rodada) | 13 | 9 de 13 | 2,2 | 1,5 | 9.603 | 1.051 | 51% | 0,00106 | 0,00139 | 0,00200 |
+
+séries pagas: 30 requisições, 67 chamadas ao modelo, 302770 tokens de entrada e 29367 de saída; US$ 0,2206 no modelo e US$ 0,0100 de busca a preço de tabela, preços de 2026-12-22

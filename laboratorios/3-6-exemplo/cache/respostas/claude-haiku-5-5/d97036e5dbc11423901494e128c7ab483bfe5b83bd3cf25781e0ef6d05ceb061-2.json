@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"lgpd-art-019-p01\",\"lgpd-art-018-p02\"],\"resposta\":\"Pelo art. 19, II, da LGPD, a declaração clara e completa, que indica a origem dos dados, a inexistência de registro, os critérios utilizados e a finalidade do tratamento, deve ser fornecida em até 15 dias contados da data do requerimento do titular. Contados de 2026-11-20, o prazo vence em 2026-12-05. As fatias não informam a data atual, então não é possível afirmar que a empresa está atrasada; se a data de hoje já passou de 2026-12-05 sem resposta, o prazo legal foi descumprido. Se a empresa não puder adotar a providência de imediato, o art. 18, § 4º, II, prevê que ela envie ao titular resposta com as razões de fato ou de direito que impedem a adoção imediata. O art. 19, § 4º, permite que a autoridade nacional fixe prazos diferenciados para setores específicos, mas as fatias não trazem esses prazos.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 5443,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1273,
+  "output_tokens_details": {
+   "thinking_tokens": 904
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 5.952,
+ "tentativas": 1,
+ "quando": "2026-12-22T19:20:55Z"
+}

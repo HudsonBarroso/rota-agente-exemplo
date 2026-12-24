@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "LGPD direito de acesso declaração completa origem dos dados prazo de quinze dias",
+ "ids": [
+  "lgpd-art-019-p01",
+  "cdc-art-043-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-033-p02",
+  "lgpd-art-040-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-026-p01",
+  "cdc-art-049-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-029-p01",
+  "cdc-art-054b-p01",
+  "lgpd-art-005-p01",
+  "cdc-art-104a-p02",
+  "lgpd-art-060-p01",
+  "lgpd-art-023-p01",
+  "cdc-art-018-p01",
+  "lgpd-art-015-p01",
+  "cdc-art-104-p01",
+  "lgpd-art-017-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9223943948745728,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.577886164188385,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5602266192436218,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5379661917686462,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4605616331100464,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.41941577196121216,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3995075821876526,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.38916897773742676,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3792755901813507,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3727945387363434,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3548601269721985,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.35086581110954285,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3451036810874939,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3251519501209259,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.29722318053245544,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2843209505081177,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.27766504883766174,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.27706223726272583,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.27699941396713257,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.24969549477100372,
+   "index": 18
+  }
+ ],
+ "tokens": 5550,
+ "segundos": 21.098,
+ "quando": "2026-12-17T19:06:30Z"
+}

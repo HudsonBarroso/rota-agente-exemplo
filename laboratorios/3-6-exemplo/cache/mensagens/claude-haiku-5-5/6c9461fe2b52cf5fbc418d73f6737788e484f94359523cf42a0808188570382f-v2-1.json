@@ -1,0 +1,53 @@
+{
+ "quando": "2026-12-22T18:10:44Z",
+ "segundos": 1.728,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHDPJzqAFpF6A5rZWJ8o",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjQkKEAgkGAI4AUIIdGhpbmtpbmcSDHteV8OEWZgWiGuj3BoM2LBYR72g/eNV+MOUIjDo0u0STS5jcGEXN113n86gyg3RcYE/cVvzH542YARJfLg3d2+5WiFpDehPAfrIatoqqgiVVx9bjayD10qFW07kgt8QxU386FXRijoJCsknxAOio4l2hWcR0neabkXBrgZEI7daejK03Nj5AMBBTKGoZk9Gh90d9MqEiDMTdIv5XPaQtVUXMWmu02Vf0QbTCNe14QvYGrwhoObCW+rPeiORLjvacesVMMPVS3NTWBwLSwm58ckBU3GExPNCYklrm/eYlvJJgvFrB8VC4q11RXYsJvTwPn0dTUy0J4Vqre+Rwm8IlV4qpUxnka7ZILxyxMqihDhOAuJLu8AqFl6khuv5E2H/xzkYt1xT7DBfqvdNVNKnjl9VW2tj7zjcB2EIcxQ4PaqVceeUN/araM3BVoWkv7sKzyrjjjq8wMvRTXFgE8NRczbl85kMGpmpeuirlzkOALcukiE+9Q7H2wRL4o2J3mw6rIRx8Upo3XUFXKGOVsqU3O3DCVwP0ZnBXshaRj300fX0/uOR4eIfMRw/QYDa0wLgPVS0x9CEIuJmu5uR7F74nDmLrcgBPaAJ8h3x0OxMhaLHhnPMI+mSOMcVjbR67mL3LIczF+HP5SuVBv1T5IpLnBZiI8zu74+FH8gdw3lUFUYCh1Bpnwsyj5YI5wWq4w0nXkq4Y96eUskXFwVAiwn/HYm452pBbMYCBaD7h/+w2YeI9SF/h73pkjIGhZOt2iimIokqvu8C2oFdpomilbvfyLthPa8ki+l2+d1hsCrTWkcTaAhhVLvHJgxv0AbuoR3jYg+okliEp5U0zu32CqVLPRPAn3niVkpawIJJCv4IaXgdc6S9KNW0TygMexGDUwM5EOmKJLkUQwq1CNp3vpe7AIcL2oUcWj2+7SYBXk9h/7o5K9ZaCd6o8T+YCdsaUzKEvMmZtiNjlhRVLzAMP2eWg0DjaHznKdcxQkWzsoVTDsoNB/uRf/jCSgS3MAmOcX0SEsXsoQWO5dSS0uPV+mef+06zVwtvmNZ85/iEqfcIcVt4zVgM8G9ScP4/Cx9ZQY9IIo7mbM4e46uMj6ohERgCwqRTJxQsiY50NK5xt9dp305FgBpiQ6iZEA+VSjOGrkUX7HIVjsz6nEfAS61Ixd2oqACnoVdWPnlxGQ+UkRyK3EYqc7ShFFEkFNSGvOxbVIlJgIkwAhAkc4r2ouGcl9gnn0Fd05PtU3yRfi6xzLUtJzf3yc1kwCijH7Em9ZssoONLiaUgcasZn725x7BFtVi6eubE2Sd5Jyvr0WDS9KY0o6WAJeGgM4f0HjbATc9XSAxbDHIYC8OZs9lrAaFX1rMazZ6xcDpPRT631XFpEEyDTj0djf/Rqi8mU9yRhox1JmgEYycg4/z2bJFJfza5tN/eZE430mePxwUKd7DK15rPCtMcZB6lwJU4hACzWozKrm4EWcMrbQ9z8nHb8aUnM8mlFVVBlUvp1iJ0mGZqMxrAuZi8xBlTRpIAzUEkGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014M3UXEK4TZfQXE7HvWkWUy",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-01",
+     "dias": 15,
+     "tipo": "resposta_acesso_dados"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5557,
+   "cache_read_input_tokens": 2789,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5557,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 266,
+   "output_tokens_details": {
+    "thinking_tokens": 152
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

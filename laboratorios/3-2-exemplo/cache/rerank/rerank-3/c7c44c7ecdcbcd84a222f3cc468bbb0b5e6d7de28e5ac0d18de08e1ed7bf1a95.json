@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Em quantos dias a operadora tem que fazer a portabilidade do meu número de celular?",
+ "ids": [
+  "lgpd-art-018-p01",
+  "lgpd-art-040-p01",
+  "cdc-art-018-p01",
+  "cdc-art-118-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-026-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-049-p01",
+  "cdc-art-042a-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-067-p01",
+  "lgpd-art-031-p01",
+  "cdc-art-100-p01",
+  "lgpd-art-033-p02",
+  "cdc-art-077-p01",
+  "lgpd-art-017-p01",
+  "lgpd-art-035-p02",
+  "cdc-art-068-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-033-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.5031240582466125,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.44647926092147827,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4135799705982208,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3878191411495209,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.38492947816848755,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.371553897857666,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3697023391723633,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3575795888900757,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3495153784751892,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3424554467201233,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3145216107368469,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3132336735725403,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2977733612060547,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2945089638233185,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2920866906642914,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.28232261538505554,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2782347500324249,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.26699894666671753,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.24818260967731476,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.24755148589611053,
+   "index": 17
+  }
+ ],
+ "tokens": 3793,
+ "segundos": 0.755,
+ "quando": "2026-12-11T15:33:08Z"
+}

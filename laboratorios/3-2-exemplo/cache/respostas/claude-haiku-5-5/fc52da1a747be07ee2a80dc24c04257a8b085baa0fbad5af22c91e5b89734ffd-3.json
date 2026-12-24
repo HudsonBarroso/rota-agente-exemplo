@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-026-p01\",\"cdc-art-020-p01\"],\"resposta\":\"Em tese, sim. O art. 26 trata de vícios aparentes ou de fácil constatação, e a mancha visível logo após a entrega se enquadra nessa hipótese. O direito de reclamar caduca em 30 dias, para fornecimento de serviço e de produtos não duráveis, ou em 90 dias, para serviço e produtos duráveis, contados da entrega efetiva ou do término da execução do serviço (§ 1º), ou seja, a partir de 01/11/2026. As fatias não dizem com clareza qual dos dois prazos vale para a lavagem de um tapete, e a data de hoje não foi informada, então não é possível confirmar se o prazo já venceu. Reclamar formalmente ao fornecedor até a resposta negativa correspondente obsta a decadência (art. 26, § 2º, I), e o art. 20 permite exigir reexecução do serviço sem custo, restituição da quantia paga ou abatimento proporcional do preço.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 3769,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1343,
+  "output_tokens_details": {
+   "thinking_tokens": 966
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 7.271,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:37:01Z"
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T22:34:02Z",
+ "segundos": 2.36,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxdNd6wvqRjGfLgwn1XC",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSqQYKEAgUGAI4AUIIdGhpbmtpbmcSDIFx4Gj7bXRzQBjG/BoM/kbFLKlhQlpjFRD9IjDgxwGptMEZT9Fw/7BrsSN6+XxyH73VsYmTq6/wV4UYPQ4fQPrNiuG3Bw9cGpCFN2cqxgVypTS4Z9kh2rxXfKDa1kIhHf4zVQYfmTdwi6SxZx+uyhhOgn0LG5UpRf17GUwlE7AK3RReFvOh7L+OytUZQjQqqpjIEWmGLD6yiO4KU9kz7XUwx45TcPV0yK9eLs9p28TEmV70IHYudJWIEXVhmTdq4rEPQjykJgMFfVmFwhkhy/aDpnREKu0VHMg7MQu6ocjaWUY5y1YgHfh2zM/mrUBTH0JUfqzv+2RntN/J+xgHjxQKTmWRWk3FGIFuN7csmC1GFsGzlFqbB7JXXtBBbYwtCp5kHrSxjWFLZNPCb+dsgjyr1WaqkFcKyG0JWoHXygPgwy47YR4a8cl5DyaI07G9ll+oui8HXEIJmr7D5NGP1jJcOWbXS28hzf97+cbSNIv2KisgBJJhKQhzkUK8EWcNtwzISxXtGSLOmGHO+SdI1CpM5tjOilkpqJiwWF7gJAIxudBjImVyAAd1atME/Z/DXXNeNKJOs2Db17kxCF/MYB13xx0N28IsUQ/x5uXf4mdXj4pnZQvhFXwhJpr46wiotolIWukC1hHBgrQAwrduJm7tpNvClz0/UYekF06cJrB2T7fft6FcdfDoMBd8ZvzdJFbV4cx0qBO2BezU7rH2Y3HYXaQZqszU2N6dnd0qtBDGram0c4vsKseLfJ66h2IBf66DPXgdMcEifK3QjVW9hNGYj3Q6NwUKdp9YfH1sYKeKt7G/YbS7uUH+i/pwvzoYcTd3/XGjz68zHyA8KVej0hF3R1q+4smGDJClP0VMyNDuyuMx8u6COaYY1gz2niU9cZlfZutC3zVvSFubIJ23E6kBTjzpAVd+fjikOtpSxj+cK99aKz0c7aoDociE55WWpTx4qR1ZwrC1z+PxLzfpk1DaTjhm7fU62CHuM4PU2Ls6Hj13bD+sYFwi97fhGtP1XGS8w19vk+GemZ3FiaATqHWddU8R+xgB"
+   },
+   {
+    "type": "text",
+    "text": "Sim, se o defeito foi entregue já visível, ele ainda pode reclamar. Uma geladeira é produto durável, e o art. 26, II, dá 90 dias para reclamar de vício aparente nesse caso [cdc-art-026-p01]. A contagem começa na entrega efetiva do produto (§ 1º), ou seja, em 2026-10-01 [cdc-art-026-p01]. O prazo vai até 2026-12-30 e, pela contagem feita, ainda está aberto hoje (2026-12-12), com 18 dias restantes. Por isso, a reclamação deve ser registrada com urgência, porque o prazo termina em poucos dias. Esse registro interrompe a decadência até a resposta negativa do fornecedor, que deve ser transmitida de forma inequívoca [cdc-art-026-p01]. A contagem é simplificada e não substitui a orientação do jurídico."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 6980,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 342,
+   "output_tokens_details": {
+    "thinking_tokens": 29
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

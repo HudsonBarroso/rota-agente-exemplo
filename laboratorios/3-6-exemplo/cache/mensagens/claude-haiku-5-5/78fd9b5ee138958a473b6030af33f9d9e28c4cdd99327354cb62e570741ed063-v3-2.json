@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T18:51:59Z",
+ "segundos": 2.975,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHGXe95vFP3WYWg2z5on",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSugoKEAgkGAI4AUIIdGhpbmtpbmcSDO4KemYHJDwR3NiE4RoMxGbsgstUg9LfSzU9IjAN1h2vnMfmhWkO1sXTbUeSy8uOxn4uRP6sOG3fgGV1eZtAXXeBrK2qkOeD/ePJTpoq1wn53k0mpVURK6Y41zBl1k9RjSU5xj+e1I7pV0MmBYWUuXSao0K4bLhpAGw2bG+bJ4qrIbaUCY3TyqzSktpU06BmhCehFWR34z78CK27LAAbauXeuzkfWybHXWtlQYKHWLDgW6YlwDvne6MhizFzzR4TsnlMnS3mUKmp/++vluLLYgKBMqhRaswsYCX4+KJpcIM0hdpvI+HkRM7tDy6t3kmOS3iivUZVW67WWjeRvv5PHZmp8+gaXd2rXf0KBQog7UuKtsuJq05ZMdZMqnydNRUgphsu9Ub3pXkeqg+DEh1VhCe69EFcnpJwCmZbkkqnnZcNy/eViGLQaGDU1XMB0z4KKvqUE0L2BBoRSiCrJp7Y4h8mVGGn7XtOxlJDzdIH5NkU61WglesbzJS/nShZUTqkg08zznNjcTCD5iCvlL7pGKAliIWRE3EBZb7iiGCsaUIwcpPH15sCK9i875wXIc7WUAGmtuFX6u07y7sVPTGXngUHYAlQuABjbtYhqpblR+prr4TDdqAOAKlenD+jO4ljI83eDNGlSpLDieSmondxF850MLyMlUN7gnJnAcCHFvBr6Lua9f1GzB+0GeimBaPXBcvBId/LL8NDYe4Mj/CPlwJ1lumxKA29F4Fhb3GYrgnexgqWkCvu80EFjyhzGP8Mc8/tKnHkbyjz14VCg3Ds+1QN1vc+C2XirBB5EihE0pIelm5Mj7hrBQ7dDMkU70KVqso6GyndaVLqQATUymoxtAz0V7KMaoegv2/OrS3KROxQ8yEfYrrU+JhGlCjT1ycFgoRSP7Caqa9aO3nSZpV/f+7Snbbo3oIpbYPrFGGbPUafskakfFwb4YCAOGUZGNs9R3soXKd+mcwZFYizJ7HtuMgUZab2KMoIgyDcZBc/mDcgZ0cpcuTFw+ngK9QTjWGEdsq8bWh/0nvNFjVDB8FMVDYEs1dW2gQ4mt6XA2XPUMlZrE/VpMP2r/aoIOC1g2sSchOpUCW0WvZItWUxu3e5ZwsIDqkOQgTQdcuJVgid2buLYNKi6WdmwabO76ZsqZY9JzHTZDaZiprSz/gOC4J1jl/5LHYR3VONak4zddXVjgOvMLpyUKT/Qy+/Knx7KsEH8RcMIG+dFxV/N6Ypn++cDttx/ZVYZ98V17M2XoXktdnEl3gKiGy7L7mcjZ1DaRrZw3NtGM0uLc5kdfUzHFJqveHh/x9RDJ5UtQ5hI78B0JPdqyCKqgObVTSOcmz77+xjBnoQXqY5fu4QUvGy3xe9vv2oPOQZCxGg+s+Mq/rsqD9Gnn7yYmH7bgPM071qvYk1TamA57ngy+etlZh1NoXlnlMkB+qYKsSgY0JGMC2AmkPMIQ6LjytugF6AvaW+xGKBWmI5HfJw//qiuF0ORaIlXg9/HRZMM64V1t6tpQex/59Bz1ebLaDEsdsf/hDzZITP0pcARcwM8IVBRj5OomETSn60qWpjz4KVnytaP/uwn/baZme45yoZsJYXN6UBoilt7PmVbpSBRFcy8JLJ2MMX472bobXPsx/iYFvfW+p/QlzsyjtThi5GH36QdklRY/3yHzYzyM7BwZjGWpJjJFeDCf51uhtFY02XCBekGlAmKnMPApZPGFdF/zq/tSzAHm96AINc2LR+tWdIxfV7nWoih0tjgLWliGgYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "{\"resposta\": \"Sim, em princípio ele ainda pode reclamar. O defeito era visível na entrega, então se trata de vício aparente, e o direito de reclamar caduca em noventa dias para produtos duráveis, contados da entrega efetiva [cdc-art-026-p01]. Uma geladeira é produto durável, e a contagem a partir de 2026-10-01 termina em 2026-12-30, com 18 dias restantes em 2026-12-12 [cdc-art-026-p01]. Para que a reclamação conte, ela deve ser formulada perante o fornecedor dentro desse prazo, pois a reclamação comprovada obsta a decadência até a resposta negativa [cdc-art-026-p01]. Como o prazo não se prorroga para dia útil, a orientação prática é registrar a reclamação com comprovação antes de 2026-12-30. Se o fornecedor já tiver dado resposta negativa, esse ponto deve ser analisado caso a caso.\", \"encontrou\": true}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 352,
+   "cache_read_input_tokens": 7563,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 352,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 545,
+   "output_tokens_details": {
+    "thinking_tokens": 198
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

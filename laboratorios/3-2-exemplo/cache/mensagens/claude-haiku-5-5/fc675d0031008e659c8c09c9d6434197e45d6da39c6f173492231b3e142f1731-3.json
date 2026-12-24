@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T23:12:35Z",
+ "segundos": 1.891,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxgKBYZiZ3uVQm3jhADk",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS4wYKEAgUGAI4AUIIdGhpbmtpbmcSDCtL4oGRbFlHolF4/RoM22kzUn22GMtstqY8IjBKR1mhHRz94quk+aXttmlaJA7S66LD4t1zTtirUHISg7CixUFIMc0h+9QAO6HKL0cqgAaG+FYfKmcrkY3lzTlh5SEyF+kQphMMKoGeWxx7tppOuf8ty8Ge2r6iV5oMhwdmn7Uh8SUrz+VMBJrgwCohETjAEZBJgDaZkWIGywOJhOgupjU7iU7pkkkW3sj1zGuTEbg/B0BHExsSo9QkEhixC8b2PYjbVHNqIoShTIELU1A1/qQrMScDFux8FQlnyovFgMLkzB258OmEGCbHxrt+2XYHgrp2W3bnpnsuDVwXECTHdqub2SG8dagXTyJ/2Og7vrLT9A8Izy19xIHs9h+HmrB+xsqOvV/VRkEsrVTVoPMri3miw5Ig2JtDXh7BwXv6l9rXVHOZtYPaeLNgRRVMuVzO1JsXxBe3cEYu1rFwJYXtNIUjfGvBChgVBoszChgqaZQes78ypCSsL+9944ee3SvLounQW6t9dOjS2t5RXJFWZzX0k/bdCsgmXT9DX53tkq69fK+r7ssKulvR3Dc8CgPMDFHmoi1JxJ6AKW2b5KOZPvcG0w9N1m1ZQ0LYsTbXAVZCJcvFKck+wVDhZ03ccBPu15wPmLg+SvW8e1rs48tVScVapo3ktN+5GcNbLaQ+4j7U51y+L+jYJ0hEQESk0YsZ1puFp7r/5LR6R75Lbr8F1iFIQPdpQ6aa4zkzakPwVUCa8eIYDCDquAg51ZQO9d6GBN9D7LIqEhTa6YzY2GkWJje+5Ix/hI2DCEFK8EpzmGHJyyOsAV8KWF519fUC2gEbIpzdTop9LSbxux37yyRsWLZySgKQSkQHfg7KgCGehs7FzyE0WkjRC1gc9zYlfVqCDqP59DvT8/ygdSN87U+qbISINaJHFpuVInfzoY6EUT7OxYI7Jk9BHpkHn0g8/biqLt852Wfu0kFeRlpPcGAwQqikqorusnGSsq16P4jXrPF+6a26dxYTc4uguZJ7bts/xdZrEjhidVDJ7HjYCRlCao/8VYLnuvGGKuGS3FTIBs0cE+Sp2AQg7pldfNJ46Uab71STCsYqs8OkHP3/rBJZpKGkvW1Gps4ZyGx04odD1/0YAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01VYoo7HB31vPkapN2zrLGfV",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "devolução de caução prazo para devolver valor pago em garantia",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2010,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 175,
+   "output_tokens_details": {
+    "thinking_tokens": 80
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

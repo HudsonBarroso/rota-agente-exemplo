@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo para o fornecedor atender pedido de informações do cadastro de proteção ao crédito",
+ "ids": [
+  "cdc-art-043-p01",
+  "cdc-art-054d-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-073-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-044-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-072-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-054g-p02",
+  "lgpd-art-018-p02",
+  "lgpd-art-007-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-026-p01",
+  "cdc-art-104c-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6224527955055237,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5808939337730408,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.48668020963668823,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4321618974208832,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.429488867521286,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.41968417167663574,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.41158533096313477,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4047973155975342,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.39814242720603943,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.36794549226760864,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3675351142883301,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3652763366699219,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3605020046234131,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.35124218463897705,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3509071171283722,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.34518963098526,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.329163134098053,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3168193995952606,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.28801068663597107,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2860107123851776,
+   "index": 17
+  }
+ ],
+ "tokens": 5396,
+ "segundos": 21.015,
+ "quando": "2026-12-22T19:10:05Z"
+}

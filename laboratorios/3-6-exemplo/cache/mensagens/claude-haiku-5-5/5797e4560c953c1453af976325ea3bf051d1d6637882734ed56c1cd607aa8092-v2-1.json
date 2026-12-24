@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:10:48Z",
+ "segundos": 1.224,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHDPdmgZ8wfCFtZVtYQm",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSwAYKEAgkGAI4AUIIdGhpbmtpbmcSDL8Ft4kS2/F8MKy6sBoMRJEvDLWUC1Gy4X1dIjC5vr5IpoKulKx+AWsMnsNVkVs7I2j2k1SM0Wf6jTmdPyzk6NWbo36K7lms3aL9kFgq3QUTuUJd38TSl1tDJWHzpc5gXw/hHXmd++xvdfKX3DX1JyYD7NZgVMFgaBA8+Jn1oWXhPqoO5a+UrnJ3QROaLGGs5c7QJ6j1eHen9P6GRPhZ6bfayxf8YzbiLMEC9bNdxYWf/29EYJ2TT2mnmQpIARrzCiZZorwVVk/ENnjou4XJZ+aPE0Dr26Gc6QwdATv9yfgftvdZM727XK0dwf4AChCJbZ53ojEeXJ50LyO9fW2PM2Lo9bVlWIG9JN7Ep/OpTwwXA8oIqsTnYqqM7dGgdY/z33t0/g0ZEn42pF8/ov4zqZG8n8jqkDbQ0zs4DNb7k8S5mBBdv7nihfq2PaoGTQxuGHeeGv/hkNI/4FCQC79t9ASFvtjB2efGREBkseGoiH4prTUj93YFBS8KHkyjSZuMo5xANsYb245GmYMJ5R8aCUc+MZbEt1iDjaxrhef6Fd3PXSOD+6VK4Dmbdz4YQ6vJfYJpQeT91xNVVfrCPqhKecnSV7Cnv6sumGasQRLYlqSmtnTMOOED2uZ+HGHDu3Pet1TXPJC6EcMIIDiyQVQEgnebBNrmP7Bd1vPcDGzTpO7vt9R5gRSez8q0gsSGB31zWtf6GnFHesm+3L5VyfWh4YgXu5LXPE4gSTMdopD3tP3LOgoVegFMkW0d+e7iU/M3UlrJJ53gtQgsBNU4iGuWBdSWOHaIpu33VDt6KtDBqCXd0lvvupOSUl+LEUrpS7f8uql+K4m3P0BDlFdOfOPd8NTgqHQ5DtuPUuJ7hZdpfjXId7rXQqVogC7rJkAyDsA0hmDvgsPyG4f+rovOeuUzCIUG6wtJCwOyYCi6XHE/pMC6tFUfhi1TjjUTh551FD8Y6EKHRqhhqw2VVRq1CE+g3bdbtFiktuzcRWNg5HTQVKR6Fvm/MXmumbii1E/4mgYuA4/JUFkgc69+Q4p7BWJoDskFi7NzEXBBBOrzzMQ7ZiyUa04RRB3Xg5lBrI4+GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_016f8HsARGKThK8YBcvjxMzA",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "taxa de conveniência cobrança ingressos percentual máximo",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 150,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 150,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 158,
+   "output_tokens_details": {
+    "thinking_tokens": 62
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

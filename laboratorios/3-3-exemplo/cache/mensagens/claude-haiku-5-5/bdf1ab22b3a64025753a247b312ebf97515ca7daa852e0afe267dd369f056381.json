@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T17:57:46Z",
+ "segundos": 2.472,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzA7fFNjVXnHnVii1y2N",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS+wYKEAgUGAI4AUIIdGhpbmtpbmcSDFEW5/v+fnbB5RU14BoMEZRBFBBFQtl0S9nMIjCTPX6nHm1v3PFQ4nN+k02NeT/WE1tUWThhKDMlr/foc9UmRVQ6SeiQ6aSTEKA3Kr0qmAaSvDGqDatOEbqLT5TQy00S7FgKEaCjSp7X+ltShrpfirJz86hSBkud5CDTbJ5W/fq7PzCFnsepJaDDHQ7JmEwgTtsr66KRIKb/joAzMeaymvVYwJTVE0sXNGW5+83bu7nPTm42U6Kwxz8h/3te1xXEhhqkNT1yZejXF8ppfH8QPcwifANM8B05x0/2oKTaykfkycXnA3oOWjJUp3p0DFFCaAAQUJkRMiAFebg3ZmcBJuyqngMccDK4GcejEo51vgHlfAeuXYJDGIwSu5de4+C9Fkm1QcohUO93ZlszKvGq8DrcTkf9i3A3RLg4eiZIUkAwF28wvMO35uaLDVm9VbgwVoXdqKY+hf6xgxdVRtK3Jek79Z0Kvd8Am/TBg6aq4j/Nb/vvjXpC5YJTvK0MwpRTyNadmtFhr0G9XdnGf3J7RY8fHwatdL6CjPSlpFevvxDP6/E0XcNIzMKWwqojV1iqZctmvRmaQD0kBSX6snOIbvQJZqQHeTPd7v2FD+nBlAUZC9Ljal15qf8Cyg6OxJiia2Rl1OnLLRNbSz+5g1l936HK4FERqgEc/eBlO4srVv/CnkNSYgbH2ksW3mmR7Oe9LRCQh+u9oRas3yimMXk1qpWnUrJVpadaWE93wC1/vc2G+limDaNVuxvbBASCoLETN9J6S5jOMg6/kLTSoiCAbAdRTAuPjbB/6Mzw6BWCNt2zj3CcyzSjR8FpxmWAnaQ0vtBMO6M/ARJxSMalxWNeorsi/ihRjClIc5IQYnPgb44DdDxBS3xWnKz4LG8UsWzMwplWShQWYgFX6aHtGDZbJuj69CDSLUJlV6/PKott+uzZ5J/eh2KOe1LaDN5wn0tGn+yQBOv/xJ8q9Rl+AW7eDUMl2koMysQuF0i5JXMX1qLZjQHzOP18/N2Nle7WAYTZDqVS+WkYs7b0vgRyUh1wHdmaaJbAe/XyvE5/Cpxsbl2G/esLvzcJ28ce+x1BG9aSLhJVHUTa4TVj8vvfiK9mH9m6e6NAgmnYsxUDeF/c4o0hCf/GaWBAoAReSx4oOheE/wgGPbtnhVkYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Se a geladeira tivesse sido entregue em 2026-08-15, o prazo de 90 dias terminou em 2026-11-13 e já está vencido, há 29 dias [cdc-art-026-p01]. Nesse caso o cliente já não poderia reclamar desse amassado, salvo se tiver formulado reclamação ao fornecedor dentro do prazo, pois isso obsta a decadência até a resposta negativa [cdc-art-026-p01]. Também devo corrigir minha resposta anterior: a regra de suspensão pela reclamação está no § 2º, inciso I, do art. 26, e não no § 1º, que eu citei por engano [cdc-art-026-p01]. A contagem é simplificada e a classificação de \"durável\" é nossa, então confirme com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1077,
+   "cache_read_input_tokens": 3030,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1077,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 337,
+   "output_tokens_details": {
+    "thinking_tokens": 53
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

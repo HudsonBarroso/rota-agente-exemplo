@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "início do prazo para reclamação do vício a partir da entrega do produto ou término do serviço",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-027-p01",
+  "cdc-art-018-p01",
+  "cdc-art-107-p01",
+  "cdc-art-024-p01",
+  "cdc-art-049-p01",
+  "cdc-art-040-p01",
+  "cdc-art-023-p01",
+  "cdc-art-018-p02",
+  "cdc-art-054c-p01",
+  "cdc-art-050-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-020-p01",
+  "cdc-art-058-p01",
+  "cdc-art-074-p01",
+  "cdc-art-054g-p02",
+  "cdc-art-012-p01",
+  "cdc-art-034-p01",
+  "cdc-art-021-p01",
+  "cdc-art-039-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9168993830680847,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5903365612030029,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5501596927642822,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4750785231590271,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4375469386577606,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.43386155366897583,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.40726569294929504,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.40555325150489807,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.38696354627609253,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3862212300300598,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.36061689257621765,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.34537073969841003,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.34405118227005005,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3426118493080139,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3398923873901367,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.32121986150741577,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3192819058895111,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3139908015727997,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.29327571392059326,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2782753109931946,
+   "index": 9
+  }
+ ],
+ "tokens": 3949,
+ "segundos": 20.843,
+ "quando": "2026-12-22T18:31:09Z"
+}

@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-17T18:49:54Z",
+ "segundos": 2.274,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7oKyyRXxPpZT5PXyMd4",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSlQgKEAgkGAI4AUIIdGhpbmtpbmcSDJ9QyNLsPnxuCHzvHRoMoUPsxArnjnm5cSF/IjBze1ejVD7V1908HgohxlidOxpRdgHtGT5gUxJ9FP8kWdxWYkhkJyASyR/J4LbBCmsqsgcYBVjBxha4MOC6j1y+hpxZPd9eGi6F3xLB52atsAvIdgijSD12l3cwV3JOzul1POfcOYthzoEYCnYjjfbUGRcASI7YlFUYL3Hklb+UcOhDWz2KHUpKOFjUHDNmmAeBjDeMuvSXHySXrW3bVZhDO0Nrqrb3RhK+cJoVDkx5zEAZfeBMECW1QCkfVMmDj5hSEOf7JYw7OHZeck5BIOjveT+6WP0J1vTPb4JbeGwMx6ME5gJvmYaaJyPCVy27JobkF/tBsRLjqANAXUIxaGek0LaVW5uU/oQR8V/YLF3oU3GkINXfkvfcjkZEY8J5tIcAmUmlKwcuoMNEQTvr2RWkx0wSQxl6t9wu5ZBWuav8gdpGqTn+sn9ny5t8ITDpVUPFbYWFQ8nvXS1gYl27dHcXpV32GkGHnHRWUG2xeM8xY3XTgYyyK/1NTx3Et16k5fb/TnRtBTQk9MXtTXK6fYjSgCdqpUyHCLiUUk58+sebkkKnfQYQD174P3kbWvyzxfUYDqNB5Xrv3uoAR4ZlKo0ZM2bKIpD+sN16Njyoa8QGAZDe3QPKr6eyzDIXkuc7ynqMuXKfT4U8xE1QLdDjYMmb/BGvyMgizbf/uqroR3xFFIIARTY8wUo6FcdCk1Mnnq88FPO2QIEzj1NPF2w5fibfO9n75+uAuIPM7wDr4kWFYoq1DhfZkBoNl3uTrCb2I00Mj69byquwEx26vkPZbMIa+oycYNp92Be0hv25ExrcItRE+522HatFXsu8bTH2Yd56KFJ79H+JDYJEF54oU0Tc7l//BqjwUTTJosPIyvfQHw9ivGg/JRTzszZomSAVrhOsaBn92QQPDvlnUtgVfvsZgJTh+iAZ3s2ex41qdypKf342sisN1nCZlUkfH7HtL6ZqNb5ZAD0v0Wf3gP+iucI+TUgtiW89Fff5ee2MK5KMcoumefmUbUdJR0z0K2p9y4/6jZ/kQOyli/FMcqqw/OUNdT4XJfR67B4k31n6wUmaA0iW5iB6qIZ4IE4I1pNzqj9ZRPE+gtctORMc2+ZfoSRWt9MriR0wpDFVtAhHBX4vQESJoyZWqRyNLDaSwwPBEcVA5gK7wlikIWf0p0ApPpfqUuPW6fdB890JMl94JE82K7GNkRF7Y48ufmflYGVqllaifKSF1wck4MAb6Pi2wdfF8KUOSJzGp96hXyfJG61GfmS1rC5/BO1FUI+PzZRWMNcZa2dobQJwyiXlj1qtky8+0cO6JAnltAgl8Sv4/wGd7qb5EvdrGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01PQH4ZzJCcQrd3aSp53JrWR",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "venda casada cobrança de serviço não solicitado vantagem excessiva",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1909,
+   "cache_read_input_tokens": 2371,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1909,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 216,
+   "output_tokens_details": {
+    "thinking_tokens": 117
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

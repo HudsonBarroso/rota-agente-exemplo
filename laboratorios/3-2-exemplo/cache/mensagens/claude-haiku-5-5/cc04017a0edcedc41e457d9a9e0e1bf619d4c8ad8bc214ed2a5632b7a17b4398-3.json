@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:14:37Z",
+ "segundos": 1.927,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxgUBXaGEQKTWsgG3W22",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzQYKEAgUGAI4AUIIdGhpbmtpbmcSDJ0y2hnkTntIJhG6BxoMWVOY8AaYC5zw2mopIjB5OoMAUuloea4X+kE0uaNrMGcot+ARs+/aRrLmsCPNPQBPNgLSCzDibpfbpFYR6/cq6gUN3ywnTHkmxC64thtaaInl0cH24zDMaDpGzjl3KXkeLNmB9R5h0LNXGXKLNsFrIkm/Q9z3uEMFOYeqkUzRlND9v05p4JVacvMJPsaJ+7HM/2lBfTRbwpB9jhRDCYj2tIg0Fv3wGVgoK/ZR4v2PGgnyjruawNALUSzu16IkmycZoePa5+NsBZGnVqBpJV2ibzfbSjVJLS3jhcHoaSMvhL91HtG3v7ywUAV9oygPtp6wHpdmtM7rekjGwyT+2LbmbuCwGRfBFbGutfdC5i8icAoAGNYTRge2HrbcSgN0zbxV0mjK/872IKVhiFkaT1phC4C8P4kapfuh3wqKMqqsgZI0LNQkfN0e8v32wOjM7Zjgd946ujFAcB7svD0vg4i5d/tknR1+qLmU5E3hN+m32ysgZ13p8UcGc3b0I1eAcNC4RWrtNa8u+CoImdPxxunOPeUsLRX+f67ocpuZbv1P4R9zKXCzwJMI/PfUVBRByGpCYrWz7uBOPGKgz5Mvcy3+slqQb0u4LMJv7HQdniI+7YMTotbfUV4BBR2E0nF6ttoWAbzRAfURDti14W+B8ZftmNOOHcnRRPGhVQmq2dnAazVVYBaWBo0pH81gN/Ktgq/fAU/TwVhemwlWwzO4435IMgk3yAQHx1uJnghFoI1laeCd6Y6uFf7DKA7pvaO0bB6Zol3QRbpNfLiX6jq2BtIqAf5V2egqPSivIgVJvZloi3Oy6IvTY+SzsaFMf1ooGyTC3/h17/YspjNyUBmeopuNBP5BgmC0aeg15C4+LFUidM/dBtecD94zXiWvabAeD2wMta/9WeSzu2TWAK/pxO6uiQE7aBkQMdYpyRcxPr+FyjAUu3AkNFn5Bpgn3hSwKGqap56m5y40AR3jtAWOA32RoYwwqPAwc7tWUIYmdw8hTG7evdI5CmV3N2cijbLriUZawgY6KLl+nIn/iPxok9tp+Z/Jf1UcjoOxVCfYevaVJCbw9FiyxkyEU4luNBgB"
+   },
+   {
+    "type": "text",
+    "text": "O consumidor pode desistir do contrato no prazo de 7 dias, contados da assinatura ou do recebimento do produto ou serviço, quando a contratação ocorre fora do estabelecimento comercial, especialmente por telefone ou a domicílio [cdc-art-049-p01]. Se ele desistir, os valores pagos durante o prazo de reflexão devem ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. Para dizer se o prazo ainda está aberto, preciso da data da assinatura ou do recebimento, que não foi informada. Como a data de hoje também não foi informada, não consigo confirmar a situação atual do prazo."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4424,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 315,
+   "output_tokens_details": {
+    "thinking_tokens": 77
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

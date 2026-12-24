@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Quanto tempo meu nome pode ficar sujo?",
+ "ids": [
+  "cdc-art-026-p01",
+  "lgpd-art-012-p01",
+  "cdc-art-073-p01",
+  "lgpd-art-065-p01",
+  "cdc-art-032-p01",
+  "cdc-art-104b-p01",
+  "lgpd-art-040-p01",
+  "cdc-art-043-p01",
+  "cdc-art-091-p01",
+  "cdc-art-042a-p01",
+  "lgpd-art-052-p01",
+  "cdc-art-033-p01",
+  "cdc-art-072-p01",
+  "cdc-art-021-p01",
+  "cdc-art-118-p01",
+  "cdc-art-022-p01",
+  "cdc-art-069-p01",
+  "cdc-art-049-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-109-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6109352111816406,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5154080390930176,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4402962028980255,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4342654347419739,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.41024333238601685,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4046160578727722,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.39143070578575134,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.37069171667099,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.36643046140670776,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3369549512863159,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3298361599445343,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.325952410697937,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.32045120000839233,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3161798119544983,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.298062264919281,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2977922856807709,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2970540225505829,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.27456602454185486,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2671353816986084,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.25556865334510803,
+   "index": 13
+  }
+ ],
+ "tokens": 3157,
+ "segundos": 0.353,
+ "quando": "2026-12-11T15:35:52Z"
+}

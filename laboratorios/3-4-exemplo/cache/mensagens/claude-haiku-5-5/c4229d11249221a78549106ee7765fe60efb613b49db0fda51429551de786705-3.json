@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T18:49:15Z",
+ "segundos": 4.405,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7oGtUh8rDufbt35Nx6S",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Para a declaração sobre os dados pessoais, a LGPD dá até 15 dias contados do requerimento, e a declaração precisa indicar a origem dos dados, a inexistência de registro, os critérios usados e a finalidade do tratamento [lgpd-art-019-p01]. Contados de 2026-12-01, o prazo vai até 2026-12-16 e ainda está aberto, com 4 dias restantes; a contagem foi feita pela ferramenta em dias corridos, mas deve ser confirmada com o jurídico [lgpd-art-019-p01]. O pedido de acesso é um direito do titular frente ao controlador [lgpd-art-018-p01].\n\nPara o cadastro de crédito, o CDC garante ao consumidor acesso às informações arquivadas sobre ele e às respectivas fontes [cdc-art-043-p01]. O artigo não fixa prazo para esse acesso, e não encontrei prazo específico para ele nas leis consultadas. Se o cliente encontrar inexatidão e pedir correção, o arquivista deve comunicar a alteração aos destinatários no prazo de cinco dias úteis [cdc-art-043-p01]. Esse prazo é em dias úteis, e a ferramenta de contagem não o calcula, então ele precisa ser conferido à parte."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5889,
+   "cache_read_input_tokens": 2408,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5889,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 878,
+   "output_tokens_details": {
+    "thinking_tokens": 427
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

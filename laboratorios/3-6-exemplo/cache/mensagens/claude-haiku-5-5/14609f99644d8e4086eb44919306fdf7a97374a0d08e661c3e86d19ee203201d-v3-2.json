@@ -1,0 +1,66 @@
+{
+ "quando": "2026-12-22T18:53:21Z",
+ "segundos": 3.956,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHGdeX55xtv7XfPNd1wf",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0199ginEYEKXvFG3VgFw43qg",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-01",
+     "dias": 30,
+     "tipo": "vicio_aparente_nao_duravel"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_018e6nRS8Ck3PSATW7Xax5SS",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-01",
+     "dias": 90,
+     "tipo": "vicio_aparente_duravel"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4665,
+   "cache_read_input_tokens": 2897,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4665,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 702,
+   "output_tokens_details": {
+    "thinking_tokens": 473
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

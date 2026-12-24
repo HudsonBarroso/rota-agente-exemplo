@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de arrependimento compra fora do estabelecimento sete dias recebimento do produto",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-035-p01",
+  "cdc-art-056-p01",
+  "cdc-art-053-p01",
+  "cdc-art-018-p02",
+  "cdc-art-040-p01",
+  "cdc-art-020-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-074-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-061-p01",
+  "cdc-art-039-p02",
+  "cdc-art-077-p01",
+  "cdc-art-107-p01",
+  "lgpd-art-009-p02",
+  "cdc-art-027-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9257110953330994,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5404782295227051,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5011195540428162,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.46441057324409485,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4242154657840729,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.41273006796836853,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3979482650756836,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3618581295013428,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.349266916513443,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.34236499667167664,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.34139513969421387,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3391515016555786,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.33711951971054077,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3365473449230194,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.31175345182418823,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.30897268652915955,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3053843677043915,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2612072825431824,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2499365359544754,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.24641849100589752,
+   "index": 16
+  }
+ ],
+ "tokens": 4199,
+ "segundos": 20.339,
+ "quando": "2026-12-16T00:01:55Z"
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de arrependimento compra fora do estabelecimento sete dias contados do recebimento do produto",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-026-p01",
+  "cdc-art-035-p01",
+  "cdc-art-056-p01",
+  "cdc-art-053-p01",
+  "cdc-art-018-p02",
+  "cdc-art-020-p01",
+  "cdc-art-040-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-074-p01",
+  "cdc-art-039-p02",
+  "lgpd-art-061-p01",
+  "cdc-art-077-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-027-p01",
+  "lgpd-art-009-p02",
+  "cdc-art-107-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9205689430236816,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5337005853652954,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4904528856277466,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.47008928656578064,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.41175127029418945,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4059571623802185,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3980224132537842,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3723113238811493,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3562646806240082,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.34610307216644287,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3431369662284851,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3383006453514099,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.33766308426856995,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.334208220243454,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3102779984474182,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.30991342663764954,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.30841049551963806,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2641561031341553,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2517563998699188,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2481391727924347,
+   "index": 15
+  }
+ ],
+ "tokens": 4259,
+ "segundos": 20.48,
+ "quando": "2026-12-12T22:24:51Z"
+}

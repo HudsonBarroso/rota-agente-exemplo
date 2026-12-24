@@ -1,0 +1,53 @@
+{
+ "quando": "2026-12-12T22:28:22Z",
+ "segundos": 1.102,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxcwhLVSc8t2ST4AFmaL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSggYKEAgUGAI4AUIIdGhpbmtpbmcSDPDAs28A2esEpVpBkRoMBNCOZUaCAr1o067rIjDT8RQgn4q25gwe54LaUiCTbzavy4DUtTfczjvXwPM6LPx03IRy9zoZ8emtL3aXrZcqnwVIt3untSO+4J5RPSJMAONWjYGJWDy0WYVQWHzzgxJsqdS6WXKsLldter3zhj57/BlnjdhHqZxH850+K4/8aL5eynB7zijVrQ748Y8AEXExnlT6HnK6rm9KIzJi2/6LfvlDuGU8G8+acGqLM5B4BLjQnG0gk7Ix1xFrGnj7jExUhTGVvjxipo0toBve+uF+mIFwHBawKhuKp4meQ27Z2w6Xs9HscoYwWiIbJtqMlmQ044FYXqfHdn6YkgM11a5QQrF+XwCA1fQwrtzxmv22Z3NkbaVT36ngvXp2s/z8pUTEOnCA+9EelTAmw45I61tjf+TGb2NlvkKacAztOL6ye3c7uq3OZfAPS75m+XEgMPhbDjME7RiOVm1sF9k3ERB1ScBiXkcRC83VZxvSvtclGw8aI1VtcB4yPzQSRSjT5hwn7mJbVLjJ0vcqbIypXDnEaX5BvlpsuIG+1HLTKqXYr9WIZXOQkEbxtzTrhKamW7zYRG18nN1Dq9MaCFryQnzx7+T5tQ8U25QX353e2lNpklWOjw6js8Th+/j5mrrNW78EdYjvmKMyrhO/+KTuVdCoADFqTbRyiJF+qe5GZZ0Ks0G6rh2IzOjWvkCwHyVEfWW7LcFSZhUOA+UIGYNNI6IVx76idagrC0+RWnktf4rj2O3TOYyvZyH+Vjj9IsVMjApv2oFYDi5RxDjG7SQxjNog8MYcNKLhLAGJGdEUo/cdPTsz/0ujtLoh4vZxaKy5HVtaT/PQZW8WcbEfi/2zhXEcqd7A9zMdt5Ru190S3lcitN62dpliKbmnPiKvCGQJHW/rStptWsLYhEJkmuUV+RlVqnTNH42ujDASQCOb3lgMZTcB/x2+LTDN2fpW/8UNZfJywrlNEApDCx68KxJEEX2P+xgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01JvU8bp7KEZE4WXTdgEUPvA",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-08",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4630,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 140,
+   "output_tokens_details": {
+    "thinking_tokens": 31
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

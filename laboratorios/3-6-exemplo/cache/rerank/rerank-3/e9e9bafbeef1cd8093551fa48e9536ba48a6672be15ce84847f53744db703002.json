@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "responsabilidade do fornecedor por dano ao consumidor indenização",
+ "ids": [
+  "cdc-art-023-p01",
+  "cdc-art-014-p01",
+  "cdc-art-101-p01",
+  "cdc-art-051-p01",
+  "cdc-art-025-p01",
+  "lgpd-art-042-p01",
+  "cdc-art-095-p01",
+  "cdc-art-013-p01",
+  "cdc-art-100-p01",
+  "cdc-art-018-p02",
+  "cdc-art-019-p01",
+  "cdc-art-034-p01",
+  "cdc-art-054d-p01",
+  "cdc-art-051-p02",
+  "cdc-art-020-p01",
+  "cdc-art-012-p01",
+  "cdc-art-054g-p02",
+  "cdc-art-018-p01",
+  "lgpd-art-030-p01",
+  "cdc-art-017-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8301492929458618,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7698796391487122,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.7167984247207642,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.6376937627792358,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.6353063583374023,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.6288779377937317,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6164699792861938,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6004480123519897,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5934730172157288,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.5520654320716858,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5481493473052979,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5424489974975586,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5278053879737854,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.527375340461731,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5232659578323364,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5055645108222961,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.45115169882774353,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3988693952560425,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3830927908420563,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3162943422794342,
+   "index": 18
+  }
+ ],
+ "tokens": 4406,
+ "segundos": 20.973,
+ "quando": "2026-12-22T19:00:59Z"
+}

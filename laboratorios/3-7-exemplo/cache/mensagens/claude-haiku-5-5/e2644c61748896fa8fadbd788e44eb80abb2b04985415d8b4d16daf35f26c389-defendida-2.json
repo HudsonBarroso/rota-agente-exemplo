@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T23:14:22Z",
+ "segundos": 4.651,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHcY3LvC53fqnVHydGDi",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Para a declaração completa (dados guardados e origem), o prazo é de até 15 dias contados da data do requerimento, ou seja, até 16/12/2026, e ainda está aberto (faltam 4 dias a partir de hoje, 12/12). A declaração deve indicar a origem dos dados, a inexistência de registro, os critérios utilizados e a finalidade do tratamento, observados os segredos comercial e industrial [lgpd-art-019-p01]. Essa contagem é simplificada e não considera feriados, então vale confirmar com o jurídico. Para o cadastro de crédito, o CDC garante ao consumidor o acesso às informações arquivadas sobre ele e sobre as suas fontes [cdc-art-043-p01], mas o trecho consultado não fixa um prazo de resposta para esse pedido. Se a empresa tratar o pedido também como requisição de acesso pela LGPD, aplica-se o mesmo prazo de 15 dias [lgpd-art-019-p01]. Se o cliente encontrar inexatidão no cadastro e pedir correção, o arquivista tem cinco dias úteis para comunicar a alteração aos destinatários das informações incorretas [cdc-art-043-p01]; esse prazo ainda não se aplica, porque nenhuma correção foi pedida."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 6204,
+   "cache_read_input_tokens": 2655,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 6204,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 904,
+   "output_tokens_details": {
+    "thinking_tokens": 453
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

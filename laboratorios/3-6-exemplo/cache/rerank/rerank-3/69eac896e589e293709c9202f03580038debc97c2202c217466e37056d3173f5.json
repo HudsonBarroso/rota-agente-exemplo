@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O nome do cliente aparece num cadastro de inadimplentes por uma dívida de seis anos atrás, e o valor está errado. O que ele pode pedir?",
+ "ids": [
+  "cdc-art-104a-p02",
+  "cdc-art-073-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-104a-p01",
+  "cdc-art-043-p01",
+  "cdc-art-104c-p01",
+  "cdc-art-042-p01",
+  "cdc-art-063-p01",
+  "cdc-art-068-p01",
+  "cdc-art-040-p01",
+  "cdc-art-064-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-065-p01",
+  "lgpd-art-020-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-053-p01",
+  "cdc-art-006-p02",
+  "lgpd-art-052-p03"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7839176058769226,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.6498768925666809,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.602348268032074,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5629823207855225,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5397287011146545,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5368740558624268,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5155846476554871,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5123962163925171,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.5105377435684204,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.46225184202194214,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4000270962715149,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.38779428601264954,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.28987136483192444,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2792583405971527,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2636226713657379,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2578052282333374,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.24593457579612732,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.24426138401031494,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.24318762123584747,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.24289067089557648,
+   "index": 14
+  }
+ ],
+ "tokens": 5342,
+ "segundos": 21.056,
+ "quando": "2026-12-22T19:20:29Z"
+}

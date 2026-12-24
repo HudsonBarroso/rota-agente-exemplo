@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "declaração completa dados pessoais origem prazo titular acesso LGPD",
+ "ids": [
+  "lgpd-art-019-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-005-p02",
+  "lgpd-art-033-p02",
+  "lgpd-art-021-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-009-p02",
+  "lgpd-art-017-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-043-p01",
+  "lgpd-art-001-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.898327112197876,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5999841094017029,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5588847994804382,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5141251087188721,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5102896094322205,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.5045897960662842,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.43699976801872253,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.43499287962913513,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.42507076263427734,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.42452341318130493,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.39708206057548523,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3927421271800995,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3862084448337555,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3816204369068146,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.37775126099586487,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.376200795173645,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.37489959597587585,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.36946406960487366,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.36793380975723267,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3489532768726349,
+   "index": 13
+  }
+ ],
+ "tokens": 5078,
+ "segundos": 20.516,
+ "quando": "2026-12-12T22:47:59Z"
+}

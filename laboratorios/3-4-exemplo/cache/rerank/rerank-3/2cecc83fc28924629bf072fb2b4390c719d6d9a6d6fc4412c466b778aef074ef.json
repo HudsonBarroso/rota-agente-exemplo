@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de arrependimento compra por telefone ou domicílio sete dias recebimento do produto",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-033-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-035-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-053-p01",
+  "cdc-art-040-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-018-p02",
+  "cdc-art-054f-p02",
+  "cdc-art-020-p01",
+  "cdc-art-077-p01",
+  "cdc-art-074-p01",
+  "lgpd-art-009-p02",
+  "cdc-art-118-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-039-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9327706694602966,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.550366222858429,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5053418874740601,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4746975302696228,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4363541305065155,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4353732764720917,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4099443554878235,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3886673152446747,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3650040626525879,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3528117835521698,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3436600863933563,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.34130799770355225,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3399107754230499,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3322596848011017,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3234805762767792,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3185015320777893,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2842460572719574,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.2631392776966095,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2621181011199951,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.24404841661453247,
+   "index": 14
+  }
+ ],
+ "tokens": 4389,
+ "segundos": 21.035,
+ "quando": "2026-12-16T00:03:19Z"
+}

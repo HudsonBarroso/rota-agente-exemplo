@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:42:58Z",
+ "segundos": 6.277,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLQukThJgTcJnM2SwnG",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Pelo art. 43, o cliente pode pedir acesso às informações que existem sobre ele nos cadastros e às respectivas fontes [cdc-art-043-p01]. Como o valor está errado, ele pode exigir a correção imediata, e o arquivista deve comunicar a alteração aos destinatários das informações incorretas em cinco dias úteis [cdc-art-043-p01]. Deixar de corrigir informação que se sabe ou deveria saber ser inexata é crime, com pena de detenção de um a seis meses ou multa [cdc-art-073-p01]. Os cadastros não podem conter informações negativas referentes a período superior a cinco anos [cdc-art-043-p01], mas a data não foi informada, então não consigo dizer se a dívida de seis anos já ultrapassou esse limite; é preciso saber a data do registro negativo ou do vencimento da dívida para verificar. Se a dívida já estiver prescrita, o art. 43, § 5º, veda fornecer, pelos sistemas de proteção ao crédito, informações que dificultem novo acesso ao crédito [cdc-art-043-p01]. A LGPD também garante ao titular a correção de dados inexatos ou desatualizados perante o controlador [lgpd-art-018-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4934,
+   "cache_read_input_tokens": 2368,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4934,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1166,
+   "output_tokens_details": {
+    "thinking_tokens": 728
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

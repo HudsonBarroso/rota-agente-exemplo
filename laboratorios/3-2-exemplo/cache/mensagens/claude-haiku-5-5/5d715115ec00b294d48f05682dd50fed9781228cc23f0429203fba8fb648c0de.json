@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T22:52:56Z",
+ "segundos": 2.913,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxepCrmgjwYQ37TSbHde",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSxggKEAgUGAI4AUIIdGhpbmtpbmcSDLRvpxdnM6ECCCbrBxoMJD3QGFoCCglLh1EvIjD23DuFzGMQh8qhb2YJM9/QqhW0Q+RE71V1cKtprzlXtKMKK0yUhXEb7UjV7EWZj/0q4wf9Wj4I2HuI1X5NOCKz36AKVJPa0JJyzM3vsUF0Spgoa/GWPICjHVmE4YOSuuVDTc7NnIlGdyxavQg/YRcCc6zXfvKqx8SKW9hOVhYN08HnHny5JbJYNYw7RHou9bIruNzWZMDxC9yaGchxTPLaVU5+BfttDb7skLzkqi+OH2jX5KsNb2VRIBsTxw5uyAFS1sbYDIig+H1j7SFgdFUBeTTHk2GcAipzsjBDkM+yO+wviaU+R2dCIY86/Dt7VlPVHKI24ZrR/Go/CKvDHl74mZW+wv0itrTgSR0HwWSp4Rce4CNmhmLGUEBEIKoIQjSeuVjkMRm+UAvt17qdwkfJ3FKVvvGRzJiFYEGAeYkXDE/WeoqqngvsGolltXXLKQvZ917yHHZ7u34/YK/E4zPNobAD49Lji0Dh0zdnINaU50Ucms6cnZAhMyGLCkiZ4OFPcQmXmLihLtddVrkIpILgjDEy7RQTVHUGF7PU1Fpghir3SrjkgOyiNU5xdr7EPLUHQyjMAiWZ05BRZO5GUWazlVYK9wXvpnwreErZe5Et5/IhuGHBevcaUySf6oxJV2RMNgdNp4y42/0fgDiE/5NCIzK9UwVdh0goTIOkNRihE5OEvYvG93NFtUeWn5S+QS1VlmSf5g9KltRpTSvsWYENKaSnySS0zFPQyO9iB0vaz0u1bnWzuzfXE2H++2QjVxlM0Rl58mzhhBeG/p7ZzWooYb1lJzID3vXeeS2qqjiakz2JmhEoM0G92ViMh5/sXObZ4GG7UrnXHhY/qdthp6RYfrqhZwivA8RXXPHWRiEznlDBoSkdqYMaJ3egQ8BcvsCro8ZucdIKqgYnYieVfm0d4EFlyuqcqcLV3nuiQviYFfVpdAAmjPFB8O/VFQJBq6filFnugpUt5x+F0L2oICQrNH2ONqHt6H7gCIN5qrSB4r/00+oLzcrSVBb+slqWxBLjmyyvMCimziCmhItHexu+oAfWbuwVdZYm4B4DZw5zMT9Oh8wZV3LKHleyDQfHIBgU/WcpKKBMMguMSxwHrnmq25+xIxQK3dEKWTZCwEUzkyF38bzWxjaU6KAAtZ44iUlGp/wXqyiS4ufL/T9e9KtEq9jG59TP5180SZ45J2/f1oMEOsP0XPBeQV67lmIjJz6x0V8GSfFjMNrGaBaMlilHkM1WPxHkk32u4gdaetRc4GWBapHj0r2IcIWmFDv/dYPcYf0IK75LXYti24uipqJqHc3KF9Ir/NLDK8Rkx1f8IOY26q1pfsPL9SZFaZXaSev+v0ErZC12FQ6aGEi8agFMuMroahrB/hwz8tO4cYgDiFtYLX1zGRgB"
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei nas leis consultadas (CDC e LGPD) nenhum percentual máximo para taxa de conveniência em venda de ingressos, então não é possível informar um teto em porcentagem. O CDC veda ao fornecedor enviar ou fornecer serviço sem solicitação prévia do consumidor [cdc-art-039-p01]. Também veda exigir vantagem manifestamente excessiva [cdc-art-039-p01] e elevar sem justa causa o preço de produtos ou serviços [cdc-art-039-p02]. Esses são os critérios que as consultas trouxeram para avaliar a cobrança. Para uma resposta sobre a validade específica dessa taxa, seria preciso consultar outras normas, que não foram pesquisadas aqui."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 6412,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 417,
+   "output_tokens_details": {
+    "thinking_tokens": 149
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

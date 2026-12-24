@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Minha geladeira nova parou de funcionar. Quanto tempo eu tenho para reclamar?",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-032-p01",
+  "cdc-art-021-p01",
+  "lgpd-art-065-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "lgpd-art-040-p01",
+  "cdc-art-018-p02",
+  "cdc-art-074-p01",
+  "cdc-art-022-p01",
+  "cdc-art-050-p01",
+  "cdc-art-103-p01",
+  "lgpd-art-012-p01",
+  "cdc-art-070-p01",
+  "lgpd-art-035-p01",
+  "cdc-art-004-p01",
+  "cdc-art-049-p01",
+  "cdc-art-044-p01",
+  "lgpd-art-055j-p03",
+  "cdc-art-012-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.813091516494751,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.722388744354248,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.6847131252288818,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5784854888916016,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5578925609588623,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5108233094215393,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4853934347629547,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.46768680214881897,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4588998258113861,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4345572590827942,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.41294899582862854,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4012420177459717,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.384231835603714,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.35515686869621277,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.35490942001342773,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3233918845653534,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.29236096143722534,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2746024429798126,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.27365127205848694,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.27149876952171326,
+   "index": 6
+  }
+ ],
+ "tokens": 4246,
+ "segundos": 0.37,
+ "quando": "2026-12-11T15:41:06Z"
+}

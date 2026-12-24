@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-13T18:11:52Z",
+ "segundos": 1.255,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzBC6V9htEhavkEmwDPt",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "Se o pedido tivesse sido feito em 2026-11-20, o prazo de 15 dias para a declaração clara e completa terminaria em 2026-12-05 [lgpd-art-019-p01]. Pela contagem de hoje (2026-12-12), esse prazo já está vencido há 7 dias [contar_prazo]. A declaração deveria indicar a origem dos dados, a inexistência de registro, os critérios e a finalidade do tratamento [lgpd-art-019-p01]. A contagem é simplificada e não considera feriados ou suspensões, então confirme com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 9127,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 215,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

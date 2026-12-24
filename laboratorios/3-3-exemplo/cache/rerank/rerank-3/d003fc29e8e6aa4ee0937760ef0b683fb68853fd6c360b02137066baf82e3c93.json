@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de arrependimento compra fora do estabelecimento comercial internet prazo de sete dias",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054f-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-026-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-035-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-039-p02",
+  "cdc-art-053-p01",
+  "cdc-art-074-p01",
+  "cdc-art-072-p01",
+  "cdc-art-104-p01",
+  "lgpd-art-020-p01",
+  "lgpd-art-045-p01",
+  "cdc-art-039-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-007-p01",
+  "lgpd-art-061-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8979381918907166,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.504852294921875,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4694631099700928,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4115958511829376,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4028841555118561,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3738172948360443,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3645450174808502,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3410063087940216,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3352889120578766,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3162924647331238,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3121088743209839,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2932074964046478,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.29071033000946045,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.28985947370529175,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.28918567299842834,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2835805416107178,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.2778837978839874,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.26625993847846985,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.24980054795742035,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.24806846678256989,
+   "index": 13
+  }
+ ],
+ "tokens": 4810,
+ "segundos": 20.649,
+ "quando": "2026-12-13T17:51:50Z"
+}

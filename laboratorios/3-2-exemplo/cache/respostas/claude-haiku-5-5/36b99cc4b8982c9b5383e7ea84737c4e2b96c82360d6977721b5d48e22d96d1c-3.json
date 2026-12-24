@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"lgpd-art-019-p01\",\"cdc-art-043-p01\"],\"resposta\":\"Pela LGPD, art. 19, II, a declaração clara e completa, que indique a origem dos dados, a inexistência de registro, os critérios utilizados e a finalidade do tratamento, deve ser fornecida em até 15 dias contados da data do requerimento, ou seja, até 16/12/2026 para um pedido feito em 01/12/2026. O art. 19, §2º, permite que as informações sejam fornecidas por meio eletrônico seguro e idôneo ou sob forma impressa, a critério do titular. Quanto ao cadastro de crédito, o CDC, art. 43, garante ao consumidor acesso às informações existentes em cadastros, fichas, registros e dados pessoais e de consumo arquivados sobre ele, bem como sobre as respectivas fontes. As fatias não trazem prazo para esse acesso ao cadastro de crédito, e o prazo de cinco dias úteis do art. 43, §3º refere-se à correção de inexatidões, não ao acesso; portanto, a parte sobre o prazo do cadastro de crédito não foi respondida pelas fatias enviadas.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4965,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1402,
+  "output_tokens_details": {
+   "thinking_tokens": 974
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 6.778,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:50:19Z"
+}

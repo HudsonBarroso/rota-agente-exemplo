@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "acordo ou transação com o titular para resolver infração à lei",
+ "ids": [
+  "lgpd-art-052-p03",
+  "lgpd-art-031-p01",
+  "cdc-art-113-p01",
+  "lgpd-art-035-p02",
+  "lgpd-art-052-p01",
+  "cdc-art-104a-p02",
+  "lgpd-art-033-p01",
+  "cdc-art-104c-p01",
+  "cdc-art-097-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-112-p01",
+  "lgpd-art-055f-p01",
+  "cdc-art-033-p01",
+  "cdc-art-071-p01",
+  "cdc-art-057-p01",
+  "cdc-art-114-p01",
+  "cdc-art-115-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-009-p02",
+  "lgpd-art-054-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.584649920463562,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4942580461502075,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.45413118600845337,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.44385334849357605,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4208614230155945,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4025169909000397,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3835350573062897,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3565409779548645,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3471284806728363,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.33724191784858704,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.33281558752059937,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.33045515418052673,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3255959153175354,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.30290061235427856,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.30131614208221436,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2939242720603943,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.29238009452819824,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.276279479265213,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.26667386293411255,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2621607482433319,
+   "index": 12
+  }
+ ],
+ "tokens": 4290,
+ "segundos": 20.718,
+ "quando": "2026-12-22T19:07:59Z"
+}

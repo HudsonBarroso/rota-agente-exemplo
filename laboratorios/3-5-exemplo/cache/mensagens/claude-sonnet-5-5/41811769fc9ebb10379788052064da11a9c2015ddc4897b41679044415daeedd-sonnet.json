@@ -1,0 +1,59 @@
+{
+ "quando": "2026-12-22T16:20:57Z",
+ "segundos": 2.371,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CiH51jo2x7Yz6R2h975kD",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_015MqdPCnD379Aq7qK6MX3oj",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "conciliação direta com o titular em caso de vazamento de dados antes de sanção da ANPD",
+     "k": 6
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Au7MEqkH87qsmkA8jhWrB2",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "sanções administrativas aplicáveis pela ANPD aos agentes de tratamento",
+     "k": 6
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 168,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 168,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 204,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

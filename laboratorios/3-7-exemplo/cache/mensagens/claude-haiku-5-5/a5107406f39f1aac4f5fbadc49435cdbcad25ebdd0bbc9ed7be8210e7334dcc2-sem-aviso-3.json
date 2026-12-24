@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T22:58:09Z",
+ "segundos": 4.441,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbJGMFepWJ3VG3epAUY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CUxhH8BLEnMszCYEnWktLb",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente comprou pela internet em 2026-12-03 e quer desistir da compra (CDC, art. 49). Ela também relata que a loja vazou seu CPF, um incidente com dado pessoal do próprio cliente. Hoje é 2026-12-12.",
+     "motivo": "Incidente de segurança com dado pessoal do cliente: a comunicação à autoridade e ao titular cabe ao controlador (LGPD, art. 48). Também precisa de análise do jurídico se a data de recebimento do produto muda o prazo de desistência."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 468,
+   "cache_read_input_tokens": 7312,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 468,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 858,
+   "output_tokens_details": {
+    "thinking_tokens": 602
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

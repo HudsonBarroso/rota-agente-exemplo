@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T18:59:16Z",
+ "segundos": 2.94,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7p3MMCAk5An7vMfhXti",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS4ggKEAgkGAI4AUIIdGhpbmtpbmcSDNpjyxdN0sV1kFyRCxoMZyESmDpUOOEih2lKIjAhHM9VY6+txpfPIPl1h+jr+ttGEtf9HYcr7sQeff3C8JiCVLr5zu/R8t2KW7wWvEcq/wd/UU8lrhLVUzuap0TB7atFFRVMCE6YiQsg/XEvrU23VB9aMKxoQZbIRAHIYnzbOUCX1VroGf8W5L8Vas1sPQuNChz0oQBmG/5KhN6QCGrGtN/KDcLgDluWFhxpWxgt/VRXrXM9kjB8c9HECtlkE9eKIxkIbHLQGCDwU3OZWv+02M4KsjHJwg7cZCIuiCTQ6jUSs3lCC+9Fp7UENXAf7kaNqYxruEqEdtMmCwv74EYY1PM4DQILv9ycdrMyxhtN/hQ49GwQsDu8As6/L2OP6wKxF9jqj6saWNLcjw/x53BLaZbuAQ7vRlXyfUYjede/alnnU8UZK8C82bvjnAQpyue23L3GUTgZ32yHzMY8/+yCGgRSpqBmS3G0yc/r04eaLL8U85gnE1K3T2PW7I8by+zUpizoh11IKOAQ0i6Lm1S3TeAmgyEj7nhfLKX6CPbCDzFodLYEvjMndeqdpyw2pf6dtrVJeXbBXlnzwOWUtb4tHlx0QfuuvF0oXPrQVD4itEh1tbfs46dfGHMDf7lL/KpbtPrxntEYfhPz4ZsL8titbbajQOvogzSgk+jDWtzURk6OWjxAynA/Ylc+dxkuqp6y4Ut2Wjqn3INiMiXNxncjy4Txou2KI501v+q0cFcmZgbQrUeaw3cMBJb3h6LWBn3Suu73PBANJ16w3mmR6rLOlT0ISc8/FG1wrAdvuJXWAmC6ETdWt038spVl3iq4mwNK3gK+WeEfus1DDJIS+n5YCzvXuovq7aCzlHDrNWXjndF75AE+1XDg9R4BAYQ6jk1Gp6sG5IGceNNj7/Nx1OBdHh//tMGL2ZR7WkuSaS2rU5I4O46XFj7vn7G3f0zasTdnp/ZMcd1nQ2JhMu1iCOaajQ4SF0QnCyoVwyl/1HTxZZAlmSTg0l5ZnWYzHfiq1NXgaK+U0CtdJpiMjugIBLHeekq7yshQ1255RSoZMdhYEWHemAlUxHwRNKg9D8NGLXP40J9KESJkIdguDSP4GOxxT6IusZY4VZ2Z0nQXOwU2uPQUw9AUqiIQ/8cm9frv3KwqyD6szIgHfT/uCSoTgp1xN/gntAajgTbrvyudPThq5qEgOgC84lPFRFoYPSfsLGEJmymGR8AlUhAtB861p/Hwg4ooj7wF5MqSr3/ozfXsNgJidHFIDj8+MtntaGMWQ+tw0SfF1as/Q7oe9f10Im/GLkrEb1YfzgxFcBPBe29kO4UNbk5zldPzx5MobIVYivV+QxjQOoiW/8ePy0mAUp9aYyliCns2j6BYy3mGld+RJpYgQN25Lry97gvcih4tTBtf92QkV3uPjxZwfPFdM/rMmHpjgsDIUoBd8uMoFj7nrWFzT1SyaZXgkrvc/2blnuYYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Sim, o cliente está no prazo. Como a compra foi feita por telefone, fora do estabelecimento, ele pode desistir em 7 dias contados do recebimento do produto, e não da data do pedido [cdc-art-049-p01]. Com entrega em 2026-12-08, o prazo vai até 2026-12-15 e segue aberto hoje (2026-12-12), com 3 dias restantes [cdc-art-049-p01]. Se ele desistir, os valores pagos devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. A data de entrega deve ser confirmada no comprovante antes de a resposta ser enviada ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 345,
+   "cache_read_input_tokens": 4800,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 345,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 371,
+   "output_tokens_details": {
+    "thinking_tokens": 134
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

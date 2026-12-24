@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:25:14Z",
+ "segundos": 2.768,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxhH4ZgrJyaV97x87ZjF",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjQgKEAgUGAI4AUIIdGhpbmtpbmcSDNnwm+KS3GnDH4CRxBoMizDiFuVKJR4sU4LPIjBnwwsMIWWlc7PXLOT6XpjjtWCxRxPx5mWWXt8+JES/20OLtFjpgJeW96KlFDHlxRwqqgemF1O/4WKvfUi5lJDWUxoyA4W8s25LYHN5LWP/VEgtC2NXnv62QZe+Jxxt0XpGQsBDte9qLmBI42NAZxLLMRwU9TlivjkEUm/BgSZU9r2a+s0Ljr5UeRg6R97m+ok2KZBNX/AUGut1gjEJ8qhGlbp2tn2M0dv/sxJ2M08/i3y8D/FGwo55ksTlbLfa4fdDJXK3hgYYXkt1f9n6UJAo4ASfvHIJDaFMKJugYXiM95HrBaY/i4NqKSULDwSpBUTNXidcEG4IwAoetNibQNud8lzz+9lcWkmOEeiwP87wDSvBGGRtWN/Mc4oFe3+RzPdHm7cGn05OX3nLXMEMsGhEDFpZZqF9STdzCyNrX+s3QNhae23vL3ERI9vLsKqRMuDf3i7t9oSC9uAwCL6SHJlYDxXp2R1jTjEL1STK+hcP/TzMkN0GQh6LlK6VEy41MenAVD8piQUYu8VaSj2XK4oB2J9u0WMeiW+G7WVY4xjXmPl9xNvHif+YULg353fmHiKu/7IjqTUpMhJHogJnxG4QRIyUQQywJVeMtKlfWNtuq7AnNyXzscWsKPmGcGhf1C7yZDzSCWgrrvNr6HIxC1+K8OnVBRP/USH8Caydv9NNMqXC+voWaaBcW0q9J825dbNHA32oI6tE4Nsd+6twfYLpOwl0m51u+X958NQgdlTwKsQXlEdD+spZaFyuhFx142nr87+6BDmA4osdPVY9tqYHXmrcSuLZIUdI96LSkAoMu/ulH+1QkHXhGryOdUk5cCNPycSsEk7/ben6YUCe8xRLtxCM7G1nU2m+FzOakpDcrVMsinVj8vPyg8trVMJH11v0MCvTaYylUid3pn6ZCtqtZUMhjMQfmeQV2/VGYIG7W13yDko7YIQeToq/lZa1q8j3xxj8Ba1MXLYDq1VzCAa3YmE01wMMEdHiajvLWeSf329cLnQvc755etsFWopoLHqYP7yBbOrLm6m/oTZZra0GYF6TBiy5uST57y9gI4rsIMZtdQ0GRYcgvM0oy/xpAePs85NfpUCzTaUhqZze36S/Tbl55cpduEWXFuZjy4fT0xW7aPqM0V5+fGfnXwnYNxTv7Aw+wYnwWJgqBKxbfV8qc7Jg9k9sBE+ZLoe0N8zPmng+lUAjzKMMppYYCEBhtcvlIswP6J2aE6btnNLy/ThS2eq3by8HUUlJB2EKzJYUmYX2wfrkSZnYYc1bhOWf8CZaBXte1vytakJ9OAftk6SJeXIRefEDRT1Bj0a0iRgB"
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei nas leis consultadas (CDC e LGPD) nenhum prazo para a portabilidade do número de celular, por isso não tenho um número de dias para informar. O único trecho próximo é o direito à portabilidade de dados pessoais da LGPD, que trata de dados e não de número de telefone [lgpd-art-018-p01]. Esse direito depende de regulamentação da autoridade nacional e não fixa prazo para a operadora [lgpd-art-018-p02]. O prazo da portabilidade de número costuma estar em regras da Anatel, que não fazem parte do material disponível para esta consulta. Para responder ao cliente, é preciso consultar a regulamentação da Anatel ou a própria operadora."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4077,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 370,
+   "output_tokens_details": {
+    "thinking_tokens": 119
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

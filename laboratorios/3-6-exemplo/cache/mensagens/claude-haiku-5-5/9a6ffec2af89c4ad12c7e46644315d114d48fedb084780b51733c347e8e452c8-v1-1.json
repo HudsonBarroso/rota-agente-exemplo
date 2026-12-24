@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T19:26:58Z",
+ "segundos": 1.596,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKCWPaNNiQXvW46pZPN",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSyAcKEAgkGAI4AUIIdGhpbmtpbmcSDM2YaL0SIRwaQPvrIxoMnFSZXzn3BBBPZw0dIjAbJrawUp8giVR1QtGW/nENQbtu+sOebf7uU3tI7DrTduqDfyL/RM2n9F6d7dS9DkYq5QaEzWP29oj6N01qCgoeGaJ5kDY27HvCHl4VqD/DSC/vXHP/8D25bakcByz2dZGw9RMZWIq+/puChnYiUtISuHegx4YfTFdLW7ARLi9/b9MfTwTf8yjKZjFCeSrj5xL3sBkdhH9z8fQLUQ3WzG2S/kS91P++LvxSSrxccLHtQvrx8uU2Rth8qxATMFcQ2p4LXnP7GGC0IhIidkcIvpuiSvbz7JCPT5lezPTuXFrPucrQz60MfBwggZpYtjPnO4NwoKEZn3oghsMF2EZFj9Qpid9RxgPsfPb0GoAvHXpEETcuOqVkOMW8Tn4YKREp26Z2AM710CfWFzCPWDUxRXQYSea7rpb38zKKxEdnSgdhCalh9hHodMeeDcpCcxLPSZV/KOYrGnW+JDw0McLaMBK8BCdy5iIvRGWJuFkFoMNnaROhesK9n7rr0EqQMNkcDypVajPJsjrT1pH/1TkOkXXWielYKdSftVMeAR68PyItNHEsMfseEO/GBtEomlxJC0xvKn9/T1qWk3SQVookkRsKo9ARyEfOwgYMYvncNciyHI7FbgjnTGyzh2Axkj2rLjT9jxvdzZ0xOlsAl7Vsh209hdb7Qxx23J0cBk8JJRg3FxU2oWem/eRHAsyjiTX0YPo80Muul6V6liCKearh31ncX/8s1v4PL1dz7MvxXyuNwtQNDRgyg7SgFYYYKENrMV/p/HTKFSK5oOiINR9FdmYurLEMzKBz3b65diSlfwADHg8ROyv5tk2ECMwTyXNL4u9QBw+MDvLKgO2oz717Ys59FxXk+mPYM/S/o9/7a2tCb0aBOm0lXMB1tm1MXu8J6Vt35hsMXsyQLNiNjDvD4oU34SxEDArq0EtDGYGZ8YucAq2J3gMIizVeUIMFyI7/2AD8qFrTrLsgaugmbMA9I/Sop/pQgWOs4muPU9WTEpzI+39mx05kYADZVaJ/cqsJA16U1JMGn7M4kCBMw4WwHpdkThRQo0UNAri0Yi5lTcVdUu2if30SBhkEesz11NE6kcMaCbGJWsyUBv/6SVTSbwglx493uTIQyXnEhZYhShDAPJZeUhZWFW33C0FS9nG3NuNfW5RyfECigluaX8oId7NhL6hLTCi+LcfZFv0i7reT7AQcmtXvkg++0ClfV94wXIWPK5gZYv6r4RgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01QbVnDLD2sB5C5Zt4QLM8bV",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "declaração completa origem finalidade dados pessoais prazo titular LGPD art. 19",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 168,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 168,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 223,
+   "output_tokens_details": {
+    "thinking_tokens": 119
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

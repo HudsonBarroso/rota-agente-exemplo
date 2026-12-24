@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"lgpd-art-048-p01\"],\"resposta\":\"Sim, em caso de incidente de segurança que possa acarretar risco ou dano relevante aos titulares, o controlador deverá comunicar à autoridade nacional e ao titular a ocorrência (LGPD, Art. 48). A comunicação será feita em prazo razoável, conforme definido pela autoridade nacional, e deverá mencionar, no mínimo, a natureza dos dados afetados, as informações sobre os titulares envolvidos, as medidas técnicas e de segurança utilizadas, os riscos relacionados ao incidente, os motivos da demora (se não foi imediata) e as medidas adotadas ou que serão adotadas para reverter ou mitigar os efeitos do prejuízo (LGPD, Art. 48, § 1º). As fatias não informam qual é o prazo exato, que a autoridade nacional deve definir.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4978,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 326,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 2.116,
+ "tentativas": 1,
+ "quando": "2026-12-12T23:16:15Z"
+}

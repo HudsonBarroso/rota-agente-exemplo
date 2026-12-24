@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-018-p01\"],\"resposta\":\"Segundo o art. 18, § 1°, se o vício não for sanado no prazo máximo de trinta dias, o consumidor pode escolher entre: a substituição do produto por outro da mesma espécie, em perfeitas condições de uso; a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos; ou o abatimento proporcional do preço. O § 3° permite usar essas alternativas de imediato quando a substituição das partes viciadas puder comprometer a qualidade ou características do produto, diminuir-lhe o valor ou se tratar de produto essencial. As fatias não informam a data atual, por isso não é possível confirmar se os trinta dias já se esgotaram desde o envio em 2026-11-05. Também não dizem se o notebook é produto essencial nem se o conserto afeta suas características, então essa parte da pergunta ficou sem resposta nas fatias enviadas.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4284,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1319,
+  "output_tokens_details": {
+   "thinking_tokens": 960
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 6.863,
+ "tentativas": 1,
+ "quando": "2026-12-12T23:08:31Z"
+}

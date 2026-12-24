@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "fornecedor de serviço executar sem autorização expressa do consumidor",
+ "ids": [
+  "cdc-art-039-p01",
+  "cdc-art-021-p01",
+  "cdc-art-034-p01",
+  "cdc-art-040-p01",
+  "cdc-art-010-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-070-p01",
+  "cdc-art-014-p01",
+  "cdc-art-051-p01",
+  "cdc-art-024-p01",
+  "cdc-art-039-p02",
+  "cdc-art-048-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-072-p01",
+  "cdc-art-065-p01",
+  "cdc-art-059-p01",
+  "cdc-art-035-p01",
+  "cdc-art-041-p01",
+  "cdc-art-107-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9044578671455383,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6217036247253418,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.591490626335144,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5200755596160889,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5074396133422852,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.50392746925354,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5026154518127441,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4941192865371704,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.45311006903648376,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4473501443862915,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.44558441638946533,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.43915221095085144,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4260844886302948,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.42538803815841675,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4064321219921112,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.40598562359809875,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.40110018849372864,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.37674781680107117,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.37231549620628357,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.36549922823905945,
+   "index": 14
+  }
+ ],
+ "tokens": 3554,
+ "segundos": 20.461,
+ "quando": "2026-12-12T23:17:29Z"
+}

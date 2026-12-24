@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "responsabilidade do controlador por dano patrimonial ou moral causado ao titular em violação da lei de dados",
+ "ids": [
+  "lgpd-art-042-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-050-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-025-p01",
+  "lgpd-art-006-p02",
+  "lgpd-art-015-p01",
+  "lgpd-art-007-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-010-p01",
+  "lgpd-art-048-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.938792884349823,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8116378784179688,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6277390718460083,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.5684878826141357,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5676649212837219,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5526876449584961,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5340696573257446,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5305426120758057,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5136287212371826,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5110699534416199,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4762100577354431,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4736882746219635,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.46997109055519104,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4468280076980591,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.41459670662879944,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4113664925098419,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3974350690841675,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.38946789503097534,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.38398224115371704,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.37368902564048767,
+   "index": 17
+  }
+ ],
+ "tokens": 5104,
+ "segundos": 20.495,
+ "quando": "2026-12-17T18:51:16Z"
+}

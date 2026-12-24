@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Em quantos dias o condomínio tem de devolver a caução paga pelo aluguel do salão de festas?",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-026-p01",
+  "cdc-art-118-p01",
+  "cdc-art-049-p01",
+  "cdc-art-020-p01",
+  "cdc-art-040-p01",
+  "cdc-art-042-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-077-p01",
+  "lgpd-art-017-p01",
+  "lgpd-art-055l-p01",
+  "cdc-art-074-p01",
+  "cdc-art-039-p02",
+  "lgpd-art-002-p01",
+  "cdc-art-011-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-016-p01",
+  "cdc-art-019-p01",
+  "cdc-art-114-p01",
+  "lgpd-art-028-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.4025168716907501,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3778231143951416,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.37077614665031433,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.3634255528450012,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.33712106943130493,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3256491720676422,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3176203966140747,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.31720080971717834,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3168830871582031,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.31077489256858826,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2904442250728607,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2858562469482422,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.28199824690818787,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.27024176716804504,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.26945754885673523,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2669239044189453,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.25681599974632263,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2545371651649475,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2450842708349228,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.24331898987293243,
+   "index": 13
+  }
+ ],
+ "tokens": 3738,
+ "segundos": 20.44,
+ "quando": "2026-12-12T23:10:23Z"
+}

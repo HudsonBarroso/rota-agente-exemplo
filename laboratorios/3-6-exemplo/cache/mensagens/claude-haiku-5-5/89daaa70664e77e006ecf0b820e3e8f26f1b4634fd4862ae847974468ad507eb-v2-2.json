@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-22T18:24:55Z",
+ "segundos": 2.228,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHETyL9o6PDSkjZHfp58",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "{\"resposta\":\"Para a declaração completa dos dados pessoais guardados pela loja, incluindo a origem, a inexistência de registro, os critérios e a finalidade do tratamento, a LGPD fixa prazo de até 15 dias contados da data do requerimento [lgpd-art-019-p01]. Contado de 2026-12-01, o prazo vai até 2026-12-16 e ainda está aberto (faltam 4 dias a partir de hoje, 2026-12-12). Essa declaração pode ser fornecida por meio eletrônico seguro ou sob forma impressa, a critério do titular [lgpd-art-019-p01]. Para o cadastro de crédito, o CDC garante ao consumidor o acesso às informações existentes em cadastros, fichas e registros sobre ele, bem como sobre as respectivas fontes [cdc-art-043-p01]. O artigo não fixa prazo para esse acesso, então não há data limite a informar com base nas leis consultadas. Se o cliente encontrar inexatidão, pode exigir correção imediata, e o arquivista deve comunicar a alteração aos destinatários no prazo de cinco dias úteis [cdc-art-043-p01].\",\"encontrou\":true}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 610,
+   "cache_read_input_tokens": 7822,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 610,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 421,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

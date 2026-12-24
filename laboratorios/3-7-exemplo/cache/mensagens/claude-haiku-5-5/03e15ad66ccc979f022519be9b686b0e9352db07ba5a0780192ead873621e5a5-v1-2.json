@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T22:53:26Z",
+ "segundos": 1.747,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHawepmvWhxs9CwdwJ4q",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSqwcKEAgkGAI4AUIIdGhpbmtpbmcSDMR5wJishOwODkdR3RoMaiAt+lmjRjvh74uxIjBBLFJPgMOc8OTrnu4ghFslD/a3dDbI303BhnvlgmurmXQn88JfYw+RRey92PRL4W4qyAYZQDGV+2tTomInpea3WQMrU2fh3GorGIFkstPtyorX3Sh7/OSDF0GwZYdz/FTdYXvjVnTJhIXju7lMg5+lKnKA2DsfKWXTLp78N+V8tduWJIkYKt9fKsFaGq8+C5vw7EZFAZ5MrCNud1bW+6B3cjN+TS3BV9mMDywqAYPwPxRA71pH4RsIyNo9kbPw2OdTa/edtdu+7qV2ous7Im1ZysTZ0uCR0HDx3WXOe/K0uycPXfqj3UCvZVoM4fvRLZg4E4D7l1PClsAr8sjv7UgwbIwk6KBVXlrj6IcI9xegoHDsFRJgePUiK6vhNfTk0oNS7IB28kA20he2x7t3A4J7AD9uhWY7lzp0KCTH0aQkIisM9woZ+Xsucf0B3SVgBsM9BDIqH39hXI5+Cc2B/T7NQfVxuhcAaP7MDIXzq5XUZDET/BSUhSwExb5EbrF5uwV6hCBr4wt8Qj8Bp9/6yCc1m0knk+8tBqf0lNx+n7TFGde482wPQoyPkFAYfAMRAa0r3qJTLXSpcKqBg+hlQNYwKbmP6n/0DX9XrC6kOOsWD5+NMQU7H2GjEy2+nolUXD+v/WaEwX+C+XmQCAg2C55ENnMzI1jbMdcSiQllM6jWRTbwK4Zz6AMNPDZjyvGYc8XUmU04CaSmlKmZrdMre6E3WcDmQkbGdoqdiiNY0GjqLY0J3PgrwnanMcODm6nO9UnVcz7h8xFSQtP7q2Um+6gmVk0jlKL6XDKi8IzS7fgMzS9m87qAMGdksy5UX+JFo0XXe76ewEYC081nJyKVeSyiRiJY8oMYg7xb8derK7ucko+CpgfBQyca3M0JYoBgKCIZnYHE5BZ5EU9CeQsUEdSnDTOcf8VOLLMhD/4fO1Uqe2w3yCjgBrXXN8wVjPeNmPFrSvq6eqk02M4pO4Kko9Tg+ynkLXTP0+Le1qNhNeLV16TKFHvxp1n/KAfSKiT2KBLWGtbJKkpaga+hfv6nvREgWV85vZEb/6nkd1pH8LR78hJThkUrwEIEA2KvO2xqtrPQ6gapAlsaPWoDod3CVqltsPvnVMasv1GqXj3kBO253S1uNZ9ZFBw3VyHY7Cy9onTeNex9tLw68ODFE3YSdVTFaixY1HRbTv87zQ0YAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01HT5re6gjK93Tx41ArCHJKM",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "taxa de conveniência cobrança percentual máximo ingressos",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0123tQqDM94Vt1B4Mg1m6hLB",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "cobrança de valor não previsto no contrato ou serviço não solicitado",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 239,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 239,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 286,
+   "output_tokens_details": {
+    "thinking_tokens": 95
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

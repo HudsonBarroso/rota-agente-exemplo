@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-17T18:51:20Z",
+ "segundos": 3.704,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7oSAjzbgRwGb6PuTa1z",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSuQcKEAgkGAI4AUIIdGhpbmtpbmcSDL2zJ5d7J8eNBZaSxBoMF/zMRLfxbroQLgfAIjAeHMjX1JkPQ5EDRSkUZM4ATLeYriggekA5qFFfj2jv4j5Xisfl5EQm1XvPGNvFhbQq1gZEiSFLZEdqqVCTfZv1khhRido601TnF3oYxN5KQx9t7sXBx7euYtnLQeo03LZQTquZF0FjkAmxdJgziZTdjpz/HaCbjYP5Lxm/UpF7xfaYT3syMlFOwLtT3I1qqnxT+EjCktYQyBavUQr8T5WxiUHNNyO1Fyya47KcZQUlo5RQS9zY3vB7SD2RIEUh6LhcTIxIJVXSlhefSu00d/ndaQcXcvI8EjGo2V2JQ6AQ2OB7fEBYJnlTMtuiOt+a9YV+V+ecnMjsujthuEJroztKrBTt7SvrV5uTGCZlosPA+lkGLJqa4tEfdQ7l8Cjy7fP+sDVBq+SncVDcvQblTCBHPZH3lbTY9lSNW6RfM4QXhCb7T5xaUn4g73/mWd/h1ND2UhnQKKiTzh1JBLQ2TknNWECBRKk6qSdkJ1K/wm4KUTh6+wUVYK+6D2KQa5ydWC5WzpSmg0L4m1pLEs/R5YP9KNTOW0Wae6YUy+UN+h1WmLK9jyRvvX7FkwB8FB3CXbOaNOi+lTlaE7zy76THRtzSKGaxSHXBlDB2b3t++AyMSlUi1ttMqcRcOT3Di7T47cuDJEenNvQ5sThotenxT1FzCxTpRrWcGIFH5zwKcY98ChgEso5Tyjw98X8PQdbQMHBtlg+4PcecrDrNM66xS7PtN7bnIuwFumVqldcJdIvNIAxvcPP/yi14VEtDqn6NliNIbqMvGTNGE5V5jX3FyiMzdJ90nKqawwm1/MsKuXEjwTCsffuQznAdhkDH/QSnGMLwy0tN8SgNESc4TwU9qLo8KNqoQ8XB3T4VMHfdnOVfrym5m64H5yBRlRoMBwY8ynpyQmvBRQv7+PpvAWDp1kh/58Ge4FGQ30x5S+b44kpPSpB3dj/z2CXiVje5j79L2EV7NN2eenCJ9P0VKtcDdIIh9k3kU9ap4M6aC+Zn2cJUDVeLGlB/GPYrvYSRWttpi0OfSb3GoVmAmrnxVa+sGkjLAlvu/XJcrw40kSry+rertNGoFO417C2N+wnlM7Lw7i/j6LHueKXK+p0zfQ8BzPy1xTBBOKci696RiZc239wr1kuF2D8IT3PC9ezu9K8JSagfshLtx7+URK7geDyGTGOBpozAhuAig39b3Vpr/S0jvCu5YN+4cTMEeBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01MgK3SJyk4UD4fAFBeGAB5J",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente recebeu e-mail de outra empresa citando dados de uma compra feita na nossa empresa, o que indica possível incidente de segurança envolvendo dado pessoal do próprio cliente. Ele informou que pretende pedir indenização.",
+     "motivo": "Incidente com dado pessoal do cliente (LGPD, art. 48, comunicação ao titular e à ANPD a cargo do controlador) e pedido de reparação de dano (LGPD, art. 42). Requer análise jurídica humana."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4952,
+   "cache_read_input_tokens": 2369,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4952,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 311,
+   "output_tokens_details": {
+    "thinking_tokens": 66
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

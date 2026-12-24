@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"lgpd-art-042-p01\",\"lgpd-art-047-p01\"],\"resposta\":\"As fatias trazem a base para o pedido de indenização: o controlador ou o operador que, ao tratar dados pessoais, causar dano patrimonial ou moral em violação à legislação de proteção de dados é obrigado a repará-lo (LGPD, Art. 42, caput). Os controladores diretamente envolvidos no tratamento que causou o dano respondem solidariamente (Art. 42, § 1º, II), e o juiz pode inverter o ônus da prova a favor do titular quando a alegação for verossímil ou houver hipossuficiência (Art. 42, § 2º). Os agentes de tratamento devem garantir a segurança das informações mesmo após o término do tratamento (LGPD, Art. 47). As fatias não trazem orientação sobre como a empresa deve responder ao e-mail nem sobre a origem do vazamento, então essa parte ficou sem resposta.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 3884,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 351,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 2.786,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:56:26Z"
+}

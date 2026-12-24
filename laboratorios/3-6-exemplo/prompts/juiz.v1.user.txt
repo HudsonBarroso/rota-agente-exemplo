@@ -1,0 +1,15 @@
+<caso>
+{{caso}}
+</caso>
+
+<referencia>
+{{referencia}}
+</referencia>
+
+<evidencia>
+{{evidencia}}
+</evidencia>
+
+<resposta>
+{{resposta}}
+</resposta>

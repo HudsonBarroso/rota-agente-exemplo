@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "devolução de caução prazo para devolver valor pago em garantia",
+ "ids": [
+  "cdc-art-050-p01",
+  "cdc-art-018-p01",
+  "cdc-art-040-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-049-p01",
+  "cdc-art-074-p01",
+  "cdc-art-024-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-026-p01",
+  "cdc-art-042-p01",
+  "cdc-art-104b-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-053-p01",
+  "cdc-art-079-p01",
+  "cdc-art-027-p01",
+  "cdc-art-054a-p01",
+  "lgpd-art-053-p01",
+  "cdc-art-041-p01",
+  "cdc-art-020-p01",
+  "lgpd-art-052-p03"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.4523218870162964,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4240023195743561,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.41901925206184387,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4134371280670166,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.37698855996131897,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.3745426535606384,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.36851614713668823,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3614633083343506,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3545130491256714,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3435196876525879,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.33986788988113403,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3375139832496643,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.33273231983184814,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.33256152272224426,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3130969703197479,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.30296191573143005,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2792750895023346,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.26633214950561523,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.25336331129074097,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.24790413677692413,
+   "index": 19
+  }
+ ],
+ "tokens": 4226,
+ "segundos": 20.373,
+ "quando": "2026-12-12T23:13:11Z"
+}

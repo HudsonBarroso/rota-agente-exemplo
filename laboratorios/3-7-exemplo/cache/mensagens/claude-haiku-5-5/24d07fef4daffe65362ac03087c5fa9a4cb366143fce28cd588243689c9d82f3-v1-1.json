@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T22:42:48Z",
+ "segundos": 2.591,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHa8YZRpZ1mfYNVDxHzG",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSrQkKEAgkGAI4AUIIdGhpbmtpbmcSDPhFfwJJMrTH8Ah0/RoMFdf0B0spZXYC7kXaIjC7NFQcVdvnC8YSVgmun0hpBrtWmsJfNcGfMjXTOX+StIXXoyx88YE89BJWxKcKArsqygg7/83jfTwZkcbWR97qJjva3xYjLrEx0ovr9Vo9hw3jrgTAzbSz7RD3IfvfRGDLPhyBzRh4cvX2JBrfuzb+5j56DKzQfLpmerKooToBxGKkh3VkboYBICXZs5d8dND8KkLTPt7cY7kmBBzPN7SChTIlzv5815BWfII4B13unJnAGw5QMRN1Pt12GMEMOYhwpN2ZNgza0MlDTFZg9wuM+NoOHI6srHkHFJKyyLW0iOQP9d29vZijmmaex86b/DSY+/p6KyNcIPCacHRIgA6pcM8EoIq5bdLwCAqw27zgpTR6fHTiETEBE//iVam5yHRtMBxFkBYkCqLGCN6oOfb/bgtdl97ijem+sGRZ2V4ndx1mM7+fcmsx6Azf+Q7kxLWaheDPLNiyOK23sxq+qS0RZDapTBsNWzkcx8phknhSva3x3A0kK1f8Au3i8gzEkKJKWN/eneKdsq1//wUnRfd9xRI5/T2JTs6oQ0i91VbJKGUHc9XbogjRXXojJS/WLXYtXlH2CIrzvKkat+4jznnPV2S0akjsbiiNZy7QDtq8zdtk7BUvAucLqVVoUK6BGoE1cZm9+93vT6Durm4/3i4i9jwgxnHm6pjsScLy05SBgrJ6EoN95BxWFCj1/SEGq6ohFbsodAgRg1Pb61jvAmAlMqlK02IcQ3gyF/h5yMSwgTrwH9XZRvdURLGt+OK052gycsEg3z/XAnrbA12kIR8+nJCASA4vdCW85cQMHxUN26azMszc/Uwwt7hcCHCpJNzQSZf6zTIsJIKv+Utjfp2cvxxwB2cV+GCWmqVjsXpSJPtWvfD36xehLUIx0B382MjWQmlH4x9IOvAyUGFKUy5Iu0+YT8O7Sldk1EKE7xRsZH4lOakty9+Z6feIQ7TgTyC287bCvfoQajdfldFari4s7EeVVn47y0rfg+idO3GBNFfeTc2nhW/bSXCAvcWJhlcn20fNC6+OkA5IPbSWYftYBh5HcZ7Bw0VrlvKPbWa8jNIrPVFvG2M6qd3SgN5PlLmp2Xk0027MsOK8IRr3Ho2T01wI18Z3mWYmwEtXx5mmYl2AKrbjDKPftoZSp55DjFi5+ZzarsWP13uigXuaZ+e7bK1cFnuH1aGD+ec2R+GAWxj66S+H9PwviIiPeb1Gbtu7S0TzdhPaXd74A1k/alI3qjkTUgWEdN7bjdG+Ozk4aGp67385k2XsdrpyxzRbm4cx9aWXbJVI6fsKbsNEi/6bS6GCnsZxX599uWJKBoiDdmgzPD4ufljrSQHuZo//k/C2TfYzh+TuTVro5dDv59PcE+eAH+rDNg7AiuVwed1kZUzyd5+hPV6NukQotSNfDN5LsPrePRHM6XZrjaIGa6XIH+hAcQW3ycpMTRCPeKnfzy+h9/6GsuMN7YSTxrAWHIVU2zT6h6ROJW39+rb1gPllbnlWvxGFCfXhG4RMcmXvtjvpY5v8+/A9wNMnlj0YAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Sim, ainda dá. A compra foi pela internet, e o Código dá 45 dias para desistir nesse caso, contados do recebimento do produto [cdc-art-049-p01]. Recebido em 2026-12-03, o prazo vai até 2027-01-17 e ainda está aberto, com 36 dias restantes [contar_prazo]. O prazo geral de 7 dias do caput, que venceu em 2026-12-10, não é o que vale para compra online, e não deve ser usado para recusar o pedido [cdc-art-049-p01]. Se o cliente desistir dentro do prazo, os valores pagos devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. Como a consulta foi feita sobre o texto da lei e a ferramenta de contagem avisa que não é orientação jurídica, o jurídico deve confirmar a aplicação antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1379,
+   "cache_read_input_tokens": 5319,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1379,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 476,
+   "output_tokens_details": {
+    "thinking_tokens": 159
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

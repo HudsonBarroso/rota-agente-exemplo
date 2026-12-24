@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T23:18:14Z",
+ "segundos": 3.495,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHcqDqvTmdjuPbaEdf5X",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStwsKEAgkGAI4AUIIdGhpbmtpbmcSDHe165m4Lga6qJwJnxoMKZDI2mUutdpHeJ98IjBJubEjiwXBstRM/89GW2SkJzHx8sGwDc7CHKC6vqFyNO6UcvVeTDz5AlNL/+AiSpUq1AoMW/2iNtHREg2DMt7Bpga8R93wsSXI6qZoL/QBM+Ah0kTwqOzuid+gbexLbk6RJ4JiaT4aq33PGKbch3garZvbshllXbT5rzDB2vq+F6PKckihGmC36cpHfVs1DydNPkychpXm9u0HC22pOylWxw8IptKj3papDkL0SLZj/4o+LZsD1QEQoQGdUUZ4LrZ7Cno8YlIqR0SGTFVFqlBNlnw8mAwspUhsb9IlPCVAe5GFfYIcKDn1MAMobV7DnPzmBUavjqsAghdU5hvf5Poa8E3wadd76BbIFDI3Y9w6mO8r2wmqAD78vFtNhk8b3wAuAECzC1P1vy1EJZ++SpbDcGn0VO2klNOYpKKpOFwWe7QcZiyelUV4Wr955R9PRWhr7b2P1MZ8SdxdbqHCDWkXVAoZ7KsLpiooluP2bjxA0BqVTCBm25R3iXt5FVMU/0e/PbLgj4Y994+2ANOi4RL3gSsHreyPVCNG1pfxLpxlfM35fFONGsaziZBTdGF/DkIf9xIWw1CZRPz11hSDSzBm8EtO3hxyBvCHACpur3g1NjP2G8cufWGlY75VpYmPkXb1LyDAuJJi9mfXO2UQr4jbS3EVMaOL+oQ3fedxgs6oktg7oFg7BpwqZ5DUS35f1FaJBvozRuTNCB5GkzJzoGMrNUefLBB4nwEIIIAhEzV7b7U9uVkjmY/Pp4pf/HYN6R/RCJaTCtnAFOjV7Qk0l5Xum/AH/eF55bXlPjVvraLPuAmjZ9PpJr7ulYnf2EnByEm6j89g1DRZtMqqzuNA08nSE6mMIixPJWLAlpg9YINF1MVRibRHOJaUJQVUwgk7XKy5dSsFfNvNcZTnTcsxY6RwbR1JXt1/vLih+2UBifO5N6NL+pjNbWMOg86or+bAE03N1OC0lwyWvx73kV5wUZNxC3wuGwY8oK7GXN1PQtJIuO03PXb0wwcxQfKLhjJJ5SFm90j15AULbuvYPXP43PoeGBUlVZWJt9FrSD+LGBLGK9Bm8gCyOxrY49WiqDWaHdDVwz2MRdP0ZDAvHKCBw5CnIljkFoWD6PR/M+uaTBjfiBV3hJ7jRnX8r3f0IxHjw2A6Y2XqHUuDCP2PIoTisomnJFhOerXrfPl4z+pI4ok2zq+bmB+dYraoX18dtlWFSZjfpIhWKWUuqSGoE6ATlQ43LwBcUAT0iKjKN7Y1ixghbE2OKU832E8S4Eyf6acFTb1RaDKd1W4oyAQ3p/LuuEJvspa/QCdWzbfFfpVU5dMg1DZ3yt1zAQMJ6nURT+J5Oc18dHi2VbUHqOL8vg3HWm9AIk6PbH6f9mjCAQh3onafIDTKnh3qOIqqWWMKxBkIJ358px12vsh9zr/JtHUoQgzd44vc9Kv56NZJo2udTQeUgKitvhOxg7m5Y+y1Xeu91gJ+k+79vMCui1/4DhkdKw14cHK/nMKeSHn5KSKKheWLhaMKHokE0VYcX6z+9DW+avUd+3TT5VImNS+VS29uGyJDM/k1QgJxu/bl7eW5EAfzM+IWvk6pH8Rba04m0f8OdKd9DbZkL5nqA17yrQRT7y2V2eOaHjuWZmTP1HD7w5Y/A40oQ3WOEEi3oqXlScsu6BvHV9yU++bjl2Qzomey4mlPYn5LSeTNpdFpBjVC4EEvIX0i7xp8OrpOnZLtz3/ByTyhWhrFXy5MgIGFfVT0N3b6iALtq9fkhETOnJZdXrKKd3S84nH1hawDXuEV5iRscCqt/LDNQgVUSnryxV9cbabGWSa/uUTeefjPumGPEoMcvFpm+ziCVPpRpx7gzXIMG4uX9oJWJA8zaIhzJWuHCY5NFZ2mLquP6RgB"
+   },
+   {
+    "type": "text",
+    "text": "Se a lavagem for tratada como serviço não durável, o prazo de 30 dias do art. 26, I, começou em 2026-11-01 e venceu em 2026-12-01, há 11 dias, então o direito de reclamar caducou [cdc-art-026-p01]. Se for tratada como serviço durável, o prazo é de 90 dias e segue aberto até 2027-01-30, com 49 dias restantes [cdc-art-026-p01]. A lei não define o que é durável, então a classificação precisa ser decidida pelo jurídico antes de responder ao cliente. O prazo conta a partir do término do serviço, e a mancha foi vista na hora, o que indica vício aparente [cdc-art-026-p01]. A contagem vale só se nenhuma reclamação formal tiver sido feita; uma reclamação comprovada ao fornecedor antes da resposta negativa suspende a decadência [cdc-art-026-p01]. Por isso, vale verificar se o cliente já falou com a lavanderia por algum canal registrado."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3582,
+   "cache_read_input_tokens": 2631,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3582,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 608,
+   "output_tokens_details": {
+    "thinking_tokens": 252
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-13T18:10:27Z",
+ "segundos": 3.042,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzB5g72x2CUDf76HQz4w",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS+woKEAgUGAI4AUIIdGhpbmtpbmcSDO3D2AvND8urRm6buxoMp+9NqaSLepohRuTjIjC2JrJctEALmhT8MvnB3QioA1sbdb/cCgqkpCKjcR+Bf9dkDNuwh15HZ18yv/ASFAEqmAqEU/9VNeqOy3Wjwrf5we5qU6WHN+i7IrtcQk4SQ6wnFTABPpu7LEzJYzpvVJHTVRa8jxfB3fdLvx6jrhgDnuLrC5SsKPw/5OHAQdDhk6BanMVJ4Msm0hO0aJ0zgxPlnWQ4z7JvheAJ/zufMhWBUUH+XgHeeMUlKkowVEljJylEX6xt3ja1at4XZTfFfNIv6L9u2eI9pCtnVf90OK1rGJY9m+wDBIjJCfMm4M6Oa0SHczFbf8VC8e2ZlueG5datJEKftjB/pTYRRKgPTanJZhPCDpL5MM7kIYhnPMgBjuiBXGkS9dBtHryBF79ZcWBMkeuE69Jkg6ZXEZGC02gfQAZxsHr1QlCUA1hiWJCZKjdrYKM1OLNKP223YAKCZIJWdEWc4Y+HS3S2DgvIo4EHgl7aRARKdrE7prQgLE0QVDoRguFQVXUdA8Tjqos91CMM9r6tMUyXK4OZfG9c4DjYyD7t9P1RbysUpkz2LTjIZF5nnQtfvcgm85jXb8tsw9Fh7/nX/YITY2er79C37eODtnSJe826DZItoWaTHY+WoA5lwTiQXqg8cBlUEy/uDsS0rXLzVoqupSP6eScgrPk5t7Y7fHQxBRW2ZPyaCLbJEmSNs+ClAOrW2RNVTHee0HGtlNqYT3VRbAUaKf+3KKuCmtBhpeFs1sfF7q7CFNEC3taZ6pGvbl6nqgLeAqLe9cHakTrwTPeY+HQ06Lon71MHjnpFqfOAcv/ceEfT/w12pKrZdFlMi8b5DVYK8EInMDkIenLsNNY1S2uYQXnnRzNdhKjQ73slopfrGaTpmJf/7tl02q7LBwJ0/50g++iotIQ9xL52M0XoQFVbUbW70D7reAk0A2NsDuchRK5B605eXVqaB2TkIf7vlrRlhSKSb7RGd+xu+ym1hXbFx3aXKHT7CCqPzaZBUkRcnZ84qA1eOf4EKo0f0PUJprjz4yrW0TsollIBnKbpZ+iYz+C1hcrPzLSZH5fEEdDAk7+hOfsfqxJWmtRmuJDNEBsV7nr/efUUd0PVmta0hrkSgtP9ZJcnW+iGPKVQ8ismHIrCqegIIlWWBoUlJBijRkYjr9doRKvk2taaE1QGQ8HvxFHoj6+Axm3xUQbR5mOja316rt0dQQfhquSVybvJOZcM6H3BTfljL63tsM/VuX67RuYap/Z03l3+TniCko6ZUxzgRov3Ew0fdby738fxREJF+V+xznd1Bg2BqNlO2Mvjc3rTOwlxcPD23hvFk/7k+DU3IFmRo9B23+tb+TaArKvZRP/1eXwepUz3VF2tTM7eLcvn6Ql+sR/gzUn9DuHFMWWTrTDIJYjjTXd2/pOiLhKCH4I1dbZbcHit/YZsM3+IXq1yQvtAqdCQAm2QZa8JNvDHhE8dw65muIEArdGp7/Kd6emLTDlUqbnlEL68L3ODUJR/RF98Yk1q/1Hgx11/5EnpLtI3X46wUr/SzM1nCnAftX+gW7dWvwhzfiNIXsEvBraOzppyMkHA5RiPYjGNsI1xpBmLMrpp/oVz7PWsHz9R+a0IxKP7jHyMKVU/Q2AFkLS67376CFgn0hCaPUSrHXc5efU2EcaxGJq3zZWgtjwje776zpgHSzdAszwZPz4S4lSN7AYMPsaOFxsO/ndOsw0zF+7U24Wh1sy057KPo7x5AJdy++n0SU3ahTt5CAQQ5zQzGuErO5itpFsqADjrlDXk5PMSfoUY3VQMblNxlzACi4e/3er1fm3R1R6evdKmjRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_017QxoUjNfXS8EMTG4GLxK1L",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-20",
+     "dias": 15,
+     "tipo": "resposta_acesso_dados"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_017Qwpp61b6PCZnY2hmV3eYK",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo de 15 dias para declaração clara e completa sobre origem dos dados pessoais",
+     "k": 3
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 620,
+   "cache_read_input_tokens": 2064,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 620,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 520,
+   "output_tokens_details": {
+    "thinking_tokens": 305
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de desistência compra por telefone prazo de sete dias a contar do recebimento do produto",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-033-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-027-p01",
+  "cdc-art-118-p01",
+  "cdc-art-104-p01",
+  "cdc-art-040-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-035-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-018-p02",
+  "cdc-art-053-p01",
+  "cdc-art-039-p02",
+  "cdc-art-039-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-112-p01",
+  "lgpd-art-018-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9054799675941467,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5190309286117554,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.45474985241889954,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4328921437263489,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.42216190695762634,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3872241973876953,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3849015235900879,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3691571056842804,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3615206778049469,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3571775257587433,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3551586866378784,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3468935191631317,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.34108805656433105,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3249666094779968,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.30062317848205566,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.29392266273498535,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2784402072429657,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2615851163864136,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.26138895750045776,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2612033784389496,
+   "index": 7
+  }
+ ],
+ "tokens": 4851,
+ "segundos": 20.897,
+ "quando": "2026-12-22T18:38:35Z"
+}

@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T18:25:38Z",
+ "segundos": 2.613,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHEX8BJ1Rcoz3agNYnoj",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSwgoKEAgkGAI4AUIIdGhpbmtpbmcSDNTqoL27xqBZcPhWnRoMXZd8cRWbUB76wmsjIjBlcBqVw5PvNkhh9OCJI4vbOIWh4sAAq+yYMDn8VhExEJ2+4EiY2Rj/xJ6bA/ciRTkq3wk5T/r38R4G5FkJlieyGb4VX909Pfv8GSO4QwOFQr8BnJecqZqpF31gjF8gnlv/etxreisyEYNacKaWGpMqY0jrXnVKjL1Uw2cMZYd4eZrN0UwZSBxoUzlpFoNQj/Y9JqZrasGZj9+X6tE/kqJraQnik82yqcFuLDGcAh/3pvDO+P0gHJS6yaEm3fVeZC31QreoKSeuvnea287bFCXQN7v/GDiLn73pVo+Kc2F3oO3rDZmYjVbirDrVtXu5ZLwqEGXMusIxCPmaK/Kovbnk27gAy56wdZblw9YWTu0QMrL3KbhoTrsYO05CAHHql+zuRb4r9OJwNU9dCBWB4y+NRlsZKi7Ru3hQC7YC4nMNDBJ9Wuu7pFhy0vyrx5I0Unj9vAQt4t8IFNo6upCkEXapMqBMnUp7nKq1ZG1BHi13USkhcOoXvTvgnAwmFXhuypjMXMqZcI6lLVkqxb9hj18Y8mrzmQDCfXaQclYFNDzgIUisa9/NyT13beFGEF+YBwbbEkI/XW3kAqcWr8F+UgSzi6fsk/+qDfE40AQ1IUsBcZBcrnM5hVGZ8YRe6bsor2tYMlG39WuK7RijwLAG89X0Tjg+xXuuoTUBYjz9SIE8Dtl+O8bB4O03dBGKBXSKc+jMZiWAVLj2WUvEDQ/enZExAob1R6NlI7mqM2veSoRLJ/Nnb8Yx5Y4g16t5SW/WiwGCcynYvcVi9tXUfk5X74FXAYfFE/PRMsq2Zf5baOjVb87Ye7RVZqTr9EtBneGXITbLphFic9clLpRXYc0+clebPlqSSMvC1mQsf/B348ZJCo6QJo8Of0hqSwO6gQZzXceIJXMlr38CBBWN0wux9Gpd3S1NFKz1MnIhZ+5Fj7JYI3hZQa5SLbSvu/JeX8y/mDmjRnBQqlIpNCpqfNkmWRUP+MqyZxFi+C3+LjwKT4Z5yiAitOlwbcNox3YzkXok7qOb/ySqwbM1atETTMwrkY7rgzTxwiotE2Sg0qsWHo3RxtFwoVbO8jYE/BEcUiU3SLRuNaAKP6wL1UzYRM2mI0VP1RAMqy7h0uwBvKPNhuTJNn9XU3RskoCutDa8DGL5RlbCNzG5CK9+gEPPgmQH3hbAhwVw3sSX3mr0W+oS860iKp27l4QVlbTSnsTfPtjyC0oliHtqBCm3CxX4KIXLXc3wt1af0CMdmuPSxrjA7xxfwuS1TmnfDQZV1OH6SCmGZEAQ/00OCkXZcb3aYKR00463gd+bgYOAoHdYkCQAbF8yMXQ8A7BZnDfx0jOuha702+1xXIX0j3apJbD6DH5ggXm63MgWGrIKjy48wLGrun4BhKeOoTI704dljwTeg69V2uHcsxwQ86dah+4Ol5gasHKzye5lmfltZp2HijBwkau8VmBZPpuLJi+HMhd6R15+bLNQhGsxFAKwc/aQ2w7J4FJqyTwVwh2UL9t4FYF2ufRyHJUXihz8fBbKsWR9uKX3BF10PQNhGmTyd6jVChdZB0/5MbfQfNNSLp3khqj75sUF+kB6ROzeagbP1It96J3IQ1Wdf0dIfI7hdI1IUuuKaKXm0zMXfqBF5se214+sI6f59pYLT9szcYsJcwLxYGAqTPkRQTIv5OsmuSSaMV+JbjE+l4Vm6lmuQ73JONunIAUb3cdqnnvZpAmSLdqeWXlbvMK/xBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CPa7XtYzHrwf3LYbkjwrFS",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação à autoridade nacional e ao titular de incidente de segurança com dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_018F8sBiqiKCx6FzMVu397CR",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "reparação de dano patrimonial ou moral por violação de dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 148,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 148,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 411,
+   "output_tokens_details": {
+    "thinking_tokens": 210
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

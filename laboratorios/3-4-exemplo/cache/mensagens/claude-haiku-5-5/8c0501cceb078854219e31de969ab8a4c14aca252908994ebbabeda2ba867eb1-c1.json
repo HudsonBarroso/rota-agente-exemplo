@@ -1,0 +1,77 @@
+{
+ "quando": "2026-12-17T19:01:33Z",
+ "segundos": 2.911,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7pDQSFte5EW5f7GxoM6",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpggKEAgkGAI4AUIIdGhpbmtpbmcSDGl1gydgcdLpKfeXdRoMAYlOwHgXmM6rrGD5IjC3BkV/Oh1oTDYmsla/24TYFspO+/ApF7Um0iivsD6xA0f+X+XSkLrIoqDXNhZW4qkqwwdMj6LnIFo3Bl59qmsBFR70A68wBtnxHHj71B0AZmnLKlKRU16DDF2zmx5M/6DozMu2/US5DuUeK6gEm8tOLmnk60HdCP6GoolStm5zfWcvz2DdFA7NKFONpEVQWw6zNCKKGmdML90tpGSfp2XAE74xz44qP751vVcTD2FRWLcpXg3MImVXDxFtT6gR2qTk/iFZ+pj+hMjtZZMxIvJhPA8sXx14lJeGKnxgpRCzqW1SgOeEICZRS/7YOkWIpWEUPGrQlVoz5gEcS6oZox+8lIAUhvFWooosLiIBlsDXgPdVZ8REuvxGhDZSayKaNNLOYHOp5p4jh0dbEb7F1FLmHI5qp4BbUMJlRSrpqEyaK2cZxkUco80MiVnL+BfzkOo0evj8t57Y80SfZU2gvpJtU5GTXu4+XB7GHtI/k1ijlujObtNjLMo3t4KFGPk5sPMPRZQPB8Jq+SVOgAetSF+Xv33/bH3XKwwZAQcu2PiwYBIGl1nLOoVOuthF/4pCnC2lL+viZMLF4Tt5/5qCWGhq1BMRDq2QbfsWoDDCfGzqsA1vJ33chSA9srph51h9a8gMJ7q52XNoAHbmFMI3Zp+27FHTw8Y6Q1obp8mr7b2sCMMw/COuKiMikbNFDtQKdHxV+3jdNf+7bRYdD2PRBUsnfbD1RF0/c7eAQhVTwr3AJ9tzWjV8COq2MlYC6PLfrsfSIwqttWB6jdqBmknBBd1vMlhCC0utoJZDmYm373oDSebh46O2560mCvIyIqx+mEsadfSQ8q3SypvAQnQe0PTW2zOu7TmM396KtXM2iY9AfPNsDRaV3DhTmjFgaii/YYsVSzv7RH5xrnoppUlXORo8IMOSUwGbYsDfaHGv8Jn3JFJj2iK8D3YZRx2T8Gn9CiccavxGpSJAiiG/EyNK+7IqZu9j3JNeqJyB8+UCRf8fdFKw3ipigFxELbgLLM+tRQHS6j3kE7Xox2AEpygHvt6uqo9mAb45vWeu3H5jW5eWb11K7U5ycPAzW8h7eLW+Tj3PClugM2Sk744UmUjyeBulGD2FslS/Ik799nA5I3jnNYyJVW9DauAh0tplCnX5qQNlouZT7Clo3csNhoqY2McYgZ12YTzAJR3gddqarjq8IZ8Cr99223LVj8FZtTkDPEZwVTXg08JLl6BNO69cVL8xZxlxPUy2rCGAK6Vlg2HFvOZPdq7GEHCzcGV71LqUux5kt8pBHW7AryL3He0Ko8RQsLrkQNO2yqqngZzhe/QVFHGWjBdKdr7lrRV6SBVXOUZceQn7iTcYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01H5YzRMgyH9gfSziF18pEUL",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "LGPD confirmação de tratamento e acesso aos dados pessoais, origem dos dados, prazo de resposta",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_011mo6FBiJ9J8jnpwrXtaBnN",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "CDC consumidor acesso às informações existentes em cadastros e bancos de dados de consumo",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01JqVEBoyVZktVGiCuXCnHnk",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-01",
+     "dias": 15,
+     "tipo": "resposta_acesso_dados"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 187,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 187,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 481,
+   "output_tokens_details": {
+    "thinking_tokens": 155
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

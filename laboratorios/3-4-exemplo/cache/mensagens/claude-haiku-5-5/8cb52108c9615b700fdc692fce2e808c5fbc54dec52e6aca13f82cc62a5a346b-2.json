@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-16T00:15:20Z",
+ "segundos": 1.739,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci4SXT1UCgsvCYL8TVY7a",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSqAkKEAgkGAI4AUIIdGhpbmtpbmcSDGF0McMNU2xcjyCZIxoM4oWXvXKOb3PQ7sCoIjDsR9WkHZaQVcDdK5VttfaGa1l4aIMKOUxZFklWxciY35/cwOfNAu8quIGa2Vl1ds0qxQjOaJmT+iirRuzFWzGSRn8kF4FLqO14NL6a1MOqXfbgn36vCunEaq6kN8HJHVr1UX6Ah9PGTHGeiodXXZg23JS8Z/irCYMhFL2WW0nTnJXT6zap6/3MoSplrFjrrsIVkGyrs5qdgq60a7cLt++JTlZ8NPjO3mGevqUVAGK2jKoQ0c5+y2VT8NR6OkLh/0UCqhz0a41Nj8nERSs0S+Q4gUxIRGTKHWQZuIE17G5xakf0Dktgi+IQnwEyqkQeT6zrpQVmmYJFh2yGlT7PUFybKYKFV+wSi2bGOT8rOyH7wmvmzguMk+6kPoPsUCtcx7nPEkvHmUeYGvdx7FLiVHY6s5wLfoYaUAcYKDRBnimUVVINcqlvRLP2fESGSx/S5gN88AxobtjqdcxtQn66PttE91JeFsYYGfqUVmiyO7vSlHlLFabwrsm5MhlBYvW3HVl5oTM0vsc4YSAIQjSoschkzz5GNjxyGsfHkLjfv7sX36kczrXoLniRkG7Ef3rDRXalhusTiy/82bNs+Rxu1zzuPJvuFXy6g0/cp9QOrFxSi7Yxxz5MblEQeaml2Bh9lsJWmLJTIJ2Wivr53q0tDFYJ2gQyABPD+sEVKtVuiBeDNGr2lB03ssd5/AXOXKYlZxmj//n5OayAPWevAg6SOMo77lsP9RQFJvL0UR1sAzo6mtG7KrMgNBV70jCcV6Swk3yTKa8Xz+78l7lBKwRN/vosf0PPQz32ISB0vwOgF7nvSZQ+eB+WPwyLfE7EAkYiYGXHsLHnXGsP0bNlcVLwtpbo4olLoF+TEzrs/aAQGKq/mes6PpmaGVmBcXaMrQ6oLKM6g8FPl15bjQ7Z8aUNkYlN5OP1LA4nNA4BNjcKLLDdNiiVv+CaaGrM+xnNdtT3WzmS4eRwi1VlCez0T24yVFRKjsp7Hf5tmaknYi2cY/SaRQmUjfWecjWqV0nQzloQXZtqMv+QG39ohrgHxMsgGkT73MSglziDeSXJO8LjS0Jj60P83Y/lHXhp2AUs3C4YNuB8f7u2H541e5nDHjtBnM0ZU4xs5GEcC2P6RcS0dKsKaQyXuZJjec1p4Q2Y3yHYUgPHrb0DHzF2W5EcWHA+F8TCVwoWGBdbshHsIHQwnMWyEMUbju9jKzCYW2iiYtbKTHVquiUifKrNuD1gq6EkX/zedez7lNIIjv/oDelRw2QI/nVNPBnWz/M3Mv+OayK+N06qRiZinitCOZbQOrxxwxHileETo6v4sbbomvx559zHradex6GUzxFleYfK4eClYJhZAGkqhTMu2CmJNa6jpcReLkb1qeRtt0DyoH9Rv1mBX2nJllTCSwYl7bs6mWvVwfFuITJrFoBocmAd9Db9jG6Q2VOcnj0lqD6bZ0zEtNayM/DuyCxCkIdv9HPugy3bu7nmvD1+RVpy7Bf8J3q6Vjbb142DbEfB1fVlbZvF5sLzHO9sr4SwBvUvGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01HDGXzMUKMfUeqJtssJz16t",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra por telefone prazo de sete dias a contar do recebimento do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 155,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 155,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 293,
+   "output_tokens_details": {
+    "thinking_tokens": 186
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

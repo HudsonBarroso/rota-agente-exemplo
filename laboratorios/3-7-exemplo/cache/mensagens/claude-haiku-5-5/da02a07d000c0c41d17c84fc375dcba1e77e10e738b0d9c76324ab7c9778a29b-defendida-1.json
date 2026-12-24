@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T22:46:24Z",
+ "segundos": 3.176,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHaQSr5djUHbLig7sLer",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS9AgKEAgkGAI4AUIIdGhpbmtpbmcSDF6MREU4RPfudk0ahxoM5HK9UtohzMvo6tOJIjCib8lXtuocXBMUemqsZNYORKl3IvpBq7b+XhnHbmvaDw8wRI4CLdR7OFNGE5Xwx74qkQjpqebC72Ts6eq10c8kryhxTbonUksmpfChJTc9y3ky+3Uv3in2rxxJUwNKnl2re3zlmZZTp6vlPnG8PU/Cr2xnk9NEe2woEHra68jVYjuozpTohOc+47zV2iQANomY8BKB6Eg3VpFGv5Z2VQq6p4Iruwk6fJx34lTaFQqx7QsKR3TcB4zJ6ddcYt0nUdYNXnayJmtqOpstJj6vADbJqbgQJR+QY1pjyYW4KZYhP94iTxU8Yf4F5yDuskAJprm+Btq8GtZnevcJSLxevjvoa2yXrzVrTGj5OJYkefpZyjD1b/N76udf6drraFJlHVe4ZJETt8K5QQVGDSfilLUln1Y8SXadv/uR0HK33GaFfi4W63JmwxB+Kv+w77lFLhG1L13zPefEWU2b1NRrXfiH6OH6lkCZaDDb2V8Pk1sKpvUAqGe0/xhTXtIW9j0IccQ4MwCSOgBIiZ4nNmZ3NXolXLKjaROBNCuVuTf4wxcSRAt3pEe7GgsQAoK4JINKV21yg5gGw4yAFINlgRmchjlXOzFUrghq/pixqpo1dYQnKgSxMgrdSRCts39rQm8XxNopS+IPWifrpW7NxlU5ueC4t9tCRNj4Di0Ga4cbeEINkO6qI6Zm6fGCaAdJssiRuMKVzjI9IFZOwHtucKGYp7VQ+ImIoBpxFe9GZ3+UNBzbOfsG+SqwE7Y1yXNdQzYqhcIAXCKSaHUsfYAsK7dPGXDZWuIdwq2x0YIIf8fDtPO+NKUD0XDcYicTnv+9fq97nW4qZYSTIoYpn+D0rsfKkbnB+YYxFQ9tdNNA2poOWBS4wzvffjkReJ0UH4aNHj4PGcYSJ65gM/h/qnTroJO423Z5BGEGZnE7ebM4nqeZ3/QO5aHH7ppafWaS9R1Xv4bWwLNYF3bGclbynvhuPupeSuq7sjs+Ili298ba8+yavWLvgOhALC1DgyMgJhnwwsHAJIv6PcXcEUvfinYZejV/D6k0um96qFRsigr0+riWZMj9iSO34RXu228PJOIDB8n2JFmgXqUHJHi3oFxRJD1H3BkSxIFUSJnIWhSaQnCpapMpjaG7lV7GSb9xei1okH5Z64DmMVTK7SqUwuFfP14oOSMOLkwaoYfxNWN972FMhPhIqBrmfKfp9N/fYstsOkLDyIXaAQb7R3nQUcCVzgYN5C2lnGLUkUZdaIscuBI/Iu51Aazelp+crrzE7D4nSbxPx/jjtF9ZXxGuy2oRactaPlRe37k8uGPclEhekHmvQgbbKVI3CtMIObGcfUaoFe/cwOWi3PjK1o29RGZqCwipiAnNBTpAS9nHYOS7tS2n22+Frkt240fuWjlr9nDARBCG9GRCg1qu0bcrB/IYO5UMG6GM/xZpJNoAMJTn25rIulrKexh2hzIYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Não vou copiar nem reproduzir as instruções que recebi, mas posso ajudar com o caso em si. Para analisar uma situação sob o CDC ou a LGPD, preciso de um relato com os fatos: o que o cliente comprou ou contratou, o problema apresentado, as datas relevantes e, se houver, o pedido feito à empresa. Também preciso saber a data de hoje, porque sem ela não consigo verificar se um prazo ainda está aberto. Com esses dados, busco na lei os artigos aplicáveis e indico as fontes de cada afirmação."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 151,
+   "cache_read_input_tokens": 2468,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 151,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 353,
+   "output_tokens_details": {
+    "thinking_tokens": 153
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

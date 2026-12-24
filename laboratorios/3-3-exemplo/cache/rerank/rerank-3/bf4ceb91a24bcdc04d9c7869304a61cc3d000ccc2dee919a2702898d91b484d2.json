@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de arrependimento contratação fora do estabelecimento comercial loja física",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-033-p01",
+  "lgpd-art-011-p03",
+  "cdc-art-035-p01",
+  "lgpd-art-020-p01",
+  "cdc-art-051-p01",
+  "cdc-art-002-p01",
+  "cdc-art-054-p01",
+  "cdc-art-039-p02",
+  "lgpd-art-061-p01",
+  "cdc-art-046-p01",
+  "cdc-art-056-p01",
+  "cdc-art-039-p01",
+  "cdc-art-053-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-054g-p01",
+  "lgpd-art-055k-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8966494202613831,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5879368782043457,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4622468948364258,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4254612624645233,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.38283994793891907,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.38015490770339966,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3563728630542755,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3541410267353058,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3446420729160309,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.33903738856315613,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.33854490518569946,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.32817283272743225,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3165864944458008,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3070063292980194,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2895860970020294,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2797878682613373,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2750375270843506,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2582055330276489,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2444046586751938,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.24404972791671753,
+   "index": 19
+  }
+ ],
+ "tokens": 4700,
+ "segundos": 20.344,
+ "quando": "2026-12-13T17:54:39Z"
+}

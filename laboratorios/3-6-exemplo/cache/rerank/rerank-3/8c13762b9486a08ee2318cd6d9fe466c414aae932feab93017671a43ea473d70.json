@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "fornecedor de serviços responde por vício de qualidade que torne o serviço impróprio",
+ "ids": [
+  "cdc-art-020-p01",
+  "cdc-art-014-p01",
+  "cdc-art-023-p01",
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-024-p01",
+  "cdc-art-039-p01",
+  "cdc-art-034-p01",
+  "cdc-art-035-p01",
+  "cdc-art-022-p01",
+  "cdc-art-040-p01",
+  "cdc-art-018-p02",
+  "cdc-art-010-p01",
+  "cdc-art-019-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-021-p01",
+  "cdc-art-058-p01",
+  "cdc-art-107-p01",
+  "cdc-art-025-p01",
+  "cdc-art-012-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9409958124160767,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8074461221694946,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7610945701599121,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.7143045663833618,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.6057509779930115,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5949161648750305,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5934017896652222,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.5778524875640869,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.551317572593689,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5247716903686523,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5096332430839539,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5068775415420532,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.5065268874168396,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4981324374675751,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4582986533641815,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.44444435834884644,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4108995497226715,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3975743055343628,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.38932567834854126,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.37534499168395996,
+   "index": 14
+  }
+ ],
+ "tokens": 4172,
+ "segundos": 21.331,
+ "quando": "2026-12-22T18:40:42Z"
+}

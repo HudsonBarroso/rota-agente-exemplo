@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:31:17Z",
+ "segundos": 1.362,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHExES2dpoxr32VGCRbX",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjQYKEAgkGAI4AUIIdGhpbmtpbmcSDAXnbYc/Pssv2updpBoMlFz8lSI+EMFz5k9qIjCxaqv6SkEsHfUhMHQFWq1ulT22kVQ9hAff3n+l+PG2VcacPZkDDeKRK6e7QfUjZhwqqgWOU3aOmqbU8+cMkmZfwq5WzgNisY7x/95XmtEMrBVU4qj3jI4XdDjnYQO/3vbE09y7FdFn3OC7Q6ge5lNWS08NDNIDqCqApq+g/bRXG8PcojlEqKcR2bUHXnNi8rOsbq04qTYcojB8AFdXYREIlMpakN1DNzLEhdsmCo/WoqfiX/MoLFkTPJLdRZsVMK4lmHbfTIA+bo6NAjF1aCeitRRLdXZk7UD+YW2pF/K6+Xgr24eMIdyzBfv7exBqFeVqNOp82EhuT0ECFEpq5sCGHgMW4QHPs5AJqInvlqQ3sarzpG0w0Tkv+SGCIYfg0DozJmnDL5Ob8JqYa2p+cLSBicWtt9KR9xHXoEMeYIkoLYPLfJQWfjVxKVJXxcYFpC8pAc7FP0DgcJm/OIQxwgpqgeg5kpHiXA8iw2gaz1OG+DQRiPRNB3dIbPGJz5KzNUYjpOsugRBpFMLzI99IIs5L/konNkf8o7Bq1IjF2ikUNgZp71JagokwbaCAQ4WlS61BwfL+gehQNcXgpL2U06TTL3mhi1vbeYoYsIqEtbaXD1leBfF4rdc8JrPPkwBEfEzzKitgzQj1QKv+O2sQ7vBEjhEK823Du7bBzGO12kCenbr7eAl0RC+/toH+gYB3NJAXxo8yZLv6Yib1TlLhiBiaiPe6tHLVRalGqHSD5UOje82zwvV9B4fg9LSagnafwUj2jH3ulhTcY5GI+RRrrEwqesvilJ/QAgPg2Vu+SUea692747vWpl9sZczducQOLD9dPSLdnN9TJeIXJgkdpwlRZkH7B0U4keHqBjZ8m0SiMRBbj55hAT6o0FKGcMwdwrpNlgDAK55NN7FQQYG1fw4+4XOx3I3Bl9pt9iOAz9vRI//qdLnm7N/BKzLmMbOl90gzVJe1o5Zx06qUv04qGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01HNEmuvoMu9LaYeZ4CCXM4n",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício do produto não sanado no prazo substituição por outro da mesma espécie restituição abatimento do preço",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 174,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 174,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 155,
+   "output_tokens_details": {
+    "thinking_tokens": 45
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

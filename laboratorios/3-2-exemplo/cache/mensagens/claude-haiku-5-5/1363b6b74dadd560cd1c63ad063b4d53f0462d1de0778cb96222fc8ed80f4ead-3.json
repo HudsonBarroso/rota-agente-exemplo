@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T23:06:22Z",
+ "segundos": 1.752,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxfqgogVk3CL3Nb3hMyf",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS7wcKEAgUGAI4AUIIdGhpbmtpbmcSDAZijvxbieNusnr2URoMmWLZTREupS6bsxa4IjDHyAmo9aZBWjlAoKL68BKL9Z2SOZHPWdOqTq5T+BEdycsCt1bihkYa2ILM0wn0PYsqjAfWuaa+8pb0XaKj/3tVaM2pTSDYjc1OOOWMcG+Jt0MvD3RwCEOjOUHJXvw1TuCXnKVdMdXsLA6BNRC67Uh8mvO+Mq77U9fEfGST/MiOyK7x1WVAseA3ecmValARCUCgMhK1qjnp9eIrZXGXcOh6v7QUflyM+pX0jexhtZssITf5Sa7GAyhu/BMAV+tZsUBqbf21lUiTTUzdObHoMuaySNJQS/PxbigYTXAPKsMalIvniZCKIvMYhUwL6IILax0elZuVLk6fI7piKStLWFWUQuApiprzq3Dc/MoiyjHw3bKdUMN18paLNIscdV5EKPZIOuxOAjBjEeV+CU7n+fZgZyd9OTeyvPmCKCC201aB7bQ6dTbhWW60L6piBbvgrAU3qY5ITuZKDH6pgxOFDLgsogQvRZpi4B0KEUInFaiE6xG8fTc+NoJuOM5AtrJKHLU5/XZsgHDZWS9nAMLZ9vOzfRn5N1AaVpSinNXB5s9aiW71KqeC4A6QwG6Ht1mrx2Wciv3+8XOPeym17BFznzUbvJyE4EsH/rdMXkK1/7U7ooiw7M6nn0NPJ6Y0FD4+BopTqIM1+oPT+D9RXa1HY6GfsyZSj+4dYrrUp12VmXtge/UHrMC0UBeqW7G9pr7XG1y/52pijysn8uV1pdxXPvVplIsaiEXsFcwxwiksMBrr3YmOUZwIDkgIm1unIpeiFYMcMdQtx0FQZTffCdtRx5QmOZYwQIcr+1Qp04gwIQoFGv4XzTF54rSWZe+XCR1UAaFdkSFYlRJxVEZBPpDHq2cPARqO0nG3WdveFjAi5sYw6NK3v8+18gXHhNNfHoU2qb7tAqypxDg8CY2IMECFKh3HrXvtdYB/HU6gSnneJwgyrn6WtNWllBflynOIlvAhLCOa8BBOG6vr/GVcj87OS8S669WzcZXOtpGTJTLWiff3VNFXgJKcufNg9jwQcKMM3B8U0OgWHLFM3AyhQOeLtJjCt1Kg5usAKecjB/niVURXu8FHyXSB6FTztH6oenVSP6YkorlkL20I9/q98QRw01XwiXTcK3hPl2nqh12XCiffjigNtx68hd1X+MvmYZp9m0Q+JdZW0IE5HMtEGHOVWpDPMuj71E9o1Zvh+hMjiwXsQJ5xm+Tit6W1iAhyDX8r0bMtk/HKzFNxLqxR92/gMms1ugKEIhB6Ko9QpxGlZMFsrTg3MUwdedPbCDhW5zo1rBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01MzTwEWpR7N132GjmP3XfLs",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "orçamento prestação de serviços validade vinculação do fornecedor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2046,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 237,
+   "output_tokens_details": {
+    "thinking_tokens": 140
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

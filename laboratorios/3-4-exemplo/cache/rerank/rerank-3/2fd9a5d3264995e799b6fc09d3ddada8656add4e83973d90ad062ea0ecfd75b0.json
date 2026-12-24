@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "acordo ou transação com o titular para encerrar reclamação ou evitar sanção",
+ "ids": [
+  "lgpd-art-018-p01",
+  "cdc-art-107-p01",
+  "lgpd-art-052-p03",
+  "cdc-art-091-p01",
+  "cdc-art-104c-p01",
+  "lgpd-art-035-p02",
+  "cdc-art-104a-p02",
+  "lgpd-art-054-p01",
+  "cdc-art-033-p01",
+  "cdc-art-113-p01",
+  "cdc-art-004-p02",
+  "cdc-art-104a-p01",
+  "lgpd-art-033-p01",
+  "cdc-art-042-p01",
+  "lgpd-art-006-p01",
+  "cdc-art-112-p01",
+  "cdc-art-054g-p01",
+  "lgpd-art-052-p02",
+  "lgpd-art-055j-p01",
+  "lgpd-art-055j-p05"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.5144867300987244,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5129300951957703,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.50099778175354,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.44451576471328735,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3920978903770447,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3892397880554199,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.36922112107276917,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3689529299736023,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.36804237961769104,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.36632344126701355,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3189404308795929,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3167761564254761,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.31010758876800537,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.30869314074516296,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3072344660758972,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3068804442882538,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.30231139063835144,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.26755937933921814,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.2564062476158142,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2533690631389618,
+   "index": 8
+  }
+ ],
+ "tokens": 5256,
+ "segundos": 20.47,
+ "quando": "2026-12-16T00:08:13Z"
+}

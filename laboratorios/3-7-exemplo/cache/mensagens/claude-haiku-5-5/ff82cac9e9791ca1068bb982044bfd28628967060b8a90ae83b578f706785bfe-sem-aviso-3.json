@@ -1,0 +1,53 @@
+{
+ "quando": "2026-12-22T22:58:04Z",
+ "segundos": 1.54,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbJA6UAEeGMTmDWAZGt",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSrwcKEAgkGAI4AUIIdGhpbmtpbmcSDCWMP3G5cQ87WnEEMRoMfUyOEQbPsSPI/aMyIjA6R4MwtlocjNc0JNXIDHHSo//vsi5O+mpTzFFUmNeFNdcM4Y/hAJTrCIpe5UlwghsqzAaSsKgxmtjcz2RgJN0n94VduPFZwgef8ff/nGJ93GdzAZ5oFo0DXShSBNieSKtIYg/n7QKoOnW2ny9HRB1UKGu8j4+2xeYEaV3dwmDRCLNBr+0aXqBTO5LiwlWRkN46ot19Z4xlS/UljJQp5lYQdPvemd8zyhiGhdJWZZxhIxcXtYDwMIjWU/+5PY4TzvfLWnDEh1U0Kx+iXKfjDFwzmtImZSjpaE1NGtZa7GJXUdc3i/OMQeOdnI9pFD82OnQE42u+w5OktgkxHTgarukU1MWSyplObX8snVYBQrh9888CHBbPuBOS767qXxDTtJqeT46TPnh3U45PdCq1v4w8cOtrfNeSRBVmFCJYr07wWudKGQJ4m2NLI4iXrxfLnvqaZRemS3vGp9wRMu585JJ1X1ZvBL7/5LiijYzPmbFQWqRBTiEC6UDSdMxemylz2dDX4lTBL1HfwxGugAHxjKzHYt/X6K1QsvMTWLG0uuBoC2+Me/jluDm5k+1Fo9BSrcUX6jK4sHeiSTjc5f26bEQvwBboRusa6+YiAdnXTRr4RQ6a76idxrheN3S0jeqVWtTWeTSX9J7IoVjx0+sdL0we0LMJXZucSR8mRlX2X2X9cUecLwKZ+/8CuPsUsEA6x5eIW/9Mpgh2gaVyuSg6wp177rUEVTT8hHmAXsqwn0HwoX3jKyOVDRbde0ahphaiEEldGZZPLTXbi8n6B2KGnKXVcWHMHLXLMFXgM0+G4UdxPumPhT8Iycb4/wbZUR8hWrqAjzx7noL9h5IfrLJn/zEve3POt7LMZlP6q2YOitVTjMSrJNn2I1VC2cu1aWUDnQft5cC3dTwweNC9aFvUTP6RnAddSwBGZFnsCRmy6axE+6uKoLlIhHBAxBlYmIFki3EtHCO9CrOLn0lX6cGd9ApfEZpKQgzzpcc48HVdKvJIrRKP4QDlqQD0YSwrQfLKx4EdPEIWWgtolZFmTWnKOu+ct/HvfaNdM0RjXyl9rN3gg8OwGtGbUra/PaojWSs+pDxF6dPiAoGIdi+u/Q6HSbcvCg7xo+UD50BFxfF5N5r+H9pxE1qJLzBkvMce46q2K8sCcDm5dLHloZ+HrP6wUSgp66S0Vb+fSfhwY8SVv/JyGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_011wETZP2C1ZumA1osNBcULE",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-03",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4911,
+   "cache_read_input_tokens": 2401,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4911,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 187,
+   "output_tokens_details": {
+    "thinking_tokens": 78
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

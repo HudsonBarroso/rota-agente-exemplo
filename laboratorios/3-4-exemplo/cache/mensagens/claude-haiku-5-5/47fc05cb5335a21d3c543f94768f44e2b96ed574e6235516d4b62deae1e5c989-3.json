@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-17T18:52:04Z",
+ "segundos": 1.903,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7oVXtobjMUv4NGCb7uH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSrQYKEAgkGAI4AUIIdGhpbmtpbmcSDCB/4ajPkZbHJU+8rBoMgsiZzE19JThhpD9wIjDYihAkkA3s4x2atk/9OqWmtnv2ENQTILU25ahAm4bWyyKmLnwLBVsVWTQGGtUMFzsqygVoO4pBIi89nRNVU0vHgRgrOlIwY527qz7vyJdzmNO98o/vD0334h2zFq6wpvrXPVMdAml/Lfdi10mlcVwc3Y0beCJtIyMhgedzOw22abK3fjmXchP6JMhugqrQcPKhhwM8muxAMMbN0QXCcf2UHZ7soGrdvcRfrcBdtI+0aHzq/CJ0thzaojjR8dv6W+IOAVRE2Mv7+PcShid3chNmM24KdXIwUMtJvXrxglC7o76egoIL68KPwPV10LsPTV8iQ6M9n8VliFTzAoGQBiKGaaNENNxDpjfbln3hIvc1FGngGXVYwxqIoTrIruLpKIcCB1Ax4s/l0chNaLMgoAINCVt1WKa+LU+pOnRp4IS3MX7HE3uwy8P42a0mZXxYfi9a2aXCYxdo0m8xXzJ/njUYkypyiu4snLUZW786Fk4Kwpm1udC3QzAHzhoN8G5bdO72wxjhBvGc/gWBzd2TSu9I7F/yYNmRuotv5dhGAxY8quCYGGBYzshyFlfLxLn8Pymj2mRpfl66kFZighIBDL8jYy+u9E7bsgQuWoGAoYmEXQxQQR4lVt16/B6/ZXmGj312GSoXPJAzXNcfObfMt7AkjGLYCThz7afTwyJumdHP4ANjL9HMED8Ue9tnmMPVxjMNSayqAaxSZCKOAfwmObaShStsSA17UtWKlPjS0np2rYqA+Z0WYAa4M16wzbVy2UBMyrCEuTroa8qgKH237/tvhXaPDSbv+KrbZzIikvH6QnLQ4s04nVqNKsQTQiyT57uzf/u/70ApbMcGfZ3qjConcFVj2IHcngX27Fdg/s+HkrQ4VlVIEiDcjd8v6cAj6W4hNoOg7DEPAEwi091MBIpCZlMwF2TM7Y8HkAACU3EoV7q9DKfZSZ2PMVUHnmnKyXJzcbhiFR9w57D6wdJq9zqDVrBWBqRIvJLZ1Rx8aquFDyOgiRcItrbxSSLjZyMYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01UVRHLdJXJCdXuHPtTMvQCL",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "devolução de caução prazo dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01HqAxegDjxigMzRP7p6f7Ns",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "condomínio aluguel salão de festas caução",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 129,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 129,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 223,
+   "output_tokens_details": {
+    "thinking_tokens": 53
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

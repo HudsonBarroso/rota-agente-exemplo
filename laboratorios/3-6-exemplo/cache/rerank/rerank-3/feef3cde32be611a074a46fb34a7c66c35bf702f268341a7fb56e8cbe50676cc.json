@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "cobrança de valor adicional ao consumidor sem informação prévia e expressa",
+ "ids": [
+  "cdc-art-052-p01",
+  "cdc-art-039-p01",
+  "cdc-art-042-p01",
+  "cdc-art-040-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-071-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-039-p02",
+  "cdc-art-054g-p01",
+  "cdc-art-020-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054b-p02",
+  "lgpd-art-033-p02",
+  "cdc-art-051-p02",
+  "cdc-art-041-p01",
+  "cdc-art-046-p01",
+  "lgpd-art-013-p01",
+  "cdc-art-079-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6304705142974854,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6115439534187317,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5991226434707642,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5709834694862366,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5480152368545532,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.5028673410415649,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4932646155357361,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4683452248573303,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4660625755786896,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4621357023715973,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.43668559193611145,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.43579891324043274,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.42087113857269287,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.409281849861145,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3891090750694275,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3724009394645691,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.34768036007881165,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3371566832065582,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2518550157546997,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.24746423959732056,
+   "index": 18
+  }
+ ],
+ "tokens": 4761,
+ "segundos": 20.947,
+ "quando": "2026-12-22T18:59:35Z"
+}

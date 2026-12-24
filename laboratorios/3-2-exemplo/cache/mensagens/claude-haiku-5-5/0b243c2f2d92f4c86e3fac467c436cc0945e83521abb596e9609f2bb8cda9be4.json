@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T23:23:53Z",
+ "segundos": 1.537,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxhBAwkDVpKLS2wgeNKQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQShAYKEAgUGAI4AUIIdGhpbmtpbmcSDPz8JLGUFoGp+yAggRoMxSD8MRIi1CZnWJ8fIjDV6zWug/lT7rRTRxrMAl6CdFLKspc4maLuQLeMRU+19keuEyJRdab0r35KWMJlvB0qoQVTHjU+8MYTVjOBiyjjuh5++rphbhZwdUGdMFCdr+ftWiQ9UZCPHotidaiglkaJE7eFRU4fGqdPJ8frk7CwRbc8HFrJyGpI11m9uyhiy8WjG1E6k7owC2Ss5xysYxwKYROuhyD9PewIFBZfcalRyAAWmtY4frVk+gYKWhqypAm+8S4UjfQ4U6K20jX3zOIg9YmgocAJHhUKOpNjTXCuI4+L2odu7dLUQhMQSZ1Divi41hbF+DuA4chVJgVXPLgiyceG7PVvnbqXHa/FwtXJmpeHzS7l1OgDiWp/mTtLzX/lK28N8XlJQImDuc2a/IsvzdC2yef/MViSN+o5FBcbbIQXcCAwMEGxwC1/qELva7QJxIfiKYuSN7QMbMNR39UpfbEyNDwoRyGV4qYjqaCWBesS8katffMfa0GIty9VJJiPaO2Sz8B8whWhUoO4U8cRiqXbeHctnjdBkYUxHqwivJ1mKg7cZOnOYm2haTJrks15AmPxjryD2tuIgv2QqgpE+aI+wGMBrz6Mn7SyCvNUj/VddSnMPRkgi1uZA0lbYwGHb6P8jk5qDu+Ko2Ebkmv6pAXJEuQGmwq1tROcmjcN7W1AF+RocBlK39qQlqnKEtbPMd2DNULoLBDCXmile0ZCISNi1ePNYfx7Wva2rtDMjvTXMvse2q234k65ssdeGKkBfM8RNrCXreQNwgvHc/cUQ5LO3c0NLDRVkNfhzZYozQTNYMXaOVw+GUGLwlbHco5SwBXHAMUH8JyXwfeY1b7kHq16y6vRaOij3AmNLMcicaXkjaOo2538egZOK0O0GfYSY7kKm0sFmhwyfGXJvYCQaW4IaX1Xti6iSqG7ic9j/tLfqgRRBQfxK0VHWcDoDMmgOERK5ZVib8DcikMZBf+YUh5kGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01QNxNeQHedX2fu9kN2ucu1p",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "portabilidade de número de telefone celular prazo operadora",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2004,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 139,
+   "output_tokens_details": {
+    "thinking_tokens": 46
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

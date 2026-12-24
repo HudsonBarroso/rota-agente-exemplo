@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:31:46Z",
+ "segundos": 1.452,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKZhxgLhdg66dZvnPhe",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSuwYKEAgkGAI4AUIIdGhpbmtpbmcSDO0muxsBEiCzWMZxuBoMrZeHcb391QtCsY8xIjDGNPCMBuS3UktZ7wLrXDKmUMZLJuZQSlwvi7Vd09dXgFVDKfMfKAYI0chkxd49smMq2AVShWEcAaf0ftWNY92wpMYVYtVIWakVCcvyF37CNKJqL3o2mEKFxYxbBDQPRBChut5VPJtBQMi1vVCOhRxZjIe7ggW7g2z3BL1zRkruP79uwBNo08OmG0WfhXQgf3PTbjksFEcb16t+eqR5yccuMVU6wsnSzA72Yij2TBKSuR3OuRTxmZC5khd3TSENKPU8jkB9Kg6tCQxk2W+/RryBAkL1dtVCWtSJc2eQKUwL2WBsQKtGAt7CrIQ9whJ76X8vNxdzWgKZCaFYR1bs7U2FVCWz7Xx355Ba9AY4A/UR8i6kFrQNPWboRpSj5QgMR81muweNS95BJT1gcaVzftDwPnMYDc1L+nTHznTBPBLHR58ZH8S8olXk5KSHsZthsh/dFO41X+graZpOGA6ENNW9dpuAYvrc8snbkmSKm27B1PLHMRDnr3Drqr1kKKcuGSLNJ/YW1NO4i3XmWvWzpUmMEBTRp61yOO7ViDrbgLyiNInaw9jcBfzff3xIRtA2arg3j11KfCfe6rxtHnWdsNTPBIXIlu17RPI0L+sv7pf1NvTPxydqH9EtgfmuITMM7PHJn+6RJCng1OA/BJqdXd5D/GpyZAC4OcRqtecpX0MgxY/qmsfj+AtcCEIU8IeSyFOi5k37PELJvK99q/Wwz8xDzKcRxxic+w5BHqs/4hlviS7BS9uy/hOQM1WVk4f2B+6bP1+juq/k4RkPhyB4QfBI1Yra0ybm3McrSufnDf6ipEesh2fH7BiI6t0t6aI4b9PpyF0mOSu80l6nSuw3glZr/dOJ11rVkcDU3yBiE9H/6Itl6jkJXCXaEQ8L4D8rmtnAOBUGPdAxkWuWciuiK7kATBE7ZukHx14MYY/Fw1b6sXB45AFWUiXEPzfqxub6UYSGyUfCZdZXbat0IHYRvUxXkIQBXOJtK8BptS6z1qY6h3e/7v47TsnoPQvkIGAIaCXFvAAWaZ/RoIt/VhgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01XsCHa4M61AhGc52HtjLuZc",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "eliminação de dados pessoais a pedido do titular, compartilhamento com outros controladores",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Wbr4jkiW7TtPTkvQxn933V",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direitos do titular gratuidade requisição de informações e formato do atendimento",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 167,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 167,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 262,
+   "output_tokens_details": {
+    "thinking_tokens": 62
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

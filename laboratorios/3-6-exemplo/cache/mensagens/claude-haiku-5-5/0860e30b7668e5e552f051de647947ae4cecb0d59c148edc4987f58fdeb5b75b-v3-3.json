@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T19:11:32Z",
+ "segundos": 2.278,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHJ29quhPN5RGRY2TUNL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSqAgKEAgkGAI4AUIIdGhpbmtpbmcSDLpVJ5fWzeulW4TO/RoML7M5sqyCcxVQ/hB0IjA2drQ8irAglTnTHsk3Xan+s+fpWbofpjPWo7dOeZC/bQTyITr4NyKVztnsDXo8jV8qxQcJ+3kfSnD9pWUYbiNWqFQEmkZJ+VZPUM1S4BPk4FgdqRaZRMpXOCGUef0ybZNlmuY+xlzORSv+V8wMvs1aZPSewUxYmjwuFfvNGS2zEIr21zNfkM4t7aLFp7VWtLvK32IU2SB9E5u/4bmf3u1FUaEQOVS3wE2E8/KJFBM5dStR97h2nuDfWuDniEb94skNsiuySHaot8kzX6q/lkn08ULJOIKW55F6E2IdBhNOfhpY5LKjpOoyMRwtRZj3XFrbUyMd5OBfxeLByUdFMz5Gfk9XH82Rn4w2jzPEPhinmppsebVg7eXDx6Y7fQlG4ny/VMI1j4sGx/FSWj4FMg84qt4SGmJI3rhBPYV/dVKcj9x3aiEECU0GfyTGV7jWNi3y3INsarAzyzXAXSmr6Z6ev2ABOIMP4eKWPZrZ3JHwaXuY9jZWucM3MSksmSvSoD7ek7/z6LmkTS8XyQBTONaAhG/RvyKZpjc6jgdI+s9c9RnW13dWfIXfYU8xaMH495rfXj2FfTtvJ4MPVw28CIZQi0rTets4fmnySwKdvVB5M6q83ojZBrY79scNI0Y8cfPJYkEH0FaNtWwBmWQ0ZAkDYYOscbZcI6Dg2SP789u+FBJgmrTRXT+BH2nIvUlDl1U2uOUrQu8rDA7dDDUAb6sCCWaGUuBYs4xTkWwzKqI4NtGbCSrFcXqEsFulWErcXVGlGnb/5Y6a978lmrBuMhs5sWeNlArSocBNsD9+FVabkH9dmgFqOUQ8zoaFI3AVxgdf5OQ6HTSE9f5ssvFZBFuiuKsVyWjppOosoAT2/Yt1Pi6ks5dQMjG5kXhLJexkFA8jA/sdQvCi1BZxqypwdmuWl6HR05vHbdpgvk294dO2GMgwPEPqGoB/p6m8QZYEEx5vQTtFlC26gZ9imL1SP8KLCo84SppHroEDDolPd71eqshFnHPkHqMJgll7mkfSUq/mfyXTbq1lUE7zAQ2HRXj9W3jUJAgAOrReQs5h2e37DumNr7lsxLT52t+Qfzj1M5aM4AH2FN0Ofi0zOuzTsOnkLJfD1bMhmS7Z0Mp/lYFQfimKs2Xj+lnN5jzhqWyfFW/1zJuMgAqFd1BkkxE/AFTPbqiBBfOHqESV8q1sCREqRpi3NcctT2D2OA7bQnSeDsdVSUzlONKMFr8IWhJk21JNraIhES/07krhoV/+WMfAjkYvd7I6fS3G/8IsDL0DDbGR0NE4RCYkkP5Ee+hVqBoY8dBF1w8CRtO3rv4HZYbYOztNAyq8x0HEjle3moIht1Tl74iLMTEXeRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BTcUM1VccZEWZEntqHq5MX",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente recebeu e-mail de outra empresa citando dados da compra feita na nossa empresa, o que indica possível incidente com dado pessoal do próprio cliente. Ele afirma que vai pedir indenização.",
+     "motivo": "Incidente com dado pessoal do cliente, em que a comunicação do incidente (LGPD, art. 48) e um possível pedido de reparação de dano (LGPD, art. 42) exigem análise de uma pessoa do jurídico."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5511,
+   "cache_read_input_tokens": 2882,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5511,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 349,
+   "output_tokens_details": {
+    "thinking_tokens": 116
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

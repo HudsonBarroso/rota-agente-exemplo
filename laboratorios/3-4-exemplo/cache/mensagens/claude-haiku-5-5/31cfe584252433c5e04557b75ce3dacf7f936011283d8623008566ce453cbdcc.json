@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-16T00:03:22Z",
+ "segundos": 2.171,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci4RcUX2izyDFzmb1u3qt",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS7gcKEAgkGAI4AUIIdGhpbmtpbmcSDH61cUvNBJdJxgwpsRoMefzK68vK/a3UE7pWIjC9Utnky8hvPRCO2qnAAH6vUbYP0qHOV+zH4B2bcXyyalg3D7fW2uFdDDb2UU6q6uYqiwd/SYJACzyugYqM1l/+uWdC5YK0RYal+bD3BXxQjlsvc6rtERnTslkz/Fe1MD4t5P5fLq+qt+vrT1tcCQtQUJRhplU8v/wMaKo2unyvUh10csiwiKIXUaSJDEmVHZ6+FPapCwQeIUzPQCfJFNX4nx2NTka8WV+MKv9Lay1dDxwj6P1bJ57v06ervLXiWd94WQMQV98XMDUQlqlpyXDxdPSpM76jr8mlkhDZROE8xdrQbQ6FB7inSpokQjmnzGVD9GVC+yrL9nKhGc/511d+7ZLrMhDORCcjCD8rzoNd+/doSyXeJVBifmdXxu90uTc1nsc/uDYNv8WoApgiKWhEz43pyRykyhtDY6vYc9eZamVBKUgzwwO6tsVaxFb6wQdyZ3pHoP7l5+XQhbePSTAqqegQCYK+NI0ce/Wb12nbELYJEAY5JWXuYPU58EFLzwYuKhrnfBEMFIwOBCBICBajVILM33ZWJyLKsgk7S8ZIWABIg69QVVaeSsliFmy8slAUUClhbC1RFTQmWtXjOANBV+uWAkMeezIwACnQ4vHWByiKmEay8M7eTaWLt48TdEuycllSQpPsgdIi8EpmyFPAByv4tJ/Z3gaCdytyY1TCZis8rd3x3BBiuhVtFfHrM9b2duoUb7G5VQ0Ya3FvIUR4ekYWwAsb59GSodx1JHaRFrcsNMrSGrlXFa0T+c3MrUxMLJ9lKWLUvEASZeFEZQnwTCl5kOkjL7/RMyHNT/xPmSOykjWJIbzUdtFSGbRluAY7spFoaElNboLln0o3Z9gGgplUTUZnA+UNFqpAZWDe6HMVM5h/AFvga4WmzmmeFoL3JgPVAJfnxHgRPY+7q1Hgm+vlrJI/ml36CfdfI0ozs83Q32mL8HpkKtCQ7h7UplXdWS3bvmGbIvlMjYrt8dz97Uo6j8jBnHjjam2Ean+aSUMVhfGzwXTuIV3E6Gd8ZiKclMe89WaFEgMyWkxwxx6d1UEF3/1eRRnso2cIWFhSLCgdUxROVr7AYItApTdt8XHcHjiiFQLIZl8sUoF98iYVGEhwIIxhE/dYYMnF9Y1yl7jAMS2BmSuP7CLl6toUaBPOIVRJ8rokFrOGtK3TXdbL9AMAM71iaHE1nALt1vN0BG9BmK3gDbBWEsuqhREq9e2v4r33haA5WwQdAAUNSPIJtjtfPZifFD+nlzC7xPdXa62r0hL8rQLKvBeumga0GAE="
+   },
+   {
+    "type": "text",
+    "text": "Sim, o prazo está aberto. O art. 49 do CDC dá 7 dias para desistir de compras feitas fora do estabelecimento, especialmente por telefone, contados da assinatura ou do recebimento do produto [cdc-art-049-p01]. A contagem começa na entrega, e não no pedido feito em 2026-12-03. Contando a partir da entrega em 2026-12-08, o último dia é 2026-12-15, e hoje (2026-12-12) restam 3 dias [cdc-art-049-p01]. A contagem usa dias corridos e não considera feriados ou suspensões. Se a equipe quiser confirmar a contagem antes de responder ao cliente, deve passar o caso ao jurídico."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2953,
+   "cache_read_input_tokens": 2376,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2953,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 339,
+   "output_tokens_details": {
+    "thinking_tokens": 89
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

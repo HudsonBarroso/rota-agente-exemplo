@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Em que hipóteses pode ocorrer o tratamento de dados pessoais sensíveis?",
+ "ids": [
+  "lgpd-art-011-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-010-p01",
+  "lgpd-art-046-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-007-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-006-p02",
+  "lgpd-art-044-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-023-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-038-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-049-p01",
+  "lgpd-art-047-p01",
+  "lgpd-art-012-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.940713107585907,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8854442238807678,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.8196799755096436,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7774496674537659,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.7696294188499451,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.7394339442253113,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.6731082201004028,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.6433911323547363,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.6339439153671265,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.6247991919517517,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6115947365760803,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.6015544533729553,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5509835481643677,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.5451748967170715,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5206658840179443,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4977193772792816,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.47464391589164734,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.451394259929657,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.44260847568511963,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.28557899594306946,
+   "index": 17
+  }
+ ],
+ "tokens": 5541,
+ "segundos": 0.395,
+ "quando": "2026-12-11T15:20:59Z"
+}

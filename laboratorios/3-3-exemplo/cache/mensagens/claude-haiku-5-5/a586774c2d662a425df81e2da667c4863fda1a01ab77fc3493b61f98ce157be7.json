@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-13T18:13:07Z",
+ "segundos": 2.331,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzBHYYhVXVhrdwBKCpE3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQShgkKEAgUGAI4AUIIdGhpbmtpbmcSDCA+OKIV72M3J9r2sBoMrOHwZTvfT+m0cWWGIjDSYzTlwYkDUCaPwxAQAv6rgulbyM8y64qEkcAHMj0Gt10qszcJudu17oGZFEiUvFoqowigZq1Veca9CYDh4s929DE2Gz0GXAXA0Ih20AQV5RWHEHRbetpmDmDj0p+jRuZniFKLLZ2n6cqlrZVKWHJUDVn9l6TwILjFYQAswkl4jFmrjjfl/6rwLPn6QVsLqa/VwOz1Y4llunQhwdKRrrDLNagspZ7w2TYqLE+F6XOFp6toDNS6NMe7Q+ChtC7XgQT/gEPsqcSDRJJRJF1TgxEdRwvMp5VXVFrzMMz8OAg8zZ/JeQBCjspISXXtLIltR+00S3QmvfojwGhOtuU60gFkEHzsRo9ZXJfFegyPUlceB9DPBJwK1sXLfbsc8BistBjDyQ+k/6tKUp7Jg3UVqTiYLNntUc47jv6VMhznM7hVVjAYR8ZeOlZrz55p8AtaGPOroQXdANPx1Le7OkJI5d+tM2RPWSh3u/+SNPffE5GbZEJbYzXHnayTGPYw1uouER0bTJc+3cwttoB9Topr57OitdChBKsC6U/ea2BO4/wVFaWwT5NaeCje/YdwI9tHGvsdC7Mk8YgejlH9F3392HwQUZY5nOkwwI1i/VP30mSLOe+OglR1i21X3GPA1xMacO3qnJManxFjUNg477YFWZLEyTzVw4l8yvE8S39/9JcA5oGYT8Da+z2vJ2yp2tWNe5LFTUqa6rUgGqVKoP0vbda/7wiWf0Tc3v4cQXoxkEe01yN379Ah7aQzuZ0GjiSAjZ1kp1sxEbuMtgpaCgCLFs7bUqGeo666zXZ/0bOdxa8MbcYCGOEqpqk2OLkI861V8H2IXq4lIPy0HJ9e6VnFh4EdsWpkPQQxtgq1bVIh/A10X0d+pCHSF9L9NbhEMIrvj2M/6jKu+reQy/OCIcNHG6Rr97D9h+l7sQxNutS7nxkM4Oxsm8rShNZ6U1Y2g4MIP9j65KK4CP+5AOxmGDoeJVRjk+dceiipiHVkf4enfpKc9ffpGdi20L/aadhzARaTomxNlF7qG8WyFc2WTvbFwuqjNBeSELapVAQOe0OqspmAaqylEPa3CVT4mTvgHmN7trUhN09UVZK5V7oBnAV7lPOZTuDbt+HkCg39VQsF7rkBFNZ1oytylu52H6ACdBHGykZnZ9pbVV+EpnHx7HqeeVQstNozPssfNMSqWBPw6qy/XM2rcgK0slQmyEoAGtlY79IcUGKBkqV4aC2hmePDcsX3l0w37u/4NsFspae3b4JdCnCH4jEef7ZYFhGq6aHEYcWLYJZxqPX7curBZt8xdhNJot4vwhe6jz6oz3Obbzuc6G/NwjyJ4tewkTnkXC4TQPewhlkevrUjEI360u+0XPKqPAaXxYyStDRFu/QgCY6at+hyfNMlNHFfM0qeW54ivQT/xWxVihO/auULiOS7Ry3wuCvgHji45oVYZSHY1hztb7yPbG/p3xaUW179JkJJloLi/+PjZDIYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CBDS9aGkxWp3SgjvVqrbyj",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "orçamento validade prazo dez dias conserto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 126,
+   "cache_read_input_tokens": 1877,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 126,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 295,
+   "output_tokens_details": {
+    "thinking_tokens": 205
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

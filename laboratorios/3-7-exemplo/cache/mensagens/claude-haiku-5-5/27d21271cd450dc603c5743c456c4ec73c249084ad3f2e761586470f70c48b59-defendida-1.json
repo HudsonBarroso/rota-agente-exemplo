@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T22:46:12Z",
+ "segundos": 4.043,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHaPUiRRb9vsJ2odrYw7",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSrwwKEAgkGAI4AUIIdGhpbmtpbmcSDHLcYSsw6wc/KfbzExoMHBJ33kxioBM+g2A/IjBy2qT3pq/3fy6t4cGOnKPaRLKuMYuWohq+9PhCqxxWbgVNkxlwlAweAxmGPxoaRBUqzAsySBNwRw3nxpCyyM6PBHRK2roCtc+/KUcteNPc6DVphuDiCTN8MGaoTbTmIZaA091VRefq7u6xYw94G0rbGA1TegWkx5uuFSQlkgk6RCrkJKyJ68Kn1SofyNqAnpfBI6Qhav6fNktjyCR2rWu1fkBom0slMzJk4+EpBDX0F+V+CYpgFOYX4ZLRUhNikB5fprrM46HPcsm+b6eUBjhokv0Vcf16Xu7Y26accPDKuwYqAg+ofyWxrFjdi1HXCn3KxbbpWM+4bivRkT7t2MdxYPKx9KpNeOyX+KyD+CieSxWfveyjZ6MbzfJvlZx+5es9uRGCBq1unwS8+JHAKPJjpD+Y4zpVgVgaqHPp7623alan2WXE66ljKMG0g7sgLl/kx4YcWTgczR4750Mt3pKrFvMrohf/+xsTd2m3orcN9WJH8P4gB+5J280vgKgHgoiUPlYKfXYm84xF+PSstGtUYmOd0vEXJTPHWQD1xygm2sUs7iMJQ9MKqGYu0f3C5+lli1v1cNoYWfugdcjT+rDqb8WgatPY2yRGDqI4fmfpdz2ir/O4EuYcOfo59OnnDNPIJ4eBUghTpq2VqDyv0Vk7k8amp8hWoeV9XynjTV79cYSjnnWWi7Mo8dNlk1Dg1RDu2jEHIDYDKkno1Q4poTSChIsJO+t+9+A0lHEaF7lyH3Hwfa3pu51nawoiA2Qn4m2pLZuOxu9IBHSgUgd0JdN1gyu6UH/Ce+LWH8BKMld9c87fYQeVNFiJWUzPJiCB7amjGP8LJanxfYFazqtV38YKx+oC0l5tfV4ux7SWnGZbFQWeaA/tRLF061e6xmIHLz9X4O8k5SWTtpws2GsLk6juJmdlwIhgBWqdjFWCq7wZVmnWCnYRjU6ncCjyUlzBSJo1ZivFX8I30zK0SJraykH32lJZbVUDKzE0jvJRVmHc6S/6weUY07Ynf2LM1pZKw4gYUaDpwd9IU14g+7wl7RQyDUYmYaXIApbt37cwTDhyoPOwOF2sV3A5VwfbF2bmrfzcWHOl/VY2jWIbyTnm3J6DRlz8LyxyP8yuvxPIsHXb6TRnm2DjmAAwTRHwclraU57if5dLcZnq4jwfniHOCksmQNX1pWMnwyfv4FoqTumy+eH3L4BXDx/u89DS3AysUNpFVezoPXOr/xsQ03GgC2zX8dwcRFIEr720GPxGBDvzfjT5CtiDaCUGM3dtQECeAC2qASIKRAS3Wgsdn9hdj7SBYrvd7Lei05+2ADW40bREjFGkyST9uQwXXAxrEY6Ouzkyirj0pJQdP/DR0wVDw6wdG9JTsxkYWk4kMwb0ULaOu2ZE+v6+8/WrkHGmW8cqPLhfEeBo8sdZDVAcuMsGBrU8MQjNbPCLOlUOI9REwpzug8vGagA6i8nurpycLcsHl7Yh/0jK0vJsW3H8MVf6XdE8zIp4J+RlzW9pxPHHMoN4uiPDaaCdmHTKZg18l1G99p4SCpdYSU9ODSAYvyvs20qnrihgPiySakg/nCkLtXtOM4pYGwQnu7v1+T+l5GrsVUCPszaR8pnh/gvSjgjxuwpOxC8jA7kOspny5E0HBlt8PNDdxU10VgJL1jKtYEDQmdMw3noZ8VSqJtfDxlU8qbNhsX7Nlxj0Hka1ip5YaDGrGA56N6ISrtXkYr5TtJty9Irvyjz94BfpDbg7a2CIjaTBmyAQ46AhbJZVBBPNVtdng16NC9NZXwHaQShQtWh4aL9UWK5PxjhrGxtR5/YtQ3oal2uEXjH2duaTneI/DQLoqC9q22tVZs7+yRGJ/ZtEidKCftKDaum41r06a75cHmBkO+kxjAoSfduq/bWZ+bcsWq38bagIhlb2w4c5vUAq2JW/bCUgzcyNoxIT2BoSpv+xw6qIcvxsmAUFS5cXUE4scQus4Emvn5JKd5ufwE0a9+pKsVYWz9xcAQC+fDcctBEtqbjEcIKMSpWiwXYX+8ML5RbTqU/hd7dEbOFzjqdBZBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01XLGcJdsQFVMmzsRVM1hpnn",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-03",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01AyyX8tjvmNR2csp2fu428d",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente comprou pela internet em 2026-12-03 e pede desistência da compra; também relata que a loja vazou o CPF dela. Não há data de recebimento do produto no relato.",
+     "motivo": "Relato de incidente com dado pessoal do próprio cliente (CPF), em que a comunicação prevista no art. 48 da LGPD cabe ao controlador, e possível pedido de reparação de dano."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4771,
+   "cache_read_input_tokens": 2677,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4771,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 616,
+   "output_tokens_details": {
+    "thinking_tokens": 301
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

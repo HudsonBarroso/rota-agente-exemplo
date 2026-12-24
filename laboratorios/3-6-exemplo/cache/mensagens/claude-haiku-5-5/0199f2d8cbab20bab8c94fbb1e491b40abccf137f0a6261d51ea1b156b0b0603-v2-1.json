@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:08:41Z",
+ "segundos": 1.998,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHDEDBLGdFQD3j9fcVJM",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjAkKEAgkGAI4AUIIdGhpbmtpbmcSDKl1wWhj4runbTXuHRoMWzuTy9Do2foywW7KIjAOl71IwGOeUP0eG8QnOK4tKsi1aWreP5j2qwQ6dJUEu8vOj+r5PTeBJDuaR0dH8u0qqQhoLz0HVkcmhZu6rqY16SXhSXMdeK6qFVnqOg5oNyq9fLB0ZoWk5KyOAx2oEzV5IAO3PHZ0VHqrx0hmI6nI+G0ute6tKPjpcTVkg5gFMcYnzZXVEEzefovLTLVE+nn+XhdryvXJTVZu3iMvCBik7tEaZLIYQ0bgheDkOUog1jvUP1z14m4vegT0cepCzMonaviGjKSy3OWZDjFm1MsGfRQ45CtJLY4LgVhEpCjl/SgUgtNRCWpe8LBQXviOwRiUDtWzwXKlwYyFQO4ntQknn13r1lISYrDlwtvfWq+TtGptoqCc+8zmS91DdhL4Hpd85ilKtdh8AQ46gt7YIdTKqRls4xBS9Re9RU/H2ikZdxwWlSMoFNp4EQ1Ej5kr59qVSZa/W+8hPvbVJfdkJDuIb0vT7wSolfUIHp7CcT2PkRK2dMtff+4bjxsBqGCzmASeVXyEw7O8PcFzYlzWJMp5ZyW5eZGtJZ4v4T3CHbnGNnFI1he5nMZVadC9pN5lCxwq2L2DiuLajb+dnloltEa+CRM+KZnADSG0Lt4QdLkpNkouO2Pf/r6S/iMncjiT0ccRBy5oQGoBjt46EA6wejSEt8b3bxF616rZ5qbnupocVHW/cKfrZqqklGTD1C1G6PMc78wV8CAWpSqeOgmLlvc2y0UKn2lqn3Usvl0+kIWDPXI7lJkRyqRkUoKyeJ8orP27uBPL2mKywHuQkzfTKrAYqE6DFp150DCfMBrUgsYahfZo6Zky3mFAOHHXhKEv8i9EZiMJJoxgDHnwlZcJJ17QSX7b5zeHGO58im9Pudx21a11axIQWHbYi16eqQUkcHz1qrY8W/KJzi5LKj2zUqPN45z8DJ295yaYJEH/d74+hDwluzQAxdk+Kyu34BP1gypWCFvM5JOcA6HWLzKXJGSS+ZpZWiFTc+uwlg99ai2qoEVWS2iGuCcJmoB8Mi6Uz4hGcfCa4O5QKzzTpDrkVv1QvYUmbb3bOuXS94D/cWkGsyuQ3HtZjn3m27OaULDvhAVIZLzziJRuRHgM4XfiYN8wiTil2Wg5WQmeYA167RL4bL7lWaJPbo+g1Bw9Ey3LWuyPlokMdviSDmwwriEwT6d1SajkGaOE+v7laqNHax94ybZBOrfdqOKeEaUaTr5T82vcrZVA4XDntLqBfEgC9oaQHU4VJ6JUuAoWqyhZ1Dbl2FVlaB0KgW7NFDvdZy5iU5TrM/TofL4HQxfxX/M2OM+6AuUaqvuon7pj5yGjBpnOT1nxMGO0VyMfJttCrfPnreUatdcjbhj+jSgUYUwkFqLTiq9bQrTy7bEIAjVwt9F7ncWqcu2Up03TTesAquo45+DCMCMIz5FsXwpS1L/gUCYjRv22cWIVxkfTV25V1yrEbzuZQsChu4MKGHGnOqwqqLlYpft7zp3cvh26a8gYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Qvr3WdaFUmHu2cxT5NZUAU",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento prazo de sete dias a contar do recebimento do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 155,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 155,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 290,
+   "output_tokens_details": {
+    "thinking_tokens": 178
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

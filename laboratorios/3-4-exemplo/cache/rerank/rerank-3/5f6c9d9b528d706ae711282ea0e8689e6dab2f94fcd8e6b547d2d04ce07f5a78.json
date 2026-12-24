@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "incidente de segurança vazamento de dados comunicação à autoridade nacional e ao titular",
+ "ids": [
+  "lgpd-art-048-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-046-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-055j-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-029-p01",
+  "lgpd-art-019-p01",
+  "lgpd-art-005-p03",
+  "lgpd-art-032-p01",
+  "lgpd-art-004-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9388565421104431,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.662224292755127,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5890008807182312,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5341089367866516,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5321053862571716,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5186266303062439,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4909948706626892,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.47955071926116943,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.478838175535202,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.47729870676994324,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4713795781135559,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4517954885959625,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.44877728819847107,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4413912892341614,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.43870729207992554,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.42770007252693176,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4189746677875519,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4032095670700073,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.38714730739593506,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.369907021522522,
+   "index": 3
+  }
+ ],
+ "tokens": 4540,
+ "segundos": 21.336,
+ "quando": "2026-12-16T00:06:49Z"
+}

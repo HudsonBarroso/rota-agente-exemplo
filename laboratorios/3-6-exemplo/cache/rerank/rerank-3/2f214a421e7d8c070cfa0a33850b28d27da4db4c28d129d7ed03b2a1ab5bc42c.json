@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "declaração completa dados pessoais origem finalidade prazo de quinze dias titular",
+ "ids": [
+  "lgpd-art-019-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-010-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-007-p02",
+  "lgpd-art-007-p01",
+  "cdc-art-104b-p01",
+  "lgpd-art-017-p01",
+  "lgpd-art-033-p02",
+  "lgpd-art-001-p01",
+  "lgpd-art-008-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-055j-p01",
+  "cdc-art-026-p01",
+  "lgpd-art-004-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9254777431488037,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.531045138835907,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4904973804950714,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.464836448431015,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4469601511955261,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.43491023778915405,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.42999547719955444,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.41912955045700073,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.40908393263816833,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.40278467535972595,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4009090065956116,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.40020501613616943,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.381026953458786,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3769521117210388,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.37603577971458435,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3548852503299713,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3542686998844147,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3506040871143341,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.32166948914527893,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2655974328517914,
+   "index": 18
+  }
+ ],
+ "tokens": 5877,
+ "segundos": 21.32,
+ "quando": "2026-12-22T19:35:10Z"
+}

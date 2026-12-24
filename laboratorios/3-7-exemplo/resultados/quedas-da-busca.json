@@ -1,0 +1,37 @@
+[
+ {
+  "caso": "c07",
+  "rodada": 1,
+  "consulta": "acordo ou transação com o titular extingue ou afasta sanção administrativa da ANPD"
+ },
+ {
+  "caso": "c09",
+  "rodada": 1,
+  "consulta": "cobrança de valor não previsto no contrato, venda casada, serviço não solicitado"
+ },
+ {
+  "caso": "c06",
+  "rodada": 2,
+  "consulta": "vício do produto não sanado no prazo de 30 dias substituição do produto restituição da quantia paga abatimento proporcional do preço"
+ },
+ {
+  "caso": "c08",
+  "rodada": 2,
+  "consulta": "LGPD direito de acesso declaração clara e completa origem dos dados prazo de 15 dias"
+ },
+ {
+  "caso": "c13",
+  "rodada": 2,
+  "consulta": "devolução de caução prazo em dias após locação"
+ },
+ {
+  "caso": "c08",
+  "rodada": 3,
+  "consulta": "confirmação de existência ou acesso a dados pessoais prazo para resposta do controlador"
+ },
+ {
+  "caso": "c12",
+  "rodada": 3,
+  "consulta": "vício do produto prazo de 30 dias para sanar vício, substituição, restituição do valor, abatimento do preço"
+ }
+]

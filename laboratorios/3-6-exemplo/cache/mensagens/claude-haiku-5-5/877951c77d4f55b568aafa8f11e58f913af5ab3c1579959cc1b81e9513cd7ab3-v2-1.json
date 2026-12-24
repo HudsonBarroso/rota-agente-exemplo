@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T18:09:27Z",
+ "segundos": 4.382,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHDHSS8qBwVU76C7cQkh",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "{\"resposta\": \"Como o consumidor escolheu a substituição (art. 18, § 1º, I) e o modelo não existe mais, o § 4º permite trocar por produto de outra espécie, marca ou modelo, mediante complementação ou restituição da diferença de preço [cdc-art-018-p02]. Essa troca não impede que ele peça, em vez disso, a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de perdas e danos [cdc-art-018-p01]. Também pode pedir o abatimento proporcional do preço [cdc-art-018-p01]. As alternativas do § 1º só valem depois que o vício não foi sanado no prazo máximo de trinta dias, que as partes podem reduzir ou ampliar por convenção [cdc-art-018-p01]. Os dados que faltam são a data do envio para conserto e o valor do aparelho, necessários para calcular a diferença de preço ou o valor a restituir; não há prazo a contar com a data de hoje, que não foi informada.\", \"encontrou\": true}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2951,
+   "cache_read_input_tokens": 2776,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2951,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 833,
+   "output_tokens_details": {
+    "thinking_tokens": 467
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

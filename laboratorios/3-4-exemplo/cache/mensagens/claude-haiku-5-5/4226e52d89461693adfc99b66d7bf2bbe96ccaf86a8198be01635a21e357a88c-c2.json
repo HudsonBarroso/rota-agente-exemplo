@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-17T19:04:45Z",
+ "segundos": 2.752,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7pTayfFtcjkoZXqeBXP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSxwgKEAgkGAI4AUIIdGhpbmtpbmcSDFlYxohatHE05FuXZBoMEQ4dVGY9snVcjpaQIjAN18CvjBcBDZcoWiETpvSJh/UDGr0eXl1I0DhuJf92FN+JSoVWvelhiE/jN1KwO20q5AfHYBdOLXD6O1/hSHGR4MX9SkNEajfPoiPDJ0la0rK4vM7WGqnxfKOPBV1tyZSDmZoMFxeJs3lZbhXkJH02jC5dXG74X7+iAB/iVhtsxZ5Fe3Y/6wGB5ZHZrfN8Q7gIg0S8yz911M7LTIEIeCXhpZmjZsaxXPRV5RRW3ws9JULgrP8gECboT10T6CO/q8/2za4ZBz30i6FaufLS5taNuoJPef31CFN+fzv74BntUD9ObB7F4uGaZ60n2gLVHeGY3cLE17F6qpc78KAq3Z5gJxFhHRg46zCZpe7KTbCg/mOf+EhbQfy2hAwafYk8GT6q72CClhgmvLOjvQfNX1aMzLkO2EWqVCljYQ5TBfWCpusDCnw+zmMsIlPo5P8mMgwfvPqOgmwz52dXGXNBo/hSrmQKPJMBvZ+B7jts4sffz4Z+o9yw6OQtft7VCwnmZiF0rtWywAX+HCTh+FLckHtqV7/AIWOyNyQf3UQP3mZiYvWX46q7m80yAtqLobU0WjVSYhcZ6w+SuY+3SOs9AE+eO3ijdcq4QVoVaEf6jLsQI4HCzx3qUJg0UHY9K9T/iuC1v9P2eJWk9ffX5nNGIxj3hfgDJhE6JY1o+++Obzj6kV74WiLuW6Hb3BRFbidsp/MS7GihaseqTib13faHaBYNo4T7RjEMYeag6j7VpbzZsADyuOmZYNAvJXm1pT9sjcoXOu1CeJEwGfbYYrtOvu6GbU6FjtYCDSm7Ca0dP5izTVgxfb2yNVtqNA6CXOZ+M1L+zUaIpiPv88QuoQWzAA+4QBqEea6Xn5yMadrgxHzh1av+Ph6F8NrmHXoTEPnyr4wOU2pF+s3HB3WBhL00gZVJhRb45jh4QyTTsojzu5DgpOYpQHbbfN0OPonfFKs9cLdJbOnLDNmz0F5wygu2Urfo1iNzsUGlh46aLZUycj6sIYB3rd+TjjBiPn7phdW86joiBs9m1IHz0BLDSyYQ890qw2N+F5PNoK+0T4EN7nAuCuYKYcekF2mYCUW1w8xtQqrdxawF5Vz71mkBaIIBNLBrEn49oAnFHko62VSJJSck7mi6G5IyUM2VR2SHLoFznG29Bkfbym+8pHGt3+F13nK/jmyE7Ma8O2a9eIGYqJo7yhqjebcBLZgmQFbyLoNRf4zxE1jfaCIPsU8g4qu2gRHojTOFHYJufivBV4PMOr7SqAdb8Ef7yxFlURl1uXMqi8aCF7ayhA9IXXovUvEAFyHnYmHO2F5l+KHN13hFisjIcUHZ+hU6HLbC52ZAh3FwaH1QHucQA17fT5ilVzqu4mMB2ppg0xhtb89wVql6/Bo/Jm5vy745AZcYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DqjkVFTwQFsmDcpWzj4n6o",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de desistência compra fora do estabelecimento prazo de sete dias contados da assinatura ou do recebimento do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Sc4T3cAcWoFNRwrQiFuAZB",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-03",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 173,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 173,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 377,
+   "output_tokens_details": {
+    "thinking_tokens": 156
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

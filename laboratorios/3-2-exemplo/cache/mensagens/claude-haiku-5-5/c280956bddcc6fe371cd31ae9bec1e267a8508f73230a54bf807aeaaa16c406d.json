@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T22:31:56Z",
+ "segundos": 2.956,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxdDJw3szESwh3smtP7g",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSggkKEAgUGAI4AUIIdGhpbmtpbmcSDC2Im6LV9HYa1TC36hoMsQ7/0i1wXKmOBmiAIjBwu1Y5P/9ZLaQgnvRmDL4mSeXn144zK7F1MS1xb1W9ccJPeOV60HgKLzAPu/1piscqnwjy0EIVCEKqWuL3MHZiulvxxrnNUA7dI/ZQWqeYZP/A+k2GgB2Pgz/bMjIvL6UzEwccwf6BzRRT0xwm854si/fR12M0GJOruzQ/UioYRcLl90vqsugqUcoBPih8zsK8wUqot4toDAAfW6lpgt8xG1K2detM7QpAIYVsHX7iJ9zCYHIOf6NbMjF+a7+9J4zshFLpkzB6Qb05mythpGZCk3TEPXsUQwpIrWhTh9hvl084Jnnt8d5D7TdwKGpwI5Ii0iJbUdxP+3r8iPvFGxkMQqTLCp/Y6Po0IuC0QxQntY8s4SDpZUtMbhSudLHoLOb9VTCIol0i9g7TtMh8KgcIyp/iDBNOn3ouCepZ0cJBEjpm2qsradvF3bXV5MYThxAaxHYmiWc9SYcNhkhag3x7u7AT9zHQzzCIA/dIEHH4MizOxZGCgaeyU8iD5pEqkjDWsdgR66Ls/wzriJ5WrVLUK1tfsA+o7XzGO8Nl+URMNMmfoZA0YSUS58UZZwrZtBWNStJIEUb6f2Y5oOax1X+kvJ1WD2YHZtueG8xbqK1VXsVCCToKZsE+s29Nxv5A37MBR18LRIJmtdBO2D8HbxTcCJQqz9mXhj8eV0ly7+7abqxOC/+oxwOuXM1bCnZr6tI/Mm6Fh+L6uhrBpDaDeyq3S16QEecTCuVUiacvhHosBTCXjOvKU+9TKCdPVfeYgD+cwhVPfyImk/7lfdT9eppcM7DYVX6/CvwBjXWvvhYscDE7ZTG/2jmLI4d7Xa+G6sDCOJeuSamWnmet33hlI4QzleQnl+OhjV5cuOhYm3LMJWqJ8tTVJC2CXau6cVVQhxidFida2qGlw+Srp5tmj0J0UesAGNdoq3+Y+8U2LdBOOpQgFoE5ExRDAnxwtChJ9hH6/X2BXn+oAYUcdKuAbRYmGb95oNzeX5Ernt6RzFXGipVQX5+4mNQPlc6Bzz0bE1My38MAmzhPjiNxtba75TTPY79zN9IKq4IyR7V8xpxZ/jieykgMIWOKM+VQ3Yj/tdypbY5yPjj/DClSPoNrsfYXQyLcg4GyQCGQ19PNOoTqh7foqKRY2VTx6GoG/IWs9NVj+GlRW3mdxnnJLT+e/l+biiryQ5ilBJFAtcqS0yIosjv5RbY0vT3hqf+72t/tnVLJJG7Gw25N36E+ZgZqGxnySgcf7nHgn2bL5BHK652dXJlIpPj0mxQN2grm7ihfX5B1VptNIvubqL7IOQGvpo0RdaiJ4bxKJfTBTa4VOR1rTAQpEPh/CByKzTl+F7ta/6FFgko3YrC1pXkWUoDgIwIo8afFHZlU8YlmLKVDN+9EK/KIqn+v4GMQXKSUuJiSvqOfiGY0DLbG4daSUv8XEG+yJT8cV5GUgvlgk0JgZdy9H9in0+21BsRNV4+W8XL1BVBb+hgB"
+   },
+   {
+    "type": "text",
+    "text": "Sim, ele ainda pode reclamar. O defeito é aparente, pois estava visível na entrega, e a geladeira é produto durável, para o qual o direito de reclamar caduca em noventa dias [cdc-art-026-p01]. A contagem começa na entrega efetiva, em 2026-10-01, e o último dia do prazo é 2026-12-30, com 18 dias restantes em 2026-12-12 [cdc-art-026-p01]. Para evitar a decadência, o cliente deve fazer a reclamação formalmente ao fornecedor, porque ela impede a decadência até a resposta negativa, que deve ser transmitida de forma inequívoca [cdc-art-026-p01]. Se o fornecedor não sanar o vício em até trinta dias, o cliente pode escolher entre substituição do produto, restituição da quantia paga ou abatimento proporcional do preço [cdc-art-018-p01]. Trate essa contagem como simplificada e confirme com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 6735,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 499,
+   "output_tokens_details": {
+    "thinking_tokens": 147
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

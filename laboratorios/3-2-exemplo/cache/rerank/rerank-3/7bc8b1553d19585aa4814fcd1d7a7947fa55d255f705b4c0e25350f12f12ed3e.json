@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "A loja pode me obrigar a levar outro produto junto para vender o que eu quero?",
+ "ids": [
+  "cdc-art-035-p01",
+  "cdc-art-039-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-039-p02",
+  "cdc-art-056-p01",
+  "cdc-art-018-p01",
+  "cdc-art-049-p01",
+  "cdc-art-050-p01",
+  "cdc-art-051-p01",
+  "cdc-art-012-p01",
+  "cdc-art-107-p01",
+  "cdc-art-041-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-019-p01",
+  "cdc-art-030-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-033-p01",
+  "cdc-art-110-p01",
+  "cdc-art-037-p01",
+  "cdc-art-053-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8046435117721558,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5490869879722595,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.511809766292572,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.43145957589149475,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4083618223667145,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3998839557170868,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3962693214416504,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.39243561029434204,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3908374607563019,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.39024588465690613,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.38692447543144226,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.38039225339889526,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3556247651576996,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.35192030668258667,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3380703926086426,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.33534708619117737,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3212324380874634,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3190777897834778,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.31523051857948303,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2979511022567749,
+   "index": 17
+  }
+ ],
+ "tokens": 4840,
+ "segundos": 0.426,
+ "quando": "2026-12-11T15:25:02Z"
+}

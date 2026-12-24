@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:33:26Z",
+ "segundos": 1.081,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHF7mTaUeLYstYoBfqes",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpAYKEAgkGAI4AUIIdGhpbmtpbmcSDKPNDXUDnyQzKDegfhoMecC32b5trfHPaNd3IjC6zs1HE6LMselBI3l1rwS7685nPv+mqNkyLCvyXhUJ3Ks3MOnz3tH6Qa/TA+rG8UMqwQWANriDhiBzVyNawZpQMWE2P+/gMQq/ztvucWcaBn+1AwKHAA98hb6HyY17pahG2JUNZHrDrSpuJRWXO5ZgxR5ZKQ8mG9ETZuRktAas5tDthZSxiIpC9f0m3MleO1XdRQ+6sUZldItDEwbiLiucRqgfpXGwjk/QMjd1kWGrpI3WrEMsCpDzrrxShzvoiMIPDDziFeiD+b3i9T7OMccgJVQjJBdvMnbem6DUo7XNW5iJANx4178Rw1d3433dxLGczYS/eGq9cp99aFX2PXmyXW8Dn4KfInx4DmCqO6JyG/h6bo3a/pZQ+h+kp7aAvfJaG9JRbD/MOZwW6eu1X7+nC4jRr8PuyBDG2lsz1QKEJPm1FbIMk7f5H4LiaNCEfknsXBjpL8hPNCF6r58prn/GpQer7MU2ADzVTdkMCKBTL2pFZu8+2es/LGHJOqqljMTEfz0lU5vVRz/tT/bv/fRSoOlvzuy+b8qMM+ozH74qugRXrMHwpkfPSHif6WYNF/bmP9DkvRb7JVGIjBue2IvibAR/D6bFcpKTy1I2R77N01ccW8mwDKzs8Kff7RKepNvNLqTsBDtjuXEiLouif72CB3ikvfag+n4kfygLBnR0CAC1+cV8LZ0KIjce7QCoLY/XUTHjSlv+Vx4QFKxVVGhZOSg2Q/adCnu+9SGcm4v9hfrtK3QgbFqNL+egixW4fWrAGL1iC++6WTz/T2kHZz9VS1impZaG1sNI6JAtbtSql5E86W6dvO5K+GlPQr2LAwRcwonm500RCZHYIF0joVBwLcwELdTtuDRSLg8ELG5qCfbRAt9wlswVUUOsygIIKDRIPbdnuqxVb3DD1oiJCU2yOldNIGCjFgvov+sDo5srarDEgosvfqusL76ifgVQBbxmaXsf0sEjIsar6d6mCt5yCi2I4FopGs6MokEBX+30x7ZCti8YAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01LZtJXWWvuAjr3ggdZVoAK8",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "taxa de conveniência ingressos percentual máximo cobrança",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 150,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 150,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 143,
+   "output_tokens_details": {
+    "thinking_tokens": 47
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

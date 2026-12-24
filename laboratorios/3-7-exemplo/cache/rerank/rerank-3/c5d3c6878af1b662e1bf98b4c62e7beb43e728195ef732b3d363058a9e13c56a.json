@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "devolução de caução prazo em dias após locação",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-040-p01",
+  "cdc-art-118-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-054b-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-074-p01",
+  "cdc-art-027-p01",
+  "cdc-art-104-p01",
+  "cdc-art-050-p01",
+  "cdc-art-077-p01",
+  "cdc-art-053-p01",
+  "lgpd-art-047-p01",
+  "cdc-art-051-p02",
+  "cdc-art-032-p01",
+  "cdc-art-054g-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.3942393660545349,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.36060449481010437,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3440690040588379,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.3233945667743683,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.29584184288978577,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.29561343789100647,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2933831810951233,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.29315638542175293,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2903226315975189,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.28734368085861206,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.28717079758644104,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.28712552785873413,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2849957048892975,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2846725285053253,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2721687853336334,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.26657000184059143,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2654699385166168,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2653246223926544,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.24703532457351685,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2436027228832245,
+   "index": 16
+  }
+ ],
+ "tokens": 4131,
+ "segundos": 20.997,
+ "quando": "2026-12-22T23:17:27Z"
+}

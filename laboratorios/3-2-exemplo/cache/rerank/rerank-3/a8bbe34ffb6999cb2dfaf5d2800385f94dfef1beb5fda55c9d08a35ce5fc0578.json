@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "imposto de importação compras internacionais até 50 dólares",
+ "ids": [
+  "lgpd-art-064-p01",
+  "lgpd-art-055l-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-007-p01",
+  "cdc-art-032-p01",
+  "cdc-art-057-p01",
+  "cdc-art-052-p01",
+  "cdc-art-003-p01",
+  "lgpd-art-055-p01",
+  "cdc-art-050-p01",
+  "cdc-art-079-p01",
+  "cdc-art-041-p01",
+  "lgpd-art-056-p01",
+  "lgpd-art-055b-p01",
+  "lgpd-art-050-p01",
+  "lgpd-art-052-p01",
+  "lgpd-art-052-p03",
+  "cdc-art-039-p02",
+  "lgpd-art-033-p01",
+  "cdc-art-054e-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.3332691192626953,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3129332363605499,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.2875596880912781,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.28575369715690613,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.28310737013816833,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.28301483392715454,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.28129491209983826,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.28095701336860657,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2720946669578552,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.26771080493927,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.26738065481185913,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.26537370681762695,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.26344236731529236,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2630501389503479,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.25886499881744385,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.25768861174583435,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2570595443248749,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.25602319836616516,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.25102701783180237,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.24454204738140106,
+   "index": 14
+  }
+ ],
+ "tokens": 3806,
+ "segundos": 21.174,
+ "quando": "2026-12-12T23:25:54Z"
+}

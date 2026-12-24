@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T16:14:37Z",
+ "segundos": 5.065,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiH4XWhTs2HRCjZAu9s9J",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS8QcKEAgkGAI4AUIIdGhpbmtpbmcSDFu4VX3+plevhqPBnRoMZuaXRIXDXI7A1vW/IjCbHqQlBZeq0m9z71bXGETqxra5C0Zr1yZ2hCjTwDX2N6vPIIIemwYKlVY/+SwDQvAqjgeUj5P1Zstb8aPPf2antliP0o15DD18isahI23W/f4g3vw5yO/+7tI5gzbTOVPzC2AcLs1hNm7VxN4BAV0EX8CXhrrTjBywNdSVSsA/s5DceEKCFBHKRpkTV4yrPAPJs9hi02JrDLlpXbovawD62jyRcvHal6fhXy+5NO1Vnv3k3V22/OR6P+VAKK5QNdfEE3YX3uMSEkRDfV6pPihbfJBg6QS0qmfiSMlpuLBKHm1+RKCmJZ34LbfUSdNInaSEpYvuNI/gA75MmCDSExaEiWQ7hZ9PfeVQZ3+PlbjyH+j2NHv2gwIhii5HTuyp9yc1BjjH2TY0xiqK4DiTZcL6GIdsYx8aqMVACXsPGCX0kH2fMN8gp5N89bsrF4SHieIzQQ6HGAEGYxxJCpgRp/M196Q9joH0hrkUBwgbgvS9RQhZCec1LdprjzW8QrykKMrgsGeAv7cFpNBPSzgcO8rz2sFOtfM3iUiTGAglMPsfTpg/RRdCxSw7EwTVP733u1rYXXFgzPsIUC+qVXHVSoUvX0bzdPDB+q/dVcmrtgwAmeuLd/mC+mtaHiY6HC4rw+DFHxyyD1MlM5zDeAIuds5RZGnGPlZ+uv3BoQ93mANn8lWkXDjzEZDhpJCcjBq4AodFsJcPi1T5bIxUyMaxevbNJIkEtf4GF75CoOnF/ZBrzQNlkLqBqKe2c+hr4QyqdTj8RACN3H3qjeR0GyAJanvBNfCKz0PZDiGffbAPQ8HW9lLorT6GmwdIgWN4iKLVA7X4E12Uu9eAEMSqU7ABL1PYifjAUbJuvRWVUfsw1BEvr9U4pBygQTlT16rfuu4G3J4mWC3bURLc5NjoccCaPX6fPeIGCYKGuQrcZbkeiJZWqrxq6/QcDIoUpQ5VESp7HkSI1iosaCSelVDQGPHz3n2f/xYOuxu07mz+c9gR049LEl51fQa4siKEqVPKvImzUBGddLrW4C/fhgT2+4vD2hcCgjcGn5/IyRqVh5Pz9MrphgQR04Gp7xEAR3GV2ge8rvlFHjlfvGV7mWuQw2eMkdZBfAuQGUjrjWtWtycNq6qgwvKWrjQpQxS+4he82QYdLc04XH7avfw8GiUKGmMbfD9u9ZVi6q7Z3MbiTnoeOOPtFEz//tavGUoizbA/dUuScXeGa0NsAcSIzPjcBmK9MFFmdeikIBeQsJIisUUhuOcXYIsmVy75yDUz/uWXggjjRdFrGAE="
+   },
+   {
+    "type": "text",
+    "text": "Sim, o prazo está aberto. O art. 49 do CDC dá 7 dias para desistir de contratação feita fora do estabelecimento, como por telefone, contados da assinatura ou do recebimento do produto [cdc-art-049-p01]. Como a contagem parte do recebimento, a data relevante é 2026-12-08 e não a do pedido, e o último dia é 2026-12-15 [cdc-art-049-p01]. Hoje (2026-12-12) restam 3 dias [cdc-art-049-p01]. Se o cliente exercer a desistência, os valores pagos devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. A contagem é simplificada, pois não trata de feriados nem de eventual suspensão, então vale confirmar com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2915,
+   "cache_read_input_tokens": 2376,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2915,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 392,
+   "output_tokens_details": {
+    "thinking_tokens": 102
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

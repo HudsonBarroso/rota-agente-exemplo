@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T22:49:02Z",
+ "segundos": 1.976,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHacBja7iRk2n6R3SfYX",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStwgKEAgkGAI4AUIIdGhpbmtpbmcSDAXvbOds6+4+ja51KBoMeK387699JeBm7nikIjD6XuLa0Lh2/wkC873kgkgtNUJ+WlenqXhPoeRd8ahyrEthk9MdJ7GjSLdg9SpXkEEq1AcSQMETOiRkeeLMcTdnvy9oeUKPCmUkC8v81rWF2oRbnaCv/ai1nki0VJ6JXANZW15kJ6fyjLTTDQUzjdDpOwH3T47apANvpq9Xop4/4r8fux3DOoYCMUU52IPw2ETM54KrxF0TgriN8Z0uvgybIf9J2xHgSZpROIKiXUvWoT5TjaqcI4nfwhg+RXeOZ861mMFODhwdoTm+uFHU023jJAfxH1jAAzr7hATh74WDnzToVy57eMD2QXSgpd6XimBTW3wX2pBLavX/6et+HyWjpdCR+JTeLKhP5wW6xvQV7BWlyvYwIURTQC4amZpVPruQVjwGd1gRAYmGJ9/bQj4QzUaRZdOwde4faFrFE4Y9XPueeLtsCluS3zSC+2m2PpCA2ipyxonCx9EaxavdSvhO3BqIL71wclmMU+/LOzMuQektYqF4ATa4saJ7RRRCK36KpqqAMuRVEcvnX+klTktL6N/ghs+I6jAdZHs7sqH4VcndDNEDpnzVfzjc0m5RCNIrru0aouWUmd7l/u6zVgu0sEOLVeizGpa9Y4U+WycOXLq127zx0o3sKbzNnuLU/1YYDIVmXA5c2zXwtx92bLaidTf16ZPjHLH50+/1CQYwE8jWyggoFp55YRpI9wwB25tmRfqJikfDxCUbI76fyi8OSZF5RpHfShG0acAICvNFXvQtJPmibKQLwr/VTANcdz9DaKYu2inLgxLUmZP8Y2OdxAN65s2l3bELYA6O9ibEVQYbj38KlSqkB8a6WpmkydA1lQlMWz9uSns0lMgXphUNMEHznwOH3htO7y6i1EHEcGhPeUUT8lEWQijOk5zb/iRExOzeC3F2YMkiEeSl/dx+Kn7XGkhfYgiXOXjdlDmGpbhVphv4qIeAyy5YJdzw79Is6oNM0Edk6R1Fd/JEg/APyMJNr8TO4i3/NQO0Kh1J5bdChmihr280D31JMolGXyjxn+V0JUAeQeBPeSILBFEbNYTAUChQpECpgdMxUUs4tCFWVfr8Zf/SijVXRi88BDYHIvg7XTqE2gcGh4PzwrqMAM7I94Ih+kAkIx+NNpMvDfmORiQN5BmPb8rORtgxI5mq6HUUXQEfiLdpk4+8u6ldxapwctFfY/myHgeIJWVKmIe4rF5IKa7CqcyeuXt1PVQ/We173hu1fXNmigZxtX24CbQVw/wBPqARagNQ7ysiLjOvbInaVytqpfL8a97ivsAG0Oj+6PmGb67fZgOyq2tESAp/g65VMqlnQNAmnDaHXcUeyg8MZo2pauqSTD/yAo25vH2i54tv3t4JPvEsYlHclHfQnZ9E/BgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01HDYi5QNW62b6iRGPeaYRfZ",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "orçamento validade prazo de dez dias fornecedor obrigado",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BP18GXYDZRTw9N3iXc3vq3",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-30",
+     "dias": 10,
+     "tipo": "validade_orcamento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 165,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 165,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 365,
+   "output_tokens_details": {
+    "thinking_tokens": 161
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

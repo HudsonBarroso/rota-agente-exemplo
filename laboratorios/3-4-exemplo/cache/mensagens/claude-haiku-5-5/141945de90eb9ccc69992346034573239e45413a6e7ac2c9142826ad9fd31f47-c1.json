@@ -1,0 +1,53 @@
+{
+ "quando": "2026-12-17T19:01:21Z",
+ "segundos": 2.25,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7pCZiLQnB7sJA8yyhAj",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSgQkKEAgkGAI4AUIIdGhpbmtpbmcSDJzdRrsAMwmBMjEmehoMeHi3+Qa1/dSAmTidIjDeEtI8zmTmkN4o2TFLetuqzHLRIWEkAB00KZrcHpkXaqiJl0fwbp8y8OnhRvRyCWYqngh58uoSTzQSwxc6rDfC2JYcNvka5AyCPl4/QfLAsnVnVMpZlCojNGKwG6Bg47+/Bm6MYMZgROEGg3i2iQiPheViHy85yQ777ojIJ5f7Ntdn2dVgCN6MMG9MmCcQpjLXih2EF3n2iBlN+W6O28wGE9P2BGDB44Pv2mbyTPG7lVMwvnKBE+O9YWX65/A9qljEJlOpFFtSgmwEVbznY9OGBHBaZFmWycgu4CsIMB7wmaS74SLXzAtx0K5q8jYP+AU18VvQ+OEJBe7t+u25YUR928HC0BDczIfaUEGag8nVPbyjzq5NXaFdYH5rVV7gN0mAUfkCRhjLoC27AdLqQV4uoSm3aIUM6ne2VjKqLlfgr8Sp7Q56/RUm7PC3nGi6Q3y3CQV1q0APDA0O+iWpdSja5oxL/JWxHPfdNB/qP/3xx0Kz25HvgZ33/Fsbk0TBSLJPJvGUQMTP3DMjj4OnREVx9GFv+V6/3lvGkT4j7jtE+PCe6a6DvrBAUT7oc2aK+D/wPmmCq0U9YRu9QUWavrtbRBIlg0pR+7aQFBtX0iCHRXOySS+hO51+5teD5lCHFeWAnE3l43F9c1ZPKEUlILADAt4mkdOAo+/74Wb4/D4kJaU8OEksZI0hq2tSUIMq2O3HNfC0y3Id7BcNd7F+HQTVwbTMKRx7ZaoqxRwTp/QrdWfdXgfEkyiYceQiEOOpWdkMV9ypFL/9ea3G0cqSxi4lZNEcSaYt/Sr9/RH6pfY91rBmV3yfSKGz9lcad8zZEKYApi5ve3imfj33EfrNEXPsprv/KlUy5LLKnW8/lDFsgraKsb12tfEhbtgLEuL3aFfB5s3i0Vbuhf1BAVSblK4bkwPPeU078iT5537IY++t++wreE+/IqkdEkhh4s/9VNvcnx4DdsWEUhq5/pnMnHRhFfw2b3qg+2gEW137+ZmIg3/3TQcHjDGN0NYd8YShV6eHA0v317fdDUiponS8VPzNPdUybLnbg0FB8LveFbH0oqnscQBm/fJgpylEm53i/dQM515ANjhXt8Yc85Um0BhMbS5nEWo7wOqKYD9CSDi2cZaLsXL90rNtmolF8dJo658j2Tebyroo5gELzkevAfhuZa9r9PO8wl3QhRZznnDX+DOTNLGs8ymJoj8SCC2K349535XmNA9XjEeAmh55dyRUQwlLY/S/k0JN+VjjcPxaDabV+dIVmXQFyPlN7Frz1tTw692B8OBN/rbfoYXegc74aZGEWVqVDsgRBVEOnKCxWso29JOO4unaZe3p+cuVZgDzg4bTR2Z0E7Pc9ox6ZG3kg9Q9Pr8BSiCeeqcr4sT24N3gZbzPuxMokx0E2dHj/j206nfTxTbajeWAy/NT+ppCq74mULx5ypng2V7oYa+btlEi3RFnXk/8BopyZcH9d8inGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0142gVVVPv1GuUPdvTj4tQkJ",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-01",
+     "dias": 30,
+     "tipo": "vicio_aparente_nao_duravel"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4318,
+   "cache_read_input_tokens": 2384,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4318,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 294,
+   "output_tokens_details": {
+    "thinking_tokens": 176
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

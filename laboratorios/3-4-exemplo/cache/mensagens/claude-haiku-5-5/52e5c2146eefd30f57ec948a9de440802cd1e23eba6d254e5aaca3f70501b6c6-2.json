@@ -1,0 +1,77 @@
+{
+ "quando": "2026-12-16T00:14:43Z",
+ "segundos": 3.508,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci4SUc3bvqXuJ4bJhbFK6",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01FduVhDCKu2dc9THAbLuohM",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento prazo de sete dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0195Rc1vjunqcX6UDdL7vyhY",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vazamento de dados pessoais comunicação à autoridade e ao titular incidente de segurança",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CGjEHcBjTSV6EHFFPQR4wg",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-03",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 165,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 165,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 750,
+   "output_tokens_details": {
+    "thinking_tokens": 442
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "titular direito de acesso confirmação de tratamento prazo resposta declaração origem dos dados",
+ "ids": [
+  "lgpd-art-019-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-009-p02",
+  "lgpd-art-006-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-015-p01",
+  "lgpd-art-023-p02",
+  "lgpd-art-020-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-008-p01",
+  "cdc-art-026-p01",
+  "lgpd-art-033-p02",
+  "lgpd-art-007-p01",
+  "lgpd-art-023-p01",
+  "lgpd-art-003-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-042-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9190563559532166,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.752085268497467,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6800191402435303,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5591935515403748,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5559325218200684,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4737195670604706,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.45505964756011963,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.44642454385757446,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.44474199414253235,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4239570200443268,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4234294295310974,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4187169075012207,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4170888364315033,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.40224188566207886,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.39277341961860657,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.39030879735946655,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3837781846523285,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3452877402305603,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.34072473645210266,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.29691338539123535,
+   "index": 13
+  }
+ ],
+ "tokens": 5928,
+ "segundos": 21.032,
+ "quando": "2026-12-17T18:49:10Z"
+}

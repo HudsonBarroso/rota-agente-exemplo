@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "vício aparente de serviço, obrigação de refazer, prazo de trinta dias para reclamar",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-049-p01",
+  "cdc-art-035-p01",
+  "cdc-art-021-p01",
+  "cdc-art-040-p01",
+  "cdc-art-027-p01",
+  "cdc-art-039-p02",
+  "cdc-art-020-p01",
+  "cdc-art-104-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-019-p01",
+  "cdc-art-018-p02",
+  "cdc-art-023-p01",
+  "cdc-art-084-p01",
+  "cdc-art-014-p01",
+  "cdc-art-022-p01",
+  "cdc-art-025-p01",
+  "cdc-art-024-p01",
+  "cdc-art-054g-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8454254269599915,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6984705924987793,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6874903440475464,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5444778800010681,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.45569467544555664,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.43600723147392273,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4274940490722656,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4212290346622467,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4204999804496765,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4135294556617737,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.39982059597969055,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.39489999413490295,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.385528028011322,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.37582218647003174,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.36178627610206604,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3525087833404541,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.34874188899993896,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.33755040168762207,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.33565884828567505,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.32317379117012024,
+   "index": 10
+  }
+ ],
+ "tokens": 4427,
+ "segundos": 20.974,
+ "quando": "2026-12-17T19:01:18Z"
+}

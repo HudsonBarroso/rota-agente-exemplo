@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O cliente desistiu da compra dentro do prazo e revogou o consentimento para receber ofertas, mas a loja ainda não devolveu o dinheiro e continua usando os dados dele para enviar ofertas. O que dizer?",
+ "ids": [
+  "lgpd-art-008-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-039-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-054g-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-009-p01",
+  "cdc-art-035-p01",
+  "lgpd-art-031-p01",
+  "cdc-art-049-p01",
+  "cdc-art-118-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-014-p01",
+  "cdc-art-039-p02",
+  "lgpd-art-027-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-009-p02",
+  "lgpd-art-019-p01",
+  "cdc-art-054c-p01",
+  "lgpd-art-041-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6030282974243164,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5734824538230896,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5708767771720886,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5438327193260193,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4917055666446686,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.48769015073776245,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.48271405696868896,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.47982901334762573,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4310714900493622,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4293537139892578,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.41824349761009216,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.40952426195144653,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.39155343174934387,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.37244582176208496,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3643270432949066,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3625020682811737,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.333537220954895,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3237777650356293,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3108006417751312,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.24340102076530457,
+   "index": 10
+  }
+ ],
+ "tokens": 5737,
+ "segundos": 20.877,
+ "quando": "2026-12-22T19:16:17Z"
+}

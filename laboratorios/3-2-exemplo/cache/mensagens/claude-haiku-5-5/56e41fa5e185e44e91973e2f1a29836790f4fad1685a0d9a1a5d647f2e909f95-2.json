@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T22:39:03Z",
+ "segundos": 2.113,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxdks3TcY4pmeY2P14sT",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS4AYKEAgUGAI4AUIIdGhpbmtpbmcSDOoUpsz2gtQqe0ZMEBoMd6TtNnCIofOcJhqUIjBjKWL5E6AIQpis39M6B0CCAtmwqeOn+ZTGTsZCdOf0Xd9c/j5HAVWeVbmOE1fTBnkq/QXBx3tvcMDo5gtfTQvbwzGD7hW6NRU7N3LnCwp1YKlQkDR/fo8PEnpEp6vxkKRE1ZUyk1QFtno1eRVgF7+yTf/3XrI2QgASn48XdVy0GxcYdOMDZsa41GtP4AEMKNHhOPzKWs8Vg57od3K4BxOt170q30zk+FN7XpabTL28EN7XphtmbM0IKLqIxMxsnmdZTB2dJTV3RDXzymTTy12c5MktG5Hzp5+6XFNtVblVB9w3j5+sW59g1f3M+SYulXDfH0Q9D/9raHJP1Zwz6WaRykX3QRIf/eRgyMZJhyuodWhE0zWa9JgG4+q+etg30a2db5x1cB3mn56c1/t7phM559ETOuWVD/1ICKwe79sdUkybwDqBHZiQiSYTuDx+fnbzQlive9jstF7vLFk8056U/KktqV11pZEg+m6DVI05osAWi2mpZUnmNB7BLEYLVHue+JcBfcDHRQD5pBaEeVOFxUYILxV/l6/MdxN8ajontrm1RInC7gaI+Dte3Vv5P8dXmXYPWGgG+183jUD2pGoTIFZpNoJSS7rGvJUaLmGIMhzNlHTOg1DKKKfmBz5M4+r4hU0q//lRPS/QUxsG9q7TadV+B7DZ8u2KHbRg/cDa3mR8B0yobczX6Rrb56kQXaZCKU3W5AFXyTb1CifpLwcmBRLoBs6zH0UxoElQnpAxnBSLB4nIrurFnh2AMwYpJyNSUmXKAPtDfdloob5G6EJ+JyIzy4utjYJ3pGVMZg8BmfslPgob5PrgHjFnH14sXRLHpSGXvEUMMMw3A+EbrpY0UL3BbenrC5VE34Sj93LZfdA7iW/8B4CPcUwFnlFuanxryAFfaRGW0yja+gOqc+mYxyyRpAyHHnyUo05tJYKymsAgBRGI53KGCmoB+BglECJN0Pn5mlj4TiIWjfbz+tE+XNBAyxOVDeokE/7OYap+MxLNO6ONE1QOnLngLuAoYoth86qIpYfAblQXw1Y936EZ4Y9594+ZRwLUp3ipCJq0nktTjWhZJqkzkcmkhdrblB4YAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01AsS7xd2GvapWqm7rmBDYEi",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício não sanado no prazo de trinta dias substituição do produto por outro da mesma espécie restituição da quantia paga abatimento proporcional do preço",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2055,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 215,
+   "output_tokens_details": {
+    "thinking_tokens": 89
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

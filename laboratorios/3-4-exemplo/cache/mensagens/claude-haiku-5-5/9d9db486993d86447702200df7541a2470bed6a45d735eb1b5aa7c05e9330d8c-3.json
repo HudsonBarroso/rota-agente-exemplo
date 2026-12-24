@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-17T18:50:42Z",
+ "segundos": 4.565,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7oPKxJ5yfqVRonbgqPQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSywoKEAgkGAI4AUIIdGhpbmtpbmcSDO15PTvyRISjtp/wqBoM26usMY0k3G2q47zXIjCY2KHDJH4A/n6B1vjD7GRoGFG3IA5DJi7bldOMI3KK42NAXTMrY/bfQqlj2KbwJngq6Al8ixJRNtC3KR6DZ8u/xitMLGVwWhTm0LeK75w8UW9ia44q5JXfidTM7l7HTK3ruqWqUq3OUYN+HWM1VzLpliPs7Dxn476nJ7xQXHSHhOQddZRSJReRy1jjEmset5PgrgD5Nm8KuElUFvBNFxDpRk51EaF4K4FAbo8FpwlkxmHd19mFk/RSZFQtQNLy92pUVz9fLgaRlHtormWAhhzZvwqVawcg4Mi+rv3pDcZ5PMriU9CTTGkKO4uwCymyawvpLRTt9gYNPX5Sogxai5WaDZYThhRLm8pnOUDAxt0iLisuy69yF/izPqFANqyDI/aPnwUEiAQhOiP+WFAbcBvXNeYRuxHDEjpSIm1awupCAiSNDIahKHYXRn5dMk9hcDACBwNBRHpjM46qMDE+lhx8qjNp8JAn9dZ9HIFzu/yrqTboEJ2k1hk8Ag6KcZ5K3/JGcLLtrKF8s7S6GKt0ndXyDi6MSlWdAyBXPfFJGHlVKBfuBv5jTXoRB+bHHu+xRjuKyfuvzkhkcDZIRjKKqJjAwN5s1VC4nJdoggO54uVtajyt/38nhGZwXJqXvazCaRcDzwGII17kBrfHlnmTr0r/7RF249E3KdI4P4mqbzd9Otu807z0oAsAXzrBz5mnvOjn+7ht3OpYKaXDPAvlrJYrtYmBCZtCaLhoMbHCMdD39dCxBdUaF1D/ZftvgN+SjnK7TOhL1qaW9b+a+skpFPbkTDXaD8z2eOpVIVC3sVqtr3WSa3nCVeqda1HUTKVQf1dR+UWqXJGmmuVTI/rOdjBmgohh4uh935HLv+vS4rikqVzZwXeBvxkJuDWCedf7GgG/bLMV1G/t3DQhM49ktqiMu2yjyBoz4Tq7v8ccg6DR9iDIJ2p1rV4yu9yxjCbohyM0HKSr9yGtW68ewsfA+0mFZc2EFvIQOtUByI7VbyLtheRl2FwciEm2FLCUkgu49gnDuUoHhwNKWyV8QVkH7JFVxn23r6nMZME31wfp+oq5onT4kvtj5zIBQ6PsNo9lMQ7wMNwYeEgJndIqZgHUBIQq1dKZOfXB9qT0w+wGFM7pWtUCx9u/glPbe2nKhxgPP9wR7hl81O8jMYMQGcnNRSO1WaEU0gajc44mdq01q5bUgxOcI/pLotp9gZ1WRGfwztGMEL60V6rcA0aVvr+Tcvrw6bwVsTgmZueugdCcRs16DLcidfiBonOwTZdYe2J6amMQ75NG7Lsuj5R4HblbAc052a7x7XrCMyAp5PB42K9OHfo7Fg3/bfNpvGI37YRJZBhJP5pyyQXtmJ28F2sQYe3HLCUpydztjZ8e9YUqCv+pjtP7gL+eZdsNpBHDRHjXreU9BygsuG6xVJFndbn8UIOG8Vu/qniQqpfv6ldZ++HsRH8ibDgYOtdV9Xp2s/2fDdIphLzaiKddrwPBBn9KeFzzQgjch8NHDXXtOQVcBFn2ls2pKeXcFxpV861Tn6HlKyqa2/6UOgKfu5mhJgItlVlzQ7aBPSduJdif13C1QNPcoaaqLRIDhONJUNEgXyJAgUoieuPdPzWHAyheyWkMcl6OwhIRn6cs75HCLtQ5hBV/AQs4T+VNZ+kRVsdhP5B+sGO2vHh9iTjesgMEPD+rIYm1S/o2ZhzzDLdWTS7l8Gl2NBpPR5j26unbEIInl8AMIM8xFRkobO5k60lZ8RgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014JQsRio3xLiH2ecLGsnPAp",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação à autoridade nacional e ao titular de incidente de segurança com dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01MMuovPTdsR6Poh1FqprNJd",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "responsabilidade do controlador por dano patrimonial ou moral causado ao titular em violação da lei de dados",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 148,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 148,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 440,
+   "output_tokens_details": {
+    "thinking_tokens": 227
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"lgpd-art-052-p02\",\"lgpd-art-052-p03\",\"lgpd-art-052-p01\",\"lgpd-art-048-p01\"],\"resposta\":\"Sim, em tese. O § 7º do art. 52 da LGPD prevê que os vazamentos individuais ou acessos não autorizados de que trata o art. 46 podem ser objeto de conciliação direta entre controlador e titular e, caso não haja acordo, o controlador fica sujeito às penalidades do artigo. As sanções previstas no art. 52 são: advertência com prazo para medidas corretivas; multa simples de até 2% do faturamento, limitada a R$ 50.000.000,00 por infração; multa diária; publicização da infração; bloqueio dos dados; eliminação dos dados; suspensão parcial do banco de dados, suspensão da atividade de tratamento e proibição parcial ou total de atividades de tratamento de dados. As fatias não trazem o texto do art. 46 nem detalham o procedimento da conciliação, então não é possível confirmar seus requisitos.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 5768,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 379,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 2.313,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:43:56Z"
+}

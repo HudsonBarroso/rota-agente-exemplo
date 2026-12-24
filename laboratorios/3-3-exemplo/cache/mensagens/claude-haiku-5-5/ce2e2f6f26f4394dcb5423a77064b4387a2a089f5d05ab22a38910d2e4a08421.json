@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T17:52:03Z",
+ "segundos": 2.881,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chz9gJuZuKQKVgWUXCiSa",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSnwgKEAgUGAI4AUIIdGhpbmtpbmcSDJthPHYgU5nL4C20XBoMXrZjDT2S/xJM2AVkIjBBY4HWFgF8r30JMPlJEmdm6AuUPgGtVjME5vDTVUelr9g6Udm/lEgo289vncIF4GkqvAdSosmZWQ0XU3dwC6g9VxipNw8acOtxKKrb5NYYprJhQ7JTBb6jlXzbV8p25m8OV157i01hwcQe4n9v1GznPMh4m7fAaHDGYkMgZaOfDAtWTtJD0NERTAuDIm8FlKcTik3S+P2XDjpZPPs0dC+gSaa5U8RZNFUXwbgI7p1k7ME9cD3ijTWH/TgUEMH85gFmjuEeXhpgZxHxGqcfdngTXg/LlHxbW1cTP5kmX0iLGMieVKlmjemrq9SHK4D8NJTgQKwfVzSFI08PzzANna6OO4azzNBQZodvUGbWbKAA/49xtvvXsSam1qsoeY/mZR353092E/iRG1ZNx/duA9F6ZUT/25wv+UCDJKUWEgMJ1DKax1KG/eLAyJ7mgkRSA51Saw5ep7IOvLjTO7bZxPDBv9akZ5IKB5TYDcyucH56FIWG0xSZnwR0O41qNPEmfPgFOfw42AaanVdDpo5wSg/6+amlJ06daP74jd8HuIRu64QyBTVoGdol0t1f+PZ+6MreST8Sy+PvglGFpyGiIiUOasKlbDV24EqdEMYmuvxA5VNXjqqf20+2vyL2usCqYCm42//fr0SabFwPv+ro8kgfER8alSMRRK/cbQnenhUYvcS/szYFy7db5fT3XSB3wG3ZEl2/4sKrVSUwgXjJAJYPFWhCKeecRL3WnuEOivn6SSQfN0xp/yj5JSzYvHmdGwtQbSlGnFHa6Hn0v2dI9ajSXnFDeOUEDy2GC8rNvUJ1l0efhpCyuefytzLsxOF+47Odkx41nOeWNWkIp4EIHuJS0NTTxXB817LGR9CdrWugVjTWvZfQFVxwpbpNQ282CcXoRSekJ6I/K+X8Y84wz0SvfpDdtRZ/SmPx4MwAoALB5ccb6017oDFA+PmgOopQX0Og+/Td4ndWcF8z1w8B+U9u2qK+n8LbVWgS3A6qyaoN4P56w7xetCQ7nxdrY+lbmSfAGwdC5ekj2zUghcKpcILrWyjnhfqoay1vQLDfuXWziJyT0E4lTy6HgMpM/JmsL7r8614zEK8zkRJpwK0E903Aahe9D6Lcrwj/AKRhN1s08rga2i3GyG3jcZxGXjx215LYvvjnxzPpxGOZ0hrA1tS3rNt8dRyJ7U9+kw98/EVqKosXszQIDW0td1BbbZndhwfgBygqdSu/0ms1vVgaiFi6A8su+c9Vd1xmealYLSfx7ohycPcyj8Ti8mxXdTmHLprY9CrXBkiNVHrM0XQnpFK/M9ph3oddfOgx4exSFxCcXJPlOqhN0kjWrI3uhoKEnhgB"
+   },
+   {
+    "type": "text",
+    "text": "**Se o fone tivesse sido recebido em 2026-12-08, o prazo ainda estaria aberto.** O consumidor pode desistir em 7 dias a contar do ato de recebimento do produto, quando a compra ocorre fora do estabelecimento comercial [cdc-art-049-p01]. Contados a partir de 2026-12-08, o último dia é 2026-12-15, e restam 3 dias a partir de hoje (2026-12-12) [cdc-art-049-p01]. Nesse caso, os valores pagos devem ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. O artigo cita expressamente \"telefone ou a domicílio\" e não menciona a internet, então a aplicação à compra pelo site é uma interpretação que deve ser confirmada com o jurídico. A contagem usada é simplificada e não considera eventual suspensão ou interrupção do prazo [cdc-art-049-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 872,
+   "cache_read_input_tokens": 3137,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 872,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 435,
+   "output_tokens_details": {
+    "thinking_tokens": 105
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

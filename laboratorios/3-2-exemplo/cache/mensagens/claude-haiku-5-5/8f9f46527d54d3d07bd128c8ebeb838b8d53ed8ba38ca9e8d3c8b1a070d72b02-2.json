@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T23:23:13Z",
+ "segundos": 1.823,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxh8AhH1rkmh9oFwjKdQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS9gUKEAgUGAI4AUIIdGhpbmtpbmcSDG2EZeuv+JAda1S/JBoMbZA0hZFgHAYuRYWFIjDGwLf2BGkqBqoK2O0ZCy8i3ynrS8IH4D4sU25AC09d2vjC/R1j3Z6QynKpZXmlHhsqkwX/blo9+5T9UNWGOENWz6VKBOlw2uX5Yrm4/4PDvoKAVxfRXHsFteURXSOE7wDY110ULpE7ynTtm5v8ecoLLl/Z7+WZmpoh3EruKzGw5FkubsLLa5Auc5Ng0KwfZMW7fQ1PlURS+sDdoHuWFijAs6mcC75qjWdkXyb7gwdVMEaOFBoD12HvV5E1Tlr6/0S8rVH72AgEt/DTJ3jmY1NdwRO+I1o41lZGxwCbKDFxg+QnrvemjNupE68Jr4Pt6ohcnSIPND4EoFVApQqNVaPfAHTvr6UVfbDAMRPL6hGKRBtWimOv9wmxDk3RKl+zW/Y6kyzdNOS3sDkSyxeXZ1FQsE9Fy9ihOsEAT88xIlS3b+QDdLmgaurtYn0NUKnn457I29dwTHYZ5vafaH+X4PXwbG40iKzVb3mgdSa/IF8jBXG8l6aqd+BvmGC2Bi0NmQ+d5/KAiPhD+98iQdic90km5jLZ6f9h2xaeW5fbcC3YaV1h8n2hPmT+ThZ1DugOUdgFTp1pPSjffbrf/RCfSIxhA1I5NjlKH8obNLt0mu08IjVCLhf/aHA8r20ah/oi/IFmrNRIDe2anBCzYARW6taMEWt59EsS3SLkG7OJqmOQZTank5FroQ+3h93y6wvh5GHsVa5XPTjaDD3DTGLmpLCrTkt1iREvbfUc87Ks6eQfcmmArTGBAKb8RbMKeoX3g5utQ7bKgGzsClPtR+hNB3QRgKHcGC5Vs4h+hshJDPYgUQxx+xJ3PatjDxnRLTc5wHYYcrh1vEY64OwemkEWClduSJpRFPCbto1wjclPd0+XgprBjMCqbsX7c2IPItZJEAbaosW7XdkPlfsIGLDSMMQpmAXMituqcdgaKYXwtpHqeLu3gDMU5BgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01XLjf7ahaF2EhgGFhiUDi5y",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento comercial",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1998,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 140,
+   "output_tokens_details": {
+    "thinking_tokens": 44
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

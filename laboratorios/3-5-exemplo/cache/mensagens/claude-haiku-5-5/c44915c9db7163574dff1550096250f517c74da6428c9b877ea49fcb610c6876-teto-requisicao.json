@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T16:13:13Z",
+ "segundos": 5.382,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiH4RNA6EFnM7DNcjacJt",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpQcKEAgkGAI4AUIIdGhpbmtpbmcSDNrk/+PUpE703RZjaxoMdvfrzLNTMiSduj8KIjC7ZuhVlh7OF7Hooej8gNBIJ58+Ha4xZVx6krbktezZHhOqiE3ESEkG3SyoupC0uIgqwga70WVMMKTrk1Zt0uuNimHpIf8zp0gd0wbDNyQDip41DdD2f9WdSjQpxSUDo7N3/1ENe6/60b6grCxetqA4EhL7YvDM657F96zkJv0e3lJyUlR/fIBhWDbWqH+qgO9ZFbdpo5MSgS8cZUbUIOKq708JgU6+F7uwC180KginML3AM23M5CQNM4OLGM50QIYjSDkz7ty3B/qKcmwy6r9iBRk6DSZs6CAt24ezjmohapre8XvU94+MOFDtHqp7TCpAxivzo8FRP+z0ty40o3xLk3MsQcd3YIk+sgQ41kHsTq8wV8j8NsILsqIxigwD2SriEjPXYlmnvgy9vUbHItx8iMIbvbI0TzcOBTTXSRS7J/89QRglaCC7EuqboMX1h1tm2WRZBcCIYGFiFcf4raJuiPXlm5xVAiNEwxsFjI3YvtOtXW8j9IblWz0aax1vbJILY0oWx0VnZ5Fy2b9FIze4BRHZLaUs7Ef7B59m4j36oBPC2NhjPOgV8WA3Zm9tLdytZ11IkhqUzdz3S3up4sgLAycZ3xffmL6/pI03gls8LJyQC5GNEhEQCbfwxyLMuGX/h33GKBeTHNdAJ2Inu2roG5T/WfZcEAny0j5TNP8WHLc8oQTt9SXy7NOxU+I+ePUcL8KmyYfZFqCe7kjkyRq83d7URTMzpyiminn/PhFQklAd3owcqzzuukmQ1O8QAatcrXWzp3Ro4ibCBUDJt+KLVA2fSGpUQFS7UcEeP+Fz9FVmg2KIsVQ9C21+6UNHi7Y5P4qhlIGL+uXkVOhkb4/dD+DmkGyHG/yobnjfmn6BdFrkrbaDDSRnyU4GgaYVavscnJ36c80seSe2E2S0xKdEBAhxtpgKlwU0/Yw1Bo1R41cn5pg0rnvo7T8U0dSqLK67Dp0ymYgbqsHo8x60HFOYGRRrlYukTs6NkF3XFg88nTtoULQp1vdhjobmTwXqW+paqwGi0uyIxSkY8J4aY+HQkewnno/9VkirNYpDp+TUxgAkRoJfq2Ln2qGDQAxsf9l4uS9owrjgWOW95jDvSSLZkR9b/uRmdM8XOcq58mohEu+rn286ViJk7AQ25v1CMJ8ElWEJtRxsM8JZgyFtfqD+ZevPuZQYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01C1vUAwLN6rP99h73UKmbCr",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação de incidente de segurança com dados pessoais à autoridade nacional e ao titular",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014hLXrHbvHxzPWiFKWh2pc6",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "sanções administrativas aplicáveis pela ANPD advertência multa simples bloqueio eliminação de dados",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 2389,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2389,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 311,
+   "output_tokens_details": {
+    "thinking_tokens": 97
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

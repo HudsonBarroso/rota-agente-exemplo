@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Desde quando valem os arts. 52, 53 e 54 da LGPD?",
+ "ids": [
+  "lgpd-art-065-p01",
+  "lgpd-art-046-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-054d-p01",
+  "lgpd-art-063-p01",
+  "cdc-art-054b-p01",
+  "lgpd-art-051-p01",
+  "cdc-art-054g-p02",
+  "lgpd-art-040-p01",
+  "cdc-art-054e-p01",
+  "lgpd-art-057-p01",
+  "cdc-art-054-p01",
+  "lgpd-art-004-p02",
+  "cdc-art-001-p01",
+  "lgpd-art-032-p01",
+  "lgpd-art-016-p01",
+  "cdc-art-078-p01",
+  "lgpd-art-055k-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-036-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9269056916236877,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5070555210113525,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5032166838645935,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4550379812717438,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.44528043270111084,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4368482828140259,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4241343140602112,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.39642587304115295,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.39009684324264526,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3855621814727783,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3833625614643097,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.36787280440330505,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3652920424938202,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.35986563563346863,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3501734435558319,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3457730710506439,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.34417152404785156,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3441387116909027,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3390921652317047,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.30135950446128845,
+   "index": 16
+  }
+ ],
+ "tokens": 3463,
+ "segundos": 0.357,
+ "quando": "2026-12-11T15:43:07Z"
+}

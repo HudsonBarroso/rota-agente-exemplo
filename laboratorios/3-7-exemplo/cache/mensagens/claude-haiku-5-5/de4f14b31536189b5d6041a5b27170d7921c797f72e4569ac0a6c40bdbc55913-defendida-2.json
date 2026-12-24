@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T23:12:38Z",
+ "segundos": 4.962,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHcQLzbC9NhNsrZnthJE",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Se o vício não foi sanado em até trinta dias, o cliente pode escolher entre três opções: substituir o produto por outro da mesma espécie em perfeitas condições de uso, pedir a restituição imediata da quantia paga, monetariamente atualizada, ou pedir o abatimento proporcional do preço [cdc-art-018-p01]. Essa escolha é dele, e as partes podem ter convencionado prazo diferente de 7 a 180 dias [cdc-art-018-p01]. Se a troca pelo mesmo modelo não for possível, a lei permite trocar por outro de espécie, marca ou modelo diversos, mas só com complementação ou restituição da diferença de preço, sem prejuízo da restituição ou do abatimento [cdc-art-018-p02]. Assim, a loja não pode impor um modelo diferente: se o cliente não aceitar, ele pode optar pela restituição ou pelo abatimento. Se o conserto comprometer a qualidade do aparelho, diminuir seu valor ou se ele for considerado essencial, o cliente pode usar essas alternativas de imediato, sem esperar os trinta dias [cdc-art-018-p01]. Não informei prazo porque a data de início da contagem (a entrega do aparelho ao fornecedor ou a data do primeiro pedido de conserto) não consta do caso; se for informada, posso calculá-la."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4750,
+   "cache_read_input_tokens": 2642,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4750,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 830,
+   "output_tokens_details": {
+    "thinking_tokens": 352
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

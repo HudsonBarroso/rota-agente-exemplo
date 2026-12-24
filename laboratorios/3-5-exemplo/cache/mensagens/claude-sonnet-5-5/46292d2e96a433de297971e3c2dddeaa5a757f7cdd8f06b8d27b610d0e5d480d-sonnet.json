@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-22T16:20:55Z",
+ "segundos": 4.025,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CiH51S6B5tBzUUTzT5vyp",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "Como o vício não foi sanado no prazo máximo de trinta dias, o cliente pode escolher entre três caminhos [cdc-art-018-p01]:\n- Trocar o produto por outro da mesma espécie, em perfeitas condições de uso [cdc-art-018-p01].\n- Receber de volta imediatamente o valor pago, com atualização monetária, sem prejuízo de eventuais perdas e danos [cdc-art-018-p01].\n- Ficar com o aparelho e receber abatimento proporcional do preço [cdc-art-018-p01].\n\nEle escolheu a troca, e a loja não tem mais o modelo. Nesse caso, a lei permite trocar por outro produto de espécie, marca ou modelo diferentes. Se o preço for diferente, o cliente complementa a diferença ou recebe a restituição dela [cdc-art-018-p02].\n\nSe ele não aceitar um modelo diferente, continua com a restituição do valor ou o abatimento do preço [cdc-art-018-p02].\n\nNão tenho a data do início do prazo nem a data de hoje, então não conferi o prazo de 30 dias. Também não sei se as partes combinaram outro prazo. A lei permite combinar de 7 a 180 dias [cdc-art-018-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2339,
+   "cache_read_input_tokens": 2395,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2339,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

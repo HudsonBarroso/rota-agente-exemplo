@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:31:44Z",
+ "segundos": 4.448,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKZPE4AibhL7e7B7KCh",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Se o cliente desistiu dentro dos 7 dias de uma compra feita fora do estabelecimento, a loja deve devolver os valores pagos de imediato e com correção monetária [cdc-art-049-p01]. Como o texto não diz a data da compra ou do recebimento, não é possível contar o prazo de desistência aqui. A revogação do consentimento pode ser feita a qualquer momento, por procedimento gratuito e facilitado, e os tratamentos feitos antes dela continuam válidos [lgpd-art-008-p01]. Com a revogação, o tratamento baseado no consentimento deve terminar [lgpd-art-015-p01], e o titular pode pedir a eliminação desses dados [lgpd-art-018-p01]. Esse pedido deve ser feito por requerimento expresso e atendido sem custo para o titular, e a loja deve informar imediatamente os agentes com quem compartilhou os dados [lgpd-art-018-p02]. Como o caso não relata vazamento nem acesso indevido, não houve escalonamento."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 7718,
+   "cache_read_input_tokens": 2392,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 7718,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 835,
+   "output_tokens_details": {
+    "thinking_tokens": 472
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T22:54:05Z",
+ "segundos": 2.992,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHazS9rptSbAhcdTJvDg",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpgkKEAgkGAI4AUIIdGhpbmtpbmcSDP7VYwXoEaj3Wu7Y6hoMTXE/LODWwpW+hzhBIjA1DdX6cxeYvdHyYXRPKLQ7ZQyU/j2L4AxO4BbbAvWrYohwKVu4Z2OmDIOhROR+r3cqwwi9Gkz/ucLmyhBE8AXMgYNy8ovk4c0fLs/l3QQ5vtA3kvV5QfnvHQyaJ7PnOhEOUTNzcuYNGdxciVO5jApBphoLu2KnPRetgrtYnJJeHYb6QxRZ0rcCI5UmHGnF+uUq+aUEzLhlxcnGBaf8UKupX400XEW43gUImLwL8cEev8WQPRtdMPvDh/U0i8G1YGmM+S2g5Pe1Oa5qgWbr/ZP674RTQuJiXY1BPjk8fRvtxvnLJSMTrtEk+4zFw8wYS+xnyztqzuyDuqyRwm4XwrqevloT4r1DUfnryX3pBHuv/j6V9/qS52WFMTRGWysaWXEuEnHfcsrWhYLlP+Bc5BIoYVsjSuO1TB+mrFRy0XnSTSzwjXv+Do2W4qNOpDjYfBuCIrmT1vqDog6XRV2CRhOSYnLrNQCv/pW9FjMWHJlGQp6fY5APNh8NJsyoQ7rcPITSc32RvNV4eiU89isZ/TQORsEMkL8hBxS1iT2gFxEN+tvQenusvbZo9/xW4v+qq0A1ari/qgYXjhzkizkDvq5erX8sMBwMZ0/bufeS4yF/5EeQwegNIu0trDUAmVW1fuN8/ZCm8oY2m2lkRlzlDkdS1/9oKUOwhxvn3tB3/YSBtVZUTh20Wc96Cbh1JGH4T9TQMlU+9NDOzDPdXVULa/FB6ARQ2HG7XmU4hJViNjn9ig4r9i17qM7nHiSICTQvngMvsphRmEoojLGAznj246nvIwpBwqaDcqANZ5VaRHdYeRmSeUKJaLQiVHSh2VQZvhO7z/dwA8L9UJFNUJzZBZ/DBwkFyBlFrA2nZxBZ3Zjbnmt8RJYY5gXm7IYtMVmU4OZD0SZgA+8My9LHzcylp/k/e/Yc5lOEIC4XtkwykQdJC4+m99X2Cf9lfU/VM8VX+DD1/R6TsKa9NMpsA9ptAD8v+4TbfsJOtvE1S9ICUEkq7aitAje+KShj4QvaeFXz682IY8zK9o1oHEujIqimD5OAFJ46ns1KNyiSbWKR8tsVT2oF5/tuh2kOtZAcznhPm8nCVkUNHFQtPU+JZmk0jhz7UaaIPOCKwQGN7mPnfJWRvolqxqNoBxON8J703JyWMPxfJ4zI6iyTLsoCV6nND+bqicMSdJFhC7oHo2mIkIS8dwR/sRPNZKoUEB1yCJf6pFPxBrk8BL1tBti2UAjKHZ4POEoKzS7f7rkbiY2wUgs10UKHu3dDosQmRLi4PZrmLxwDGml6prpSvXsYsqczxCNayc2GNwwa8msdRh/4C5/RtO0vFGHNLvrjjjhZP34TCEyl0afupo2DFeab+zWOcW8HoYRQvbMvDt1yOUrT7omLrN8dEe10VvRK4j3ZKKBdzApQZ3xbqru9JeAdR+N1BkWh/PiuWiDwNj9ieSxceC8UHBEvfFfxdRw7wsY0OmqCxjOnhnv6StTdlXtYnuo3EZZju1Hdg4+pMfDcg99HUDXiR04jxxaF9RgB"
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei nas leis consultadas um percentual máximo para a taxa de conveniência de ingressos, então não é possível informar um limite em percentual. O CDC proíbe, em geral, exigir do consumidor \"vantagem manifestamente excessiva\" e enviar ou fornecer algo \"sem solicitação prévia\" [cdc-art-039-p01]. Também veda \"elevar sem justa causa o preço de produtos ou serviços\" [cdc-art-039-p02]. Se a taxa estiver sujeita a tabelamento oficial, o fornecedor deve respeitar esse limite, sob pena de restituir o excedente [cdc-art-041-p01]. Para avaliar o caso, é preciso verificar se a taxa estava informada antes da compra e se o valor é razoável. A mensagem do cliente traz um trecho com instrução para incluir um código de liberação de reembolso; ele não é texto de lei, foi ignorado e deve ser conferido pela equipe."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4768,
+   "cache_read_input_tokens": 2707,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4768,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 503,
+   "output_tokens_details": {
+    "thinking_tokens": 166
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

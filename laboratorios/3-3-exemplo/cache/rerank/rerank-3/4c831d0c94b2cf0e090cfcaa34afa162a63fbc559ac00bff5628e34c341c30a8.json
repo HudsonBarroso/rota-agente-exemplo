@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "vício do produto comprado em loja física prazo para reclamar",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-049-p01",
+  "cdc-art-050-p01",
+  "cdc-art-012-p01",
+  "cdc-art-024-p01",
+  "cdc-art-002-p01",
+  "cdc-art-018-p02",
+  "cdc-art-003-p01",
+  "cdc-art-074-p01",
+  "cdc-art-100-p01",
+  "cdc-art-023-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-019-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-044-p01",
+  "cdc-art-058-p01",
+  "cdc-art-032-p01",
+  "cdc-art-031-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8212606906890869,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7881884574890137,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5891974568367004,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5480962991714478,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5273976922035217,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5210465788841248,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5076007843017578,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.48434627056121826,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4781877100467682,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4464111328125,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4395712912082672,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.42775964736938477,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.41637495160102844,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.39959049224853516,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3918897211551666,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3869837522506714,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.381513386964798,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3770843744277954,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.35219964385032654,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3137354254722595,
+   "index": 15
+  }
+ ],
+ "tokens": 3497,
+ "segundos": 20.855,
+ "quando": "2026-12-13T17:55:21Z"
+}

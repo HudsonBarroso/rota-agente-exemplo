@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T22:39:44Z",
+ "segundos": 1.947,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxdoquaWeBuovtjXnh8g",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSrwYKEAgUGAI4AUIIdGhpbmtpbmcSDDuv3HI5C5IHoPVJsxoMaz53xM///PEffEGCIjDyhPJ2XPeSDQMkewhS3Te1VIY9ZjGMUILqhF7kGJUMNRzegYR5AsETODFoZzGTxxcqzAVwPOLg9DUu8xRssPymHuL2k3U/qfI+goju9yoHv/BbZIQXxiWiOW/7+Cd6Pg70eXRTR0waPm9hYm+VGfW4pSjeHf6H5KvpLuGaBvnrVzTgTrwUJ3xREt1ibLO9THr4WJvEDeDCkRknFlqZTdgp+SYphmDBy7ITm5vK7dNTnZmfkp4YkvXgYZ+DyBjNK7vVdIxd1R0FP3f5gcCePK80yQFFLz/4CC7g+jmaMYRDeWMQViQ07Zz0yWD/xLwNt/DKzgEui4jz+8fhBJYd9oD13+pg9kxaowfp54cGt3TUU3OEU1tqR4jrbcggF9p0B5/dd4dmIymMd/6bbgp7x4pcfLnKDgqObV2mItAlYhah4Ua0oOwNE+VgyfLDcUZJHG32YYw8TER5F62f3URBDHcA2EzNBHISuAZ6HrmRJbuWaeiWIfSeOY6ujULRKf9uq3N/wxG4SKSJudtrlMznTGVE9cQQZnM+rWm9lQDtQLbUANiwoX+Xou3fjPGuD1ceKBHAeU6xdpyyz23O39d9xaH44ybmVupCxhDPQqCaSgy1Yg9ncYErBE3uinzLweJMUgPCOyCI0V4hUB1izH+5M0p/Z/Xz9sMWSdd7JrmM9du0V5eBAMjk7JT3PcURCD2xhqJUhHE6xmWudhE7np8VIcfKDfuwYRt4IJKjXGejxaQIgLTUMsALBQBrM55roqXkdOLVQQ+iIAJlb6RAQoURWZ8tEPhDIZR/Hi41YGezNf1i0cb79s1LG5yBqdEtRWFSRDyEamIcd+v3EXvMnv7LfG18a+yRskd5Ow8YbjOxyHxjxYMyhljVU4NQLvi1wJ+Y5e3dbvvYpwV/T1hGhxq7T5mTlNZumPFOJD/mOocPSiCZnXWtcfvPUiZaih51dL7oSI9oFCTDZHcbNywdd3upGzOYvPLxY4u8HXRVVU2qGlCiViYsS6gJlJZnB+L6ChC4bhgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01328b2vitmyfBSPNMbBHgfg",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício do produto não sanado no prazo; substituição por outro de espécie, marca ou modelo diverso; restituição da quantia paga; abatimento proporcional do preço",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2055,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 206,
+   "output_tokens_details": {
+    "thinking_tokens": 75
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-16T00:15:18Z",
+ "segundos": 2.645,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci4SXFm3ixdY2Sp1aDdAw",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSmgYKEAgkGAI4AUIIdGhpbmtpbmcSDICaoiOccP19/6mmJBoM1cdJfxoWaZ4UsYM+IjCK7WQpKnvcIY7pVO1rNhXmToGa2EMesngJhqMMsS3ct8gQ5EVl84uy9hLSzS270S0qtwXi1CUErMO/zHkvhfCcXVxo2Gv6cCDAX2slJHcL+uZeHt5WBBTizza+x9+LXQxgCNKKuc6WrV8oE9kYrbVwRnR89LJTJTnpsogy4Yq4N93KuHRM5E20zt3gPK1UqCCih86rfUsFG+ZPQnH0Vcc57U8tzu1kQGVi2s0OgHeBY12/m/oIZZIGQ693uNzZg2bMbiyCwBYFVKYVbyDYr/35LLSOeKcAhvnvuRLM+cCWmYlvJmEJv9r6idUv/1P5QGNoCY35EEVyzaPpBIbiXNEkvQbQyaNjmTJ/XKFIG64y5NvNAJLi0eFR3ki8HtkWtJy/2eTkdTa3ML5rs2/TRe7bLa/fIv8Pl5V0D6h74fHYZau9OEeM5J86WK5/IHDYcjaH37CUqKr0hExSzpyc9cr8qgU3/3pOOy8WOqgFt228stPFMF4QBOWVSgAUzqt0s4hydYhbNh/13DVdWysZpEyngp3JApj/s++Ba0SsBfzYPYdayP5qFn1yQREPoIf32/i0ESYV9TT0cVPLZtx9HleCAtrH6rp9h30AumO9lIZ30E5OM1NqFbxpZfFRcp0OaiJcjSUC7nHxv7JNWcWsMBlwEES31JMg08ovti56mw2yhhT42BWT0jFieJ4nLJv4+6Q3jvafLCeSBQWQtikrM2PAQkJTu+vpZKASxgBS1/Vi1GW+XN0JBBNiQB0o++yNzVSKmcp0XEsMwrh5FlLrZke+0LBVg4KyX8esGTObCPGvzl8X9JNqkte9l/Nn3G1CD2t3qhvrNbzjgpHTTO3B7OeyTR+GDuagVTz8bYoUFt16eD29Kx3UOm6g2CztugXlJtzwrTqK/Gyjp/mToKDayLVDkRL8g5Cts9afXa9z6PVILdWHgiEkqrqqtfP7ROcDLALxNeP/rFaX5vuo010Ef1DFOT2nw4gVoD9i9hgB"
+   },
+   {
+    "type": "text",
+    "text": "Sobre a desistência: a compra pela internet está fora do estabelecimento, e o cliente pode desistir em 7 dias contados da assinatura ou do recebimento do produto [cdc-art-049-p01]. Como a lei conta a partir do recebimento, e essa data não foi informada, não dá para afirmar o prazo sem ela. Se a contagem fosse feita a partir da compra (03/12), o último dia seria 10/12 e o prazo já estaria vencido, mas essa não é a regra do art. 49, então confirme a data de recebimento antes de responder. Sobre o vazamento do CPF: o controlador deve comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante, com os elementos do § 1º [lgpd-art-048-p01]. Como o relato envolve dado pessoal do próprio cliente e pode gerar pedido de indenização, o caso foi encaminhado para uma pessoa do jurídico (protocolo ESC-72aa9336). Até a análise, não confirme ao cliente que houve vazamento, e peça a ele que guarde provas, como a data e o print de onde viu o CPF exposto."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 503,
+   "cache_read_input_tokens": 7816,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 503,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 431,
+   "output_tokens_details": {
+    "thinking_tokens": 16
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

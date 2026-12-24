@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de desistência em compras fora do estabelecimento comercial prazo de sete dias",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-035-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-112-p01",
+  "cdc-art-039-p02",
+  "cdc-art-054c-p01",
+  "cdc-art-054a-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-039-p01",
+  "cdc-art-104-p01",
+  "cdc-art-107-p01",
+  "lgpd-art-020-p01",
+  "cdc-art-051-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-018-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9189631342887878,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4797556400299072,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4276680648326874,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.39139989018440247,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3851248323917389,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3812800645828247,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3757537007331848,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3622809052467346,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.36085137724876404,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.35671770572662354,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.35037076473236084,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3181816339492798,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.312513530254364,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.29202231764793396,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.28872111439704895,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.28717881441116333,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2778525650501251,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2643047273159027,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2586875557899475,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2532005310058594,
+   "index": 14
+  }
+ ],
+ "tokens": 5613,
+ "segundos": 20.892,
+ "quando": "2026-12-22T19:43:22Z"
+}

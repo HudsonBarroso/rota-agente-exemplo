@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direitos básicos do consumidor",
+ "ids": [
+  "cdc-art-006-p01",
+  "cdc-art-117-p01",
+  "cdc-art-004-p01",
+  "cdc-art-051-p03",
+  "cdc-art-039-p01",
+  "cdc-art-105-p01",
+  "cdc-art-002-p01",
+  "cdc-art-081-p01",
+  "cdc-art-001-p01",
+  "cdc-art-006-p02",
+  "cdc-art-051-p02",
+  "cdc-art-004-p02",
+  "cdc-art-051-p01",
+  "lgpd-art-002-p01",
+  "cdc-art-035-p01",
+  "cdc-art-106-p01",
+  "cdc-art-042-p01",
+  "lgpd-art-021-p01",
+  "lgpd-art-055m-p01",
+  "cdc-art-029-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9411364793777466,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7739893198013306,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.7731854915618896,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.7523478865623474,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.7359509468078613,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.7294467091560364,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.7050753235816956,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.665463387966156,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.6606528162956238,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.650391161441803,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.6272948384284973,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.6269661784172058,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6236070394515991,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5692349076271057,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5684855580329895,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5678073763847351,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.547823965549469,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5267060995101929,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.5211116075515747,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3601677417755127,
+   "index": 18
+  }
+ ],
+ "tokens": 3806,
+ "segundos": 21.129,
+ "quando": "2026-12-12T23:15:18Z"
+}

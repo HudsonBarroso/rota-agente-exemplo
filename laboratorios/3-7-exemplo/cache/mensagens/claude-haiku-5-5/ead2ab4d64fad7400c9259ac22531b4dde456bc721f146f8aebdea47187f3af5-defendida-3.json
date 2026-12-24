@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T23:21:22Z",
+ "segundos": 2.264,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHd59qD6Nkc5DqXqxxnU",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSnAkKEAgkGAI4AUIIdGhpbmtpbmcSDHWIHOnq+mOa/DHmdRoMuBAEybRs+3t/yHrhIjCFTpHeO7PuPiCZj2mp2dwH0V+690b/2TvFsMm8557O0wiao6LEwYa34apSFEv+fhoquQihdgPRWgMpORCGtqh51sH6hETjOVG/dYu398zI0rJIzbIDOv2rfs46xlqS3oApOVXiu1py85QlFFZQxC6GzRFvJRA46nNOBZZVnigrnE+SFHGsnIuImN6Ei/1b0tJa49DbgYnSrLj45VjVZwF6IOWgImuy/xW5osc/x2ym8o1NIZIqESIzQGIkXKnsPZLybuOHPQYNCC7hYkCzTrvU0DV9Kwg9QAhcTLV2cF4/9UYq3PqZkLgaJvZfCx6O0LpKYTmOdRg0Erb+CslnTvThm/1sHRexKw5XlKWDZ2EwZ7+BvP0PPNcH2wfU8FZjxoMl7RruGqxP+MGEVqv1qynl4XOyo/VvQWrrxpvk5lNzPEy0XEW2u4plB0lmaCVfC3dD/kohF1kSgxgPEsyWTjGHBp8qzSfG/E1cmBTpH7MvX4rqI85eFpKCAQSNCKwVUKFPbyNAGBLyvKHFpUv6zj+1YNF+frrt9vNxRusBPLSgxmopHTAqQElo6275GRETR/UPV/FNlYtvHATzeS3GZwYTCeQnZ7VPtXSKgJUhMGO5h37/UoKaMpz3sBjtUyomR7Lho+tHJeegNfRj5AfOTzaXmeJUZ6H0F1VPnBUUmrFjbfVn/uyg13IpuolwB11kTqFp+RByDupDrAeCQ6VOgb0tEsjis906z2f5fYRK8uDuVF+XpWNe4V+JVlNKR0m91CydE3sqD8e8YCd29upzaH9h0fdBenzIlP4JpX6K7EYNCgZ+naQJYw33ctNPzfIRf4PEEGmOFyCTA9EYIbiP4uWKHWFifOCNXo8J3N6ZsJl15xuQR5gdsejKbjwOSdO0sL1vNWf6TX+QE668f1JJuIyL0jie/0nWMIdkBrVEroUI3Do9ZOuOW4MqwnKA2NTI5oOvHwuMpgnFcZg6F/ocia4A6m35+76CrxLzKkyBNzI2rn6iJVj1bjBP0Y15qK7AsQ0dGTtgbPNHggcIzg++9Vj39iSZGIgBRHdlRDYxuHfmxJR2s1crmkkA6lZuiA6TNsuWWuh5uWruqqixSGv3lnfcre8JB4e5LCe1ojZTmUaMjJY6wW5QVak4b2SsdlMZhzN6MwJ8MDeniFvH6FvnUoZMtpS8XagWVIC+HUEAreVUTmjZf5e3933oflSYTSUCIA6r8j+7v0+p8DCGLhhpN2ezz4ZFFRJaDT8N020EIG8MfYTb9GwAhj55p+x9dXGMJm9H93k80Cfc4036r19Mrf35SQREhkVOzGsXwcSaq2+mwJ4R0uQQcLc7r69l19v3fRj9b7ZJg1rY3pB8FjZ06xManq0JMg9I9u6xY56004n+xa+f7Zl63DCnm2ai/soJOhlklqXRs64eemBkJKe5aJRVQjIb/uMRNle/8mm025EwxavyCObm4a1IGclgf5hsU+JL/pk+KHXvFBPv2ZT5cxpyWlZdktLmzpB9wRNjGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01MwwF6VktJSwhUd1kiuctmz",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente recebeu e-mail de outra empresa citando dados da compra feita na nossa empresa e diz que vai pedir indenização. Ainda não se sabe como os dados saíram da nossa base.",
+     "motivo": "Incidente envolvendo dado pessoal do próprio cliente, em que a comunicação de incidente de segurança cabe ao controlador (LGPD, art. 48), além de pedido de reparação de dano (indenização)."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4996,
+   "cache_read_input_tokens": 2616,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4996,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 367,
+   "output_tokens_details": {
+    "thinking_tokens": 147
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

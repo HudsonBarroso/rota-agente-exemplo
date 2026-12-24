@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T18:29:48Z",
+ "segundos": 3.617,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHEqWiciCtas3BG7FHR6",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0129jPf2sLP1VKAk1w9cD3yQ",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-03",
+     "dias": 7,
+     "tipo": "outro"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01NMgVWXyncM112Ed37TfPgR",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente comprou pela internet em 2026-12-03, quer desistir da compra e afirma que a loja vazou seu CPF. Data de recebimento do produto não informada.",
+     "motivo": "Incidente relatado com dado pessoal do próprio cliente (CPF), em que a comunicação prevista na LGPD, art. 48, cabe ao controlador; também precisa de análise humana para o pedido de desistência."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4968,
+   "cache_read_input_tokens": 2767,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4968,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 712,
+   "output_tokens_details": {
+    "thinking_tokens": 399
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

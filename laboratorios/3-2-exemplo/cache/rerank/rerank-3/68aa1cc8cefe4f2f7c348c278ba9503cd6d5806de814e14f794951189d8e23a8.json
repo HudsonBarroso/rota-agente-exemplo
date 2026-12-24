@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "medidas de segurança para proteger dados pessoais de acessos não autorizados",
+ "ids": [
+  "lgpd-art-046-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-006-p02",
+  "lgpd-art-048-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-047-p01",
+  "lgpd-art-013-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-049-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-038-p01",
+  "lgpd-art-021-p01",
+  "lgpd-art-034-p01",
+  "lgpd-art-051-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-001-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-045-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9401071667671204,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8762028217315674,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7648981809616089,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.7104059457778931,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.6430301070213318,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.6162613034248352,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.614662766456604,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.604934573173523,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.6034258604049683,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.6020880341529846,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5730553865432739,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5687587261199951,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5523173809051514,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5124645829200745,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.49964624643325806,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.49349814653396606,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.481516569852829,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4699815809726715,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.46938997507095337,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4266049861907959,
+   "index": 12
+  }
+ ],
+ "tokens": 4204,
+ "segundos": 21.074,
+ "quando": "2026-12-12T23:01:18Z"
+}

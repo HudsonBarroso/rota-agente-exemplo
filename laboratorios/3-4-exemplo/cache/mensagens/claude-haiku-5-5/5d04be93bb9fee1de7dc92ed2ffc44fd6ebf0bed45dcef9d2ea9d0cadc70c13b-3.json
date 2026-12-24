@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T18:45:05Z",
+ "segundos": 4.171,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7nxWCFGGDZnBU5y4fgZ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSkwoKEAgkGAI4AUIIdGhpbmtpbmcSDI0/YZH+kqVXssUVOBoMswxVVVroG8PZuDXHIjC//huzAIo58Xyobz6AEGbv04VxD58/c6BwRstqGXcBY1fEaHOux0BL2ztrSbM8KqYqsAl93cBd5Jkch3kzvl0OP7cxaWxrTzogH33PNuC6uCtAseiVeqpkr9pTuD5mzCyeeYFzQ0je+cif2PMVCX81glof7mD7Dsk2tdOwUcRm6Mt4N96AHrY1RBd5ZdmlCFPgMPuRkl/1N+8i0v9uxMk4kkKBgaORRmKs33dh8tyk+Vgxx1grc/vseOrWNfWnry9mRZDQajLFcb1xBfSluY+4ObXxVIv9H+48PvQR1eLIB/zP8TMZL/a10Mr+tBurSZKcpjCFUFy79Aq1/gyRmQVmxCgORomU3LFVeGhjgxAYPQaL4KpVCtX9gU1ktGcBpQtDOpNrejkPO8KjEPOPqHLb3upiNme0Rt/iFH8dtR3ct/hl+lAfiYMncDqig4bAwnwsgXmMvEwgoFfzFdagM8vXapsCG7VPrcJdc98zzbAGhtcQw9XdhitHnDqnxzyz1JZHYxyUOSJJSN7MHn8kw0z4aLjJI9h/zVli/UfNeFWHpjgs0dgwwIQjRR0t9ETIwtoQ7bQTMmZVj2uHdeNb4pNWa+tkSSvXyZpqM7zsPCPafoyj83ukxsa9broyWaMQkEAKEVS1/yFywggx2ldhMrT/kHwoUie2FuqC/Y0u4zlWHVJXkFqfJdw5JERwtJtFf2ujGLzzdpYc6zudT1e90P1IRaPbV+JQ2EJkRudkNM/XGr+fa/GZxKVElRqCfYcHYyRdFoYYg6YRuCiJ3XDf1IVDOxeoUOWs0oNIwv5/HeU8pM9MiCqQ0P1NCR0TzekXARls7ejRTkz82+6ufuVSCl7ZNpAVV9GZqaP0d2yRRyQjtfsAgyZI2Nyl1j6Gnm6cQBKctblMBackzwc6+PtxT1uH/ADpkyn3vyZqSh4r2riz/fGi3eErMgeZPxBiWXLcNUV8tucG11zmeSIx951Bbchz9SmENDdijna+DD695utX2x6hYObrvnXZHO+GqqtFXwIIgKORg8K/zv3lRulyMNb2ilKG4yTncpqDcLVxxgwFpJkNbvj6eW8Jw361Xc/BzWVdPy5+9ZpCKb6yVocMRR8oBVaWO12JbHrjMnCykixiUC5TvPylT1joyigaUwVNsBgMDjIvqdfy0wm/DVdhUrAqfxlGX1U62K0VK4bzzkjDG/9Xdm68wx6gR6naJlAjnhw4WhsYxbZxp8X23oU1d6GH0uGf+ucS/R+oTCgmL+U8OROajz+6eRyPDcef/hmKs9S7BQ+73mtTZUA7yFxKrI9C1f1zl4K0nGETdNDh0exTMuGLrhmSXh1PhZ7M4iuv5ykTtyHYPuRuXcPqwpMVeRKxmXrVav+Z5Pdp6700H0MI+eN4R2xz9zj69aSid6AjwU39k8lUVig4JO18zgKo6Drf+Icw70iuO2s8udiF+VxYZyQCrL1KHXvjaLRCctPK+51Kj7DbnXCf4S3SoJ9Nenra3Ph0Xz1Gmic8Tk5LiGEAusRsX7YNmqshuLyHtnZZiX7XFEwv/DUhT1AdbCX4tetWaug4L7to5j7JKLlMH/C2yxiTxBoUlQuV/wqbMk7NKGfVJHJ3kTFYxIGSv7ZV2RBewC89kIOmLfNAhW6G6zaitGBqUT1HM+tU5YVxyhjcsLX2A9MYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Depende de como o caso for enquadrado, e a resposta muda conforme a classificação. O prazo começa no término da execução do serviço, em 2026-11-01 [cdc-art-026-p01]. Para serviços e produtos não duráveis, o prazo para reclamar de vício aparente é de 30 dias, e a contagem deu vencimento em 2026-12-01, com 11 dias de atraso [cdc-art-026-p01]. Lavagem de tapete é um serviço que se esgota na entrega, então o enquadramento mais provável é esse, e nesse caso o direito já caducou. Se o jurídico entender que se trata de serviço durável, o prazo é de 90 dias, que terminam em 2027-01-30, com 49 dias restantes [cdc-art-026-p01]. O cliente deve formalizar a reclamação o quanto antes, porque uma reclamação comprovadamente feita ao fornecedor antes da resposta negativa também obsta a decadência [cdc-art-026-p01]. Se a lavanderia responder com o vício a ser sanado, o cliente pode exigir a reexecução do serviço sem custo, a restituição da quantia paga ou o abatimento do preço [cdc-art-020-p01]. A classificação entre serviço durável e não durável não está definida nas fatias consultadas, então a decisão final cabe ao jurídico."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1042,
+   "cache_read_input_tokens": 6752,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1042,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 655,
+   "output_tokens_details": {
+    "thinking_tokens": 187
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "taxa de conveniência cobrança percentual máximo venda de ingressos",
+ "ids": [
+  "cdc-art-039-p02",
+  "cdc-art-054b-p01",
+  "cdc-art-052-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-042a-p01",
+  "cdc-art-042-p01",
+  "cdc-art-033-p01",
+  "cdc-art-053-p01",
+  "cdc-art-079-p01",
+  "cdc-art-057-p01",
+  "cdc-art-071-p01",
+  "cdc-art-041-p01",
+  "lgpd-art-055c-p01",
+  "cdc-art-077-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-055l-p01",
+  "cdc-art-051-p02",
+  "cdc-art-107-p01",
+  "cdc-art-039-p01",
+  "cdc-art-075-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.38772547245025635,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3712409436702728,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3629634380340576,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.32214146852493286,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.309282124042511,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3052806556224823,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2985587418079376,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.2939944267272949,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.28559431433677673,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.28304746747016907,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.28077179193496704,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2634345591068268,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2606639564037323,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.24786780774593353,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.24740228056907654,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2459731101989746,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.24529269337654114,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2452552616596222,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2438805252313614,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.24290873110294342,
+   "index": 12
+  }
+ ],
+ "tokens": 4109,
+ "segundos": 21.001,
+ "quando": "2026-12-16T00:10:19Z"
+}

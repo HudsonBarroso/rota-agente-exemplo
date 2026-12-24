@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:47:48Z",
+ "segundos": 1.124,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHGDFSabZAu71nvAf2uP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS1wYKEAgkGAI4AUIIdGhpbmtpbmcSDPt0CReKVKDi2aPFJxoM+ZZUZBP1xY0+5Hs8IjD10OyjUKz6fgwLhn/4JvmfxO8AnXH5Swo/xYNF5qhFLxqLMSXLt54Xq1r6SAXXCyAq9AWY4WUhcRptR62QAV6ovAMJBlEv3bG8fsHyErV9WzhQoeKPxw570ywyCI/I93UecxL9oM/QGk1LleAYAODU8TVfvfT5swZlhLHIn1bzTsjf5RmQJLjXwebVnCaLi0CUYpjLFO/0RUia0Yh//gmATrd0PlUEH9SFRa3B3SfHNSyRb2ZA63oOvvoB1LG+EzNp3ImD+Zqoq3S8HQA1gLVYyecEkitq3tWUDMuZwFcaSg9qYWX8vrfjXy5cuUXnHdUpzIo9oDDXJ2FytiL7NhreM/gwts9c9CxyynnGlvdronHxbTkYaBlNtsKRaF/08Ac6Empk1cj9spgW+j87Y9rCIvRCbfbK7YtW+owO2fd3hWKCfxDe8Jrr/zw++4PIGs6A5/BLV7n1hn+QIhua49oTv3KXDOAmKSFAdSDh1CwwRgaSYr23bZqhb25pTucMXmkTzlNqTs2LP3QLuwdsmcUJKVQkNpYJnIwG3H3Lg4V0KyfTTRxk6s/MNX98y8BWwegtbrjCsFOqhvVZH4Dt05DHlzg/RQDTgTcyqa5LYFFC17+xbdHHpNUGJT6qHDV43m6I0zsicq+WuyOGxxDp79yRZuXLt/HDMrGVKs1MCqZFxSfQNlonIt/O7j6JhPQn+cIBicahX1ynh63AR6ePIXKJ2TTY3bD79+XAyXO8Tr30Osyg5z1q8cqVzUfwQXvOiyfbRu4OfR1PMxKoJnQrRW2ziY3XgmV6amThyFW5Wcl2wAUhOYWM9teUGAym+YsJCA7rRaakAB+DPoEcSrCtL4sz9MEmzxn2j/OrSXTBl6F+xfmBwtddp6itrrmKwGRugHTLYTafi5SP2A/qtjcEri8IuzslpGcdVpSUjq/OjrgUOKeHxUVKJB5AkqMZPY1Q0HppbQvsFKIiKKcU1XrbTKdQ+AQJJzcNeEMjAc4kw8RpPYM3OusFrjoPOqkbTCfrFHd2pSnTCL12ljxI4lK48WDg40TJ6wtXGdE+LrlbKCAb9RKMeejZGAcYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BzEgwS4bVF8xqgBF9ijuA5",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "devolução de caução aluguel salão de festas condomínio prazo",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 129,
+   "cache_read_input_tokens": 2734,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 129,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 157,
+   "output_tokens_details": {
+    "thinking_tokens": 61
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

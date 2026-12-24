@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Se o vício do produto não for sanado em trinta dias, o que o consumidor pode exigir?",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-026-p01",
+  "cdc-art-035-p01",
+  "cdc-art-019-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-049-p01",
+  "cdc-art-050-p01",
+  "cdc-art-020-p01",
+  "cdc-art-104-p01",
+  "cdc-art-018-p02",
+  "cdc-art-104b-p01",
+  "cdc-art-040-p01",
+  "cdc-art-012-p01",
+  "cdc-art-013-p01",
+  "cdc-art-039-p01",
+  "cdc-art-023-p01",
+  "cdc-art-014-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-074-p01",
+  "cdc-art-043-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9411556720733643,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7231584787368774,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6180790066719055,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6041134595870972,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5757216811180115,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5413551926612854,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4980825185775757,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.431486040353775,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4224894046783447,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4197045862674713,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.413442999124527,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4133469760417938,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.40356209874153137,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.39742138981819153,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.39403316378593445,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.37902751564979553,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.36745038628578186,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3559461236000061,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3446784019470215,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.33806198835372925,
+   "index": 18
+  }
+ ],
+ "tokens": 5083,
+ "segundos": 0.444,
+ "quando": "2026-12-11T15:22:20Z"
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de arrependimento compra fora do estabelecimento devolução dos valores pagos",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-053-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-035-p01",
+  "cdc-art-042-p01",
+  "cdc-art-051-p01",
+  "cdc-art-020-p01",
+  "cdc-art-041-p01",
+  "lgpd-art-061-p01",
+  "cdc-art-018-p01",
+  "cdc-art-056-p01",
+  "lgpd-art-055l-p01",
+  "lgpd-art-004-p01",
+  "cdc-art-039-p02",
+  "lgpd-art-055k-p01",
+  "cdc-art-006-p02",
+  "cdc-art-054b-p01",
+  "cdc-art-019-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9269055128097534,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5550548434257507,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5327225923538208,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5313381552696228,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5185233354568481,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5030570030212402,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.48333540558815,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4828980267047882,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.47496744990348816,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4709051251411438,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.46702584624290466,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4528326988220215,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3950597047805786,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3456871807575226,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3197718858718872,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.28329190611839294,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2597404718399048,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.24482716619968414,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2432231605052948,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.24321049451828003,
+   "index": 16
+  }
+ ],
+ "tokens": 5103,
+ "segundos": 21.023,
+ "quando": "2026-12-22T19:30:16Z"
+}

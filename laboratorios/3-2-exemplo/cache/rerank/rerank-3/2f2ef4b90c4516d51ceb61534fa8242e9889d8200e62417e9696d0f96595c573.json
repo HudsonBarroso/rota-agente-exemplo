@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "orçamento validade prazo vinculação do fornecedor",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-026-p01",
+  "cdc-art-050-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-054f-p01",
+  "cdc-art-039-p01",
+  "cdc-art-051-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-107-p01",
+  "cdc-art-018-p02",
+  "cdc-art-030-p01",
+  "cdc-art-048-p01",
+  "cdc-art-031-p01",
+  "cdc-art-032-p01",
+  "cdc-art-024-p01",
+  "lgpd-art-055l-p01",
+  "cdc-art-054d-p01",
+  "cdc-art-049-p01",
+  "cdc-art-051-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8542824983596802,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5861365795135498,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.49051758646965027,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4247668385505676,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.39358723163604736,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3898710012435913,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3733547627925873,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3702527582645416,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.36893999576568604,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.36666542291641235,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3521648645401001,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.34655770659446716,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3456067442893982,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3437020182609558,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.34180936217308044,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.33810290694236755,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3378831744194031,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3308037221431732,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3153156042098999,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.26189249753952026,
+   "index": 16
+  }
+ ],
+ "tokens": 4250,
+ "segundos": 20.937,
+ "quando": "2026-12-12T23:05:29Z"
+}

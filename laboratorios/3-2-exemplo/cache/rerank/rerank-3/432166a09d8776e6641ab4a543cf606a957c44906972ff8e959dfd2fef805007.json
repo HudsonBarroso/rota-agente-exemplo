@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "responsabilidade do fornecedor por defeito na prestação do serviço, informações insuficientes sobre fruição e riscos",
+ "ids": [
+  "cdc-art-014-p01",
+  "cdc-art-023-p01",
+  "cdc-art-008-p01",
+  "cdc-art-012-p01",
+  "cdc-art-031-p01",
+  "cdc-art-024-p01",
+  "cdc-art-034-p01",
+  "cdc-art-010-p01",
+  "cdc-art-054d-p01",
+  "cdc-art-009-p01",
+  "cdc-art-020-p01",
+  "cdc-art-026-p01",
+  "cdc-art-035-p01",
+  "cdc-art-052-p01",
+  "lgpd-art-058a-p02",
+  "cdc-art-003-p01",
+  "cdc-art-030-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-074-p01",
+  "cdc-art-018-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9409844279289246,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7964252233505249,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6910563707351685,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.6328563690185547,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5360212326049805,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5348597168922424,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5078670978546143,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.49935460090637207,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.49669814109802246,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.46315786242485046,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.44762495160102844,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.42554083466529846,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4227295517921448,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.414417028427124,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.404232382774353,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3842566907405853,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3780154585838318,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3686400055885315,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.31363019347190857,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.24361152946949005,
+   "index": 14
+  }
+ ],
+ "tokens": 3775,
+ "segundos": 20.976,
+ "quando": "2026-12-12T23:01:59Z"
+}

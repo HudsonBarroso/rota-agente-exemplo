@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "orçamento validade prazo fornecedor vinculado ao orçamento",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-026-p01",
+  "cdc-art-050-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-018-p02",
+  "cdc-art-039-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-051-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-023-p01",
+  "cdc-art-032-p01",
+  "cdc-art-024-p01",
+  "cdc-art-031-p01",
+  "cdc-art-041-p01",
+  "cdc-art-030-p01",
+  "cdc-art-107-p01",
+  "lgpd-art-055l-p01",
+  "cdc-art-048-p01",
+  "cdc-art-054d-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8325780630111694,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5569390654563904,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4393964111804962,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.438589483499527,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.38400542736053467,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3745672106742859,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.37204620242118835,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3658110499382019,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3527913987636566,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.35150134563446045,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3470848500728607,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3455587327480316,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.33108147978782654,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3269948661327362,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3240697979927063,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.32320985198020935,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3202972114086151,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3111857771873474,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2865670621395111,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.27832794189453125,
+   "index": 10
+  }
+ ],
+ "tokens": 3936,
+ "segundos": 20.862,
+ "quando": "2026-12-22T23:01:02Z"
+}

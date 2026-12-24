@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de arrependimento compra fora do estabelecimento prazo de sete dias reembolso",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-051-p01",
+  "cdc-art-035-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-020-p01",
+  "cdc-art-053-p01",
+  "cdc-art-018-p02",
+  "cdc-art-033-p01",
+  "cdc-art-039-p02",
+  "cdc-art-104-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-074-p01",
+  "cdc-art-041-p01",
+  "lgpd-art-061-p01",
+  "cdc-art-077-p01",
+  "cdc-art-107-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9203285574913025,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5383961796760559,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.47830289602279663,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4467305541038513,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.43789511919021606,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.43599262833595276,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.400752991437912,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3804689347743988,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3803786635398865,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3714592456817627,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3637194335460663,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.34043088555336,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3286227583885193,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.32519152760505676,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.31661587953567505,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.29542645812034607,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.28412529826164246,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.24855126440525055,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.24549759924411774,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.24384546279907227,
+   "index": 18
+  }
+ ],
+ "tokens": 4858,
+ "segundos": 20.973,
+ "quando": "2026-12-12T22:24:07Z"
+}

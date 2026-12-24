@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direitos do titular gratuidade requisição de informações e formato do atendimento",
+ "ids": [
+  "lgpd-art-019-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-009-p02",
+  "lgpd-art-025-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-021-p01",
+  "lgpd-art-020-p01",
+  "lgpd-art-023-p01",
+  "lgpd-art-023-p02",
+  "cdc-art-006-p02",
+  "lgpd-art-011-p01",
+  "cdc-art-043-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-007-p01",
+  "lgpd-art-014-p02",
+  "cdc-art-006-p01",
+  "lgpd-art-035-p02",
+  "cdc-art-081-p01",
+  "lgpd-art-017-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7240589261054993,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6531462669372559,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6243188381195068,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5800525546073914,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4861784279346466,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4710574448108673,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4503330588340759,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.42761197686195374,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.36963769793510437,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3567819893360138,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3528154492378235,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3499089479446411,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3495429754257202,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.34681156277656555,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.34280386567115784,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3370788097381592,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.33673107624053955,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3357756435871124,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3292147219181061,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.28107625246047974,
+   "index": 18
+  }
+ ],
+ "tokens": 5159,
+ "segundos": 20.956,
+ "quando": "2026-12-22T19:33:04Z"
+}

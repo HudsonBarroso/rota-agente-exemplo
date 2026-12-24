@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T19:45:02Z",
+ "segundos": 0.926,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLaTqGN9DYhBDhMAW3k",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSwwYKEAgkGAI4AUIIdGhpbmtpbmcSDDznAeUNIN787wVpVRoMdVm50cU5e+LzJYGdIjBVK9Q8ycS73UsmHa2xv5wvtsKuQn7kWg1SVJ8PNyzHPj6+8sIrQLHkBkLQRxLweSwq4AWSuZBWTpHq1H3yRsxTS8a8CMmSt2okm9JEL14Y7LVPuVYlts3qP5Uq0UJhBXWzO2ts3bKnqRv4JLlYBE5ryO6fAFHO0yCwLCfl0QADt/O/kciGZ8cqdzPihBJ0glmDOXkxDnPDkBLed259ngj4Uv8U1dE2BRaBWUs2k/uQJCdlXgo1qGKOhrbGGEsSkVwwFjY+etzWBMxyXXHETD+7gpJ0Ltk+p5H2r43J/ecPCl0AZpKK6YhV36aEbzTduux1Dz+O+fF/PYil186UHeB09RWMox17E3ty8KNe4GBOwNLveF/s4Kb1gZf+X36YTg5Dtzk+xqnjn9umtPXRE3yXTfv4OGxfWQ+WtqFxmGUMvCGHbPsHgbhxrkINmUQwIM22LN70gFtL9vaC4WjrcurZzuxQURVFGqDAXGv9KQgePGu6PRA6Hh32sWoGYk3jRQdZnKhBjFxKjw4ds72stLdWTU5cRX2tm2GeUDCiQ5fzXjFKShxlqYyK3Bn50vCHo2DltDsXRs5Q15ZSiPvVl0HIHy5lLKaMAxcn3rWG1W8rw7h8lZxgnYtXJRGDp3G4swPDZdmS+tSZs6AhcDWYzb7JQ5vigCYKwRGf7vZ1E6FcHyGo0CwdlBqhR2v62Cuxnja+cHN9kXrdrMhFeQOZfqAhA7rWEGTcHCjuWpgFjIcik/xJQ9NMB3GlF84YVj9ENHXVnqoqYwvnkWPZyZ/LtYvRjy8vMzuLfue1HOedMVuy6GWN8t5jXRHchUhfZJLuTKz1dIVLJr3Z5iihSSnCGEEjeqp7lyK2gLkNBgiPMQFZ3gnL1CCAurQf3anT7NNKIqPj66DkONBjHlRm0wQaE66YOX95ZpAb/JkBlRf+fwuodl+6QW7x0LL6hat6WTb5kVsGORYlp8WZuWrhBdmYxjbD/NQpDPD+TM9knjVq/Byvyg1Z9lWOzQqIgS7l4+mDcFi+Jd0hYntyqxRcfxKpvvAOTr02GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_019STv7MMbvbSQ3c1CQQSCtY",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "imposto de importação compras internacionais até 50 dólares",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 121,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 121,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 151,
+   "output_tokens_details": {
+    "thinking_tokens": 58
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

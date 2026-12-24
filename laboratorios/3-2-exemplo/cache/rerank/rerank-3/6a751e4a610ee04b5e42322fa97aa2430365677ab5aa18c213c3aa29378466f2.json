@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O cliente reclamou da taxa de conveniência cobrada pelo site de ingressos. Qual é o valor máximo, em percentual, que a lei permite cobrar?",
+ "ids": [
+  "cdc-art-052-p01",
+  "cdc-art-039-p02",
+  "cdc-art-042-p01",
+  "cdc-art-079-p01",
+  "cdc-art-054b-p01",
+  "lgpd-art-052-p03",
+  "cdc-art-057-p01",
+  "cdc-art-040-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-041-p01",
+  "lgpd-art-053-p01",
+  "cdc-art-039-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-018-p01",
+  "cdc-art-051-p02",
+  "cdc-art-104b-p01",
+  "cdc-art-107-p01",
+  "lgpd-art-055c-p01",
+  "cdc-art-047-p01",
+  "cdc-art-077-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.4307696223258972,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.41332247853279114,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3753943145275116,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.37030866742134094,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3627927601337433,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.34689512848854065,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.33717265725135803,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.33428001403808594,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3260185420513153,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3254600465297699,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3238697648048401,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3170161545276642,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3116810619831085,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3021036386489868,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2819138169288635,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2757360339164734,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.2714051902294159,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2653341591358185,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.25026935338974,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2433779537677765,
+   "index": 17
+  }
+ ],
+ "tokens": 5428,
+ "segundos": 21.022,
+ "quando": "2026-12-12T22:51:29Z"
+}

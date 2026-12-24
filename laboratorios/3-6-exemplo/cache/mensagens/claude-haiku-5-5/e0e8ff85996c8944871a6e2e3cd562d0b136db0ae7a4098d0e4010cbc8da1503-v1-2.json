@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:47:02Z",
+ "segundos": 3.395,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLj5ZK5wEkn4XbKiXyK",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzwoKEAgkGAI4AUIIdGhpbmtpbmcSDFgHGR+uNbELlDzLFRoM4L8FAN9DR+tDOm3pIjAJLRbpFJAqzE/LHjTw+KKjHQPyrrmvFRVABPj3zcfrF+9KzgqtPiNjvBh5/YEy7DAq7AmMRjkBexHhnn8vZkDuXvFXDGTJzFYUKwWZNTOvzA1RbhaQC1ED2TNEvF+wsiOCjpg+gwl99NgaZvavPyOBwG7suo7xRXeW+/yww7D84RdsiGuv6/8UyEgLZk7K6lR0UhZ07biqR+jfyabRBiTYOx02f/gfqJofVwyEPh5gfGZqns47Cb/263A/WqcY1KJEcOsVErtvady0KQIesZz9lK1pvkGb+l008SeSAD15oDW22r7m8iQ6kNnJFx3FQ7nILK413v9K0LNgGjcA8uXH1Z4c9/Er0pziVzXRah+ke2cijZ8Q/m3dj8TOY/7CyBlFoHjJdgkthJX1zY1jZOR3C8lmfEaogJulF9TA64NNaHkb3Gh9UuQIhpc4172YPvbW3n9pe0lxSUQAcPsROGJ8zVmWaIsQ6f4CpLpd24lztXTQ+by5s3IX98F6iUkO3g/B83e+VFhZIG2UK0NuLGDVU/qZbaNsmZuU6e23PkaUXh1W6sC1XFRC0JvoYnpmjmNzMy+OQeOasa1yT2fRDCcRx10MoDknbGjkgsBZVOwG2zL/tyxUTxo5XtPryN+djGO5RD16GJT+ZPCIo2rHUWcLcuP0NBbIX0+253NjcUMsbjfgyZyN/E5Fo7LvadOSAatAwVhNP7eFPo7bloAFN/lalPsOVUVLB3izT2yWzoo4gVmNuy/PPI6SvUqldPG7BzIdZD3I1b2Ru2kLLJ+QNaB0mlS+wcF3BFE7CXrjzAxG0SXb8wuSIAD4hpIQD46SdGqpptamYNiUQ6aPxMs9m7yyON7t3eIttppQBwiJwEP0ftwW6AFTPsLgzXtpnTgN9aoxykdgAP7jeI8PEpZYH410boSopWMtO48Hk4hNqU4jG2s7+g9VQh9+OExaZ3EOUXnwgvo5w7iDFeRFUkcM9P8EqkcRG0Crf4mck/vsbbAYGGZZhuXW+lqW78fMyAEGX8bdl9MQDZfocS5JjUDVDHkhHjs6mOFCvlxyhzlzwDmHXCJylPyWTY02i1/B3R8J1BfClv16tnqQ+WT06yrYZgMaCY+exJ51aejYpjnBzidu4GSbdqgpYou3rejYnvyo2RN8lFJt5ov4lavp5NFyInbC3A0Hb8nP9Gm5QYTgT6SI30jkaxq3gn7ytB5E/5yX1R4jmiMzrSaZOVVzY1tTw8D6qfxhd1t72XOhSahR1w1TAJvE7fIwkzVQlNLKn2Us4cbO46+THaDb+gjAiFx0ES+I+V365HowE5MYbS8T9+hj3u37cXp26M8i3O9xHTquG7TYXHXPrE5GkGoXWxrlnu+f19hZTI2fmSHOfUaxM7D1+euS9vIcdWuehlQpjOyNNCM9/SKI2XqY6LUmjH3D1C93OVwM01mGq6paASVDB7SIF3mabVfB3PPG5eW9DLu9+n5a2FoAW723pFhsGI6XeQSur1z8Hyi0sIllAbHzVW4ar0UWdMGspt0txCerae9h975EDHLncYWKrVnR1j49CKNP2s+J8Ww2ae1eZePBpEhxzwuBhaP06Wi3zn3ogBUQIzv+BWB7wY9+d0iIO0VydOR2t/CeuD456L8KU/44631sM//mdjtLnKdBTje5x19i+6DhLAUO5uD7NkoPJ1l35+FutHCtrSVOJjgCCZ7VVEJJxUSvjf5K2gpTemgr9OLBkqe4ncoqtQsHAhJJ0+el1wkYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Em regra, não: o fornecedor não pode executar serviço sem orçamento prévio e autorização expressa do consumidor, salvo se houver práticas anteriores entre as partes [cdc-art-039-p01]. O orçamento deve discriminar o valor da mão de obra, dos materiais e as condições de pagamento [cdc-art-040-p01]. Se você aprovou o orçamento, ele obriga as partes e só pode ser alterado por livre negociação [cdc-art-040-p01]. Se a oficina fez um serviço que não estava no orçamento, você não responde pelos acréscimos decorrentes dele [cdc-art-040-p01]. Se o conserto apresentar defeito, você pode exigir a reexecução sem custo adicional, a devolução do valor pago ou o abatimento proporcional do preço [cdc-art-020-p01]. Peças de reposição devem ser originais e novas, salvo autorização sua em contrário [cdc-art-021-p01]. Não há data no caso, então não consigo verificar prazos; a resposta depende de saber se existia orçamento aprovado por você e qual foi o serviço cobrado."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3686,
+   "cache_read_input_tokens": 2345,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3686,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 605,
+   "output_tokens_details": {
+    "thinking_tokens": 211
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

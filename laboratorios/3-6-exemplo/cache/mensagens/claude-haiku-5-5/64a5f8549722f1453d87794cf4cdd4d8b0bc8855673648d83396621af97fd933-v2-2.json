@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T18:20:45Z",
+ "segundos": 2.109,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHE9apoZbtSvmViUjQN1",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzwcKEAgkGAI4AUIIdGhpbmtpbmcSDHNjj064zK3RV73KxhoMBN0JZ1FC7P+nZL5SIjAEAysF42Ll8FSFedH3anrmNrAd/mrrhUj9+OzVnGQlxt/LY6bd1794/mtXvxmK7F4q7AbPqSQofOUV33VqP6+fDlqobWUFQeC3DOFETXc3h2sU5Y8TwL3N+rV4e1h+RjW0fCHLbfsRHZ7/ic1ZA3OpiHckVzNY0FlQQNyjTdAnSOgXvPdJOcRSOXRs28lx9z0LqZVQwMC30K5i2eYT3b/SlKZLAl2P7HnYOEZMlykxP7079R0VVifxkEO5RZxnEOh8V3A1gOHRgJtpGDZBfAZ/4ieuiot0bF7XolrdXnRgN1cobr3fb3O5b5boEL8MEXnjwHVdD7bIq4NupHPewT5nSii+iuFt0VyZdwEhumaZDXdPv8gd8fT43Co2NfE4+DGkxzyviXBpOpi/peY0jKL8G33hklmkf4c/5hybldIQNAUrSWBP9guMBw/7kXdAoA53jDaJ1A/xlBtKol9Ev9m2EyMDhyPL0wGj2AZ2SKGQbFOlmnmpAydvrDne6ErfIbJ8TKy8L/uybHv5CvowvNKEsy9ZS5/0b5Ie9Nq426s4gqQjSFsWKPYH8RDX/GaRWzHtYOGFk6zfbfUGWDdHa1l0vPJoXLWl/6KBtt1VpMQ3DfdMW8haIe1xe3N0qXvgYfBlmrbrYWcoJ4aqImAQ8p8ctJGOuw0WQJPT92D82ipeDq5EHsU/yPm/P1I/MAXNOUfU3hw6mAbWVVJf2PX/HTSgMVo9OT8pd4f3rDicgvjp43uGvmCm9WIrujQOxT23lJyrLVer5u1jPERbxUtDhqGJSuIfKL+XsG26Rv55v8sdgn4Mk/kVTvGD2RCTs48m6gcwjaeJC79xGy6m/wsTETEnKQH5tu6x+HJeCg8c1t0Hkw5agC+yAPyngtcp27x2oVFyTjjm0+B0jpIu71wgBYeBkSZxdsuojnMRTv93/lCjaysP0q1SGIYkFbHa1odR3l4eD+qitrBxbXLL47JWV5VPr8sJBYRNXcn4qAAJrO5lpawcMvyXANN8HmaCe7Zc0sqFCzG1BQ1ENmBl1CGCAW1wPvIcrn8WjBi5lEr3yAcsKT9rYyqwzmD0x85XRP2F6b6jwLyjEu5O/zA2eDpHNn6ASYWk/LyJTvHOVVdGIYkH8DadOtYV2VkEt1o38qBes21ClYp29Tsr7NkO0qXsO6ZyxxaFZHLgbcvEF8Rv+Lb6Io4VCQwAPfF6QUCQrB3804kuII6YCBr9yPPg8hhuSggYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Ri5h2kb9bCPisHRtSgjoDx",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício do produto não sanado no prazo substituição por outro da mesma espécie restituição da quantia paga abatimento proporcional",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BUYs8v8hDCr7WdJ5RmE54h",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "fornecedor não sana vício em trinta dias consumidor pode exigir substituição do produto por outro da mesma espécie em perfeitas condições",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 174,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 174,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 342,
+   "output_tokens_details": {
+    "thinking_tokens": 106
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

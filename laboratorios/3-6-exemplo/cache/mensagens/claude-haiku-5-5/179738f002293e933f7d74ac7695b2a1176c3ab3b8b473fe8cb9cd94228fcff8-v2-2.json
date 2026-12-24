@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T18:27:00Z",
+ "segundos": 3.216,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHEd7Qa9tiqC3HUH9XJ5",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "{\"resposta\": \"Pelo art. 40, § 1º, o orçamento sem estipulação em contrário tem validade de dez dias, contados do recebimento pelo consumidor [cdc-art-040-p01]. Como a oficina não escreveu nada sobre validade, vale o prazo legal: a contagem a partir de 2026-11-30 terminou em 2026-12-10, e hoje (2026-12-12) o prazo está vencido há dois dias [cdc-art-040-p01]. Portanto, a oficina não é obrigada a manter o valor orçado. O art. 40, § 2º, diz que o orçamento obriga as partes quando aprovado pelo consumidor, mas a aprovação de hoje chega depois do fim do prazo [cdc-art-040-p01]. Por isso, o valor só fica garantido se a oficina concordar em mantê-lo, por livre negociação entre as partes [cdc-art-040-p01]. Recomenda-se pedir à oficina confirmação por escrito do valor antes da aprovação.\", \"encontrou\": true}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2693,
+   "cache_read_input_tokens": 2767,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2693,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 616,
+   "output_tokens_details": {
+    "thinking_tokens": 252
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

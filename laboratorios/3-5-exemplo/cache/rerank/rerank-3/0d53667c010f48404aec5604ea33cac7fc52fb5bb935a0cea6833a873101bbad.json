@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "preço abusivo cobrança excessiva vantagem manifestamente excessiva",
+ "ids": [
+  "cdc-art-039-p01",
+  "cdc-art-042-p01",
+  "cdc-art-051-p01",
+  "cdc-art-039-p02",
+  "cdc-art-051-p02",
+  "cdc-art-052-p01",
+  "cdc-art-057-p01",
+  "cdc-art-107-p01",
+  "cdc-art-066-p01",
+  "cdc-art-041-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-071-p01",
+  "cdc-art-004-p02",
+  "cdc-art-099-p01",
+  "cdc-art-060-p01",
+  "cdc-art-076-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-009-p01",
+  "cdc-art-006-p02",
+  "cdc-art-040-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8136032223701477,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6969053745269775,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.6342883706092834,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5682027339935303,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.558393120765686,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.503616213798523,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.49971798062324524,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4513549208641052,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4033382534980774,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3965000510215759,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3939301073551178,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.37698742747306824,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3710523247718811,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3688509464263916,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3672027885913849,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.357786625623703,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.33180177211761475,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.32439202070236206,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3214384913444519,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2887498438358307,
+   "index": 13
+  }
+ ],
+ "tokens": 4664,
+ "segundos": 20.877,
+ "quando": "2026-12-22T16:25:03Z"
+}

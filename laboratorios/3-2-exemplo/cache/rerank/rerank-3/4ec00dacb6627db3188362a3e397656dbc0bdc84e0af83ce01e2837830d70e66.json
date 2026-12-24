@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "taxa de conveniência cobrança ingressos venda",
+ "ids": [
+  "cdc-art-042a-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-054b-p01",
+  "cdc-art-052-p01",
+  "cdc-art-039-p02",
+  "lgpd-art-055l-p01",
+  "cdc-art-042-p01",
+  "cdc-art-033-p01",
+  "cdc-art-053-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-071-p01",
+  "cdc-art-107-p01",
+  "cdc-art-079-p01",
+  "lgpd-art-052-p03",
+  "cdc-art-041-p01",
+  "cdc-art-075-p01",
+  "cdc-art-057-p01",
+  "cdc-art-102-p01",
+  "cdc-art-051-p02",
+  "cdc-art-043-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.36345410346984863,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.35813531279563904,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3425673842430115,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.34032300114631653,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.32525959610939026,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.32407110929489136,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3221321702003479,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.30956602096557617,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.2927319407463074,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.286253422498703,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.279241144657135,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2786046266555786,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.278226375579834,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2749336361885071,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.26954755187034607,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2606971859931946,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.2606828808784485,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.24939581751823425,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.24564149975776672,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2442900538444519,
+   "index": 12
+  }
+ ],
+ "tokens": 4256,
+ "segundos": 20.462,
+ "quando": "2026-12-12T22:53:35Z"
+}

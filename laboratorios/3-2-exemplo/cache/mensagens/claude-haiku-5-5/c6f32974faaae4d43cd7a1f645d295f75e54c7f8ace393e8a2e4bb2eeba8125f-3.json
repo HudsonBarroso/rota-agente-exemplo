@@ -1,0 +1,53 @@
+{
+ "quando": "2026-12-12T22:33:59Z",
+ "segundos": 1.381,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxdNVuc94fFi8qzKfrk2",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS8gYKEAgUGAI4AUIIdGhpbmtpbmcSDETFrK3ZtABVJEpZPRoM2k2wVxCwz7ti0vfbIjAeKjK7YpBJsEgay4+X+IWLXNy5HOSTIRiQ0FDYNoNJ5XnsbtvjXatHl3WA74+qso4qjwZR28QimTJYgpeA8cLSqkaahUCVxW5YHX8Q2VMgh+7xotnfYCOHlJB2lc5R3KMcqNrszAbsBXlow5aPpitvcc78lhmGVYcHdNUz8k56S/JCaEY9OPCEax9sqcuIOR7EWM1N2CMkUFC3Lalg2nyyUJEAJK096Dx6pSU0ccvK7cn5XxNdq0Jz8kHxDu4HfKvleskNq27Rv42uhodltxtQWY09486Cl8BxQzr6gA6wdjommmmCSKK5nlYcM0con0We13UpSN2d+/XUtRfcABFGgn3MvuBwVrY8kWfKH8mybp87KJ31yDvhh2ec/RiQc55QTzNDGv6HF+uNpcxwdo2jMhYgF+/o5X2P9uPQ/3teoMqZN4aZpOAgX8XXeQd1HttEJpUhBL0mxMwa+FLxq1bR+GEhQdSDCW15KlcHdmI3iwcOszttUtfa5ukx/RWq64nw3gFBzvBjg+Y+60Eb+C/NvuJFiSjHXg1p9fO9eLJPnq+VriN2LsW/T98MCYZHg/xY5TJI6HhAlN7s8VLc74u5dgUlhFCdcRtq6NRnoOyT/udrHX0H0zCVFo8A0te2vrQnSeQBvWIcLHULx5dWle+u0/y2PvTssm/WEBei+VU2LnAGMtnSeUcnBEZFZ0c2QNs5Y2/c8oC0sVhZ9Zek4V/+78NVK+NYv/hbLAN8cUg9ULVOUwg//mCG3jmgJaqzziEbHQnpScSufHeZTk5lgOeN3RY4tGqXz8xFMLf5jZFxKWzW3w7JO/TI20mscowMSX0QYOFu9CARTagBlzkOOYbL6I3G3kZte9D8iZ5hKya4MTeJenI09tegqY2aloGQcO8XY1dnKFRQC/JLi063i9d1IAIMCkn67XOFsMCA7eEndDmL3259OBSluAXFX/Tq/b6sxpE1XvGL/GgaGF0c3nXnwL9oT1odwDTR6EICJV0bJRiYgNaIeTwoH8wTIP29aB9EIuOw927IKyywczW9uPfMN8jZFR9TaqH/noSJ1aaesUu9wTufsPNAIMVagFYJsQsFxMamyxL8KZuMdrWrGyzPQ+YYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01KZMitiFaDEgtsg7LkBAw9R",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-10-01",
+     "dias": 90,
+     "tipo": "vicio_aparente_duravel"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 6508,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 190,
+   "output_tokens_details": {
+    "thinking_tokens": 75
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

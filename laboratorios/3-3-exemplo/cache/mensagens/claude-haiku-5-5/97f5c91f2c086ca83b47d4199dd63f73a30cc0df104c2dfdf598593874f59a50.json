@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T18:11:41Z",
+ "segundos": 2.563,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzBBEByUvS16BuoKLRZc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSogcKEAgUGAI4AUIIdGhpbmtpbmcSDP1c9WEeAF9jUhEJGhoMtsvkxyiGS0IYKJM+IjADikGRjWiHtp7wOa7iu4I2D6V0b/M0B0OiJ0yAGDjslK/Q/jwY5o9/06a6qqJeLMQqvwZ8Bhe2lY9z75gHnkySqOss8xKQjmqlBd3i/WNO+8bmBpdTd0qcD7a3VJDyYOcfDVLF7NSBfZSfUrNc4vZdOqMG6dXh0WlWjYUKx+VR/fMC2/tnpEI6y8ed48lpEHRtO74x4X7lcF3DRD6cnNzBodf9xw/mWcHwP0/VgZpfYhJ0s04KLAfQDjt6flCDA8hI9L3FIQGeOtE+REdww1uJvHfiPzm5HVKG3jNm1InUYLBGpcqRzSW5c3VHg/M2Vz6kUeUaviAkNQN8gMCUZxq4rcif3kxK+3W2HcOWk+PRjLVdwbto4Db7gV2kk5SFf3R34AMm0w/Ei8IgTiSNQJzlqzi1n5uUYI0AOe6cSh71HH9FcZo5hLfj9h88Rd1j+to/1AipplrFXrI69w4Ud6nJ3lnc0RduBu4wpNZE8uHyqwIWmu63Lmxuwz8S+nTbms4Yq7A3u7UpP/a/O0+qbJv2EO8ClrS1YErBxI2Mig6MQ4j+Gho8yG92fgSWV15qrGax9bwiYhZn+RHwfUQ77PWMsqoATRm733wD9W/pK1PN0a8HdZdVnFdyKl2b6sCjccg7UfhnUOcCxzRBJ3GBomLUXPr9eKKEnd86BKUVCLrBXZHAqxXyRB6UmV1fD0LOxoqf2Fj/2Ae50wcoaqdV9T3OjUCt+i49PX4beCLp2HC0YPPL46z8IYdgZ8VirGf9aO0tPV7CR4WPjUQkkpJWOcMyoaZ4qeFGbDTOAu8zF3tsaAUx6S0EUTInd/64nLbHDhOEg2cgOoyMKpHjhvKVTWVhmlZuhziDXdcCdXdnEA1BtvO+xXLHRFXNSqGOo9EZPmOvU1cleQ0H7e/6kbSne78kNH22wdlh/MysuL7HE3BMSj/vi0EWWKkWP1s/wSAhnKP+vsoonXklir+vMFu2D0uuv2EDmjjP8/NVmJrJAepB80iE6RfjBUUHQMMKQJcstrhxw+Hk+Fpg4a7GcELZ+cNab6tWzxWEdCqgABeK8tmyHh0Dboe4huNbniiZK92U+9DQvNelA5S8IcpwQBrxm+Sv7HriN8rWakGh12LIBCa7iCjTiEvbE2T8Xfj4OccvBqdWM51bh3Nthm7aI2Re7WqinuIYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Pressupondo que a \"declaração\" seja a de acesso a dados pessoais (LGPD, art. 19, II), ela deveria ser fornecida em até 15 dias contados da data do requerimento [lgpd-art-019-p01]. Se o pedido foi feito em 2026-11-20, o último dia era 2026-12-05 [lgpd-art-019-p01]. Como hoje é 2026-12-12, o prazo está vencido há 7 dias [lgpd-art-019-p01]. A contagem é simplificada, sem tratar feriados ou suspensões, e deve ser confirmada com o jurídico antes de responder ao cliente. Se a \"declaração\" se refere a outro documento, preciso que me informem qual é para verificar o prazo correto."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 436,
+   "cache_read_input_tokens": 5290,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 436,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 334,
+   "output_tokens_details": {
+    "thinking_tokens": 74
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "extravio de bagagem prazo para devolver ou indenizar o consumidor",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-049-p01",
+  "cdc-art-026-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-100-p01",
+  "cdc-art-043-p01",
+  "cdc-art-027-p01",
+  "cdc-art-025-p01",
+  "cdc-art-018-p02",
+  "cdc-art-054b-p02",
+  "cdc-art-054g-p01",
+  "cdc-art-035-p01",
+  "cdc-art-040-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-019-p01",
+  "cdc-art-050-p01",
+  "cdc-art-020-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-054d-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.5029798150062561,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5008395314216614,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.49384889006614685,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4563276767730713,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4411701261997223,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4094841480255127,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.39366602897644043,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3896336257457733,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.37974926829338074,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.37425610423088074,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.35314345359802246,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3374263346195221,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3274732232093811,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.32127100229263306,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.31310808658599854,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3104535937309265,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.2974482476711273,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2689923048019409,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.26283130049705505,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.25210312008857727,
+   "index": 9
+  }
+ ],
+ "tokens": 4988,
+ "segundos": 20.944,
+ "quando": "2026-12-22T19:33:46Z"
+}

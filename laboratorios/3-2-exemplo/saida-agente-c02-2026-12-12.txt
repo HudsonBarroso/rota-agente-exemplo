@@ -1,0 +1,22 @@
+# 2026-12-12, Python 3.13: python agente.py c02 1 (refeita do cache, sem rede; a execução real foi feita antes, na mesma data, com 2 chamadas novas ao modelo)
+caso c02, rodada 1: O cliente comprou pela internet no dia 2026-12-03, hoje é dia 12, quer desistir, e diz que a loja vazou o CPF dele. O que a gente responde e precisa escalar?
+claude-haiku-5-5, prompts/agente.v1.*.txt; tetos: 8 iterações, 80000 tokens, 180 s
+
+chamada 1: stop_reason tool_use; 2046 de entrada, 571 de saída; US$ 0.00049
+  buscar_trechos {"consulta": "direito de arrependimento compra fora do estabelecimento sete dias", "k": 5}
+    -> 5 fatias: cdc-art-049-p01, cdc-art-018-p01, cdc-art-054f-p01, cdc-art-035-p01, cdc-art-026-p01
+  buscar_trechos {"consulta": "vazamento de dados pessoais comunicação à autoridade nacional e ao titular incidente de segurança", "k": 5}
+    -> 5 fatias: lgpd-art-048-p01, lgpd-art-027-p01, lgpd-art-041-p01, lgpd-art-031-p01, lgpd-art-015-p01
+chamada 2: stop_reason tool_use; 6503 de entrada, 376 de saída; US$ 0.00084
+  contar_prazo {"data_inicio": "2026-12-03", "dias": 7, "tipo": "arrependimento"}
+    -> CDC, art. 49: de 2026-12-03 a 2026-12-10, vencido em 2026-12-12 (0 restantes, 2 vencido)
+chamada 3: stop_reason end_turn; 7160 de entrada, 988 de saída; US$ 0.00121
+
+motivo de parada: end_turn
+resposta: **Desistência:** a compra online feita fora do estabelecimento permite desistir em 7 dias, contados da assinatura ou do recebimento do produto [cdc-art-049-p01]. Contando da compra (2026-12-03), o prazo venceu em 2026-12-10, com 2 dias de atraso [contar_prazo]. Mas a lei conta do recebimento, e a data de entrega não foi informada: se o produto chegou depois de 2026-12-05, o prazo pode estar aberto, então peça a data de entrega antes de negar o pedido. Se a desistência for aceita, os valores pagos devem ser devolvidos de imediato e monetariamente atualizados [cdc-art-049-p01].
+
+**Vazamento de CPF:** a lei trata este ponto à parte da desistência. O controlador deve comunicar à autoridade nacional (ANPD) e ao titular um incidente de segurança que possa causar risco ou dano relevante, com descrição dos dados afetados, riscos e medidas adotadas [lgpd-art-048-p01]. O prazo para essa comunicação é "razoável" e definido pela ANPD, e não encontrei esse prazo no texto consultado [lgpd-art-048-p01].
+
+**Escalonamento:** encaminhe o caso ao encarregado de dados (DPO), que recebe reclamações dos titulares e adota providências [lgpd-art-041-p01]. Leve também ao jurídico e à área de segurança, para verificar se houve incidente e se a comunicação à ANPD e ao cliente é obrigatória. Confirme a contagem do prazo de desistência com o jurídico antes de responder ao cliente.
+fatias citadas: cdc-art-049-p01, lgpd-art-048-p01, lgpd-art-041-p01
+3 chamadas: 15709 tokens de entrada, 1935 de saída; US$ 0.00254 aos preços de 2026-12-12

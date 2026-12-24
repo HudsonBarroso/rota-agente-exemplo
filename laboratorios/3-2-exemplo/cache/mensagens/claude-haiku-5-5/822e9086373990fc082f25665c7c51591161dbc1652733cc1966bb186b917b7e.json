@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-12T23:16:25Z",
+ "segundos": 2.462,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxgc7RzVtoTK2RUfV2PQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStwcKEAgUGAI4AUIIdGhpbmtpbmcSDAwVBrUPdSoduT9q5BoMOrcNFSGSYnWIG2cPIjC1LHkuEgzuzGO9BBI1YFTY8xa/es28l+v6Ny0LJCKWqO76/V0uMJRIcjHNo3aBtzoq1AZR0dF67eH2iMMoOEQ0C4zqSMOZLqJ57xesEfucc6Jvuju79mjOqqStVJ9lQAo8TZLx9Y3mhG/jRL/Hy4xiD3rz7Uz/YU3Ju00Mnt2ywB+Cab7CeMaKxq06Z8VUAWYw33iRFxXbQFu1ifvybL5ey4sPJ7+WOuN9iskKsTkjyHdpD7hrdeOd2QvkdTVO7AkiVu7znVl7sgg88JNquQ2rlXoOzjPOexOxpMQeB4fvATrFpC11Mzej4JGaj14XS7h4thvhV9XKdLhcpBRES+mJROOTgi+RsoUGVPADLf7fKy3pAierU90v3nMSZPX47f/vEb1libBDDsW0jWDuZ3rHxAwkdeCtlfsIWjq02gt8odRw90TbYgfBuYNQM7USbSectOw3wyhfxWRthFsBI9Ie7logHBwdGppLxpoZWwDezBxYINk8rM0ZvDRFg3G2FSFT/r8/dz72g8GaszirbjIQ03T+6uRq7f6PipD8NqO5KOCsCzjAsv4EWNJTdMNpdTiBJOXdhqx4ahwQnLQZSlnalY5N2mkO9aky8JKsNLI0kQoCBPocQ3vToHOMHTAFsI5khia8bUx7IzX9gPIuzz4rm6Ei6uEwuuERUlZ7oJyRKhY2GtEpoIF6rOEkI0fA6iNBooCUr/x0Jh6mwAMSlgUtare5o63OK87vGdrYbUOaIB4m+lyHFQOL6LmnaCHr8HliaPbB64xHgAoBwcpt4bhUlq35E3VUjdEaiqX9JwkKUYE//KOUk7jQHjckZPwLcq/b/M56Vsaya2WZshrAerR1RybMerZnXvLYjWM1RNHzohyiFDxk3Dxqo6HOnjIaf55JBcDhyYe0JxrJ+y012uMX2nPHnBSdhauztyoOs4SkOoSqSjXIaUfNYxPdtSjLbTK+9cz0uaQpGsMYiGMTHB0YIcXVjrO0Gqpt/UEebkbkLuwDLjhFJVCScQZTyEYfHoqiXAm75+TaqS2NW37thtVcKNjy/aBPYdau+k04v3kGx4U3NXtkh1uZ2HkggMnKdF1+i7moKSqvkyGJufziKFD1Rrw8U7VrX+UjXrjJml3UXiu3hhEC69hvKe1MLZLQTt45mwKe9Y9LSWOWTxoEBb5WIc2Um1weQ79nbDhADWIbi+GBVHtFUhQYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BnPL4yaB9zaoGbuhD2yp5o",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "serviço sem orçamento prévio aprovado pelo consumidor cobrança",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BoFz2kN3hHZsDmNCTpfHWQ",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "fornecedor de serviço executar sem autorização expressa do consumidor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2005,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 317,
+   "output_tokens_details": {
+    "thinking_tokens": 122
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

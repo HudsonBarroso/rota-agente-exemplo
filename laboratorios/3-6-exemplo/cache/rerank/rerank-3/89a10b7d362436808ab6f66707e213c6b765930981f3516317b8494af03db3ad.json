@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "sanções administrativas aplicadas pela ANPD por infrações à LGPD",
+ "ids": [
+  "lgpd-art-052-p02",
+  "cdc-art-056-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-052-p01",
+  "lgpd-art-055k-p01",
+  "lgpd-art-051-p01",
+  "lgpd-art-053-p01",
+  "lgpd-art-055j-p04",
+  "cdc-art-059-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-055c-p01",
+  "cdc-art-058-p01",
+  "lgpd-art-054-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-055g-p01",
+  "lgpd-art-055a-p01",
+  "lgpd-art-055h-p01",
+  "lgpd-art-055j-p02",
+  "lgpd-art-055i-p01",
+  "lgpd-art-057-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8511620759963989,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.7555724382400513,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.7338073253631592,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.7142347097396851,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7013558149337769,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.686580240726471,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6347137689590454,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5911906957626343,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5480086803436279,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5473811626434326,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5453081727027893,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5273654460906982,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5054761171340942,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4427225589752197,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4317687153816223,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.42223578691482544,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3957752287387848,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.38909825682640076,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.37354958057403564,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.33883190155029297,
+   "index": 18
+  }
+ ],
+ "tokens": 4271,
+ "segundos": 21.005,
+ "quando": "2026-12-22T18:56:05Z"
+}

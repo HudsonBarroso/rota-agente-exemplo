@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T18:07:25Z",
+ "segundos": 1.787,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHD8dBYhjFjHfmHfBj7h",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS3QcKEAgkGAI4AUIIdGhpbmtpbmcSDFrELDa1rTfwR2MyDxoMEc9VTMeeECp6dj/TIjDP700KdVM3+V/KWkJdITMu+78agvIhcgObdjfNRTY52kWrfcrQHAMgqDIOQOy3/Ggq+gY/Mf0Fzyuult+uWz53Wq/8X/u0V3Ki3ilVH61CEOQJFv+to5kI6KHeVNYcX2USlSK/uqs4KRdYPefTxP+mai2ayYG/iTLgOQ3HgVarn7FWY8MtNZFEQPHyzoX+vwN7dJXilsP6PeCzwmc8s8jZXBgiYQM9ehUVeMZcEgp7azSrRII+3TClGOCQyddH+Coe0O5iKnpb3J9IAGr2HeZ4JQ1Dj6o3LLt1ymiltAcdfP8C8hVLj+GLAOEQJjXf4kR5Eludo/bT+mbR8h0s053tbaH3UnXu1BbzTRurKQf870CDVJcw3DOXZ6cSsORwwOMZwC/oim2bgQWo4plASIbrslEIZOzgBnotxRqwvSWf1cB+zsfGB2xYyLtslO1rlWhjeZ/qLk05ysAJ8y7aLiToqUuC8g35fCteaYzjTcG5xkzckiXcmweO+nfRMuboOKiMMwrv9hGIBllATmknepOou0gjTJivTbQNoT5hYSTYKXr3n0D+pIIaUobvErTzCgIW/eIpNlleWAHJVEcwDwyY2d14L/zTWkyI5P3pEfzlFf3XbMwNX8Z+K06it1s+PUO0EfBmgHWwWkPWZ8r1DQuPRdgh3BcHsTdMIHB7yztD0dp5EtoM21b41j4GZvirckkfi8HhDO3208uvCUXgbMvAnDCEyqHBkDiD+61rgIb2HS5OL8pIRkg+HdlYkdYVOqLtz61mtwGxyfoqkPLq4OvZDozadeWW9TB2YqGNgh7mI3TKhBephdHmajin3R6y/Tl1/HfGYQEJZK2BNo8rrS6kbH9gmdNbLX7aMQVwpolsNyWuVuRhoqPo+7qRE+ExHzUEaVuGeQR4MX9s+Ih6fhEH2WDENQPicVlaXmQeOeArcpDOUj+n0RiK8YaV2mfjMZyacLzkjL4sl/jegQwNxj7o8OxnesKuznLHYM/VgoxPqP5xTEjsUEnQlkGgANlRJoOTZESyE3H8ItwJ/grZWm3x24IFdZK/UOZ508jg9bLPjidZYwj3Kr1TjWN6wvKZzm600UX+FUxsrPkhiFs2DV/MA2F2SwJk3kZ9nEdP2772xHVQ+VuXPWVh96nFXypgW4BC4+H52d/+7vi7rUnhg6Q0QLOwPgnWdGY5WfJYH8kIH/hZE5FQX57ltI/QAsoUawtNLibuRz75+T7r6Bj2hnb5/p2kUavXvt3nC0GYRhgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_011kDZGMe9caWut8bAkfnGvN",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento internet sete dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01T93qhxiLVUGQz4v1moNQyD",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação à autoridade e ao titular sobre incidente de segurança com dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 165,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 165,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 331,
+   "output_tokens_details": {
+    "thinking_tokens": 131
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

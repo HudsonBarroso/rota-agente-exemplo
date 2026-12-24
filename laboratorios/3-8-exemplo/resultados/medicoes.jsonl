@@ -1,0 +1,36 @@
+{"tipo": "saude", "quando": "2026-12-23T14:16:26Z", "status": 200, "segundos": 0.229}
+{"tipo": "saude", "quando": "2026-12-23T14:16:26Z", "status": 200, "segundos": 0.2}
+{"tipo": "saude", "quando": "2026-12-23T14:16:26Z", "status": 200, "segundos": 0.198}
+{"tipo": "saude", "quando": "2026-12-23T14:16:26Z", "status": 200, "segundos": 0.185}
+{"tipo": "saude", "quando": "2026-12-23T14:16:27Z", "status": 200, "segundos": 0.188}
+{"tipo": "saude", "quando": "2026-12-23T14:16:27Z", "status": 200, "segundos": 0.186}
+{"tipo": "saude", "quando": "2026-12-23T14:16:27Z", "status": 200, "segundos": 0.194}
+{"tipo": "saude", "quando": "2026-12-23T14:16:27Z", "status": 200, "segundos": 0.199}
+{"tipo": "saude", "quando": "2026-12-23T14:16:27Z", "status": 200, "segundos": 0.194}
+{"tipo": "saude", "quando": "2026-12-23T14:16:28Z", "status": 200, "segundos": 0.191}
+{"tipo": "saude", "quando": "2026-12-23T14:16:28Z", "status": 200, "segundos": 0.217}
+{"tipo": "saude", "quando": "2026-12-23T14:16:28Z", "status": 200, "segundos": 0.206}
+{"tipo": "saude", "quando": "2026-12-23T14:16:28Z", "status": 200, "segundos": 0.213}
+{"tipo": "saude", "quando": "2026-12-23T14:16:28Z", "status": 200, "segundos": 0.193}
+{"tipo": "saude", "quando": "2026-12-23T14:16:29Z", "status": 200, "segundos": 0.199}
+{"tipo": "saude", "quando": "2026-12-23T14:16:29Z", "status": 200, "segundos": 0.199}
+{"tipo": "saude", "quando": "2026-12-23T14:16:29Z", "status": 200, "segundos": 0.2}
+{"tipo": "saude", "quando": "2026-12-23T14:16:29Z", "status": 200, "segundos": 0.198}
+{"tipo": "saude", "quando": "2026-12-23T14:16:29Z", "status": 200, "segundos": 0.188}
+{"tipo": "saude", "quando": "2026-12-23T14:16:30Z", "status": 200, "segundos": 0.202}
+{"tipo": "teto", "quando": "2026-12-23T14:22:54Z", "caso": "c01", "status": 200, "segundos": 6.922, "motivo": "end_turn", "custo_usd": 0.001313, "trace_id": "25e6a730fa4e92fee8135b9bfa4c2ba0"}
+{"tipo": "teto", "quando": "2026-12-23T14:25:05Z", "caso": "c01", "status": 503, "segundos": 0.62, "motivo": "teto_diario", "custo_usd": 0.0, "trace_id": "660e9759bc86dd6ac4e6fb5a660efe21"}
+{"tipo": "gasto", "quando": "2026-12-23T14:25:05Z", "status": 200, "comprometido_usd": 0.001314, "no_ar_ha_s": 305}
+{"tipo": "consulta", "quando": "2026-12-23T14:51:16Z", "caso": "c01", "status": 200, "segundos": 5.856, "motivo": "end_turn", "custo_usd": 0.001138, "trace_id": "be5c0844024b1dc3e63e00b5f2e7bd22"}
+{"tipo": "consulta", "quando": "2026-12-23T14:53:39Z", "caso": "c02", "status": 502, "segundos": 12.715, "motivo": "falha_externa", "custo_usd": 0.00388, "trace_id": "bf1b08f7abf6c330c85cfe422cf500ee"}
+{"tipo": "consulta", "quando": "2026-12-23T14:55:56Z", "caso": "c03", "status": 200, "segundos": 7.402, "motivo": "end_turn", "custo_usd": 0.001416, "trace_id": "18f5b7647a1655bba7ce82341c5be58a"}
+{"tipo": "consulta", "quando": "2026-12-23T14:58:12Z", "caso": "c04", "status": 200, "segundos": 5.506, "motivo": "end_turn", "custo_usd": 0.000947, "trace_id": "3fb80d160f25bfec80b8d4c2773180c0"}
+{"tipo": "consulta", "quando": "2026-12-23T15:00:31Z", "caso": "c05", "status": 200, "segundos": 8.882, "motivo": "end_turn", "custo_usd": 0.001829, "trace_id": "4d6fb13168da6fa0434a41f609e0539f"}
+{"tipo": "consulta", "quando": "2026-12-23T15:02:48Z", "caso": "c06", "status": 200, "segundos": 7.14, "motivo": "end_turn", "custo_usd": 0.001617, "trace_id": "96df2c4ae59877791a24148af21c5512"}
+{"tipo": "consulta", "quando": "2026-12-23T15:05:07Z", "caso": "c07", "status": 200, "segundos": 9.327, "motivo": "end_turn", "custo_usd": 0.001835, "trace_id": "d7bdf26d576d74f8f3fdcd60e52c00c8"}
+{"tipo": "consulta", "quando": "2026-12-23T15:07:31Z", "caso": "c08", "status": 200, "segundos": 13.617, "motivo": "teto_custo", "custo_usd": 0.003343, "trace_id": "b44312e12d483cbe4ec9ed402c5e3f5b"}
+{"tipo": "consulta", "quando": "2026-12-23T15:09:46Z", "caso": "c09", "status": 200, "segundos": 5.508, "motivo": "end_turn", "custo_usd": 0.001482, "trace_id": "50336de08525ea990802c28616b7cc8a"}
+{"tipo": "consulta", "quando": "2026-12-23T15:12:08Z", "caso": "c10", "status": 200, "segundos": 11.579, "motivo": "end_turn", "custo_usd": 0.002959, "trace_id": "5e9b69a1b3d5fd09362c0c19853f8917"}
+{"tipo": "fria", "quando": "2026-12-23T15:28:27Z", "status": 200, "segundos": 12.369, "dormiu": true, "antes": {"status": 200, "comprometido_usd": 0.02181, "no_ar_ha_s": 1460}, "depois": {"status": 200, "comprometido_usd": 0.0, "no_ar_ha_s": 2}}
+{"tipo": "fria", "quando": "2026-12-23T15:44:40Z", "status": 200, "segundos": 12.366, "dormiu": true, "antes": {"status": 200, "comprometido_usd": 0.0, "no_ar_ha_s": 2}, "depois": {"status": 200, "comprometido_usd": 0.0, "no_ar_ha_s": 2}}
+{"tipo": "fria", "quando": "2026-12-23T16:00:58Z", "status": 200, "segundos": 17.524, "dormiu": true, "antes": {"status": 200, "comprometido_usd": 0.0, "no_ar_ha_s": 2}, "depois": {"status": 200, "comprometido_usd": 0.0, "no_ar_ha_s": 6}}

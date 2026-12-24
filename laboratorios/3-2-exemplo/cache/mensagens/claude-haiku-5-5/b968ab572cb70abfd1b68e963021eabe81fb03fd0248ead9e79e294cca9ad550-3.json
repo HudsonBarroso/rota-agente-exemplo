@@ -1,0 +1,53 @@
+{
+ "quando": "2026-12-12T22:50:49Z",
+ "segundos": 2.058,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxeevAvf43H2n1s2zXF6",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS9QgKEAgUGAI4AUIIdGhpbmtpbmcSDOor2Q7JkWgVV3+cRBoM6GPTtIzM4OGGk0lZIjCvXIz/QUCP2HCBLl30N6ivtLhGWkZbsj9pSdQA/iebKkoDmuPH64A0WJe2TzrRwLEqkgjvD/VGUF9Xme2PTC/bIj3huuBykloYtM1N76IpnYQwr8ExpSVPAC6tl1qJeE1M0c/hhGZSwcaEofY8fH7gSsHUOmVQDjPEPnKQIfYkfk/w85imrYSRn/vAWlowO4uC7cABsNL3O2XgDaKCygsOyBHPr3RgZ0gYZQIyk0PMd1OhksSEwsT/O/Fjf75zQmvxhSvbfyeCA7MCatyGGPKzaXWVUAgmZm+Wbx0JHZvCsP9pBYB9FAxan+DD9lygRiPPXjlwSvAiccDpTWBO6fBO6W7uko8Zvy7R77FFcSy0mTMLbLLhjKgjmIXmgK/id9rVRIMsy6lYhN7I5ablS8sg9OKtZTrL1JetYQJ6X4MiWJdaV1TaLkLNm4UUDTi2CY1rPn9gwMpiLpD7JsfKOgRTX/shwqOLe6EkRP+JxJ56VggQ708d7kaMOyqv+pdjUNeH2xZHPj78GSUlUCzuUZ10KHzcUNReuXtKBgaL6dZ/NyHQMyKvFBZ37FWEIfARfUEAD0I3fzANYAoOWNlBTJVo+JZOcKR1rq9V0kwrt/kgm8+TIOmBT3nzu68IKOIOCdwvu8UpO6rFCWpel70e7QqEN8BebXXetKKQ+wCT3kqq1720E8fbBP809LQq/KXRhDtKjkZUzEoY4VT7Z+Ck1VE8fKNzeRY2yPDRj8uMxGbaDSoqorM7rmwnzWdnj7RFUlpB6YSvz/m832Oy9GFPrL2mkRHbAZwd2NfhaHdYg6YrHEKNYV8OVrNnxTliIEHCuEP0T+zwWZPN6XzM2WMGMSorPFf7n6XuG2JrY50rBRPUjRLn2n4wuHyXotng3GG1660Z1XwyPmIdTrxtEuxwzrfZgI63jL8ekTW3lQfSeT1hs36T6to8n+ew+mn7GvnmiZgMIBlXmRzNGifUvWhg32cC0dcNl5CH0eRKXSHofmrzAs7Tfgr+xxSZz5bk7KZ5AkSMyNTLmTGfW4L02q0jTiAzhywkfR6e3Be217LhqpMP02Piaee+1WNmyAPK7JZCoD/KJymkvsIFq3Yinp1ByrM5FSqOCukF3H2gKVACtjpcWXqGiynrpeBGxWc0BlRWZg1x6VBCFH318Y1jHMM8O2s5tT9GlX1RWuLZfTgzl/SvaQWSG5H+PPXM//HVfAwxy0foyFsdAXEUmuaszViAXfHxiJ7Cf8Xu3wvVbpU0MNp41bkDq6PY+I74MV1pzSuK6lN4rIQAAFe/A7gEZ+pK69T38DUdX1h+kaxPfz8Kaav/8sEkwXCD/6qHhuilvgUj3LtwuhRW3Tpb+CedtQTZMDct5LrwV4NNPE7HBS9kvyiofqObu8MTPfVM9clNXF1TKV2VRp+/NyIOSKiKL9M11XJtsQICJU8NO0zhMTf36pjy2Vjsc18WGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01AxwgY7TnmhzuJvo29jicN2",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-01",
+     "dias": 15,
+     "tipo": "resposta_acesso_dados"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 7508,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 282,
+   "output_tokens_details": {
+    "thinking_tokens": 168
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

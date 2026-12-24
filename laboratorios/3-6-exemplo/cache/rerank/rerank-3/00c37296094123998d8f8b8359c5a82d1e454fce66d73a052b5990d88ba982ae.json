@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "devolução de caução aluguel de salão de festas condomínio prazo",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-026-p01",
+  "cdc-art-027-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-040-p01",
+  "cdc-art-018-p01",
+  "cdc-art-100-p01",
+  "cdc-art-039-p02",
+  "cdc-art-050-p01",
+  "cdc-art-054f-p02",
+  "lgpd-art-055l-p01",
+  "cdc-art-053-p01",
+  "cdc-art-074-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-118-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-080-p01",
+  "cdc-art-104-p01",
+  "cdc-art-054b-p01",
+  "lgpd-art-054-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.396403044462204,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.3402097523212433,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3347321152687073,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.333593487739563,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3291146755218506,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3235838711261749,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.30811887979507446,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.29563191533088684,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2953847348690033,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2896049916744232,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2869524657726288,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2845049798488617,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2742380201816559,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.26598697900772095,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.25573188066482544,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.25152701139450073,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2505321502685547,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.25013646483421326,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.2466372400522232,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.24445565044879913,
+   "index": 16
+  }
+ ],
+ "tokens": 4100,
+ "segundos": 20.524,
+ "quando": "2026-12-22T18:36:03Z"
+}

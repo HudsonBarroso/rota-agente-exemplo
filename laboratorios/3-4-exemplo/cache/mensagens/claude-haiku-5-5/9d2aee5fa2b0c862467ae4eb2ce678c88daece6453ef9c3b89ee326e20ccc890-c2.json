@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T19:07:18Z",
+ "segundos": 3.72,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7peowL1cgNbEGHAcaGv",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS7QkKEAgkGAI4AUIIdGhpbmtpbmcSDH0O6XobV1uNYS5YdhoM+041cbKx4ChpDBWgIjC9bzxRN6KlI7ToO6zTxQ62pYtue/Ccpeab169ZqvaFZuR4W7HGVZYHCx9r7g5MnEUqigkJwSVVCt4Wl4NjpMW7Z6RS+LJw+QFMlYqUWtXtlOzs2J6VriuDPGtDe/omF0P0euzw9SYjOZ35HKpR/rVFPlh0Z7tTuNGqC+TQIRCyRDfz5ACFsz8OZhmIUAhcTxLhoax/u9ePi2YKCLVfYP60IXyKprvCa+px7xBQ90LVpKw2rlIQxXIlkOwlSpQuiG5YwboKzyz4bYKCuRUUqjge/8fRIaBlGZpw5/wVC9KUMD/SPRPPCeUKYDolNz+MhO1Z8H9ByVScvr5/5wbVP7dghHhtLMj54ZmCIEAVnkoVSWMncACLUinjJucm/GOB/aIt9b+WqYpzrDoSEBca0JTqLArQvfRzoxcC/k3QDC7g13qwuRji7EcDunBk3g+/lPRSFrMgn7sr7BKU+8tTpULROZHZ2uR8ZQY9M1idGqJWFY9c2sScw3vC8mc/uQtQ0YJaQXqJvS0LaLPaEi54HJKyaG9qzmIwQXhOqGUsQDpUGt6O5a9TnT37D/0INGrMFTu3NZCo5aYhh3PwmAFxJiqQ7yKP0/zjeW11Ft9R/dQcy46PCCUBy/z/C+QN7rIUSDHWsf+pauUVvf8vX/JCV5dyv5BrcLPpziHPZRbl/gXhNJe2mEC0VIA2os6MBp4d4p3G9TSzZqnOFZh5OZHXfONrn4M4Orf4j9YdRNFi2C9X0JvUPV4p7Z16m88PK0wzsuuCeeaixWdcWvybMhqK4UaXo2fqfAs14sE5pE144DNhIn2+I09s1CBzhm9h3+aJd2n2B95KdmSLcUauuqnl/EyazXHm05d3xx5eOHqn+6V42eQWaqJ2EKehuwkWDR2I0DLKVJp8nG7WDpr+de/n+xutoyPFwm1M+cm8cSO7SRhMBokrGgFin7n62IFnAWgiBaXbjOJ10/8evKBWp62cVwYsctFzjro9WiTC5mDszkQNuPvEgEHxQZgQClhPX9XGPxSWw79keO0y3u5uPqRZ7B8zdsXC5YMms+qPTKGWMYJaO3VT7IsTJ7HxtcGyYm9V+37g5YMrytH6uGcV4MQ8tdCo+rL48Aq/Twad7U6mVrcXokVDJKaSYlYGgr9dgD9EDW03XWXvUh4OTz4oIN59C31UN6uoom2QbA7OOQ+5CGB3TcZcU2UxTr3c4CIT1Og8o1o8UiwQNdeVDVYbn89NB3ErQA7mWH/uESaQaeOKFTqrLYZXSPMwm2vSWpIHNkHXnfU+w1BKSFu1aMghaVRKEJwL96nPh6LoptwWWMqtfcRdShNxfew8o8Jzu0cRJ196+SeKGffWPKr7FDQR6nqbB87d+OxzSC31U4ijDNITvCUkw/0tYYK0scPPyk1i3edb4jfrhn4gNwfLC/8EZtQUo3RiDCa/Ai1h347Z4huOa+Hp/lxVY2flMRw4kA5yqGaZHt7zVenj4vzb5ylpXT8Vz3AD5iBiFiD/MtIAzlcyDYNWXsYSi9zb+QE2Hb0omuG3Rnk8qh708xu5VBcnivH695PgrYytvyHZsPUEcyDrpGu9RQptDzWqkXAbcGsONjfXZSjP1nsztsDIsVa2YEwOGAE="
+   },
+   {
+    "type": "text",
+    "text": "O prazo para a declaração completa é de até 15 dias contados do requerimento, previsto no art. 19, II, da LGPD, que deve indicar a origem dos dados, a inexistência de registro, os critérios e a finalidade do tratamento [lgpd-art-019-p01]. Contado a partir de 2026-12-01, o último dia é 2026-12-16, e o prazo está aberto, com 4 dias restantes em relação a hoje (2026-12-12) [lgpd-art-019-p01]. Para o acesso ao que consta no cadastro de crédito, o CDC garante ao consumidor o acesso às informações arquivadas sobre ele e sobre as respectivas fontes, mas o texto não fixa um prazo de resposta para esse acesso [cdc-art-043-p01]. Se o cliente apontar alguma inexatidão, ele pode exigir correção imediata, e o arquivista tem cinco dias úteis para comunicar a alteração aos destinatários das informações incorretas; como não há data de pedido de correção, esse prazo não foi contado [cdc-art-043-p01]. Vale também informar que o art. 43, § 3º, fala em correção \"imediata\" e o art. 73 pune a omissão em corrigir informação que se sabe inexata [cdc-art-073-p01]. Por isso, recomenda-se responder o pedido sobre o cadastro de crédito dentro do mesmo prazo de 15 dias, por cautela, mas essa é uma orientação prudente e não um prazo expresso da lei."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 480,
+   "cache_read_input_tokens": 7799,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 480,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 690,
+   "output_tokens_details": {
+    "thinking_tokens": 165
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

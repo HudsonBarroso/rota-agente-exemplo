@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-13T17:55:47Z",
+ "segundos": 3.124,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chz9xp1DzfYTWEC5ABAn5",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "Se a compra tivesse sido feita na loja física, o direito de desistência de 7 dias do art. 49 não se aplicaria, porque ele vale só para contratações feitas fora do estabelecimento comercial, \"especialmente por telefone ou a domicílio\" [cdc-art-049-p01]. Nesse caso, o cliente não teria prazo de arrependimento, e o prazo do art. 49 não seria usado para a conta. Os outros caminhos que o CDC prevê dependem de um problema no produto: vício de qualidade ou quantidade, com substituição, devolução do valor ou abatimento do preço se o defeito não for sanado em 30 dias [cdc-art-018-p01]. Também há o caso de oferta não cumprida, em que o consumidor pode exigir o cumprimento, aceitar produto equivalente ou rescindir o contrato com restituição [cdc-art-035-p01]. A questão do CPF não muda com o canal de venda, e a orientação sobre o vazamento segue a mesma [lgpd-art-048-p01]. Como as buscas não encontraram regra sobre desistência sem motivo em compra presencial, não afirmo mais nada além disso."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 11157,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 406,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

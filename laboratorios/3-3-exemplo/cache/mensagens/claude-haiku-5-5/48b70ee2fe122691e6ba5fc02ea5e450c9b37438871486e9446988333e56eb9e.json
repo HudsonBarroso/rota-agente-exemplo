@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T18:13:47Z",
+ "segundos": 3.379,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzBLQAFi9HTMMHTsyYme",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSsQkKEAgUGAI4AUIIdGhpbmtpbmcSDK4hQmyZIsFV54VJzBoMitPT7eIN6mVQ+wpzIjCHcof19lQ6Hgj59VKJVbKkgEhUIi5cYA+BCxmDcj2QVLNkZDvKt0lbnfsedJkBtYsqzgjSTctghsXEHWQ8MfDzseVSZ+RLoRDYmHAjn3G0BkpAsfeTvgu6X499HYO4Q34TDmIn1eKEBrzlZn/bXZW2bJef26N9RZ5amS9LPnhnMMbAKllc1n1ZQQhY7zB1zfMvTqV/Kz+5RL90eRgVUvzfhNbT9CXdIoo31dhtoc1dt9xxKig6AOZgtpk+ROFV6I1xZVzJmXIQGHd/Tb7k0QrwwFRLvGu64ceypRTC9OM+gll8gjVSkupA0z3uFyRrGVCrfjQqrV2ajBUygGHiAY3pNVpBUtdHK7W2NEDmL02oiAsv8OjSSEbRM07OUcq6p59VGva5zpCb8uVGXAR1/W9ks8za/f0vv/PCt4Kirhe0Iy+8zc8G313xP3hxgXsgGJMo2P8PDx6+FAVTHeM8Q3IsqmFral873rIs1f+UE7zHfIi9T1Uk9daXC+D+v05rAhYKcpPGUx4Cq+eCPXa4zLpPHJXaf9zVpkFUhkLbFSZDyRks7mBPEN6B0TNtt6PS/G9IME5lxwUgaHmR5jVAno2dLA5qz+PiYA19CithS9TddL5dEiLpSH9FAxFfJYIXfRakLeRJ1olIUxYIGhacj7yjS4AMirU96DdpybRPfw8Wngg4KVtZ3rqvxwdMzx0W746bDISzhtnOEOq3UXkzphM4fqkJj4oO+LC3izdWgoBnmrj2EDpEPdKiZkTlg2BWflDKoGV0qcGpEts1v+AG2lF+ZpRZuuPGcUWGYSdgdhjX5TmVMPkk37POpmJ2UPHrmiKvepKy7pA7ZheaG1SmXdokeBeowIqnzhB+V3ezNMhGhQA173588iSft2bouyKQnyg7GFlP6YZv+dSJTyAem6mrRVcNjFwMUJDyWRNk8ubDy/bq6emsjCo70N0cGd8zbTpijXoCWcc0tSlyww/i6Mfga37kTHlQFZDRz+eJrRdWzuEe6W6Ups/gnQozfyG/CA1tmEjK5jeGt3eXZgwsIoaF9MVwJnOSGnZFsiiGsinRX1NE1dVvVVRJy1MppzjGz9eJGi+++IuqA37hS2DPB8TXrIU4rKxGa/C2Buw2bj+Hm20uY3t7czNlQ1ii10t6VyzdRfKhBWk3JYJH8gplO9SjXrhKxtQMlxwBj+9pnCKckgxjRGSo0uu4z1RKe/oMk4ba8azS/Mxz5edz+AzA+ooiULUbO/Ia4RooDqRsEmS4htzJIcp1c2Sm/Jazd+SJXWoB5c+ukLeUgM3INq8HuVP3xj1ta0zKvml8Pqb20FJmhd1rX+ARg5MTX/X2ZGZCp/9Yl1qUv4o7E/6/H1gVcQvSPMFA6VsEGD7TQ1fD0ZwfBAdtGJTs6t8zqr0BjNBBh92eEboM1bFeBM870carr2SyboooynPYCIMyrMkJOXBMjiwqX0ok0iSkcdt7YgHeUyH65YRDuAHWDzvueNMjvFV0m7bK+mz9IX48RAFmG2Wl73DXc/9DqFw36zT0GnpDWoF5GAE="
+   },
+   {
+    "type": "text",
+    "text": "A regra geral é que o orçamento vale por dez dias, mas a lei admite outro prazo: \"Salvo estipulação em contrário, o valor orçado terá validade pelo prazo de dez dias, contado de seu recebimento pelo consumidor\" [cdc-art-040-p01]. Por isso, se a oficina escreveu 30 dias no orçamento, esse prazo tende a valer, porque a própria lei ressalva a estipulação em contrário. Não encontrei nas leis consultadas nenhuma exigência de que esse prazo seja destacado ou aceito em separado. A contagem começa no recebimento do orçamento pelo cliente, e não encontrei a data em que ele foi recebido. Sem essa data não consigo calcular até quando o orçamento vale, então preciso que me informem o dia do recebimento para fazer a conta com a ferramenta de prazos. Uma vez aprovado pelo consumidor, o orçamento \"obriga os contraentes e somente pode ser alterado mediante livre negociação das partes\" [cdc-art-040-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2834,
+   "cache_read_input_tokens": 2003,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2834,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 528,
+   "output_tokens_details": {
+    "thinking_tokens": 162
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

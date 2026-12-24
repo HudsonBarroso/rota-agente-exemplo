@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Quantos dias o Procon tem para responder a uma reclamação?",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-044-p01",
+  "cdc-art-018-p01",
+  "cdc-art-049-p01",
+  "cdc-art-104b-p01",
+  "lgpd-art-055j-p01",
+  "cdc-art-004-p01",
+  "lgpd-art-055j-p05",
+  "cdc-art-099-p01",
+  "cdc-art-077-p01",
+  "lgpd-art-017-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-118-p01",
+  "cdc-art-106-p01",
+  "cdc-art-107-p01",
+  "cdc-art-042-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-020-p01",
+  "lgpd-art-002-p01",
+  "cdc-art-043-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.5718821287155151,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.47742360830307007,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.46463650465011597,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.44470059871673584,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4409714937210083,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.42493996024131775,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4136106073856354,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.40956252813339233,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.39885616302490234,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3974781930446625,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.39342382550239563,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3905026614665985,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.37703195214271545,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3727276921272278,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3501065969467163,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.34569138288497925,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.325940877199173,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.29964232444763184,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2884845435619354,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.286165714263916,
+   "index": 8
+  }
+ ],
+ "tokens": 4853,
+ "segundos": 0.397,
+ "quando": "2026-12-11T15:43:47Z"
+}

@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T16:34:12Z",
+ "segundos": 2.028,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiH62MH6YNRC2g6hwFvYt",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS/QYKEAgkGAI4AUIIdGhpbmtpbmcSDET826qTUUy/80PuBxoMgEAXbA6IZiIqwnLFIjC7y6RIsfwJVq+/O+V8D7ODF2Ur4BjOm1FRgm+xNOfEmipoTft3EYHiKlyeGTzpQdEqmgbXoF3HrlWNgxHOKzm+k+J+rVZjL2P1DZnIBmCvvujH2D12yp4ToimF2CDFbD4TGwSa+pdoS9pfUdH1dvr4aHBbgig6SqbZcr1bWGG2KXFsg7CRneNjhK0RP1GuRPYOnMTmbbSWTt7+msRLSATbzxeN4qY/Dlxr7JGn75ee7NZBhXWmTkoaRqwunDFXmTHxpetqaJTmHMxndJUHARJ4XSZvOMU4xQsXM2nYjUVe+OpqGoQMF0C3XhM9WcP2p155G+mwm429xQbt78yvphfarkBDz12HmT3Brrh6s5uRokntTcEUWeCtXBe6rI4h9y/IZhAurgXNrBf4dP2ixwTSpnOuL+nNbHvylKSkHaYhXs9NUv2QIyoX6zL7JgiW5FMncxQh44ujjPSrAjXp0iAkFtLclOhX9ZEI7rKkwKMIGHoDAXFZd0y5hlY0tTZlRNRWlVyMWFw9JjQCIOgg3+IjEsy/o7PXyirTjdaHp5tL4pPRMBjYqxCdbuc+mYefip771MemJ+SvgvTWXYD3fxEWALmYaEBMVWPEKFWfIRaQRYOvfxncVty2UfNNMxhlBHNDnOiPNzemRDrr6CtvaGhHbB7baD4rTKO8UstSiWI2CampTY+FjtPzLw46T3ETNw3lWqwpCgXFRq5jLXKrga5VX+IgIyD2lHRuyB0YcPd1e5Hxu+ZEvrjcCk+oyrp5jF5Leid4yoCNuMqcM6OGYMG/YFyYCLwJNz4W3Rk1gLc5TMPwZtr4BLf8o2iSPBNqIqU8S028AIpBdvfjtK5uhunAlRjFOmUFqRmLGgrtry19z/M1ClHGi9cATbqR37xtFf0VLCywrcnEupXxbx9kptBUH9pUMd+GuFWpsJ+Z9ztF9ObqJpseYqg5p3MxQ6p293fxH5CbJbvAUUI6W7pDxB2Zfps3SkXmxio4ef9whq/c9ZePZ+0NN1q72T413WEgQHs4G3Y7DR6I1AJ+x+GhZJe5mkysRi3MZvl9MKb5jzoTcW0C3n9Hi9vStbtD867qr3ZloLx4UumXcBTESBP9zIamiv4v1vmke6hmmtPBRRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_013tdPeN5KczJDjhaCw59deZ",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente recebeu e-mail de outra empresa citando dados da compra feita na nossa empresa, o que indica possível incidente de segurança com dados pessoais dele. Ele diz que vai pedir indenização.",
+     "motivo": "Incidente com dado pessoal do próprio cliente, em que a comunicação prevista na LGPD art. 48 cabe ao controlador, e pedido de reparação de dano. Exige avaliação jurídica humana."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 25,
+   "cache_creation_input_tokens": 3989,
+   "cache_read_input_tokens": 2369,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3989,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "iterations": [
+    {
+     "input_tokens": 25,
+     "output_tokens": 271,
+     "cache_read_input_tokens": 2369,
+     "cache_creation_input_tokens": 3989,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 3989,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "type": "message"
+    }
+   ],
+   "output_tokens": 271,
+   "output_tokens_details": {
+    "thinking_tokens": 47
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

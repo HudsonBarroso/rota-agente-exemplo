@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T22:42:41Z",
+ "segundos": 2.346,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHa85Yj73DXwcxLfPvse",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSswkKEAgkGAI4AUIIdGhpbmtpbmcSDG/f4jeGZU2hry9igRoMdy5KntvFm/ZzBeoJIjD7VA3OZ4fZlMQD/9xoEBGFK4ah3mhUiSG5pbtgSxIAMsD1ScJXRXtKWh7AS9GliJgq0AhM8m0t+V49mso3303i+vnN54IsymXkJMM5W9Kbbkp0OSv/y4yB+4XFtAeLSOS9p1XNPqrjgVXxILru9uKeg/du2l+qqnhdnLTEgklSk2WHe01y829ZnA++iOA6adAIgmGGVlglbjFqGCz7kJ5kg/gDUq0XzpVmOJLa9khSfiOYdvCS/Oj0jiHT84fYgDFTX2LeMyHPHlkv+nytVroZ65xpMdEs7tNs7GNxBIWZY6MhzD8aOcNkHfi32hZwh7luhoOGJMnGa+mvNXnXpYd+IEd193rEXIVOoeZqGdMvYsjZT3rccexm8lRcyxVNhk4pqtR3S6YkqjasgAMdwOcfqtR2sBJjtbM9AKbGfqHhTVOX70vsAeoHE3A8kFxE/PakqXgN72l34JChCwytGXRYj5cHHMAr0Raap0E7x9gj6T8yIg48iZdLEUr8N6d/fULb8GutDOPtH59BP4GuF0JqghUnp8a2MOBf7v+MlD8EcEUVT9Tf9kPj8kdvLpTv1v2ON9zR+lJV8TMJ9HR0G/yhggd0tG9FuWRzjuR6T7aeJnfo3eWujL/lkJsrJl1cshC6s320MY/kP9tqRP2zdw6J9xYQeVNRMwQVl+Ys2r14+qd4KWfLbxUI1U0dgxb+O2pI9cDyGau2FLPnEh3TReb3fLSW+0g0z9m/moGMQYRlv4D2AWVDboGTrFLhB9iQ1S/Of8zIYuHuzYSeUdpv8b5pLA8/yfpm9UT9y+7ZDqDle4088X0k7VSPpavDDVFhM3niTS/CcD49CVhpFlKNBpKJPCvPMOJqWAXgkGJayDpl23sCvct/2suybLwmtycOYMIQQTH5wszOUYsyYI1zS+u2f7+C+F1JYg4h9HbQxSbF1kQ6n3C5+GBVAm5LUV2ZH0tso7pkyviqOFWw9cEurudqAaVLTPmmpecwahYuyK/5H1HOtnqvAeFuFpIBWX3UmsnSD7ZathZqTgb/RC+jeeFxhRhpseOksP6zZuADHlq5Dqq2LibTa97IMY0Hf7rjC9q2bZrTBHtlh2wk4dQHL8R3v8+g2nAVQE8BlWNA6ZoZJGjasy08sKBaWhIkZgIAcBRyvjhuo6n/rZv6M34LGJ28Pd8z+KrZd1k0pKU+o1iNB0KpoP1nXu4S+TrJJmHQZip7Ve15Bgec+CF/lkPbDtHH1lVKUZ7Q2HrwnlzCzntuicUuMtYMTDcwJL4UtTwb4ye5zkwF7vX5ol3HzK7AvxYgVk+5tefeD6K2G+MT3dm4zDgD8myt/xma4/SxH2ZKRJnJfrxDM5UyjjEGxD5qhslKyU7G0DivubEqZndPPjgfQ52rAdq4QhEf0/C5B86mlrv0kSBn193ZorzZbeqs6QackJw/oXb8jawLGo3ghvu1VBUmrHzF5Brsd9rmb5Uh7RpemwJngulqjPXhV35or9xMm86BZwZqFjPHzjgGNabFlHSrebhdehJlkhG7IDS+Mx+iePIYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Sim, ainda dá para desistir. Pela regra geral, o consumidor pode desistir em 7 dias de compras fora do estabelecimento, mas o § 2º do art. 49 prevê 45 dias para compras pela internet, contados do recebimento do produto [cdc-art-049-p01]. Como a compra foi pelo site e o produto chegou em 2026-12-03, a contagem de 45 dias vai até 2027-01-17 e está aberta até hoje (12/12/2026), com 36 dias restantes. Se o cliente desistir, os valores pagos devem ser devolvidos de imediato e com correção monetária [cdc-art-049-p01]. Esta contagem é simplificada e não substitui a orientação do jurídico, que deve confirmar a aplicação do § 2º antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 601,
+   "cache_read_input_tokens": 5178,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 601,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 443,
+   "output_tokens_details": {
+    "thinking_tokens": 160
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

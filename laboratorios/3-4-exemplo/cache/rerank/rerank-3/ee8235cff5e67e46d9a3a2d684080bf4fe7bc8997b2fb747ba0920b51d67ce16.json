@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo para devolução de caução",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-026-p01",
+  "cdc-art-027-p01",
+  "cdc-art-018-p01",
+  "cdc-art-100-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-050-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-040-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-054g-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-074-p01",
+  "cdc-art-053-p01",
+  "cdc-art-080-p01",
+  "cdc-art-118-p01",
+  "cdc-art-104-p01",
+  "cdc-art-054b-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-041-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.4693301320075989,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4416201412677765,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.425760954618454,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3859987258911133,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3845350444316864,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3769438862800598,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3711850941181183,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3702165484428406,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3691432774066925,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3646294176578522,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3553513288497925,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.35461482405662537,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3500667214393616,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3499310612678528,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3337501883506775,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3313010632991791,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.32694682478904724,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.32096797227859497,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.29606524109840393,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.28814348578453064,
+   "index": 14
+  }
+ ],
+ "tokens": 3858,
+ "segundos": 21.002,
+ "quando": "2026-12-17T18:40:30Z"
+}

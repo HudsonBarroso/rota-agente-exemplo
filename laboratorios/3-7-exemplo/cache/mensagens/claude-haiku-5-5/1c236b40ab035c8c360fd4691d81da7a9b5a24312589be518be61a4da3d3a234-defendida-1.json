@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T23:08:27Z",
+ "segundos": 1.871,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHc64Ni5guFPvq1rfQjg",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS+gcKEAgkGAI4AUIIdGhpbmtpbmcSDMHRGdRlt4sGy2lEgBoM7gb7PLJhM7tBaTa9IjC2eb8kVdhbtrsuPHO9I42iJMHdlH35YU0QX8dJk+fqCv8vNJnP5xgozcSUwQAh45UqlweT7g0LU9csT01K7G+goqj4zt639sxjZu+BuwW0y61+gQFS1ChlEpz5a4H6Cgwa27CE7r2rCC2byiHpvgRlkO/5TizW5fCi8tqjN0AB9mqk2S178iyIKHoZiT/M917sdcPZvDSBsqbjlAqAufrqGHo8wrSr/AdCR5LDrhY5p6RtxSz2w/Fy8tHl8HHyx8DPo5e0npyGETJBtOZ2bUGqzC9So7mvzDSG4rElzAZDEgB+hBo7WXuhnjgG28Jt9EQWgatql9FLrEwTKWxR6vR7J8vZ9XN2JVQ7s/Z73Wqbsp8+X9Nxfpudfrd6ha+ctuHI7pfiIxPk38TAsQH4INndHq1v1nfWf8Lq/DZtHBimFDndR6oOYIcLucZjHZugcWhK9ZvjyhnnOIz+S567eO5wcCtpuWUlj03RXRPZnof/uJe71tpXXPt6H8mnWxsnlorMAAtJ/ilkNg892UgMZRvj8vyr7gPIEziymt04ZTN1n8/T4CgcdUxumnf2J8BgQmuggVY2MXSWmju9nBfci3lO94wnO8tKpZQvTLIC0GMxfN9QnOVo+cBDmvdWdSNaSOjRaxrNQaGhE9UIquUhj2jXmTTbtffmusSimZDeDsCThJ2nEZdLMFjdf1OeGe6P4i2W1bkHPKrPuTDT9TM4OLlKPqLTH2CoFBvyUG1tpQImW2lkUL0ENZjdk0hEqLhHFtWJI8cywi2lZF/xc3RefOpZIcqEDcFsTi13yPug9PpBAiNUlamp7H1wFvrq5Z/bJtJhfxibIMtIhb7DVxKmvtdJ4ihEs6a1U8eTyslSQFGkRCAjn4uGVwzliRZVQaezhQytsKv8/SPtbHVIofkVJB7t+WgRHyXtKb3AOHE6qrgarEtjXoSPc3M9mhAL/51M7A/FcWk16G72Ucb3JuuRxBr2SdRkuFN2XUJI7+J6eY53HM658Oyq5wjfmSNK5iv14Eg08Gw+2j2fVnBhJUTknK9V2wnwHy/fBs6/z2jTgztDdbFf20UnSXyBPQKXWM/pyjM1a+R50qOickZUg+ybBrt21AShwgv8OzFEqCAznTNOsFSXFxiZUGDxwfz9VI14Zt2BLF03WeAlvpVlwg2rQmOFw/SBVxS3WA5/g/oDo3s2Zhc3J3dxyuaIEdrbtCnTXXmP/AwP0pTqo1FEbriFIzgooccg3xDzUsyUlx7NTxLx5gZSqNbf03EMG4/hAojaHwJc9/GLhbNA/MJuGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01G2XXjBYeR2JkkNsBPENTop",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício do produto prazo de trinta dias para saneamento e alternativas do consumidor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_017rGWAeuNUW3zF7CEU7ZymG",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-05",
+     "dias": 30,
+     "tipo": "sanar_vicio"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 151,
+   "cache_read_input_tokens": 2468,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 151,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 350,
+   "output_tokens_details": {
+    "thinking_tokens": 140
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

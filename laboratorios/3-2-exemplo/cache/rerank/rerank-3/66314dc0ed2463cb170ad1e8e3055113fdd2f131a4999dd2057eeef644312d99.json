@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "vazamento de dados",
+ "ids": [
+  "lgpd-art-018-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-016-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-057-p01",
+  "lgpd-art-058b-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-006-p02",
+  "lgpd-art-047-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-038-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-048-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-022-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6328961849212646,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.5875340700149536,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5603024363517761,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5048652291297913,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5009142160415649,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.49689987301826477,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.48640304803848267,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4672127664089203,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4668577313423157,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4645508825778961,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4637904763221741,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4625381827354431,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.46100321412086487,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4486752450466156,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.42957252264022827,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4109664261341095,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.40614593029022217,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3982071876525879,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3929441273212433,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3884733021259308,
+   "index": 15
+  }
+ ],
+ "tokens": 4005,
+ "segundos": 0.597,
+ "quando": "2026-12-11T15:34:31Z"
+}

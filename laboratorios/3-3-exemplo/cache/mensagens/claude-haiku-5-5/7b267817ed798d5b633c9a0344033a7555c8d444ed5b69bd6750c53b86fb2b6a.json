@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-13T17:52:00Z",
+ "segundos": 1.968,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chz9gAUJm9gS22xGC3ZuD",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzQcKEAgUGAI4AUIIdGhpbmtpbmcSDBnDKb8z/CcY+9wbkRoMZyfrxaztjlS8OtBSIjD0zd0GZO82N8+oCaa5UvAwE0ymVBC3ydDA57fNoZjg8V+hacGVurupoDIkbi2Z0A4q6gb3r3DsqicjV0nLczqFmQdI8iUpusy5uIIXN1sS7/B96fnLfV8L6e738yRrWvObDH+3kiGR/e0SmNcKW1it2B8p5DCyuB1fTAkZ0845UgbjTq7t9gz2K0OS1j8ZmcDqwPXHCBxtmGDevElvr1EzZfoRidBEUyaHbqlxA1Z2hMWdgckVQhy64wIFGJ3361YHt6OlCJKvjUU5Dc4sRoxJ2/J8oaQrLs6y7mPmDqSq61eD1+aouwLhwhoMrhB8Sh1EutE8FvBDhV3rX8+VsR/xDJmvxP4oxSDJvxDPSReoy7y+wRN01JUGmAXicGlyDYN9h43U/sfIv24VxqLEz04hl+HsNhWvlfY8rzLurB9qMxSv6SNMHLgOhjeOToJ2sfTUJUdo7kpB+C3NVAD1HjDqf79FMVg5osUBkW3dCwa8RsqWmId2R01s+VFzJuYyck0dsBbPa3VE77D9utrRsxXa0Im7mhD3pJoulTGIPTp0MQsQZ2YWrO9vZBbPqFs0RHeey/3k/PB9j6pmldzVyKeDPRj86SmWLdd9QcHe+d4qb2J3fjA4CoTZ+l6+gbhbGCTMdbbDB69HfsycVoudw0O1UbONHClzEBp6g1HK3F7EwJDA4yoD4l9wn+TQhkOJhBO6KTV5yNgbY/eElm99WZuRLYqlgks37IeS2vlkEO9Bb+OZgd2ZRXQkJ+vGLDJOGWebNwouM5WpV2fJHx76HtxTpR/1U0uEjvpT4Vy1E8bflzzQxDFX1Boiyd/SRYH2KDX0y5wCA2A5qLqkqbV69Fp68ryce2hxeAQVYZZIGpQmTu3FtMSaaMUqu1f2ViybyrarWn825PV29b8YMSxz9Yb0XrRsn50X0lAhLlZKjCjx8G55kAr4SQ0AzzQa4szAG/1KWlwBBWtBLZBSIooeg3oQXru/F8Eb12pt4sD78tCgBAfwpIdzr8SXjLiyoE2zXeBNmapKfANiz0Dt++ZBjZbjYhAx0jeGNccZm1TkvClTODRToPyuFiaB8zin6ytm6ZwZiwrZdwpCoWVhQcv5aYR5nBM1j81FmndXKGA7DnxqwJ11JOV5rYlbEzf/z6e8JjeUsnff7UEDzkpq+wD0yfKloBg0w5q2F8wZPux9Dg8751RYkp1N5cCadcTRxNY51aqS4ZxlyVWnSPh1+1mXGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01ANpFNhWJJBiVfkFuTkkK6c",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-08",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0118brSyuWg3r5yg5wpDLBSB",
+    "name": "ler_fatia",
+    "input": {
+     "id": "cdc-art-049-p01"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 1087,
+   "cache_read_input_tokens": 2050,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1087,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 281,
+   "output_tokens_details": {
+    "thinking_tokens": 116
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

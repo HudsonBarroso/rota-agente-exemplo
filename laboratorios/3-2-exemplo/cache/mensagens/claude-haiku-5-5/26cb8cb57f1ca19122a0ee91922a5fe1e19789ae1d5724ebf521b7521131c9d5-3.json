@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T23:21:48Z",
+ "segundos": 2.718,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxh1rfQRKGGKVqphHnCE",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStwcKEAgUGAI4AUIIdGhpbmtpbmcSDJEwAl3rPu3nbEliThoMOvQTlrk2iicc90XYIjDYYkIKm2mNOVYBEIb6T2H5Cz3m4BoaN7mwEpvlQ/77fS9TSlojMKg+xBPWt5e4vsUq1AYsXeynoG3DECKGr2BOJiwGP0uCA1vn3svUSvx1Mm40wonoFMGuwpipl6QMrgyzBsCNx7ov2rL5L8ZAq/DsByThbLYjfIMQm3eflvx0j9P33xoIxnRXNNfaNEki9Hw1qZMqGdtiuX7dWGW+IqGLBqNGlWFEQedvIH+tGkFjL+MpGhhEx0eN7ENh+dxU5+KZDwnL/UcHR/fPOzSHf68y36jTn9NoMsyumxY4qJfkQKCwOLlvYwSZb/wJCKAMjvf6yH0otRDUcpyg3bnSKDtQRWtQiTm3UtTHNwkNcFEQUkyHeew3eMMa/QoHzh5hAda2Ii35kq4Q9B7Kc+EB0f0sQt2oP5kz0h0ezqA7uhgyDjS3vBMf4XO0Hd+XDS8tyuw19bqD5sGA4Kr/KXMCkqc9S/rQLKC50YEyAIxpB/VMJHTNDGT1dHk5oJPltVo8LW/VYFEevQKEWW+GD1c5+EfiMGg64yuTh5YKRe14dJjc3jL839FWlDSLGF4KY8GWLtU7assS0/cbx32WYOAN2bqBc4tXQrdljeplBXwrMjNEVyks2GM3wpSlqik3czkZp7SZsTlbktocv+D8FcJJqyW/0H4301AeoLv4/ART3PLG+Q7fW88km5UHIYMOO4AWJf4P2wMAZQ/+MmC3pOj+Jh06khresCpMN0wl+D5nvYPwv0u1JjjfUWVJ7qx1rfVArdkiuQc2m/PCtQNanflDgbFFiGrt/R/Q/5zZItC4GLwt+gGT75eg5vU7WCwX/1DcjcwVQlQZw0fNAk1MsoRd6WShLxuXaqDeW0qBMXmvWmgK7GfVquG9tuxybMgkSrA6UM+E84ds51h9W4Zj0iLFv4ZmHxuh2GkFNWeEJRegICS1g905dMsl7HSwWJy/h8u254XJOP/hqtSgA+rqMuEHhXcDA7J7PijZh13i9VxwXh1WsUwX950+b+llUEgT1x3UpUiTDT++VQ/nob7lQqGg0B+rp9GPsdqm4PLWBSeoyASNlrJhko9coNwIXdhE6oap95DHJhonU7pgTq+ziistYNiA6ys2kjQX4v5wvI+xyUPpkCuNvi/m8Jyr9gWqy2AyrkNX4+1kNFAMxsMzwk97qK2nEaiVR4Wc+C+AmDKd1IEPpbSIze7ZozIYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CXvEWssQDnytja5oajHSXA",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "Conselho Diretor da ANPD composição número de diretores",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1998,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 236,
+   "output_tokens_details": {
+    "thinking_tokens": 142
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

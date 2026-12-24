@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "eliminação de dados pessoais a pedido do titular, compartilhamento com outros controladores",
+ "ids": [
+  "lgpd-art-018-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-005-p02",
+  "lgpd-art-011-p02",
+  "lgpd-art-018-p02",
+  "lgpd-art-007-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-008-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-019-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-050-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-042-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-014-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-021-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.841218888759613,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.809883713722229,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.6771276593208313,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.6582993268966675,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.6525243520736694,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6170175671577454,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6150197982788086,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5954347252845764,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5872180461883545,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5444144010543823,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5105279088020325,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5009724497795105,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4920535683631897,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4680061638355255,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4668060839176178,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.46063467860221863,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.43863773345947266,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.43681231141090393,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.434766948223114,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.39170852303504944,
+   "index": 16
+  }
+ ],
+ "tokens": 6313,
+ "segundos": 20.996,
+ "quando": "2026-12-22T19:32:22Z"
+}

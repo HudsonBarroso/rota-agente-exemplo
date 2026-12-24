@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "sanções administrativas aplicáveis pela autoridade nacional a agentes de tratamento",
+ "ids": [
+  "lgpd-art-053-p01",
+  "lgpd-art-052-p01",
+  "cdc-art-056-p01",
+  "lgpd-art-051-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-031-p01",
+  "lgpd-art-052-p02",
+  "lgpd-art-046-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-058-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-032-p01",
+  "cdc-art-059-p01",
+  "cdc-art-065-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-047-p01",
+  "cdc-art-057-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-055k-p01",
+  "cdc-art-064-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9411917924880981,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7863538861274719,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5838191509246826,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5631910562515259,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5351929664611816,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5166484117507935,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5121747851371765,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.49700161814689636,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4960802495479584,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4930398762226105,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4727330207824707,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.46537843346595764,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.44843268394470215,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.438838392496109,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4106474816799164,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4101181626319885,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.398255854845047,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.39638620615005493,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.39293935894966125,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.35438865423202515,
+   "index": 13
+  }
+ ],
+ "tokens": 4436,
+ "segundos": 20.786,
+ "quando": "2026-12-22T18:22:44Z"
+}

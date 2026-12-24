@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T23:02:49Z",
+ "segundos": 2.491,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbf6n7wnfnCp1ygkCPF",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSrAgKEAgkGAI4AUIIdGhpbmtpbmcSDEB4Y7hAWAFzmgK6BxoM8lI6V1FxZZd+QDaHIjAA64S40SrWu8wj0QAgt8GJjmxDtqKgw6HWIwo8WFNMAnXf4TVfa2tVbcN8cFtnTdYqyQdxyQ2717n3v+oso/bkeUIHtTPquK1lnkZnqH/KaX1s6AF2r/FJADr1cjHN7ysyQ5n5gzTC0fpuK0sUshkdbxfe7bY5dFq+ctdMG+Vc3AtJoLPZ83rgGjnTcaV3oXq9lmJoSMAcEMCbeSQXJnuWGs9au+7mpalPTAWnoG+nyR0J3SGrvYbybZe7U4OVj8/PRgP9pCZqTtw76dLh0CxT0zBelcYP4DWlk4MmTW3dP6VkP/kF47xZF2qEBtE6uLlEugHCttDUhHHCkNcIEma8qwhXO8jdmnyWlkQ2TM9LXEZyrVxYJDNzfwEwO6huErlWDJAyspku2ifZL2RZMIKG1NyltErNtq2ZBzStjK6C1H+tclLUNVE2I97njplkqJqRwQhR994SZXy44YsEFNZerIT6ce7t6KSi0fJHm+OSCMKMNiISb3GzlkL76yr/mJVyzC5eWTVHR5RvyyIOhSxwR33jGub56KXM6FsAZqUi0Oh3PPYN+Ncq7hGgoYecNHC9Uo/QnUGhxpvm9l/fGerBjcrBW4392C3sttyh+AJ5HIXlIn64j+OZTxSmENi+VaV4Y4auQGCyzCRHizcwwKhUuh1/LbAjyBe5PZrvc51Qg6L5o3R7BTsXQzPptVRm75+NWs1DeAoQ+qtc4aysd06Ra04qS+sBCwt37X+er+1wrKzmfmcDYmKr0wT/akUwZn8YKcVDl2zMYeblvzoQtpCc0OwphGVGD3G/sT7Z3ZGSnvk0PaqW/ESXs4b2uM2qvVbhttKJMidgnp/X81SGUbRjuHh0jtv6nRXZAazV7GCVtsxgckQqaOvs1Vq6O0dnoZkJk8Y9eSn5Q3oSshS/nUbnFv3VzVmnt1SRQbBg1SlbN4mOQnT9OvKijhKVG6uwaJi/XvRslRXyPIE0zAbNyHJ/skG8scTO9XQ9Iu5Ilq1iTBLgqFGLBmP7g5MglVVfRcG3N7klp9W3VsVIn3OUHUxVC2gK1dLATUue3ybAeLJqrL736u4DZNx6+b3q7WsdZsm5os4vzc2yx9Df3XkxnEyLOCk4LrZ8M7/omZcwoZDGV3m+v1+unTFUf8PAvT9qlePxaeSajayGKmnXgkydkbdBfGGsNrZzDbyqvzycWisRsZDnZtb3zZEso7dEo5g2y2JU9boka2l4xHZaVUm1oxOtoUtxW5JtAuZC4+Fm/iDEtJnchESVebnG7mX3v/9F60PgKijcEUCaTruUW4tlNaRkWJDC6hoeJTKwssBXfK9meYRXY9dgd9PNiBEpqxoC7AoflBkr7bxJ7Te00QYYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01EdTaauHCBHvYbb6om1HRRL",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício do produto não sanado no prazo: substituição do produto, restituição da quantia paga ou abatimento do preço",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01XwYPXbibZTjwCn7mKqrLxQ",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "fornecedor não pode substituir por outro da mesma espécie; produto com vício de quantidade ou qualidade; substituição por produto de espécie, marca ou modelo diversos",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 174,
+   "cache_read_input_tokens": 2468,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 174,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 392,
+   "output_tokens_details": {
+    "thinking_tokens": 149
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

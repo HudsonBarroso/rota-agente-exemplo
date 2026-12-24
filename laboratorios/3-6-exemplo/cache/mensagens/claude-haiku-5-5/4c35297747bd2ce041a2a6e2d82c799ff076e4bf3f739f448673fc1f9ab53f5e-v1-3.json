@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:49:49Z",
+ "segundos": 2.833,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLwTU2HDmgxeSg8wY1a",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSvgcKEAgkGAI4AUIIdGhpbmtpbmcSDJrynlhcd3GSST6qMBoMfc7gmtf9BGktjcH0IjDsYUidRAF9an9A1jxfaX9clyVssppQzax5CnERuS9pqNt5boJ2Et/hSEwYgWZE1aQq2wYY7df/T0/utSHGgZEcOFwFgCTbDQ6WeMpK6ojS/xaCeDuzTF5myJL/l125b0PXu8Sn2ONP7NWH/jfpj/rYVL4fBWkEf5/85nta0TaOIzQcOhHl7tIxP/5XaNJy1IZ9uos6p1y+3r04cq1c2CfqrwX5H7ENcEPCJPluAB2W+0+pslvOlSoDe+KM5wMYZNEefUkVTH2rzXGGzNsRaRhD/fi3QoCpJPeFDqrDpUaKLtrSq1uhZlmgjPx0N+isKUArKUZ+ITyFs5DXn/gWwb/8ctBgyuZUCFz1XWP2aJLdrga5ZFHevB142zeqlB/P5tPT6uY+PwE+Czlwmg+6K8x6dqg4NsKpWdNPYwy42w2aH6ashbFu8/WFhgc9IcfOXQLC4CjerH0EfXXVTYhGcm0/+Zwny8b13SHUka6oAhNfBNmB3QeImW051rs5+9SI4BVEnlgiJcLmITzeeC8KgFfvuhCOvRY1LwdhU1zwxBYaXjrhtqhUZrQQv0zy9Wb0w/FlG3ojlm/SEUNP7LO+AErD2w/ZhHcyW7UDXikBAHuzguPEc8W/jD6iTRs30O3ATxlejpsUUS4bK/eHE6DFYKFWeW46GYzFv6prL0BZkioap5d9Xyro+OZmyqcpBBcw3s3QhV7WFRU9hJMFdh7YEdedWb3K0S9EJArHGQngqcbTLjGI+XlzBpucuU1cJTC5xqvrr1LKOktnjvzilgeql5kj7X2y+qoo3jsuvIKb1ty3cs+1JaLCd9+J99a/qaiwkG5waH12AS26BXrSJhp7WgYwdmmnBENE/6blCJZCw2N+DKYeDGI0f0979vIWpmPVXjMMYF5vhVUwxaNqNgX/5wYRHTHsfjC9OpRL0KAAXgCsnJ7xr14ykVkm1xEvE6Dg82Gz14ziH7on41t4nnXOEf11cS+H8jCW1hB5ooOkq+6wtTCLECQXltqbLJbhMFumbTvrqEj56464CZD91i4AgusNVnnNfbcrNJWlMNJlE4UXoooWU2A1oWG7MU0VC+vQTZU/h8LIk0UF/MB6elwWdst3ZLSa/zsy+RO4u9hhDKq9/d0JLoP68XPFdJWQLLiO57wRw24jA3nTQ4FvFF+VVQcdLjFzPLQckv+V0odISeP8HegVkkt7aieFLnazkDtmGAE="
+   },
+   {
+    "type": "text",
+    "text": "Em regra, não. O CDC proíbe ao fornecedor executar serviços sem a prévia elaboração de orçamento e a autorização expressa do consumidor, ressalvadas as práticas anteriores entre as partes [cdc-art-039-p01]. O fornecedor de serviço também deve entregar orçamento prévio, discriminando o valor da mão de obra, dos materiais e equipamentos, as condições de pagamento e as datas de início e término [cdc-art-040-p01]. Depois de aprovado pelo consumidor, o orçamento obriga as partes e só pode ser alterado por livre negociação [cdc-art-040-p01]. O consumidor não responde por ônus ou acréscimos decorrentes de serviços de terceiros não previstos no orçamento prévio [cdc-art-040-p01]. Se a oficina alegar que já havia relação anterior entre as partes, isso pode afastar a exigência de autorização expressa, o que depende dos fatos do caso. Não consegui verificar, com a data de hoje, nenhum prazo aplicável, pois a informação não foi informada."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1771,
+   "cache_read_input_tokens": 2345,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1771,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 477,
+   "output_tokens_details": {
+    "thinking_tokens": 99
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

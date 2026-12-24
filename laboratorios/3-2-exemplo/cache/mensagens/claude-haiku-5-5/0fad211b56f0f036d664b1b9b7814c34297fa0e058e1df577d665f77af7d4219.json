@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T22:43:08Z",
+ "segundos": 2.804,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxe4rjMXpt2cUy9SUb79",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSgAsKEAgUGAI4AUIIdGhpbmtpbmcSDNjqSAshsWTGuCU3JRoMkEg5L75PEFJeTMdxIjA6YczzavChOEhS54ugJnyydFv17lOGA2LSk/lLa6U0tvSsCd+Pz1itCqtELj1/xDsqnQrTVPFjkND7bXeAHgeWN6GbgolgzfajSjkto0PxuGruvXsMg1/r6uX2zrERWgnMrbT5PrAjkHRISYsARey/ygi5u+me520XQiv3CQ05M3JqKJ+y8lVceg0iubPwZ11MuysTLnuMJJ8PMEjX8NoRSevGOkVeUQqeWcFHqOQ9+QMrOgLYHxY+p9N8P82/OMh1YgDbJdH+2CxJuYD6bxFf1M6g4ibS3+DSTgLzC5oxf8pcIElhHvy6egTrROoimwGCa2ON5XWhN0jNk/JrzhOj2D80ZkqBmvIJitxV7vaXGnm3tN3gcky0BhihBXf99NxCC3A9tV+ti6N6TONPJv+W0zMjt6362C7AxhtVztj/hqX6yV+raQh4BWpjWVuNubhNkSRBdSjaUj6jxnHvcHmpUpDNWh1pwOK/eRStbPSHdXDah555zAT+gVTtGOxvt3fn6mdnMz3NrRweK86D7VeZcEbc4Kp/4AtcRMGJMlKMJkKaZyhpAjGrTx2Us7Z1mOk2oKWw1TUm407+EhvoKMXa0W5OForUvKLb8Wb3WsNHn3U4ydRbiMW5WwmveaqAGZKkse3CMZrYkHFdf0o7eFkEFn/v5gdeQDADdvkRLS/s+bXFEPvTbsYCPiQAOb+qCjX1abCgbAXPLYe9xBJJJEo9M97/4g/zfN24yghdV/a3sDt0cAeuc1VHO5XxG3psR5aPMg/1VoZRcLqbS15qeeSNQahrhqUc2neCY6Bpz1uBePJBOhjZH3EgmPg3Kh/v7Xxu1IxvDQEQ6OTsEScwuGg/JkN+N9UJkmxKBCIBvWHhmEsnVoBGkd0TN5xWF2pMOcWL+w++ckWOGGWk5MIZaeaGMg0oa785Sg2yWvEexVxokQgn4BikzphWgXLpNhGUN75IYrJMNTST5l4v71IwMfUrMn+ZYWgQzQpqrkdSa5IbE16du/yLJvr9ZIGLrv2Wx+OA6zU+IZTz4+erDm9i85NuE1cHHzPusW718zZ5QoguGokt6vUbNOk4/dYD8gAmomU0s4txJR3tND7/0LIElfR9Vq0Nw38VEmzC7RGtPE5Kh9nwyOYxIy2/bxvo/Blu/2N8awgZMLhfcFU0HPGNVtYarp/GasrOXIwbrPnmFZLSrRp+bCRDSCVQqtDvL8B0nL/w4gntMYMouKbeFQtwkL1wJlluwFyBE3xUVcsQgUWKOu3muI+qnONXiv4BrC4P+b2ZAPr4Tr+ffiwWDwi5625y8ESv0H+ESEyrINa3W2gZ/eAhmgRzKpZFRdD5SVyNtY9TEK/8LetExwX61RFmtx1EKio9QUUFiroxusChsuiktrM+O2f2Qn3v891K3+AGXE/5KMGCy0CdRwymq1xN/18fRTNTf61QhniysfI2NjyKH6Gg60Ekv+HGbLRpdV8/0ILSvWq5UubF1HaXlewgerEcy1r6czUCSUqkWRzaRNN8cfdEeLEbDtVWlTlT2MqUXETv+FMmEIpcgccu/BGsrYyQt0u12ET8/6BnxMOnXjVmQFsN8/sPcULYFX7ONrYAOowDzz9li845fLcdLHjnC0MGKSfifB7bdh4tqmt7H3EUvRfBO59AimqCLicDr/yBwVuKQ18tvSis/ErvTM2X1Bm8SMOo3f2T9rLncp7dItZzXR24x7u3lUbngRqcHB6tHVVPLIS/6ZNpfdiuDY0v9u0wxT0GNZXFuQCPUSIH5n4UD12jfVWFT+DpaoWjQ6I+muBTRy3bGSzalRonlJ/q95KJGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_016KaxHnNYkMR1X6mruHYKLA",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "acordo ou conciliação entre controlador e titular para resolver infração ou reparar dano",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 7181,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 338,
+   "output_tokens_details": {
+    "thinking_tokens": 234
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

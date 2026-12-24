@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "sanções administrativas aplicáveis pela autoridade nacional advertência multa",
+ "ids": [
+  "lgpd-art-053-p01",
+  "lgpd-art-052-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-056-p01",
+  "lgpd-art-051-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-052-p02",
+  "cdc-art-064-p01",
+  "cdc-art-065-p01",
+  "lgpd-art-031-p01",
+  "cdc-art-077-p01",
+  "cdc-art-057-p01",
+  "lgpd-art-055c-p01",
+  "cdc-art-059-p01",
+  "cdc-art-058-p01",
+  "lgpd-art-046-p01",
+  "cdc-art-073-p01",
+  "lgpd-art-035-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-062-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9036378860473633,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6982671618461609,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6667225956916809,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6430717706680298,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5977477431297302,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5581361055374146,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.49686819314956665,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4688640534877777,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4670730233192444,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.45314082503318787,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.44521427154541016,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.42717596888542175,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4269159138202667,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3848097026348114,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3756873309612274,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.37247905135154724,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3620566427707672,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.33440425992012024,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.31044524908065796,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3011336922645569,
+   "index": 12
+  }
+ ],
+ "tokens": 4061,
+ "segundos": 21.351,
+ "quando": "2026-12-12T22:45:12Z"
+}

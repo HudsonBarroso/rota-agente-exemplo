@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-13T17:53:29Z",
+ "segundos": 3.525,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chz9nedPm9vDypWHhyo1h",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzwsKEAgUGAI4AUIIdGhpbmtpbmcSDH6K73ddVhUfv+jj4xoMXtqWsAotqHzJHAr6IjD44h2CGGrIon/IuaN3kYcvuBDzC4i6Nq4rn4nKBLxMVWT13YPFBIN5MFTPJcY8R34q7Aq/MwXvcxyG8BQWsBNDd26Ga0orsft1g7RaOvsUDiauN5xrN7Qe6KQH/AxCIHaB9uQr0Hiv7/8wdArvNtDjkkznvlM62jkSsfczMshNdI+Aw3AD0gJThyN3apIpK2QIPrkqPBiCvcTYgEuXd5H4MNar12f378sEf7k+c6kpt6seZGfat1F1muonBhHeav7uNAX0Gn8pj92KbmiJRCpjcrnp/xkNE+q2kilPbMQ9kVF+Yv5Oz9F4RUVwHHf4y/j1frjkWxvwX2rdx/XnE/IdOjvp+9Qv3LeoybrW93UY6PDfWS7xD5M3qystjLKXwkwaJGE53o/P65FxYDSM5cVRc/N1XJ2Rt8Ub55Vfd6KtQmJJM0mipxL9NtrCXF5DRwzmT5WMOmWRgHKsal/bghKAy1w+Z7TzNSSbphjBpLIVvXvBaCX29yrM1dRkpHQRiXOGG/ryTWTOZ0F7xXAMZFXNwukLncrlt+uK6nR7jg7xlq/OstCYIPss8OXT90V4g8U6QQwIEBkkVKR8kCW6LYShOTYuzfTUHzUHVm/Hlivix6Wvx3wuTkCcBKwScx585AOgp739vFeFGliiqz15jbhlhDatxbI/vS/++pYxwfiS/lB+/I99GgHaBrvg2Umgh1aFy5UP8Dyu/N4QalwQW+xbp75pQqnJem7NWts/5kyv2oHhhmYnFIwapRMMDZNLwh1r4t6NQ/DfugyhXvlSqX7HfeUnOW2y72UTx14QTHxpzmH6ynizAamlSH1nrMkhCGTJ9PMb2lgCc3Ks6EoxKOYACe/IGa5N2d0QO56SJ4HPDVXBQubDsIyvp5refBfQ4pgL03bUbgcyW765BX6FVEyDpA0v3vgCYagjbTo0AC9TEkslqBUsbEeVhX31bfTfsjWSPRKRbopM8RLGt0RruYFsFE8giLkK4eSGO4J4lslGur0RymOKzRWELp3cmEsnrcyyjh2ecfGHR5Xx/8F6r//CzDkoWNA7ZdNR6jHeqJAbW5LQu+VE5NQn67DH0uRx9NwHj/52CYfl6Gui6Tx0JX0xaBuf172Nn3Ef7wkykQSk/GVRcMd9OEf8ZiStxIwvp8g6BIPAUtdl7AdWOUCxvy/kSqyzAvg3lhj4OF/jVfxeOPrEVHRRGrfcM0JAEZB8ENrgm72UI2Qj3vqGLMVHspLA/fUSGQEM0zVZd/D2qB+9Vms2XtK4kLgRt1xngKG3YYZKLhv4mHyl8iweh6ti5e+vpyITLAidc1mV4DQ4nW7C5awqRjAEwdof3K7XY79a+4fTQrkQm0HnPkk42hnKH/N77qu7iClIDy2Oje9gs2r9xnN32BSKl2MjbS5gZyYo/acQEdrWzcrU9Qa4z1AiwxSK9uyNGOm0TkAa3XvxpVeURvuRNFqQjzs2GWeVfhDpid5/OMtmNdGSIAZLsEWFY+j3U/xkd5tBWmC85iQeBdF/44/DC0KCL7cJs1XW3X19eNZsMQuGsTL1oGO64TLpENkIUkdb82+8+31CSQsZZGuDGXdFt3jIXK2TWKjdRVyRAkumrIxnhKIiyfmdUtqi9vO1b8mHGiruK4CLIX72P2PY9ZI0EyYs15bgcbQ3/c4e3PeMlc5hGjszLLWX+DTrHegOT0Fa//OHaS8/nxODkeXqnNP5DV1jlt7Mn7GFPjKcBNxeP6A34fBL6OqfhpOWYW1xE14j7LAzzjK9c1QMSLUbd68qVqFugKkvekfOJ6tIkyKKQm/zOswmID7XJWYNDeHicro1xq1hL7RNZUSM6/9nLKzQ0AEFcRaYaprBQ6DLs7TmY1oeVo1ZIYraCHGCWnXKi0A4QSk5jpsqB7rRAumVKq2aq0g7EetlNBcJhpWhQhgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01W1u5Mw74NNEB5xQyVfAdas",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "compra em estabelecimento comercial sem vício, desistência ou troca do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 1308,
+   "cache_read_input_tokens": 7534,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1308,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 352,
+   "output_tokens_details": {
+    "thinking_tokens": 251
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

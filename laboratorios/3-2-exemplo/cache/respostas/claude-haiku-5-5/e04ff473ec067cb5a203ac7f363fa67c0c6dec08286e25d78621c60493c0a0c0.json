@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-040-p01\"],\"resposta\":\"Pelo Art. 40, §1º do CDC, salvo estipulação em contrário, o valor orçado tem validade de dez dias, contados do recebimento pelo consumidor. Como o orçamento foi entregue em 30/11/2026 e não há nada escrito sobre validade, vale o prazo legal de dez dias, de modo que a oficina deve manter o valor se o cliente aprovar dentro desse prazo. O Art. 40, §2º diz que, uma vez aprovado pelo consumidor, o orçamento obriga as partes e só pode ser alterado por livre negociação. As fatias não dizem o que acontece se a aprovação ocorrer depois do décimo dia, nem trazem a regra exata de contagem do prazo, e não conheço a data de hoje, então essas partes ficam sem resposta.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 3574,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 778,
+  "output_tokens_details": {
+   "thinking_tokens": 464
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 4.538,
+ "tentativas": 1,
+ "quando": "2026-12-12T23:04:52Z"
+}

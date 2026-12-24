@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Cliente fez um pedido por telefone em 2026-12-03, mas o produto só foi entregue em 2026-12-08. Ele quer desistir. Está no prazo?",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-033-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-050-p01",
+  "cdc-art-012-p01",
+  "cdc-art-018-p02",
+  "lgpd-art-060-p01",
+  "cdc-art-054g-p01",
+  "lgpd-art-033-p02",
+  "cdc-art-035-p01",
+  "cdc-art-039-p02",
+  "cdc-art-100-p01",
+  "cdc-art-095-p01",
+  "lgpd-art-028-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-089-p01",
+  "cdc-art-086-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.805732011795044,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.598712146282196,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.47997304797172546,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.47768592834472656,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4725830554962158,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.42842334508895874,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.39067426323890686,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3810808062553406,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.36638566851615906,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3615769147872925,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.36104851961135864,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.35721907019615173,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.34102925658226013,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3319658935070038,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3318151831626892,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.32363319396972656,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.30705541372299194,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2971894443035126,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2723993957042694,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.24461515247821808,
+   "index": 11
+  }
+ ],
+ "tokens": 4401,
+ "segundos": 20.844,
+ "quando": "2026-12-12T22:27:39Z"
+}

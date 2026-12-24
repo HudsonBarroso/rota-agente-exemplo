@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T18:40:34Z",
+ "segundos": 4.564,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7ncXS7DChKGR4JRqqas",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei nas leis consultadas (CDC e LGPD) nenhum prazo para o condomínio devolver caução de aluguel de salão de festas. As buscas sobre devolução de caução e sobre aluguel de salão de festas não trouxeram dispositivo aplicável. Por isso não é possível dar um número de dias com base nessas leis. A resposta dependerá do contrato de locação do salão e do regimento interno do condomínio, que não fazem parte do material consultado. Como não há prazo a contar, também não foi feita contagem. Para responder, seria preciso consultar esses documentos ou uma fonte jurídica sobre locação, que não está no corpus disponível."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4038,
+   "cache_read_input_tokens": 2350,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4038,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 639,
+   "output_tokens_details": {
+    "thinking_tokens": 406
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

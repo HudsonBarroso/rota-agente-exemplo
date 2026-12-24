@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-13T17:55:44Z",
+ "segundos": 2.38,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chz9xdiqyAiZGe4K2TxGL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSiQgKEAgUGAI4AUIIdGhpbmtpbmcSDA75RATmn0SjydMiBxoM0C1qPAbKD/KxUn+5IjAea8gL+iGpP0gFETM2mhPDwRNVwDSN3UX90Hw3jKFq4DEjSOY3EYA/AhPF1zi+GmwqpgcSMte0YLfoGf4gH34WfAC3QFXXNoJ7H0kklk6By9Gd8sqRPssSgRBLjp5Y3WleiAcUSuh2pGrBbZlo81xje4k+ywOmGY+fKcLQDHhNtKjR3Tgz5ntCmO+eNin1XssZjsbdZSRIR6HEEzV7Ij7rjhzzgwR5lpBc2rwvxSIPSqfD2zkEVIQXnpeBsAvqTti9w+52w09GfhbVz0QG3SxfVBhzpxLwccGsRYSUZsvnnNVe0rJ9nsBh7TKchKS7Xiw0oE6TIImfL3dQTyZ31OlugAita+q6ZmioP1LPg+T6J38aZ2uM6wS0nE1b3m44edEzXoRne67SknC/nrQcakjFYLGYkWAziyOj2LTlWml6RD9QmEVf+DW+9XRYyhJGvv3aE2QRv1Te7Odsgjjdd9bKkez6/23MLq61Faxlxt4agJeCsz2DcAM/xfSEWKFWzQcPLCC9mNrYw1KFyCANm3wm7xuI5q+xC11SBApstI2XK9GDREQSGZH9Yo3kiG+nXyLkF4kbq8n6flHKibQ9FEBs0BAky8rj23+No9cNkUatcr0KAc0TOHqgRtO/clXn/omLD6XpbokXkMBIdUVIzZ8gtLskFTQ2i5hW1ZtvulMQizYv62OmBKxqRgvJ4SNuqyf7RLc3jz7r0mryzpy0oCLpv6f5/uDD/nHbYrZxlMJQ5LZGdwatTfZLBexPGjqCErYbC080fqUhqAp8g0baVKg/RPwXxi4vcbeZdM0hCkDFojc3HIEWji5MN4xILFvfD04kKls3iF64iVAlm2PM9exP48xiANPXrVRLIoowumb111N2dzBR9TAPOCrhtEHTTWi3Y4R5x5DRFwf6yL+NgrPa1mOgz6okNUFYVPkOaKS8+C4KHie9YjALF/QAkWNuqO1+cVA6q2kt7D4zjqHqmDvPWDMCfDvLe+3NdsS/OBX7FmgNs6KmsRZL38RDOlC1VtXFbzfig6eiWuvFzemEV54wstgfhiETPdB+fyN4RKIWbeIbImJhdnQHVDoqgJmF42JHu7/Ld3fG6Q+DuQNG4zKgald/62NFF8DYqN3Di+smmXpoJBSQvlcF0dgJ/m2uiGCgFTlq/Adsmp+1pMSZzj8+yO6h4l38drfjGsE6sImB79oSteXeKnzK6aiM6JG/0X2DfwR4x2lm9+5V4SZhxHzwRwQsavYXFxMauMJZxvZIVs2IS2Vf5nUQ43qCjEQ2ZOwtsMK1KHuv7D1ypTU1LqJqmLj33ABta+5pGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01HzeJ5m7kyLV7VWifVHVx96",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "desistência do contrato fora do estabelecimento comercial",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 8846,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 187,
+   "output_tokens_details": {
+    "thinking_tokens": 94
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

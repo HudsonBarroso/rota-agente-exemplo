@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-043-p01\",\"lgpd-art-018-p01\",\"lgpd-art-018-p02\"],\"resposta\":\"O cliente pode pedir a retirada de informação negativa com mais de cinco anos, porque o CDC proíbe cadastros com informações negativas referentes a período superior a cinco anos (art. 43, § 1º). Pode exigir a imediata correção do valor errado, e o arquivista deve comunicar a alteração aos destinatários das informações incorretas no prazo de cinco dias úteis (art. 43, § 3º). Pela LGPD, pode pedir a correção de dados inexatos ou desatualizados (art. 18, III), por requerimento expresso, sem custos para ele (art. 18, §§ 3º e 5º), e também pode recorrer aos organismos de defesa do consumidor (art. 18, § 8º). As fatias não dizem como comprovar o valor correto da dívida nem qual é o procedimento interno de exclusão, então essa parte não foi respondida.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 5424,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1391,
+  "output_tokens_details": {
+   "thinking_tokens": 1031
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 6.692,
+ "tentativas": 1,
+ "quando": "2026-12-22T19:21:28Z"
+}

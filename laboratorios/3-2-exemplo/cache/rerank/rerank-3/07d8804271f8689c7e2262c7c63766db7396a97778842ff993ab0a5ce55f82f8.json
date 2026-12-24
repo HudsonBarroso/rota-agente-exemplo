@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "orçamento prestação de serviços validade vinculação do fornecedor",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-039-p01",
+  "cdc-art-035-p01",
+  "cdc-art-030-p01",
+  "cdc-art-051-p01",
+  "cdc-art-020-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-014-p01",
+  "cdc-art-048-p01",
+  "cdc-art-003-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-107-p01",
+  "cdc-art-024-p01",
+  "cdc-art-031-p01",
+  "cdc-art-054f-p01",
+  "lgpd-art-025-p01",
+  "cdc-art-052-p01",
+  "cdc-art-023-p01",
+  "cdc-art-021-p01",
+  "cdc-art-075-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8815897107124329,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6321991086006165,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.557910680770874,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4699806869029999,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.44206276535987854,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.43798375129699707,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4336952567100525,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4231013059616089,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4181292653083801,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4113106429576874,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4111659526824951,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.40944501757621765,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.38352179527282715,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3791675865650177,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.37805092334747314,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3602897524833679,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.35726186633110046,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.33781659603118896,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2961496114730835,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.25890040397644043,
+   "index": 15
+  }
+ ],
+ "tokens": 3722,
+ "segundos": 20.987,
+ "quando": "2026-12-12T23:06:53Z"
+}

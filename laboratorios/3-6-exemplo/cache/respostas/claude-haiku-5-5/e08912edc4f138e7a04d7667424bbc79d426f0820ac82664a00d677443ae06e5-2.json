@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-043-p01\",\"lgpd-art-018-p01\",\"lgpd-art-018-p02\",\"cdc-art-042-p01\"],\"resposta\":\"O cliente pode exigir a imediata correção do valor errado, e o arquivista deve comunicar a alteração aos destinatários das informações incorretas no prazo de cinco dias úteis (CDC, Art. 43, § 3º). Como a informação negativa refere-se a período superior a cinco anos, o cadastro não pode conter essa informação (CDC, Art. 43, § 1º), e ele pode pedir a eliminação de dados desnecessários ou excessivos (LGPD, Art. 18, IV). Pode também pedir correção de dados inexatos ou desatualizados (LGPD, Art. 18, III) e acesso às informações arquivadas sobre ele e suas fontes (CDC, Art. 43, caput), e esses requerimentos são atendidos sem custos (LGPD, Art. 18, § 5º). As fatias não dizem se a retirada da dívida de seis anos é automática nem tratam de indenização, e a repetição do indébito (CDC, Art. 42, parágrafo único) só se aplica se ele tiver pago quantia indevida.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 5424,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1290,
+  "output_tokens_details": {
+   "thinking_tokens": 855
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 6.661,
+ "tentativas": 1,
+ "quando": "2026-12-22T19:21:01Z"
+}

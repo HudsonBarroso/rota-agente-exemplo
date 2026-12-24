@@ -86,7 +86,7 @@ def carregar(ambiente):
         try:
             return funcao(valor)
         except ValueError as erro:
-            problemas.append(f"{nome}: {erro}")
+            problemas.append(nome + ": " + str(erro))
 
     chave_modelo = conferir("ANTHROPIC_API_KEY", str)
     chave_busca = conferir("VOYAGE_API_KEY", str)

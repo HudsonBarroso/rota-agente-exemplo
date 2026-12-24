@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "LGPD direito de acesso declaração clara e completa origem dos dados prazo de 15 dias",
+ "ids": [
+  "lgpd-art-019-p01",
+  "lgpd-art-009-p01",
+  "cdc-art-043-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-014-p02",
+  "lgpd-art-023-p01",
+  "cdc-art-114-p01",
+  "cdc-art-054b-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-104b-p01",
+  "lgpd-art-033-p02",
+  "cdc-art-026-p01",
+  "lgpd-art-029-p01",
+  "cdc-art-049-p01",
+  "lgpd-art-040-p01",
+  "cdc-art-015-p01",
+  "lgpd-art-009-p02",
+  "lgpd-art-005-p01",
+  "lgpd-art-060-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9299121499061584,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6141656041145325,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6003643870353699,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5904721617698669,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.46485602855682373,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.42330509424209595,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.42102178931236267,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4164649248123169,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4122859835624695,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3971747159957886,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.37070778012275696,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3650397062301636,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.35226011276245117,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3372148275375366,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3226902186870575,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3222770094871521,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2916891276836395,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.28031980991363525,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.276639461517334,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2501736581325531,
+   "index": 7
+  }
+ ],
+ "tokens": 5037,
+ "segundos": 20.985,
+ "quando": "2026-12-22T23:13:36Z"
+}

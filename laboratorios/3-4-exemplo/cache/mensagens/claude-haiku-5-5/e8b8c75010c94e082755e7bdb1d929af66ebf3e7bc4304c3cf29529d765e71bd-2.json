@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-17T18:32:57Z",
+ "segundos": 2.627,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7n2xX2TEBWZkX2HMLFx",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzgcKEAgkGAI4AUIIdGhpbmtpbmcSDA8dXu8XJTOkJI/EWBoML0mJp/RugC1rr5gCIjDhf+HaI7XeijqjPViCjkiq/pPNsrdQnCUnqbTTaNjyhu67natuJ2qiBGT0NNvJXNcq6wYEENAE1UOGleoheh4M3z3uh34KT6KeASGoDGDv9VqdaFEqk2YvgD6jLDGiAcQl33B80cT20aEDEsQ9cXSsjHKtUF4V/3WL7Sj0lfDhqVOtc/w++q1D4VR7SvdFf8FLqW2pAyBWDwQO4g9Ofxs8M+yoE1PS66ejl0+4q1Nrn5hyPf+nmNWHdOB75iqKAzUmilMZpS4ib/tUw8d8i0vTmqWZ4nge/gZG7d8kjy2R3JupaWj7SbR0i3iAR/A5VtqF9QZICTD6fMqZxlXnP68Up+n6Td1qUaLyJ8b/qiZ/4NW1Hz8YSQgVHGRpY5JenZS2TTFBy8qCx3VbV+GR1tGlPjOwjo6XHDrUFNCMhG0Vek8HoUkFlt8ePnhJP2IY8BMowrp2xfZ1DIqIi6OIxbN8HCWQ0gSfsV1KmJRN3Sxy9eS7xJ7SijOn0s2Scqu5VTT8lFkN4rhyrbXacv9zsQ3Twv5YMRK0xz2a28He7SuwDHrp6x+deLOofDoAFuSgBioleGeE5KUZpp5lX72uxpvpATEN33er/b83I48eeOzVN6Zb5RQPyglKcIURniYtXWn/uFkXGP+S1RlhLimULSKv0Ns8u8w6VVbx3yC+pvinf7J1AI/k3+z5BT41nCPbfCZW80qTg53wgQK8dJqgvYBWoSCgWxfI16AWeXzO0Hl/Hn7X6V0MgovEYE4Qq6a3YjkNB5y+dfODl3VQqegsFvGQaNr0iDI9K4ijZ/0ElCa5W4k0e+0GWEHYPymv/Y9/GbKbyTeEZyFM3Y4iUYQuCVVmdvZ/cqYnlTWntk+oQyvV/chtAzyjgo4iI2L6V1LyzRnScQXJtVGiQqueN1rtbX4b4j9GvaYDPpiqPXg+aWnH64/Rmeji5uVICUEhQFh+G/riN1ZiWI34DTA0fM54CSQ/ncET2NIEC172MKK5+3GqytMSaxHtkcwg4D6E0IN+V3E9ehzdRZFkLUMbtfPcftma2TQ1euSMcfaRrXmpeQdynX7ZJ0gnQpoew/9Oandirwzj/b/TOnbCZPcfAjymOndUyX1OoExRsQwquz/QfvGxO6MrTPGvpPdR5TnyBGqCBMBVhisr2NbOeM2/gjLBMIYpkcGxrg87ke9q2hYQQWdxmh7wfFtgEVrcd9nTYRUkMH0KPo+GequTqI3LeKRPVxgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01887dgdrwc8M1sgMimQhhJp",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício do produto não sanado no prazo de 30 dias substituição por outro da mesma espécie restituição da quantia paga abatimento proporcional",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 174,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 174,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 235,
+   "output_tokens_details": {
+    "thinking_tokens": 112
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

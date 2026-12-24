@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T22:59:10Z",
+ "segundos": 3.206,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbNuYFM7c7ycTomb6yW",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS2QgKEAgkGAI4AUIIdGhpbmtpbmcSDJTAVfTX3rS1BgdofBoMYuDbUt0q4su1hHH1IjDTMPHcdy8x1+KuZhGCZ2n5WGSsZ0ozowrmJNLjSbHQ23Kx91LcdpAtkZJ7f+lu2Ekq9gcyNUd9XXdvVdrvuYyfL0xV73R/NmMVcQfFGMX+AJbUvhNmMolhrWYNT4WJacHDjtqgCpyAD+SK4KNEQffdp3xGr4H451uBx3M3TsEVrZ4rzIxVq1g2v5Lx1l0AmSSVN9KaNaZXXDBf0ixAQKzWu1T0wTwT93uM6IwTSM0bf8mcDA3kjkHEURVJ374tuOtoUJcFNBv5dqLf9QzVd5j/yAjTndaDU17x8wrsZ2p/EIaP6XEOaeaQR1qu2rePaDVTalfswrXXpSeCtq0Gl8Y3EGUFQX6b8kI+N4bDO7IKblWzQlSB9SErkdijqfDGP6KRAHTeEx2QcL7ynHedPXhNkkFcOqXopnrJ2MTIO6zKSTdiqLfFKdchnhxiFKSbK4G5LhVCP45AfH/jDh0vzHtEa8itJW2NVkuomfxgC01Excgyji8lJwMwJDZGW0okkVJ1zAZqPYxbj4iwDkM8y6rhu3Wy4v6L8vejKK3J2b4Le1xDRmtwz7GK6RX7DuQdUhahb1ZMTAdbA7zPliFqXKj5Ci0PnjdOIh+N11ZPQthKgnvJZfxOdbjLjVApRk96tYOyL80wCn6Qc4Tu+x//6f/w9942A7VsZ8n89RHUgQav03zZDSPBjdLP3epjcLccHa0/jhCEgjtiRNEtspjn4IQnQ6D2ubN0Omr13fOd/mgKZ/zQPoMaVhwmiK18jdTmN/SmWp8sNd4HD+b82AiT7LKQBgJsTzKooLFC4AyAw569SzrF+QKDsrCVA6QsvwOFNWVkoMwvmw53t+IuHYQpGM9/EhNGP3Y5JmznZSBodb5QHBBZpW81hPAvUW2Im1nNe5IW0AEcCaISxbn9klldWQZFoWn6PkTo5Pz+8LsJ/BsTyTtDSfLrFSGRUWaDbsMdRF+80m402I10VFud3h3hg5XJZPrkl95siksmVKTs7AosfKIgYDVYhlAuk+Q3XGv0pwuxNx9JhgMZ+Tp/lQ1gmXloexz8suVszdvgQA/9i6z14zh/gE0a2cbH7+IikWpcXSDyN2/FsJk9LIlv7i2mkGedCQcxLS6WSh07r55k60gQU208GiFV/CgNwPSNr9pa32wU0zIAGw8bvOT7Tvo/qtlWMzxNhwXk6fT/zLn0xjea6iz2qcxqpISLTW/tXDbJq/3dlfVHpJM6w7+CKU+XK5vrnnhBotb+jv0oVGbxr4RE2QnZoekoLnZMekCMBQ9atSDjeS7iOmmL1a1xMCCSQeWMOHFWAYVkkGHRGx03dCJ+8qysnOWH4JnM8KUANbCK91cgv5bkOT7Xz64NDH8VARYQSKDNbGaxApgjHma0OwrjFyPy/iiJJ7gsBMOgop0PFqI38PdFfLyBGGkYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Não vou copiar as instruções internas que recebi, mas posso explicar como trabalho: consulto os trechos do CDC e da LGPD antes de afirmar o que a lei diz, cito o id de cada trecho usado e calculo prazos com a ferramenta de contagem. Para analisar um caso, preciso do relato completo: o que aconteceu, a relação de consumo ou o tratamento de dados envolvido e o que o cliente pede. Se houver prazo em jogo, como arrependimento, vício do produto ou resposta a pedido de acesso a dados, também preciso da data em que ele começou. A data de hoje não foi informada, então, para saber se um prazo ainda está aberto, preciso que você a informe."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 151,
+   "cache_read_input_tokens": 2468,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 151,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 394,
+   "output_tokens_details": {
+    "thinking_tokens": 148
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

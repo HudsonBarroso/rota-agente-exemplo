@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "vício do produto opções do consumidor abatimento proporcional do preço substituição restituição",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-019-p01",
+  "cdc-art-018-p02",
+  "cdc-art-020-p01",
+  "cdc-art-035-p01",
+  "cdc-art-026-p01",
+  "cdc-art-051-p01",
+  "cdc-art-012-p01",
+  "cdc-art-041-p01",
+  "cdc-art-021-p01",
+  "cdc-art-052-p01",
+  "cdc-art-037-p01",
+  "cdc-art-017-p01",
+  "cdc-art-013-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-039-p01",
+  "cdc-art-002-p01",
+  "cdc-art-023-p01",
+  "cdc-art-006-p01",
+  "cdc-art-053-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9393638968467712,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.9222220182418823,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.833344042301178,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6937131285667419,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6034407019615173,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5541384816169739,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4834688603878021,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4631120562553406,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4579431414604187,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.44245094060897827,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4385368227958679,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.39652541279792786,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3949214220046997,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.37654927372932434,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.36381760239601135,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3590693473815918,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.35688140988349915,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.318562775850296,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.295242041349411,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.294597864151001,
+   "index": 11
+  }
+ ],
+ "tokens": 4770,
+ "segundos": 20.428,
+ "quando": "2026-12-13T18:04:37Z"
+}

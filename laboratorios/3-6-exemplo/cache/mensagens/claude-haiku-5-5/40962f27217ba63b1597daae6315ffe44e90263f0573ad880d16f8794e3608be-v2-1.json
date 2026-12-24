@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:08:45Z",
+ "segundos": 1.514,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHDEZn5AoSmoCfFqK6vn",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS5AcKEAgkGAI4AUIIdGhpbmtpbmcSDAzDC9qVfrsch1bPQxoMJomiYH8TH0ICZw0xIjCOs0te6VUybOfA+zcL1XiPjPLTaYW9YbNkDSTWk0s02Fb2kDSfqkXPRd0JP72klGkqgQfRpmkqs7fvqia/PPGVvJvVW+XDlmfjXdzulD4KlVjHXZjt7b6I5KkLS0cV/BM5G501xenOyD7lcPccpiHSJp1LV5CZbvf48UOw+eBgmW2+Xlt7Q4AnSxaMvvLLLNSmxar+Ub2c+D6LUbJfqKqB6vm1RFTVNi7dbrtuH5/TDCcHeZvn0hySilLOiQrBAR0wDpeqGWuNV9ymtCyG3UUGd87P0KceVh0SnLqQdDUwrMDM9s8dIpWN854eyEXbdVaC3qph73fIn1UjFj6U9Isttnyw2JHgfEabs1acpv8yV0opzTKOIE2sBup3xvsTgYRvasgwDCmK0qnFTiQmSNksGMuXVHLPJpdB6ypdGndVdUYRpw5+c3Q9Q+QBPICe1YIHYyxW0zM9xjqGgQRXowjmb4IQzNRoCJOq4NcPmb13F3id8Llg06XxYT/RbfUB/JbfAOTFXIZ3pmicpw5s4aez87ZV93jNz022lBQ1hKh6GBLv0RHdcUUcnf1fpn+z8l61CWjfsU1ZY99T9fECQI7vjB0R1hxspNW1UsjRWi9YkioqZ622HIVl85N14fq9PGb38lygZQ6cKu7g5fsrfn+HIAOZZRyw1q50bo8UCN7A8zZg10AjRtme0Y9ZeeVn1l/84ES85Uc9QHOSlUdwwtgmYPebADm4l9Ve7HPy9ZoJFfmDS2zBaX43b8hHZ2H7mcgGGXp0UWixXSu8kGqY0bGgZfbba4hnLLI9YXS3RqXZscCcw4L95SV2Eoe7LLpNVfvr5j2Gw7nU+WsHstZ5aOx612BxwEgqjlPV/vFfNfdALLHOfgbYEw7uacbrhXEBnwIHrSB2+Aw1wcOsqWtl6wALdHYA8UCP7VvFqBXDnbUsz5dUpguXOHgZGT6UfBY3TaSpPJAImTvQszAOfQq/syQK8ReeGj17+BDQzXKJ+ckEZEsw4jVdW/Rc7zaAgJIekr2Q7POE3D4UV8tyC9KAfkZ1vdPMGc2EcghHilbuZIrC2mV8Ih7oWaOnbsj3Mo3sYQhXcuBFXUr3gMfND3oOvb5E9FMHR7XIlqti02aOmF5OvA3KFfeLHuclyBsr+mIO3nEvHbKDsIKSXs8DxAfwfFTkBkzWYZFQFT6HM82NVZ/Fb8h+RP6YmUwsoS5Lsv9yRJZ0kbr5MVIYB72A+JK9RuhLLwxWAfAkSDfzWSDBWYyqFxY7RLgYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_013vX9CtUMvAVyLuN93NB28H",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo decadencial para reclamar de vício aparente em produto durável e não durável",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 164,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 164,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 233,
+   "output_tokens_details": {
+    "thinking_tokens": 132
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

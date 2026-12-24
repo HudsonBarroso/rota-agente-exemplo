@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "cobrança de valor não previsto no contrato ou serviço não solicitado",
+ "ids": [
+  "cdc-art-042-p01",
+  "cdc-art-040-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-051-p01",
+  "cdc-art-052-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-042a-p01",
+  "cdc-art-051-p02",
+  "cdc-art-071-p01",
+  "cdc-art-039-p02",
+  "cdc-art-054f-p01",
+  "cdc-art-049-p01",
+  "cdc-art-039-p01",
+  "cdc-art-041-p01",
+  "cdc-art-065-p01",
+  "cdc-art-035-p01",
+  "cdc-art-020-p01",
+  "cdc-art-079-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-018-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6035894751548767,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5660377740859985,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.557479202747345,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5448325872421265,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.511553943157196,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.48006299138069153,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.47695228457450867,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4640967547893524,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.46304723620414734,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4424888491630554,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.44149574637413025,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4241306185722351,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.41563111543655396,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4097442030906677,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4091995656490326,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3962762951850891,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3837946057319641,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3821479082107544,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.27602970600128174,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2672586739063263,
+   "index": 14
+  }
+ ],
+ "tokens": 4575,
+ "segundos": 21.035,
+ "quando": "2026-12-22T19:10:47Z"
+}

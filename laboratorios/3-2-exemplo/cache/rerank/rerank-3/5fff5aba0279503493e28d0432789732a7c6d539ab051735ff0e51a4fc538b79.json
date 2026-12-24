@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Em que hipóteses ocorre o término do tratamento de dados pessoais?",
+ "ids": [
+  "lgpd-art-015-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-047-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-007-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-005-p02",
+  "lgpd-art-006-p02",
+  "lgpd-art-043-p01",
+  "lgpd-art-010-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-014-p02",
+  "lgpd-art-008-p01",
+  "lgpd-art-023-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-041-p01",
+  "lgpd-art-004-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9404382109642029,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8210231065750122,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.676939070224762,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6425912976264954,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.6353108286857605,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5966299176216125,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.5935200452804565,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5506163835525513,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.54349285364151,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5415832996368408,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4887181222438812,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.485964298248291,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.47707676887512207,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4648124575614929,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4645324647426605,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4547278881072998,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4498496949672699,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.42868414521217346,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4190562665462494,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.38345929980278015,
+   "index": 18
+  }
+ ],
+ "tokens": 5608,
+ "segundos": 0.436,
+ "quando": "2026-12-11T15:39:04Z"
+}

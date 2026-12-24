@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T23:20:50Z",
+ "segundos": 2.155,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHd2oSZdhaduZH6CDV9V",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSygkKEAgkGAI4AUIIdGhpbmtpbmcSDEPMW/2uDAdwHyOY7RoMCPMtRXX/BXY143b2IjCwbBNdVUHeOeVLhHdpNMefhTwKbm5VUALbHKlb0hlIMHMKqgll3cLkckmIJVWxNXQq5wieroDJvQ+op0k8tKvkH17uVrDfevwXpibCUyLly14He0BuEE8NmrXlZHE7n44uN74NjwcT+XtrSkTNR8QHvqAH1fhxQWIn3yS85kaor2CxRo+sXuJJhSPoQT7qed6+7+2NJmfWX4rDPM34BWV9JfBg1rlY9ErKn5D0D/hfbgfgG37X0cwKIhW6hfoEAwWy39PK9KGuYwe/pAnkg3Mb4g57EaAUVrL77I3Mt3pi0shh5Mix4/OVU+ELIojadn1fQ6T51xcCjeP2vT/GXV7FddFV5nyqEWpdHKUm4ixGjFiu8VDrPqLBwM04TrN4c/m/dAFEg7sxWYf/fMmX59ABj0cfnxvEK+UD7fa1awYaoi9ceBEeRFlIrx5hNXkDYsOwCKN3xCnt+TlAql+zbNekIQyczoy9ChU/cvPFAR4XY8mxN7l3zNJBI6tzAtKyp+GmUD/aWZ43aLk+0m1af6v6no1KzEjPT52FPJybvrpV4LISbTuffySWkCDC0qKIwqvb5n+MmkOZJYZt42m4HXfRxgpEKhZLWlDl+saQQuUd7Ya7V3P+2pJManyJ+MvfTXsBq3tdBbZ+o9OSGa9kW1j6GYyFMofbvT3wKwdmhI0bNI7xXO/UZIXheobDqM7XDgXCtrESPYkjcepIqi9fk2qj9xWJG+rYjlJt0JEer6hO13FBRBTAWTlRvPP5KF8sRG4jd7h3ppLKpP1QRConL6aT/s2xj4s6EBqZIRdPkvnCOSNDnKK6MRFxge9R916g+kcYqXOYaXN7GGKnED5cEgvbq7uJnvqeNWC5F9mUdJxsj9RrOOF0bHZrtborkHBAm90i38kdvTiWGv3Vp0qIiFQ5DDyRTi3vhfu3PDB5DnnlZ7WpDg45aho1Nt5wkw1lHew167m1mNgU1KbfMdsiPXHNH+JiejXXXZ0vWsCRZtEf6pI1/ELGHe6uLtmnUaUEdFrOGDJlGL5bIz2eb+CXTS+rn0Cq3q+ouRQpN6oedNJwKXvWWm6jWFBJVQOjnVjk2Zsw+YUGXfTwHfT2Zlhyl2gXDzu+wiarT9ZhiTjRslwIdIPPDV7867cdd1dgbN/SnhvbvSeHc9HlhA/laE8li1ek9OC759wlZkjcLKboUwv1UIpQcnuwXt5rmbc0qsY2mog23157oHJRol0h/jT/mcXskO8Mlk8WQz12ten8ilJt4ClRjO9phcjPLm5a2/YkV6OmPwzZivmD1F6gD07EeZWAiuuof/83mZjsF4ACoue1y/5oKW3mCdECvcponSyxVxkhPJFhJrMgMbtV6+wgoMPowgQTMC/2RpuE1PY3SwQ1Wzpo7icqLze9kifDJWPsN9Cgck8jZuJIvzGcnpDlHs6FxzrjhnP6rStPDv9j28e+0xVFiUbny/faoJ+9HJyBDr8870xi3spdfwou/Z+Mw9FTQGcezXCCd+Yjorpw4NrSG4k57Sj9Xe6zHWtf+Q+aQU/ayRztYcBdVHy/74vmA4YXjhBpL/zRrlyubRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01RmUsvMznCsYiVKc5bKC6jk",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação à autoridade nacional e ao titular de incidente de segurança com dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BJUKqW7MpANSDQz1K4uH8E",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "responsabilidade do fornecedor por danos causados ao consumidor, reparação integral",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2616,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 393,
+   "output_tokens_details": {
+    "thinking_tokens": 188
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

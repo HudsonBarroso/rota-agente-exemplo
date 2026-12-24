@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-17T19:07:21Z",
+ "segundos": 2.515,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7pf6NJBEA6Ano57bLty",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSnwkKEAgkGAI4AUIIdGhpbmtpbmcSDH/0kY7g5cDEvd/WBBoMcTs9iRuckPni+h81IjBW9NTQIvcEClpwPS+E91cmtEj1iDc9JKYhSBvmrIpel9aISrcs9UqTHYGqJ5WQNYIqvAjwXuq3Tpr4HlgZJvkC+zXQL2DPWi/bUasEWQRTURJtWtUPV1zyZzY4SkZjii7IePV8geWwYYZCOLedLe2it9HjFbrQYpy3IeMpvrBAEvKXz+5yUpYer6XYNO6r2sUv2Gmr1TFx9hkHifgzgg/t2s1dWwfA0fKZCeYAssrIvMGDVxCUrUclg8N0YYbfXw4Wy06q9WAKm+K+r2jUCRq9niJp8vedi2V7zhePulVx0zBs9ShkzbehqRsU47JA+XwNju0aL73DMJxiTckFmiWzAsxRV3M2XNqQ5JR9WBrY6coDJm9mGTkg6FTZpbUlJzctuSMjzYGuqT88vtrhi2s/Qtnu5RF9ny/kyaw4aoLkL6t3/4MmXi+D4/OY98uGqU29+SZnBsfnMHsoqATEWSqysvwIXI39XmBQrxhMeDYC+YdYpMx6QQrOmZuzohuC1D+yRAxZY+43VHvVCIVRNVNIiRO349fI0yTgahkdfGJkeEdjYGuXnC8v0n+VfuVP/EeUcjvZqGL2J0GAqJRgzlayIZyRxXzgc5q4P0fGCyvQ9jpHbiYnFxuSCiwKMGv6b4BaH1s8wxQy4nwH9m3PgWMzhM+xK3kgAD0P3gNgLhh1Dt/ARlwNf5x3pnyDqksRhIQc2RbNmXzY1HUplTFz9izP6f/fedP+d5Z07/hgw8HF+cwwOCJjXf7IeGByonuuwmvNL7lUQeWXwzTyF3GYaK5nAduGVDEv4sUAXhkJRtcBRpVjFSNjMOB+Ab51ZbNsj0xq7mb8BbycEKp/IyGuVTQGM5lomkxCv2L1T9Ozw5k0CYpQIDnSWs4GfyYd1btUOhcO2SR4wtqIKO4L/cgq7lcj9GIFm0iJN2Z0jWZAq0iNPlS2ex9LcoXaOqg+A+GjqyzXw5cT3PcAhKwYTvyN8N/ivoEAhld4gnWZ1sfP5xYkEVxDkK70WIb68PUsb6ywt3+lYfRTas88S8fvv5Q7CTssgidQBYOCdqqt5W14i3+mEpAaW+JGCw3E67Q79Wc0Ca6lyjR4bdjoEkVF05bvkAEFqzGew2Eokh71/fifzthPomnQohGpi5VBy9V+hDbgvnJeIH1wRRWN4lUrfvDFKILKnp8Z3joDBE7U8AZ00YCDJqHUyyIR67rcMir1d9f9MEPRDon+nCDOU7zNgAcKokT9OuVp7cepsSL7ZXKV6ULLiOXGKAG/34Y5lZsA45s77L48iA8ATrQi0eJp0H+FDbCw9FtsOnLDXBni/EqQKt/0MBG0/VWf1gyqgcnHAhWjIsfJ48QV+jx19ZNP6iS0lXMt69IOJAHehGRzPW4CQJ8qvlcxloLItvSO3zbdhHia27Fazf+hu0f23gt2p8B5Qa33AyCKEHqchkTo8iENiCbOqRFTQ8iwLzEfk0XpF1w7psY0rcyKE2SK9suzq99nPbVPKa01ymZsYzuJ3KK4PXqSGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01HFT7EyKUXVf5zdpRbxrwMF",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "orçamento validade prazo de dez dias fornecedor obrigado",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014sQfjfoWtUyk5eEfyMY1N8",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-30",
+     "dias": 10,
+     "tipo": "validade_orcamento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2386,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 389,
+   "output_tokens_details": {
+    "thinking_tokens": 185
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

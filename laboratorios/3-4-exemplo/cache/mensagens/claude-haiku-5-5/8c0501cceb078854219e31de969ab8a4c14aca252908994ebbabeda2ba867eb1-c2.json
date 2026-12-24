@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-17T19:06:09Z",
+ "segundos": 2.552,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7pZmFDHffswZexXz9Ze",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS0wgKEAgkGAI4AUIIdGhpbmtpbmcSDAUXXeslla5NzTrfHxoMj79slZuwn69w10XVIjCCL0Ch4lWx+28shtaOe5ibff0FMAjWmyIjeXo5DSFMi7h0TpPjmrN8zUYYghqTpXAq8Ac+7UKFR/clNfw+B92+8h+NIPm6DQetFCQMu0dDUShCiexPScZM8bLe3HZ6yjDODZB4IQqZ2sehHTV44XZ8EgaUeGdmw5LVkvvAf1Jm9JlaDf4Bu0rGoKSJVY2TNQbT0cdJrBBXDQGlqVilf7wrHHzQ3k3SITiHm12IXaqnyiCfF7wOmxd0sw5LhuQu6NKIQZ137riNPzdeepm+BZNfcAnT/xFTpqOCOH1hdiG2WrTBm2MKxlI9o3NRAGAv7O+vu3ryes8E+7EHR23PwjtbMdSydjRAL7x2DRmzsidwckUXNEdrsZhBqII148gYbu4mZZWGySrBrySRb90oD9k9mPpStN45kCibhuyfCTMjmrWax//ehxsbb6gD0ElMM030ujK/YgpzO4wgXlt5XPDnEY4VkEZ7859YM90xxnvhBA37lC7aygw3lDjM4bJhMyduj1aADTuIvuyVEudO9ZvIAO4dsm+ex/O/vguiO9gl813NTbibooS54TMGJG+htWCEvlb3B5tfAo33I0v/iuJmjzw2gs6P+FCYgNjShK5foU+tq+Rz3F38Y/D8Bu7mjY41QgBkay81pawD2eW4rVDD9L9TKvWmJB17Zuu5yJxmV87Bi3ePbr+3/utxfEsjT0iC/JrG7g2Qpaj8rDzdutQ/pIchTWxr8pgPfstcoMzUsdzBr56Ao5QYdklLqpSJ5GbceSe9ODD7JGZB12+rWUfk7Dyjkm9sTRb/3Bv55TgGl6CmgaUVh0ivzLUXkWf3O9zCmVDMcqEJIxybdLiUn37xkVE8JKeR3wgnfomRwGXAzxhT76ErTGE0lI/C6W0mrAYouhU/wXcnAGMusa2adM5Xdz+KwMkGWYyPH4gGyEdtXsiPOspxNOicq4xd6512G7POZy05H3V6lP6xVag9crnBwF16e3u72d5UzlRwVMwUovxGUBqv+ELUcGJGxWEkcB1K0Brbj7JIbXjbrtaBBH5b8u2PrDY3hWrCGhIp1n0mtsiPXsBp8GGwEWKLefP8IRSB9oACYlmh/OnHO09GY42i1iruathjsWlqtfLhXZhD3tW7X9MmNmsjJZni83AsJ9OSRzeVOLxl8RzwcaREo3rheRZZnGkfQvFoS8YhfjIKmt1CNlh071J63bHTpI0TDR5Q1qdFmHL8Yyalo8TOdwZNmo9LyD5VlLCxrHbaEse9ozf1L3ZilWqdRS6+EX6fEkNe/udVCDPW5X3uJYdASRzEWXXqEim9OquBV/Eix/0TV/VHDUvKZnzD3BldwD4OFLItRdICvfpoovoxGqAy7DX73XZtNGLMfFMldsmmjmULfVD7JIhd5sBNSsM23zAqgBC4kbAYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DXmx5hSU2zhFnXJCUWtsDy",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "LGPD direito de acesso declaração completa origem dos dados prazo de quinze dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DsZiYEGJoD8ekyt2Ais8vV",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "CDC cadastro de consumidor acesso às informações arquivadas prazo para correção",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2408,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "thinking_tokens": 173
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

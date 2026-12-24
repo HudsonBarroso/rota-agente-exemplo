@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:47:06Z",
+ "segundos": 1.226,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLjXqsLCJH9FskFagbk",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSlgYKEAgkGAI4AUIIdGhpbmtpbmcSDNz2X9y+oPgxpOcJZBoMiTvjn+BQqcGNjpCiIjD6FRJjUz21gSd3WXon5gJorT/XpzN94cbXjDzGK8uxGNxEvd0P4Kj4q2yFwpY3a3EqswWxO29Yh0WRmThZ3XDioNg6r6WlFvAulcajp0/xIcs2FfwZVb1+uShnYd3su7dAtEM6J2mTCUWwHN/uwkrqo/xkDnF+hdIZDEBiJIYDyqSpy6kQpkERLfWFG+6YFhceklVGMksiv29YCXqdWJGwgzy60qbgk7U+eqV5hOulDZH460gU12RlE87DlijoB9VXLD5ZM2/mSksNSBxN2rBWOCNBNJma79+Vm4TswdvzSA+HJssQvgl6EsOuKtFvsV+PcL6LngIsgYAmbR2tKgH68NKh1+QYXWpOUN1m3CkJeyQxVZ6F4UhcBB7hnm3jdJBhuTLA+SN/EXeGV+WUMY+Aa7KQkOVb9sf1PAMepn64sP288HkfJAb7t8Bmoyvo7IJN97eIi8WU/jYqS3Do3ZDmlruhthdswOmq1/glgHazWOfGRGbmvVvuH7vqKq1EbTxzegGkyAAFXcc7y0RcD29WlkX7RB2iGy+St/l8yNiaabjYzhDt7ldxAtNy3cc1T3jycWtiWlhsEGfkHkmiTX1R3x6oYgkqcVGVRIv1VpzL0UpwwUwWag3LRRt/DxHK9m1JrLNzjZK9eUU16JphCy1qkvJgvpzkpAkJ+cAZ34Zk0VaBb+v6dytQK4Jvr/6Vatm4+KdxaYhuX1hLCyQmldQVJQ6eoic3rPOAmD4DrQBVLvLNsDu8qUT6Z5pfhWObEkJ4OIcgbvgSZLKytl/dvpUhc3gGHX2PSkYBhqSFwcQJb8VBgtrOfl9WzNkMxQOnC3wynFhWG8Hw3TAMnNgcsxHj+CuRoX024rRmO90lH0dESrdWwZfVM6M5VoPRjQRCGAfVu5en4waL5Efst9ujyNCYkJxunCNhE13kZ8bd1ZpNm+A+/oBPAHKSxEMv0p9HxnJ3bAzRl8CHuSSp//SZ/yej4Gm2vhqDGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01PTwyAsLKawCheuSDxwsp4d",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento comercial sete dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01QeWg8LRReaVUeWihAAatzH",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "art. 49 CDC prazo de reflexão contratação a domicílio",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2338,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 238,
+   "output_tokens_details": {
+    "thinking_tokens": 44
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T22:58:32Z",
+ "segundos": 2.794,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxfEzT6RY6QWp6GbVwQ6",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS4AgKEAgUGAI4AUIIdGhpbmtpbmcSDA/SOe3r7Y80Ny/8tRoMqp6PUBfsPc+0857lIjCwj+pbhmx3Zrh5Z3Zgnj2DiOx3MGfJ+mcCy6bxARhuDUQXzZfwobyfJNWmSAFGMlYq/QfE6OBMXOpkxbRaSeT3FoQ5NvyAsk3Br46aRkpWY99HRVvwrvguRpBEV1mpgxwXCo35wV91dWrCvtiXtgmVoeU884LTYlPpe4fNoQ3t7+dG4fYD16QmQH3vyfcr7KSvo3dYJggJLU67ZFdkGLN24S+xDKS3SDEdDg3MBkr+QjOkGjh/hfrn2G/rdItAKYZhl2tNqfGvq4/598VlVRYbdZ2JRmCxmHfDoMJTpnhDm0La1obBPp/s6TtIvqrvv54VS03BpTbZBMT0Ona7rjLjLbwYOg/RZ305dsdyKOdWmG9WA6DgD3F2PsNlYEBlJkzgoFgGvB1mv/V66seCluvsa0RA0u8SfZApVP7zBNJ6QLbiNQzMbQ8+whx1S3WaX0GFV6J3iq/QBexkoxJa5zDCtuUJvFxEL2BWSukf64fwCyj9V4JEZmkOkO1WEPf/FNaBppbSHpTgb5NOo7VfMojP/IgGqf3gIYo/HBeLBwyNx43Fjd71T2jxdp+0hxNfNulISHCvnWeWuGos/8VZ6W+e8LQgABmTN2hdbotdPMwJmJsmwR2EfkgA/irMTJp8ktHZWDWY9Bpj6pUP1kiv1KadkV09nc+ltoISropgdG4dt5Bs6p20zOgB9nm0t3TZHud6EdG8Eiq4e47bYROPR2BFCz0dKPBW5+Tb2gLlIBVwbcRFZGm+rQAnJ8XkBUaCUEnfC9EBNQMDN3klVRaL7s0v6N0RT9Lh2bp6NIh3AqiauaC+sFNx9USCNc7+0QLD1rWRU6rHRjmo/U4SGeHAryW+1YmC3Vptu4XH+CsHuR93mFRN9mO+q9zYCbydLeC++9NjxBuJE76zTu7lIan3en8FM9mAQeXkQ0nmO1P/5SgkXfw5BNivFgoAAToZHKbQ+6tB+UdWXEM75wwxdXiZ76XbMPJq0UjbhmaY0dpsRNI7oa+5UbAaCISttXid7loioYxahxrTmI4HQQkvI1PWgWucAIRAusLOnCmkLgA0qB3S3DqtqWur06P7+t1OOjy3dKmIPE00+YGIM0UXGYn7LqTET0QjRY1CDILun+Ubd+uMPlNAcdIP7Q/bBGl9iFBqqEyrkgSp7t7LSSTTeNKm3Oxpflagzibnkmfx6iyhtbLC7pEZhiq54JebA0kDGHxaDkRXkkM2KMURa1YJW/7iZWD/m9pk53fbwHAxQ4KW+p6t0u4kdj1z+9ZnkzMe54rvw6FIEHSGv/Z/rU7luvxItcwVOI6CdPBmekL699ZtA2L0fgC6cpxOpSG2y4u3waCSyW10Bos8DfLJoUubTWuKqHjMptfkJeP+5wHEi7rkMeLueCFSA0sVWQSGXi9MB6RZVcMd1lr7SJ/M38uVuA/anm6/GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CzEZpeJ5MsNHifTYa6uPQf",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "responsabilidade do fornecedor por danos causados ao consumidor defeito na prestação do serviço",
+     "k": 3
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 9397,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 257,
+   "output_tokens_details": {
+    "thinking_tokens": 149
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

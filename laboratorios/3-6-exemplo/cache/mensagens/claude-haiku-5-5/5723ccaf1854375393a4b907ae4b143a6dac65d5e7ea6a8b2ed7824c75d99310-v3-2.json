@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T19:02:31Z",
+ "segundos": 1.169,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHHLLZy8Viu5K4EDkjcK",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS8QYKEAgkGAI4AUIIdGhpbmtpbmcSDGrxtDEp6FcOAU2KihoMk1hbsP8E8XE7PYR+IjBH5WkiZW6tUYoS+BptGmje4MWTBF1BHpNAf7etKO9dQESXqi+UK9LxLDmYUYg+g1gqjga33eh9p+8UU9q/MDYKltQ64vEjj4euw1DPpEcWPzK3jLfJKvUtRZXjAnta+Ge09W+Qw6LQoRMD5zD9EzXGaVfghRrUK6NhzWw2todZLIsXSsv45ZXl1mO3qnaneLuZLKh8l/SbF1ajmQGM3XL3ZbQjS9iAaTa8p1mw7KcOddLDSEU57MI699IWbMIRpypteb6IPMCE6EpQux6qS00yqCU8O6wJg35twgkMQ+utAbc4OAhXzFyUCvfG+ooyVcBFQTqvlZsO+QKW0WmhOq9u/Une+WHtBauclxwcDKFHrIG2SL0DEqiOCFqrLEJ+Rv6Qo+kyc1E9wrjm+NdYIMBChZ19rbSP44+xY12JW32g2IBAyQjO0tRlR9fYuXXDtcrxAY0GCcYeJJv5KHA4f3JdzvWWU60XD8YvbT0ZWVupmiRxAN+dL+QGrgMcN60xwVQTvIfsSKMgFuyuvvPVgYnG5m87CuFpgXNYTskvTaJV5FxTYQNWd5A6jFXJNoyKjK1RDAmO4L0v4aI2oeiNNuIKRAtsBmX6BOZOtUF+jm01nzp5F2T4C1Ybd/bLz9a+OWZi9EurH9o3hlMy6kN40FwekVDQLsvqqP0cqABLpLBudYn8gNaG8JbxJbNnj9h5SLaNsn94TTT8Afl+18vl6202ypQ+bA9+xCdQjhySfhSUgQ3Qbf7iCG1quaT4n/KO5rxOehSjG6mSW31VXCcODd/nyVwezZEgaZ5e4KT3yWlAW2FiuCGCBytcCkWfDjnx1YLPzD1UU4gmzW1Dll9OZqKlKL2x1L7hf+579f+S8Tep5Y3IvMwml0qoAeYT+ogpWNPQYGA9FJAyuznthuL+ihlCij+7a0leKeDZdQL3x6MbvoxfRyHjG2LmNHGOwxy2YjfIRC6LtdQF3sFcwU9ZvE/DiCxvuO3mFTy0NEeVYEP1j26vcxYcVaqIEc5tV3/K5JsAtNMcTE6C3rf65v6EdzYdl8gXCubMl7kYsrtBojArOSYsUhZjDmChOce6ZHsE4ElkMCsEtHZfm5LYC+hebZpxDhgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_013t3KBn5TqAG9nFcBoPjJuY",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "caução depósito em garantia devolução ao consumidor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1757,
+   "cache_read_input_tokens": 2863,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1757,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 142,
+   "output_tokens_details": {
+    "thinking_tokens": 50
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

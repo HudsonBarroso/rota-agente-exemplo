@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:45:11Z",
+ "segundos": 2.477,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLazSX91zzq8vm8m7ao",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS4AYKEAgkGAI4AUIIdGhpbmtpbmcSDIgdpBlZ0jL+EGOHNxoMy/IFf5/HX8ImrUg0IjAoBN8pIfUqIa/UN0knRA3Y0NytoFUeXY9jmpTD6XmIkz0mBDXoX1APwiaIZvQ3kzsq/QVPxcs1AVyfDRzH2rxnYGdaYKUJtbU7ykENt1RrbLVRiN9wBaZLReRPFzqfMP/pOZ9nZpvffqvW02EQ8N8PoRneAMsUBlmsGtk57P3w16NfuuxhLVtNL0F5ZgBTU/ZkjnHkdEKZNqwb1qXXzXGlmrvXYZ9WGrpk90bQs3ehLjWMdFCz27bq2slJNyY4kYGmlUqk35FssfV9cke36AHHnV8TWI7Lu53MHDOlzGdQkGTe4B83g9bNRxya8CrEzz8ncs8gzrSyof39avpJy0rt7BUKZec12/6PiFdbX5HRuHj3CVfsknYiGD9FFMhaCtowRxAuUQ+cZsdb6Z5xzfN+wsj5tVXNmd/HkHVcyLZ/I7q8YlJa34v+ntA7AL5wOO7tgyROFqh0zhATZOTSajbzf/LU/tr8SGipEModgkGF+oMWBsU12RBgrHB9aQJIj6dKnUMbqeN99U1eXtdKmom7JZ1pVDqRYtFdzg0JyEHtAjWc4Ah3chlwTUMA5q+Z1h3OyX/NMwghOUP8CTQUz284yFtbBxD/MPmB48TPMLqlUw722RDWT37eHKvyd5XzQGznyW7BuwqsQmzzSq8t6doq/T1TPDq9mww0d8vC0hRjTBzaUJkRoFIXLqOA/sc5wpi20kBWyKSmk9DjpFQkVSfjy5/KzoszSsdQzu4chknDiwEdEcp+WpLXsEHFKFplNyV2YdIM34OD1NpmKbyFjIo48GKFFsHDRWmFadm69fRfKbLuKI2N8KJxGaCEVhG5mdBLQ0H51AKMEkbhXtdrBcI8yk16W0HVltetABOwkZGpI1bUtlWDZZkgScFsludQtACBC08tBQKXk459Q/0qGhUEtQHaCTotA9/t0IcpsbiXsnSsHxv1NFwYezYsBkaGasdpuVP7cK7+g+k14yK4Rddipx9h7ZVlkWBku9Qi7bolUpa/6uFOMh28qflr5C13wQG7AOhg8sRKUJUt2djJ11LAV4sgpTwALjT/4kHT5YAIaUP+sZOnz+Ak1MwomETmR6IYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Os direitos básicos do consumidor estão no art. 6º do CDC. Entre eles estão a proteção da vida, saúde e segurança contra riscos de produtos e serviços perigosos ou nocivos [cdc-art-006-p01] e a informação adequada e clara sobre produtos e serviços, incluindo preço e riscos [cdc-art-006-p01]. Também são direitos básicos a proteção contra publicidade enganosa e abusiva e contra cláusulas abusivas [cdc-art-006-p01], e a modificação ou revisão de cláusulas com prestações desproporcionais ou excessivamente onerosas [cdc-art-006-p01]. O consumidor tem ainda direito à efetiva prevenção e reparação de danos patrimoniais e morais, individuais, coletivos e difusos, e ao acesso aos órgãos judiciários e administrativos [cdc-art-006-p01]. Entre os direitos listados no segundo trecho do artigo estão a facilitação da defesa de seus direitos, inclusive com inversão do ônus da prova em certos casos [cdc-art-006-p02] e a adequada e eficaz prestação dos serviços públicos em geral [cdc-art-006-p02]. Esta lista é um resumo; para um caso concreto, convém ler o art. 6º inteiro."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 5316,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 529,
+   "output_tokens_details": {
+    "thinking_tokens": 72
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

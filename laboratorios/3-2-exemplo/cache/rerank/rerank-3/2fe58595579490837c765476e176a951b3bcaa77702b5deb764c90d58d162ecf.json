@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "devolução de caução prazo em dias",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-118-p01",
+  "cdc-art-027-p01",
+  "cdc-art-040-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-050-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-054g-p01",
+  "cdc-art-104-p01",
+  "cdc-art-074-p01",
+  "cdc-art-077-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-042-p01",
+  "cdc-art-114-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-043-p01",
+  "cdc-art-053-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.48328444361686707,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4639230966567993,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.41571998596191406,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.39884406328201294,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.3884415924549103,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3824317455291748,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3700636625289917,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.35097363591194153,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.34967100620269775,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3450584411621094,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3415702283382416,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3356502950191498,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.333391934633255,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.33332157135009766,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3287045955657959,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.32157474756240845,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3102269172668457,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.30672723054885864,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3063563406467438,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2978989779949188,
+   "index": 12
+  }
+ ],
+ "tokens": 4303,
+ "segundos": 21.042,
+ "quando": "2026-12-12T23:11:05Z"
+}

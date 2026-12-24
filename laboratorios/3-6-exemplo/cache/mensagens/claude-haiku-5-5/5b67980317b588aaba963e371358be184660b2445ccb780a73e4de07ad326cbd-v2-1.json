@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T18:16:33Z",
+ "segundos": 7.021,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHDpfRMDbDwsGuAHHbar",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSmxgKEAgkGAI4AUIIdGhpbmtpbmcSDLqSkitb9LPZK7ZDURoMcA4Hc6J0nW1NTcEqIjB13dZU7vXGO+PuNbKetxBggLjsM4sEzV+x0EZKHPrKOP8NFS+fIkP4R5ShsqDOKs4quBcjtRqtixbkttJvQuHe8KYYV1hYKXF3bPGyK4Lo97Na6Z16/0ITNme5XtgdLCS5Ivz0ss1QcNDWHof/tJqnL7AEqBrutEt/btgG4VAyWmN8kq868FPPA4J7hSd4PzLRa9xEiPaxINbpY0GSEx90yR4DfdLmzSoUY6ATohLOCFfQ6QQLZPO6huMrpVWGARYRJVSjjBLLV/EJdQroAqiBA/4Oi5Whkh/fY2di8KKmjlTGOU8Rz8XjpXc0eGuSghyznhDQ2uanS2HMJMQCiW85bsKsVeozEwVveYXEQEgf/2BkGNzutL5trdu4H4ry+cPt60E3cHB3qqWNW3N3mmh+T8Uu11JRHI82QG6msZUAUnqMcOHYuPqrwz1TYaxW0brChInhvntyDKthpxvwo/Lc3kiUXJ2ziMt47fQwE0wo7YCf/M5k8ddeU19wIis2XJfItdZkfy78ybfUmvfIOvKB6aACYW8e+bqECPsRALfFNIXVJr/+9FCt/LZTGTnxDvJb7fv98Jy/VFps2pU+XnhQ6Ky83WlsfANziq/VzWulhF+9Ro7igu3PhU0HVPzE0rMEYcS6QYTLJvmy1D5lwmnrbucCUlO1i8mjgcyeVdTXe7h6ONbeYjV6C7vBzUOPO+8MF+9yUpIVq68MLLR2adwMw9HoK04RraauiMxdsu5gXZrqaPgFpkzLWhlNC+pidbwpA4PQ54BHh9/jmBpQJAdTc5vsOQMn1/ctYywPM+Y1jAhQI5oPEdMqRTxpjPl3v3W4aSwmOLhBhp91bLfEjcXUhs0b4//l7HAHlXUuR4E1J5AQH4XILZxO+4/w9axwhxv+/loT6HsQbE2N9X2FHJ4dcI/emUcqg4sh+r8PdrSTN3cev5EJIeRaU/vMUmS9miogVSOb1xkZUW+1zqEQfCO9Opjdb+VOHgsZYaKzBuzr074erGfWbdauPWsUQLBZrpPXvUtEX3Z4Fvp5edk2QcT+LZZx16Q2kw9wXH/LpRQPPRlXf28Hgev/XJ8x2EzVNU+k5XDaD6qa0n+CtwhbfucT2JF660eKleCEb4EDs36Gh4oCZW8E821+vtWTEXj5/TvY+g5ZFbt3StmsUbtuhjKYQm5kzlWAWLn41DREhYFIlnP6gC53RaUMaEFTFnnWOn9elN3V4atLES+KWi9qLf5Ne5OloLJuJKrlJNFLbi3eRyg58hx450eQGabxhRybiutagngoWG0DxtsZCbXyvIFg0XhXQST3vJWwJr0lEy180PK13CjCS6TupXgwl/xABqJimwmxywghjZmYk+KPj+ECvasXxAuayoeR0jwINqLnL1kvZPW0A5V6zOIDUFT6tuOMTe/T9lwFw5cOlB2obzy3X7pgBp9JGS5IvYRm+FOIsL6NwWMYxUJiz2wt+ZFMbJ6IR66lWOtpmPD4Yc7GPGksuNaECc0NYLxjeBwVJKWzHJRuIxFFYT53VsE7BUqyWd1GbI0N6f0s83lH62zlWygFsZt99lj5taJHvd2ARy9MU6rC3Qo8iDJSV7ZoL6/u7YwqPaC4dzAUfahobTRnLA57+tBBZyenAxdOpWgi/qQ+CWwS7zkj0QhVa9OAG5D+mkWm9rllJ5Yjhgm8eDB6T1fvutXgnKgyIBdInEODd2JLGyH5K8rL0QWvBR2zA+7/G/PU/gqYq2FEaIN4+7QEDCrOODozBOm5iXWR4Bm5huRrCiy9VOIUEeGmoYISHHU3b2yolVWGVKJMnbBGe1yqWhIFrVoa6mgLMjWbDbRfnkIaRM6swfpSR+2rg5Ut3Uwu+6R7mj/MBxrjB+ierZYv4/NONMVCEWHzsIaIvJ0qthr171OER2DSBpmBhIwmqBGBv//6P1BV7V7H+S1ri0F28Zbu6wYgJrmEi26eskpB2WvX56e7Ua/JvK8+umjtRWR1WjxVP5PY6trZk0/21AR8m4VroLuIf0ZK91C9EMofa1kDVXB2sAdhjD9bKS/lgBgzyTHC/4L54+2DXMIq8bVwAaionwGDgq1h4xAL3dQBXbdf+8x8R1p3BiLZm/KsniEo1MCzjTChM4gpi1xdK7eW3EvxUKMLwneJO74vV/rJkj+U3Z6KX/l0+gA3Xc7qNpEdJ+lDHyiSZcDqy3vkDhTrnI4Xufbk1EP6zPlyOziPwlVgK0BYt7eAS7bT2SgL1RH0CJEAsmOUaSBckXbEF5d0upo6YY5jDKXiPShIERp9uqe3jyXgs+OuVTQpHn4wvbrRNheI2ySeVuJG6AJkkLwrtzK+od0i/4ETpCUDMJITZ4AxopHYMy6wqGcbHSBAdULbtUxAO8hpVETYnG4WjcPZPTpzybxOoY4DXzU9v0ocCADfdfsjGQH8UxB56wHmKNo4fuA7ufdg6sdEfXQBJGrE3wA7aSelR8Q0H6cqvukeL6WE6yLrM+xqLJPqLpVxxurkqa3NW7QGQyBkyItiO3xdPVirgaY/GMdxXByem5HWA9fuJmNsHRNRAJ9TqRIlDZbr4FZPgaxyylrTtzGRNq0VBi7HAE8kKf4NyDgG3SEH0KweQXZuyl2yVAXTPpG6p+xh4ZUCWmVHBD2VUsdDFeW3ElcAoJGQ7uOoNgsxgVZv298KwzjFzSK0C1xPldjlIh/tMl9XoRMVc0KYwv/6b40Gaw2L/6zp6Z5RSbzWljC+b3GsaorGOOQb9/IkoVVX78LXJpcarU0X/kfSQjvNpBnsNbGu5BFZyj18xqdQFVeRwFYroxrZJ04GBG1DSufAafGHD8tSKQUA1S1gWIDYOarOS8F+QEcplbMFssav7ZZkwETqyQqfOyKGffk64n9DagOQcWIwAKNB1Da9qKNNAX4su9pvY7LlPg+lCPylWdPUrj797GvgVKoPvqAbO8R0c9Abz1hFXAaleOQFLLD+rGt7quEyzmAzNyEw8p6E448+9q9vZWjKVPb6U/eEZi7A5k3CiN/5kLRrf9trXVx5HKXb6wur76+ltw9Io8/zDXsCRu7nxv8Tflh9V9plMPrQDBn9pYpsU1HGXw9xWASE8ZqJ3di6sPpfP0l2dJMMkn+wGPEBoqVgkT2Obkqh0LK7+4nEIEoc/JiS8Xi+wqF4oIx2iqkecTX90Aa98BiXRIdHJGzbIRcqzPjGsSQ5mUuyRPZBn7qpsbkWC1B2972Abf35lr4fIw4xo22bdmv29hy6ke+Dc3be4rQhJvJ1mQ9RVcyzEJQ54+ZYzVPf4qrEHwRlUHFnf0HQgAa//5xu4wpfWpm9K4LA33k5qiPGHQW5SNnLpJSIsNY00IHOIKNI827j8lqLbfsDFIkNCSMNgmbv8xGMpGEKimV+NNQzhM+duyRHxH0UcCKMDH6kgU/SORsuKIWSq5/frHJTF7u4aMlHpFFlIaj9l9VFLivKqvTRgFbBnVscpaCmAJFY/R49/6EJzLpSD6o39OBLWNA8aSHfejMYE2uK/Ro+G6Pzg1DaPVY8jffZpXBNt+Uxf9LCSTM0Kq6hMqSkwsn5ZtgdllRlBTxBR2BdFT+zcRzRzXbYzqvaQz1Y6Igx4rppGO2SQ9/PBl4aYeMX4J0x6A+RbaQFvyf+/K4CB4rR6Pmet8K+nNgbs9PJ5JN8a9EyzhAvvi419nu67fBSjXCc+57lLnpSApR8HtUMo1e0NfaoNDOdSSxQ4wBra/pIdna+HGDgr5xHDeSMlzLStgxn7clMR0+urajdOxI7sDysCWl9+P5pNvy1NxuT2Xr3A5liggmMu5uBpGzVX89WzU17D3iqGfpMjk9onMha2mh10B3ykEVAg23faplUGX2XIx39J34SJdudZca+EJ53eDPHxIiphHUsBquMhlg5uyXTeSb3lZu7K0E+IS0ryabITUfK4lUCNf9xcdj88vmlBdew523KMIXORXDUbQ+jxFoefJrvPNlhdKMOR7OXp/7TtUwMvBHlnpw8ASufZP1F/0tdBmfrY01ibziB8nT+ZyUffGrWdC89ZfUMKgXIndQb+ZDvnnhfkLIE3nGteqDMQj2mZkpkwLAYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "{\"resposta\":\"Pelo art. 18, § 1º, do CDC, se o vício não for sanado no prazo máximo de trinta dias, o consumidor pode escolher entre substituir o produto por outro da mesma espécie em perfeitas condições de uso, pedir a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de perdas e danos, ou pedir o abatimento proporcional do preço [cdc-art-018-p01]. Contando 30 dias corridos a partir de 2026-11-05, data da entrega para o reparo, o prazo terminou em 2026-12-05, e hoje (2026-12-12) já está vencido há 7 dias [cdc-art-018-p01]. O § 1º não diz a partir de quando o prazo começa, então usei a data de entrega para o reparo; se as partes tiverem convencionado outro prazo, de 7 a 180 dias (§ 2º), a conta muda [cdc-art-018-p01]. O § 3º permite usar essas alternativas de imediato quando a extensão do vício comprometer a qualidade do produto, diminuir-lhe o valor ou quando se tratar de produto essencial, o que depende dos fatos do caso [cdc-art-018-p01]. Para o direito de reclamar de vício aparente em produto durável, o prazo é de noventa dias, contado da entrega efetiva do produto, e a reclamação formulada ao fornecedor interrompe a decadência até a resposta negativa [cdc-art-026-p01]. Falta saber a data em que o cliente recebeu o notebook para verificar esse prazo.\",\"encontrou\":true}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2877,
+   "cache_read_input_tokens": 2753,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2877,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1458,
+   "output_tokens_details": {
+    "thinking_tokens": 896
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

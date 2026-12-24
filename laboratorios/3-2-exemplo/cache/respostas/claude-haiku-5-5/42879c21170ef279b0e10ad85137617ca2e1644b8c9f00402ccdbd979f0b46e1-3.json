@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-049-p01\",\"lgpd-art-048-p01\",\"lgpd-art-044-p01\",\"lgpd-art-018-p02\"],\"resposta\":\"Desistência (CDC, art. 49): o consumidor pode desistir no prazo de 7 dias a contar da assinatura ou do recebimento do produto, em contratação fora do estabelecimento comercial, especialmente por telefone ou a domicílio; as fatias não mencionam compra pela internet expressamente, então confirme esse enquadramento antes de orientar o cliente. Pelas datas informadas (compra em 03/12, hoje 12/12), já se passaram 9 dias desde a compra, mas o prazo corre da assinatura ou do recebimento, e a data de recebimento não foi informada; se o produto foi recebido depois, o prazo pode ainda estar em aberto. Se a desistência for devida, os valores pagos devem ser devolvidos de imediato, monetariamente atualizados. Vazamento de CPF (LGPD, art. 48): o controlador deve comunicar à autoridade nacional e ao titular o incidente de segurança que possa acarretar risco ou dano relevante, em prazo razoável definido pela ANPD, então escale o caso para quem responde pelo tratamento de dados e verifique se a comunicação já foi feita; o cliente pode fazer requerimento expresso, sem custos, e também procurar os organismos de defesa do consumidor (art. 18, §§ 3º, 5º e 8º), e o art. 44, parágrafo único, trata da responsabilidade por danos decorrentes de falha de segurança. As fatias não informam o setor interno que deve receber o escalonamento nem o prazo exato da ANPD, parte que fica sem resposta.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4389,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2011,
+  "output_tokens_details": {
+   "thinking_tokens": 1397
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 9.592,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:25:49Z"
+}

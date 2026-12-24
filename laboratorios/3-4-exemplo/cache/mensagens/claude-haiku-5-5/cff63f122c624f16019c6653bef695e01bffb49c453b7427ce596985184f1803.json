@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-16T00:02:42Z",
+ "segundos": 2.207,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci4RZXt726prhxTcUEy84",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "Sobre a desistência: o CDC dá 7 dias para desistir de compra feita fora do estabelecimento, contados da assinatura ou do recebimento do produto ou serviço [cdc-art-049-p01]. Contando a partir da compra em 2026-12-03, o prazo terminou em 2026-12-10, então está vencido há 2 dias. Se o produto foi recebido depois, a contagem muda e o prazo pode ainda estar aberto, mas a data de recebimento não foi informada, então é preciso confirmá-la antes de responder. Sobre o CPF, a LGPD diz que o controlador deve comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares [lgpd-art-048-p01]. Por envolver dado pessoal do próprio cliente, o caso foi escalonado para uma pessoa do jurídico, sob o protocolo ESC-0fc4c80e. Esse registro é uma simulação do exemplo, então confirme com o time responsável que o pedido chegou."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 495,
+   "cache_read_input_tokens": 7505,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 495,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 374,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

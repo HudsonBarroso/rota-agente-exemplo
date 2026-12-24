@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-12T22:22:55Z",
+ "segundos": 2.001,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxcXV7N2wscAYWEEf9aH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSoggKEAgUGAI4AUIIdGhpbmtpbmcSDG8z3ccko2UXoTGUwxoMQg09B31O5eN57nCVIjC2YV36+9GrJBReK6mbwhkQ0Inut8YbGvvvoa5DCg2/q4FSr+nd401u7k+9CAZA8BcqvwecgggXhpakKIep/hezE4jizxAFPeoUQtv/0rn1eeONHb4JnjuYfeV9YxMd5bopGNhShX0ZLf69/SitlKnfAugpIGufGubMlmWLzzQDHyCU4EylpbhmtU25EG/n6nw/FIa9XyiaX9Jc+AQ8lohTWIfBlIabtmD/1vlc+V2hvgOU3vn42V1sfqx++yylZmTVgxtwIcRLvCP8zJKuW3dyHKrGCd97iTP9sahU/Z/XfWR4gNYVgACPDr280B1rLYR7C4oIDaw+u69ul0d8cwzEClhAfa79Y3EowNdAG2jqVRIKyOchIOl8/ioHyidP8rEyl/4hwsnKJYnL16LaTHGUX5m1pfYFeFaQ8jJwNm4/fEenzCr/o4DOIWz9PA6rHyKA4BsrxHr3LJNNsJugvfklyRRB/6W8V+z3w6bOVElO81prLklZ3GV1bhCM3fLvpBmIjoCFTQlCxIBPOn0Pk1mAhO4orZjGdZVv8F0HY2fY4l0SZx9Wo9eKG2Cf63xCh3xroG7KYPFKSkAxxVKBh2QmQbz/gAWe27ljxyatdrKls5o8DMZB007oqRsOgel5XFvtUyqnk2GJfJiWp/hdVfuA4gEtCZF91JdWySg2+n9AUGHq32Od3ROi90aDk7M3eWsTd17cAVEcJO7dIpbAa4GrlUeRY8+JW2bptasJ3Yz2DcPWYWyqkZaXw8JHfXwRCD/tvI79r481vilycW47bePqiZhiBKwSX1b+JuCJjSz835Eds/ybVuzR5tIoZMqudflrhxEQqnt60+iFN3M7BqzuTFsM8zxzyrhiGsW4impbALxUzEeVQwkS/vjqMM2pEF2fZHLrSX6Ca58nm6+ZBJ+k73fdS7LlIr8vc6LHt7RGPqmu7kRUqxs3JETh1hKgSkrFDym9x9GlXCopSEzLxKffJE9hzkYwKqCzNtFaoGWesxddid9Z5LKgBQ1UFg5ua28IiKmuZ+ww9xf+pFUXpUNAGCO48LPoo7rx0vpTb3jbt0Fc+tBZdt6kCMuaR337ipP1gmpoL783L2eBtw3YwV/0mjjx7I8XgNQzImEN0MkaPNfFYw8gZthheFhivQMcPmINpDxY3ntT92shJyVFp40p7V+233FUDzs+gQVPDCxtZEEeWRoE7VI5DTFvhc+yOROv6ekdkXwqqT43GDEk7PskW4MwvprgPun3umfFWEVGqG7jC3KNBU1OJf7FKtdKqewg1CTNF/qZ9hD4DE/ARGrL+c6EUZBgDW7OIr6wembS7DdqxafyjCz+XElPr2Z1PUpT9hgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_018uHfz7dVXYqEmCVR28aoWL",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento prazo de sete dias a contar do recebimento do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014ATio3avCKosLqHXYsTYM1",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-03",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2054,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 373,
+   "output_tokens_details": {
+    "thinking_tokens": 156
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

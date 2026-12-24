@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T22:47:36Z",
+ "segundos": 1.543,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHaVtSr25qEb5Qj1YF2o",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjgcKEAgkGAI4AUIIdGhpbmtpbmcSDOAXcoSY+qBbmgVjIRoMYAQS85Ir8KXBcowSIjCdtRoWKoojv5ItTVmkP2bYoIowGMGypoihVUbLRPJk15xeZDP+KZBhHMkFiF//OdEqqwYaPxYgZy8sL00W4UA9nV3tuWrBN6OT3am+gkztk10ngupUwb//w5X5IC/+Bn1EEMN7rMg9p08ynE9ZqsoMXINaQTTx2xWKZG9556Fc2GmzcAMFUrJdDXP8PL9fdvBCjLsfxTBQwLh2ECWza243SEzmIZ65HAPUjtJw342KTh3dDBdnc5fvgp9l2TajPF5HruDq85jB/iuRMRyb18CCESD8Lpj7e7gKo3Cce403IlZCir2L6Xp7VV4G2a7ZU3KjsE8D+rEkc6bIPpg0cxLH3brw2ZZO86+Ngruqs/y+tItkiZBWj1Y2XYQmNRCOt7CD1wRXlvi9ypOm3iRA4FXO8SQ55AT+ZYzwUWEcTliLXWezloNYtLWBcxjKbeezUW9bHV0S1LppUJsW0RFjEnkgctUid8eAZ0+vA3ha7G3yH3GkHwQKZLDND9bQULe3g8wGlxNkXOTv7nnjwvpRw3juLSl6XRZfn1v+87nH9/xTIQJruRhCX70E5IHnw0oyR4tJ7rleilfjcKv6hPsXjl7JldziI0+SgypNEpcGXFbOLPhtHKKZSDZD4uQK76ZuUeV2t8o+3w5UJDLXPgcTqZUGbajL+kKI1ueOQGyBS4DFyCaapuG1QgqogjrV7aqiefjYiwbCabYSqv4vDztPbPCKvndL78ds413Udr+hxuHJNN2aPLOxIpk38xH0N0tHoWGA7u5J2xuobxO7Yp1Ei4duDKTCi5JIuXg2NygOzlagBjQoI71zLiSyEP3MKRHFNIuQBkb9a9Ez5Wqy6hhOTAZrlBiqaJh+jJdxeyh8ThNoMaD64pEWKi4Qyx4aDvtRmv9jV+GdYQW2gt3mqpXrcDt1cePtNV1vD74rOYIlSWn6pOGOTnBAGdQBUhpkSUX9PZNRa3QXV+JmO2LMlWMLRp4b5VciQ1kKO683m/VjU3pme6XkopXU0K5hBwNShogM4/QXM2IrG4Y+VNf/YGONX+OCX0/1tEvDdy4fubbGogzqJwLKPA48VRQR3TRZVmOcN8olRd6LhSaNsZqPjIs4OrsDWEf4fYmBTbHsx+kFFDBVmsayjQx6eS1M+eRW3NvaGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01GWS4H6Rofa5L1dcFoxu8YT",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "taxa de conveniência cobrança ingressos percentual máximo",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_017j5HhvGRir8E86gzThpMGa",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "cobrança de valor não previsto no contrato, serviço não solicitado, consumidor não é obrigado a pagar",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 239,
+   "cache_read_input_tokens": 2468,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 239,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 286,
+   "output_tokens_details": {
+    "thinking_tokens": 81
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

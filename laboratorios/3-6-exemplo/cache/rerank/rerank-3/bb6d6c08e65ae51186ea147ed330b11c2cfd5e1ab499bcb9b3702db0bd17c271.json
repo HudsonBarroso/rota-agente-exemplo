@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "devolução de caução pagamento aluguel salão de festas condomínio prazo",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-039-p02",
+  "cdc-art-049-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-054f-p02",
+  "cdc-art-026-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-053-p01",
+  "cdc-art-104a-p01",
+  "cdc-art-104b-p01",
+  "lgpd-art-055l-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-074-p01",
+  "cdc-art-042-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-048-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.3940284550189972,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3315337300300598,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3224736154079437,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.32162919640541077,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3202415406703949,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3174061179161072,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3093625605106354,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3013296127319336,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.2958453595638275,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.29556700587272644,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.29076340794563293,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.28708356618881226,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2821332514286041,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2677551805973053,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.26617881655693054,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.25574442744255066,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2516655921936035,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.25094252824783325,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2477109432220459,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.24515411257743835,
+   "index": 14
+  }
+ ],
+ "tokens": 4745,
+ "segundos": 21.404,
+ "quando": "2026-12-22T19:13:36Z"
+}

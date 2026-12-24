@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:36:46Z",
+ "segundos": 4.904,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKwYT3p6TYNEzL5uQmu",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSkgkKEAgkGAI4AUIIdGhpbmtpbmcSDBawlJ3i9zn99pyp9xoMRr7fEN0D92PagwyNIjCZ3RH3jqwuZT8XykQpIyAwpRs/7PxivvBfBv9bAKlwri5DUgzHqWVjnPou9vhzd6Mqrwh33LrCpe8vPbAKu6OhFVXVS1ntHQgbFxyQZMtWClaG680goQt3QOfvob7BQP8rVtyNfUsOLKbGzj0iGb7RGUrzMj2C+YOBNZELgqWQPc5FeDgqiNIJ8hfUaBkdxL8LedNuva6eJxmPFAl9MRiybgb36vqUAQn5sW+wdD5Pa576KKvC/2MBVbQKCkjipE3iYBMEUYVNCl2XJWBWfSZnwOFM2Npusu65DQuZsKigVzQsVpdrYd/1lB4o8RA1L19qUi5Io5J7Q5I0qKVqttgj0a85ujna9TR4VMRXhTIrJu7raQ7Gax/vWQbuRNqI1NzSIg7N0QrKu2K9wzY4ZY7ijTj2PHV6PYn0xcTq8zsVfB9snWsssuHXqc4MS8AOgEuHzR93X79QNXxqai5Ssx3gxOte2MiEOECgbs94hQqsPgoMXuoqiVY2eVIvOsYa+8P+gkmb1uStSshB9CQPJMX6HaLWqYCrvNac2VuMvP8O28yihYHufMGGXWUxmn6Bpe7jyqVfbRN/H47nQ+/r41d7gxS2EOw7XptHuN29YpYzaN1MMR5aOu5P7GJJSvgPcQnt7BsLy66Jy278A+qxs8NlvEl6QZhj5rMLnJ6CEHMA6IBfG7OY5wQ4tUI+U/YyH5XJcTXOTadaEB3bjnzKesu04wPDpEMZpPPl2DjDqEAWvLYJL+tyurJqSlooHB9jCpB6CnHwJA3Y8iL+JYjX8YHfILORoOmcwipUDquUMFhQUVvC8E3hhg0PY02FCo9mTKn8hQPYuRIh00QHzPwIArF5mW2PCEzSOjDZDBuchhYZ6J0a2Z24JfDuz4GYIENPIiyD6JvWZEOBt+rkqM8X6sjgCBQeIlyMMGwn9lPdZWS8W/+As72xsJ3xkJF04YaOduuhVLWcLhJJohNzGhfjQb6lvP7WnYOBVoZ5WehxEmBl/fOhyxmF5RS4BQRYqrkpfcqxobxojiQeDYESQKp+p4yCmGGc5t8UJflanua7LyQ5znQ/O8dP2gxwBjFIYL51bAwbHl9r0XV1hZAzIVq2zb24meuqfyeIOKe40xbCAR9VKMZ80eZ8xsdyGhNAM661gFqCAW6fSHrmROiHsOsdJFmc3cgumr7C2hF2uriJDEf6bAeMLO3HSW65T2ijvyA7PAn01QdNxBtRcisCFx78C4B/ouUL7EPIROoBDWw8GYMpv3A4WVegcW1iay/vW/GofbMpZmKd+HkAWszFX6V2SUnaeYgI56PqkFZDY8RojqLnwsUKCIBjkjDLBoqWpdUno+yq8DTyuyLu0dqbNuGMwV6+6ptKGgFQ3Xxbu/0GSTzjZ169PEvjRauTTPJdW0D73Lke3H/RLeSa84SYvZRlB6437avKnQpjv1kIn/3UIPP9MNHpQqa6SAh7JXZevHaL/N1QZDw29WplO2y/nHbvH3aZ/6wYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Pela regra do art. 49, o cliente pode desistir em até 7 dias a contar do recebimento, na contratação fora do estabelecimento comercial [cdc-art-049-p01]. Contando a partir de 2026-12-09, o prazo vai até 2026-12-16 e está aberto hoje (12/12), com 4 dias restantes. A compra pelo aplicativo deve ser enquadrada como fora do estabelecimento, mas o texto cita expressamente telefone e domicílio, então vale confirmar esse enquadramento com o jurídico. Quanto ao frete, o parágrafo único manda devolver de imediato, monetariamente atualizados, os valores pagos \"a qualquer título\" durante o prazo de reflexão [cdc-art-049-p01], o que em tese inclui o frete, mas isso também deve ser confirmado pelo jurídico. Esta contagem é simplificada e não substitui orientação jurídica."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2815,
+   "cache_read_input_tokens": 2376,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2815,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 474,
+   "output_tokens_details": {
+    "thinking_tokens": 152
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

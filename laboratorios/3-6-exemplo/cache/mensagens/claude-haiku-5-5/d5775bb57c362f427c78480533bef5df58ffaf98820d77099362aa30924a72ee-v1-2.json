@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:47:05Z",
+ "segundos": 1.566,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLjR1boNktbrkCWmcyp",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpQcKEAgkGAI4AUIIdGhpbmtpbmcSDLhfTatbv7R3a9zPXRoM/uaBZhbShjLglNVwIjCfu5xSQ6SoZmTfq6VOY1JFq3LnTuRTY4qfq3qAJeum++uDBD1ef7KOs5QTWfEzx70qwgYoDVs7D7iHIj+7mR0MqZ1EBeFSu5nfJMPtV2PZdxUBU3TnZ37FePBAF4k/OG8VtlgpKrNDjGizX8niknXE8Uj58TV0SNON4GmcwCB3pNv+LR9Urnl3SOHsnR+tC3d4puepZxVEdX0Pwy8RqN9Ju4hWW+qtK2nmAlTPvLAlLTlJkafvI0mAuw3R1b2SgS1JS2Q731wpebSKfXaWgO4wYEupMcfOfXMw/nf1Cr3vGlg2KxjoAf8tuIJdEJ6ZwxvIWoVOAtu47FkL2Pd13J1TsHGC17/mXz9cNFMziVz6MvrmzpvW8y9U17gA6DJIYvQjRMijdxK4sH3yTNWaNWS+MzacWs+QiKlccLL81x4hXeBzFF91FaQwxxgc6sQZDr1/avPpm0cma7VRzf+57iS+TuZ163/I69wx+Y/9LIFFnrZYydgPcuPCMZPDmGcJJeg37D5d1MDZsJdgnp7WvILzidc8qu0POfxd3aUcAUfQcS1zTHdKtbiKp4h533VWtsQVa3TEm8V05mQhJUlKZ4LJlEt1JVcNxAG6ExYlinv1CqKdBzN6uP4CpzJXTsN7vfa0ipuxd2tc0Kh3JJ0Ew8/yJoTcTleBByaNpcRujhm3zWH8+r9gWvqn6prsbrJAbA0aIVVxIKE/LY8FUQxyf8DXcXzO/WmNWKWZwURS76tmijUg33vpD36zWWuDDI1DBnBe14/B92o5f0EVBsyVT04bwmrIBTokhboG20V55jmmX0iKj7SSk1srZ4wh38Cd/N6XO3V1vI/F6G7Bm/7LdCHnqS972qIqSdiDATbnYSvkn8dU5XaDqTViktcB/ZIfadcHTpQlOrWVFsjtuVpfy/tc8Pkwex/zsdaTsYbrEyvyJ1pFo4E9srGZzjFJcEbPYrRnIhvuTI2+AWwRsFZKvQxnJjyor3GD4zjGF2DZgxDiTGigdtaKQqoxuWePJLpZHc9a7IA/08zYqONQ6AAlz2rYmO2mD7QnWlTT/BKyclVlnPx9aFCAeIbmusiGca/vvpMkAiPeqXpN++ERHwYviq5iyEtlc+AaJrByl+IehUqqMTdpBUPDnIqxnE3+N3uPJ/Y3FxOp1dVNr8sukx3kmNMfio037dIYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "O Conselho Diretor da ANPD é composto de 5 (cinco) diretores, incluído o Diretor-Presidente [lgpd-art-055d-p01]. Os membros são escolhidos pelo Presidente da República e nomeados após aprovação pelo Senado Federal [lgpd-art-055d-p01]. O mandato de cada membro é de 4 (quatro) anos, e os mandatos dos primeiros membros variam de 2 a 6 anos, conforme o ato de nomeação [lgpd-art-055d-p01]. O Conselho Diretor é o órgão máximo de direção da ANPD [lgpd-art-055c-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1897,
+   "cache_read_input_tokens": 2338,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1897,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 304,
+   "output_tokens_details": {
+    "thinking_tokens": 77
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

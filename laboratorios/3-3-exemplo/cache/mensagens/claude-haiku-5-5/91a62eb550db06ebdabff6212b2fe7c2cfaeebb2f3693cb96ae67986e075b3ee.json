@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-13T18:04:53Z",
+ "segundos": 2.034,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAfAEWTdnMFmGYws1Wa",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSyAYKEAgUGAI4AUIIdGhpbmtpbmcSDAQtr1TiOjK0phMaYxoMpwLMpaT1ewnolcJiIjBk9sNZoqRS8U62rzkVzRV8UI7JtY4d81iU4NFKiqHxyMLMFZWK2bdvmb7YRkiS0AMq5QVxmTlCG1pjr92vwx6llffdIaQq7BepO31wdEJR8b9XU01fYZ/piEvEKl6h599o1P4hxEEiqeGaX5voTPSmX8OVE0F45h9temcPW2K4m0ybv4XcaBz6nIiDywXL4KglYfmtrWro54KnlaHrq8bMutccRxBUspJwoKSwTusJz7y1SVBl9wMtE8BZQWu1lgMERkIJBuF+UYa41xF1792W4B8GeOJn35i2T3ghK2swvCpe+ayGzf0AvmT5dDgocTnPepQhJL1Jo0yZAbYoeDkj5tfSKVzdbAN0ePuDHd0R1HHFcbcoLn+L348rEu0aHHAtadoTwbv9eTgtElw/mwRy3iCmW5C9eAlSojdGmpRDF86/YgA3BMbqgdXK5xMov9y/t5Uq/meQW6ZGAkzZeKFm0bnhDm64coFFT/es9OxC1lPCpJzhmflGNkrCpx5c/6c4bo7IlDXrL3F9BHoD7i5yjIrS29qQhzZZ7Aq7lkWlguMCsTrqzhzKUqzff4cq4Bfg3ubat6AM0beFIby5wF3YG4AJGU3qaLlPZIRurcLkQgvNaogn4NmTn/DGlI4GDi8wTxm9hkCY9R5BzdFwj5Fq92jlZDT0O/dchkVrd3J11r/yTECgv9XehHLsQMiJL63b9fITIE+XvgxQ5NCdoO/n955jETqIkzaKuF0v8RQAfbZE37bqf8psldW9bv7HvLJAM/O6TGMh/wouV2GHWLTGbHhGQAEjXhpzPiNt6dz5Q1nsYAvfUwI51cq14Tv87uFOOVM3L/VY3p7GIKJcx22D0rkKw/hhNPU38LJYMYVUeMuB/taVjj+fm7QQGBrxKfve+QxcIvnDTGxFYoI/oIQ+xYzuP+uozyOV4QUyU6U9vFm0t0QVfCzgYWKG4jYfyhZYwi+5H/aP2Far5jrQf4ovi/M25qZXThMcQ7v4HwfM0EuyhyXiih5sm7/WCfDZVLu8VphcoKlIKSF8vknMp173QCzOc+Zas+oYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01KJkUmKqN4Z4iZb7SBaYBYP",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "incidente de segurança comunicação à ANPD e ao titular vazamento de dados",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_013jHcTTedELTm33GLsf2WVR",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "sanções administrativas aplicáveis pela ANPD advertência multa simples bloqueio eliminação de dados",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 168,
+   "cache_read_input_tokens": 1877,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 168,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 281,
+   "output_tokens_details": {
+    "thinking_tokens": 71
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

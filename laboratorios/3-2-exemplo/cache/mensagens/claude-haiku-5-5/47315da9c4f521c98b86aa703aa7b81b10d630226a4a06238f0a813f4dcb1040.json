@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T22:34:49Z",
+ "segundos": 2.592,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxdS5fwwPRVAy4ts2Yrw",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS9wgKEAgUGAI4AUIIdGhpbmtpbmcSDGOWbLZH+ijf3jgAFRoMRELzOVgaZ0KRm2l1IjBVsLF8EGHkJb67M230PIRozMOQ4ZOQ12ZP5eLuLZpVfWBCBuDp87Hz5Qn1zlBy7GYqlAjs07ok8FzM5jfAZmT/qdGN3fE2DR7EkCa3qGXJjdtZ0RMucP+wS/nTmyiSvhYbwMh9sUAde/PCe4KA2sg0uNvb7h4QCGm4OqbiT7KdR5npRKOqgthbcfv1/m437Q3QqmBdsdQaQ7Q5cPdurad4pAewhzsn0y5TsSBu2lrXp3LuVWNiDLTIJjCU/arydWX7MWG4a/zIplsyzHcVqLjl0XvUUE7OzHG/gZ8vn8Pcb+cBmjSXbVoV6T32fz2mxE/uR2cK3OoGVnT33sqFSyFTMMV+ed5RAidQ5sMkyXVVEPyJ0AuF9ZkKgEuNU93dSTzvRi0/fR6xxH23jGcmafejDEg5NaeSY9ol2+nHQwiElc8KOBftrx/A4BXJMwfina1dsSKq768exniG+H/QLPa7VmjfdP9a33Ky52TLUPCFH5CQKNzD0uuXzL8X+ja6S5omuLBqG0nABf/W+g0ck28ASETgkh+H5isFWz9exi4mkqez3FjIWfVGYlaDQQhNtc6kAnnXrZBUtxSpR3jI4Av69uGauucBBNdqIa+3nGXx2WCiqmHJoNHh5rUfS56HzXlynsqVMYrduJTGhHCy3gDfZisJE+pwgmkmc95GhTDJa1i6XCBfGz9nY6nnrtgjPAQF2Sa2R94eosn5O0kKnZeoINxN9lKVv5iuSREjux4l0yDl6DTOFqGo84+PUv6j0sawEdkdRFtrGBUl7FXGax58oqK2Dl78XusdD7OwapNXiDUK4q+g2qybTHX+mtT8/8dbAF2/BKIByVf5Mzrl/fYx1xZYdDMXjggeaaoWf2WJr5Z74SlDE/eDqIRZSfoeP9PDLITIcI2g8SXbovT60sLJia6B/6lzHdK2wic9Ma/sjbae0gThTT0Ddho6RSdWuvTKR2W8IF1u4L3pYLX1NtE6Fe9tDnJd7RqQCiLS9X+q3SgcYbzh9GJs7srroIQol5/gwJPe8GoF//l3X7E2YsRX2YtxAMrYVswmBNjkCnWqv4f7xQBxeFE6i0tCvNcQfqpFBMLi3EvvILmLQtfAvszNojLN6PPPTYwOc//R3MLFRGA8VqSHYKDNHFHSg4CXAk4BbKTq6jIOm/lnXV2fsy8Rc1jiImW9VJQKejoAg/xMxlV0DbkZ+llbUWyJJFtDaLY9bDEotMgE0O2BPIYEHwjvAm1i003jaqnjM6PBFtuldtUOkDiVYI7vYBG1w3oEJISfxfBxpyaag9u4lehP8Jtg6IB4ssheImO1Pmia7zeB+bUDR+vRzyYapSSSB3Pv9aCe/Mhdgxa/VL1xmkDszoQgO/qgYbRkwUuVTkQI+0nJWRndMAgC+vXWuR69VidpgATGkSAm/Yujr1QKOQz+MRPKjZ77ENbp5H8uWz1b7+I7ubWBpv6fMigYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Pxjgx3zxUnyzNN8XenoEpN",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo decadencial para reclamar de vício aparente em produto ou serviço, 30 dias, 90 dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2044,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 293,
+   "output_tokens_details": {
+    "thinking_tokens": 181
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

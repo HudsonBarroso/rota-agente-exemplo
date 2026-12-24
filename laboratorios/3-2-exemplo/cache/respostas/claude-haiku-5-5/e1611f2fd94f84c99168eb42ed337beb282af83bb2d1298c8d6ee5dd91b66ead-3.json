@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-018-p01\",\"cdc-art-021-p01\"],\"resposta\":\"Pelo Art. 18, § 1°, se o vício não for sanado no prazo máximo de trinta dias, o consumidor pode escolher entre a substituição do produto por outro da mesma espécie, em perfeitas condições de uso, a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos, ou o abatimento proporcional do preço. O § 3° permite usar essas alternativas de imediato se a substituição das partes viciadas puder comprometer a qualidade ou características do produto, diminuir-lhe o valor ou se tratar de produto essencial, mas as fatias não dizem se um notebook se enquadra nessas hipóteses. O Art. 21 prevê que, em serviços de reparação, é implícita a obrigação do fornecedor de empregar componentes de reposição originais e novos, ou que mantenham as especificações técnicas do fabricante, salvo autorização em contrário do consumidor. As fatias não informam a partir de quando começa a contar o prazo de trinta dias nem a data atual, de modo que não é possível dizer, com base nelas, se o prazo já se esgotou em relação à entrega de 2026-11-05.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4284,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1613,
+  "output_tokens_details": {
+   "thinking_tokens": 1156
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 7.751,
+ "tentativas": 1,
+ "quando": "2026-12-12T23:09:16Z"
+}

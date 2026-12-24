@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:24:49Z",
+ "segundos": 4.27,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHK2oo3sENW9PVgBFXmp",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSqwwKEAgkGAI4AUIIdGhpbmtpbmcSDMHwiaptJiyy0kiQ7BoMJoXU82RzCEjA4vi1IjBQRAqYyAU0Wrdtb33+AoN7KodgE9hdY6VnrLit0nl2OuGPlTYpYuNECzxwQNFXGXsqyAv8or95l1CcRmc1GTXot1iJoEtMJMYevPJgbQE7mqZsAzYaQv7G/Q8ax6EaqmVY9jj24EMiNaJaETkHdETj+MDV/+Wy6kntGQrEV5rWElorB8YQtisUd0XcC9tSKHQhzC+XFwFaW07pj3uOPT32GZFbWz9XSQ4LL0aJiLsQEjXgijA1laUw+WdKf/YgDnIVEnhMCDds/ymo0t6HcFw8UsWhLQ8IFopXqeADCsfcA+/WIyAXvGA56IRJJlcSdJGvEpdsvp31d+14odU2QT8+1P2eOCn/qoocITSIrKpJxMk2KMusO3Pc1gr+Y+Fv90HQjw9VIREEH/ghy/5F0Lg1nqBgbtsb4QJ1j49TwitG0BZu8yo9f5cogypaX1Px8wqGutrHQr3CUB2Nuv6E8lPsrMK64t0UfGfv7NT4T1OgWoje7ImP1Uhv43Q7tOYZ7f72uCT0svh/xSqRZAxjykrzeQqupCIHURz9FpI17ohIRFXWaV5qziAwJrvZpbk50fkfVsTNPx1SPRpWq87O6cLDr8te/wCxah6xLit3dNFq8NqkBYr3MZJRdHYeOvFA+Wl5qY9mKJcX1MA2XwgO6/Gg7EHA+myzEx2EDz2taj/J0wBVwdivIptLjsXUWP2xvdJMvV/baXZ5JNCXPHVMVqlolQWH7WIOec7j4mLDVkNExfMYDI1xhGuBWJyPpkR06a6vokX6gFsD6m16DVIBCmyBeh9UEoLk5WC1L+v8qeqqdPR0b5NC9I88H6eh/Oh6q5DlrE3R0nfXzFQaLM21UMfKEexaZfaWVaz1iNxZ32xXOYSgOTh0a8AQaexbdjUYcjMa4SsojDOXRNIfyNOsEn24fg908nf76RpLIV5NrjlFG4S6z8Wnv+tKBuOTNn0w+m5VM8ceF0xXZmJHme4FqhjX4UNw39FefbbGxuBa2+f7jxvnmM+Ks7uP0DLjG45GmbEjk62HAYdEwu1oneiYlwXlIZItSVkniWraVUOhEL6sW+IVE7IeFD9gceutPkq8M1Fo64hvxWkMSHqBfW+AtkNKNQJPIJBPomxg9Jz9i2qodzSHP9JS0JIE9fmwKO/j8qVovq8q8cgll4vWYfKcJcP7rRBsI5CpR5dmAGCpkLQk3yInH9aKDACfRAyl80T/8tcZIOpdpV0hFfPMQyrxBsZ9DXeh2LKzS39FtqI/1EX/gotLXpWG7Y/6nsLmQBfr4BrTtmKqyJGpx8WH2xG5kO5yAY8CkIPj7xfWT5J4Vk1g9PtQqvXM1r1Xw2clkfCLAXzKZycYM1BTYrpcIgNtkplMH6WeKziTDggFU807cy0qFPByuphqcrErdb868DHCr98i7zZvM7+lsJ2RtISG7i/gOhFudwMAAqNkQAVPLg1wnPoGnjP3kUC1BKBWEjxLMJwYNO4jo3MQ41sJB7/OBv2o6Nvvd7HPIg1vZp9zuyMKwCTjfm3cnhoGRtDOpNmkrURwD0agIBMx+wvpthJ2R5D+ZNe0i0fTsAPHXlnoRdfpQDU+VQgBs5N2q+FxnKw0heH0arxfMUK89cNPVQb1looAv83CXE/U87CbX/gGdED4IqdVs0ktWHKQaqWWV/EGkzEcz3iBLMuxTvQhwPRUXnIKzmRPwxBp0FF/i+weQAlOlmcFs6HAIeXKrfw8YUqM9owuM0OllbLYbDYywv7kiie8QvrWloiT6AnsfyqfcYXUQMlYIXTkd70bC8Vo/I7VZvn6izkPQhewXV9RdC52WPyiTX78IAr2DUOzk+Ej7LQQj6gOrshqZZusv6EjigZ8LdUNL3PTsUYuJXbAG1l1rWEADl3t6iqt6i5kM/64WBury1rHz0vYWSh9pMdnd+tShy0ZBLhGxKjLfvkZakKfh1CP7hog19wJe2BpdLMZIQIsWBiPmXzDQiNourZu+JVhYVhE055+YVJYnaC7N8pXmK4GMTtnGE1Sx9asDw03MgA5cajcNxNh6rXpLVv4GAE="
+   },
+   {
+    "type": "text",
+    "text": "Em regra, não: o prazo de 90 dias para reclamar de vício aparente em produto durável, contado da entrega em 2026-08-20, terminou em 2026-11-18, e hoje (2026-12-12) está vencido há 24 dias [cdc-art-026-p01]. A contagem começa na entrega efetiva do produto [cdc-art-026-p01]. O prazo fica suspenso se o cliente já tiver feito reclamação comprovada ao fornecedor antes do vencimento, até a resposta negativa, que deve ser transmitida de forma inequívoca [cdc-art-026-p01]. Vale verificar, portanto, se há registro de reclamação anterior, como protocolo, e-mail ou chamado, feita até 2026-11-18. Se houver, a resposta negativa do fornecedor precisa ser localizada e a contagem refeita a partir dela. A garantia contratual é complementar à legal e deve constar de termo escrito que indique prazo e lugar de exercício [cdc-art-050-p01], então convém conferir o termo entregue ao cliente. A contagem foi feita de forma simplificada, sem considerar eventual suspensão, e deve ser confirmada com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2627,
+   "cache_read_input_tokens": 2373,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2627,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 730,
+   "output_tokens_details": {
+    "thinking_tokens": 304
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

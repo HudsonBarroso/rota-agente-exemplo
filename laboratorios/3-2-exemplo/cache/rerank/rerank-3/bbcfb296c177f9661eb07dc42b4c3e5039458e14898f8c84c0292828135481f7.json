@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Em quantos dias o consumidor pode desistir de um contrato fechado fora do estabelecimento comercial?",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054-p01",
+  "cdc-art-040-p01",
+  "cdc-art-051-p02",
+  "cdc-art-035-p01",
+  "cdc-art-026-p01",
+  "cdc-art-051-p01",
+  "cdc-art-054b-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-046-p01",
+  "cdc-art-054g-p02",
+  "cdc-art-056-p01",
+  "cdc-art-039-p02",
+  "cdc-art-033-p01",
+  "cdc-art-107-p01",
+  "cdc-art-047-p01",
+  "lgpd-art-061-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9406695365905762,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.45962226390838623,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.427939772605896,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.41237208247184753,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.40972378849983215,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.390601247549057,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3841092586517334,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3840590715408325,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.38244205713272095,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3813054859638214,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.37726154923439026,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3483082056045532,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3482780456542969,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.34266188740730286,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.33069518208503723,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.31509625911712646,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3129819333553314,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3095124661922455,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2977328300476074,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2863799035549164,
+   "index": 19
+  }
+ ],
+ "tokens": 5089,
+ "segundos": 1.11,
+ "quando": "2026-12-11T15:18:17Z"
+}

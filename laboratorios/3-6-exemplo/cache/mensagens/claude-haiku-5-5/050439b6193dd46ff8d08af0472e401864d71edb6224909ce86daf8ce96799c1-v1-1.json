@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:26:50Z",
+ "segundos": 4.305,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKBhbjstntzNVDtDB4d",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei, nas leis consultadas (CDC e LGPD), um prazo para a companhia devolver a bagagem ou indenizar no caso de extravio. [cdc-art-018-p01] O art. 18, § 1º, dá 30 dias para sanar vício de produto, mas trata de vício de qualidade ou quantidade, e não está claro que o extravio se enquadre nele. [cdc-art-026-p01] Também não consegui contar esse prazo, porque não há data de início informada e a data de hoje não foi fornecida. [cdc-art-025-p01] O art. 25 veda cláusula contratual que exonere ou atenue a obrigação de indenizar, o que pode ser relevante para a análise. Para uma resposta sobre prazo, é preciso verificar outra fonte aplicável ao transporte aéreo, que não está entre as leis consultadas."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1462,
+   "cache_read_input_tokens": 6455,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1462,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 688,
+   "output_tokens_details": {
+    "thinking_tokens": 389
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

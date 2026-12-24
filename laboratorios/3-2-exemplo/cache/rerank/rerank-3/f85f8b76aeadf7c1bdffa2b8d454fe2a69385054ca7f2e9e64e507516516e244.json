@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O que é contrato de adesão?",
+ "ids": [
+  "cdc-art-054-p01",
+  "cdc-art-054g-p02",
+  "cdc-art-051-p02",
+  "cdc-art-054f-p01",
+  "cdc-art-030-p01",
+  "cdc-art-053-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-049-p01",
+  "cdc-art-051-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-107-p01",
+  "cdc-art-048-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-035-p01",
+  "cdc-art-046-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-054d-p01",
+  "lgpd-art-007-p01",
+  "lgpd-art-035-p01",
+  "cdc-art-018-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9311465620994568,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6790979504585266,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5773928761482239,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.547476053237915,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.49061843752861023,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4892106056213379,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.47856009006500244,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.46346017718315125,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4597610533237457,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4581049978733063,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.44871285557746887,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.44398772716522217,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4374662935733795,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4368576109409332,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4343806207180023,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4227978587150574,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4081477224826813,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4056195020675659,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.40175503492355347,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.36288246512413025,
+   "index": 17
+  }
+ ],
+ "tokens": 5041,
+ "segundos": 0.484,
+ "quando": "2026-12-11T15:37:03Z"
+}

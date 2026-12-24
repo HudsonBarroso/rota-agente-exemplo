@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "fornecedor não sana vício em trinta dias consumidor pode exigir substituição do produto por outro da mesma espécie em perfeitas condições",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-018-p02",
+  "cdc-art-019-p01",
+  "cdc-art-026-p01",
+  "cdc-art-035-p01",
+  "cdc-art-020-p01",
+  "cdc-art-050-p01",
+  "cdc-art-049-p01",
+  "cdc-art-021-p01",
+  "cdc-art-051-p01",
+  "cdc-art-014-p01",
+  "cdc-art-040-p01",
+  "cdc-art-023-p01",
+  "cdc-art-024-p01",
+  "cdc-art-039-p01",
+  "cdc-art-032-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-012-p01",
+  "cdc-art-104-p01",
+  "cdc-art-010-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9411500692367554,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7268409729003906,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6649250388145447,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6453666090965271,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5772783756256104,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.49303117394447327,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4906081259250641,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4655424654483795,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.46438902616500854,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.46271762251853943,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.44865426421165466,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.427700936794281,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4157145619392395,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4035542905330658,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3578322231769562,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3515816032886505,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3511476218700409,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3417591452598572,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3160873055458069,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.29343900084495544,
+   "index": 18
+  }
+ ],
+ "tokens": 4765,
+ "segundos": 20.94,
+ "quando": "2026-12-22T18:22:02Z"
+}

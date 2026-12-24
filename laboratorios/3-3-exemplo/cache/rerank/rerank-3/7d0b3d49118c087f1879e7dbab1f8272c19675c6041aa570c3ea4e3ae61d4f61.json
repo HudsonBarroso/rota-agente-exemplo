@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo decadencial reclamar vício aparente bens duráveis não duráveis",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-050-p01",
+  "lgpd-art-055m-p01",
+  "cdc-art-018-p02",
+  "cdc-art-039-p02",
+  "cdc-art-023-p01",
+  "cdc-art-033-p01",
+  "cdc-art-044-p01",
+  "cdc-art-053-p01",
+  "cdc-art-032-p01",
+  "cdc-art-049-p01",
+  "cdc-art-074-p01",
+  "lgpd-art-055l-p01",
+  "cdc-art-012-p01",
+  "lgpd-art-003-p01",
+  "cdc-art-043-p01",
+  "cdc-art-024-p01",
+  "cdc-art-054b-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9138206839561462,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7005037665367126,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5305784940719604,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.41772016882896423,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.40578269958496094,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3938073217868805,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3806489408016205,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.37706610560417175,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.35959550738334656,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.35485997796058655,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3195182681083679,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.31513604521751404,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3110349774360657,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.30787140130996704,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2976164221763611,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2805180847644806,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.26355913281440735,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2616319954395294,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.24439670145511627,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.24393515288829803,
+   "index": 4
+  }
+ ],
+ "tokens": 3655,
+ "segundos": 20.872,
+ "quando": "2026-12-13T17:57:36Z"
+}

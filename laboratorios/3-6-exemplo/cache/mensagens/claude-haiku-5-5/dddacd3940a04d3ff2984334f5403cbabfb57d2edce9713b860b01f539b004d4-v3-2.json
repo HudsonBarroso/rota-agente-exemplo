@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:03:08Z",
+ "segundos": 2.472,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHHNznfgFHSVo5URukD1",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS3QcKEAgkGAI4AUIIdGhpbmtpbmcSDFdzA59HVCrsZMGF5hoM4QlFLT6hbAx19GoVIjCS2rGo1oR3A6Rl3PoimcuvbNOILJBdV3AI+dmaMcO3d/tVKNQQwjZBnbH5qXSh/cYq+gZqUkIa6/bQfDx+VpNDA0iimvjrws2PrVP8WrvzUP9BiiEbiqoLzcocdwdsT1MXQBq2CkXXA13JhR2x/YC86IVgsCBpN+iXboc6eybv5XTm+o1yeqjZ58byWEL8tmE/9JT8iJYzv8vCygzvBKJtZerUROW01HvvVSTJ1E/N7j3OkqqFpiqH4WEZVefmbXEV5R5tOGs1egT7M9FuX85gXSF74cglfEQOtOPceI/jnjfgXI8OPpNV57gTH04wm9/Q5PVD3tJ9eQG9xdCNJ+463XuQcfvtP6byGJsFDIyMBkA8cZoIuyG9QNMGM57ZkESnC5OVAFVCia3bj3nZTBq0UHADEEoPk4DBG9YzpkyXhAsk3lm2POqdaTgbD9aJFSy2+tcCeXG8KHpkfj6bY5WNHTN+y9fWw62l1o/Jcb9TNoifjavO9RGUSfcqyJAtt28qz6ZHBGR+LoNs3SxSBcrx4KE4BB5Zd7S1+IueenLgDOr3Hee9ES38NqZJVoAGzcpSjQJmbvtZV0U7uv/q4cjwn+K/x9+VhNcBCoTR2RwzC5gpO8ZIxVZ4Z//QYKKQZ4rlEcCZKF/lmWHAOLl4AfApVeVr9EwoxjT+E5WdeyfJFR1V589RcIx2udbohuj7LPa1XviI72jBp9lj0jM0kaHsixPWCFH4piFnLD7B/c2s96Lv7DSAtKYvCqOPhpg848v1JDImaygwUAoBZhHdnnSwoIINlI1umoC09NhBcNokxiRlbfGE6yLZdCr7XYSuWKT320hL02T+ylrXiO1LTCfUuqUsb/UyjLIgogFi51qbjJCI0sQrHu/OTBNxcFZoYOo894Qkriq0RIVoWvpWrkApxtYRCcK9U9L5ilsqnsWsKJcc2OKWkOfUfJTmd2f/yQYZ/48AsyUv80dFIS/rkoV8vA5Y9UrEKXDdgfsSp5Yqeh5pc5rUEmQR6tVu22Y2pNPNpBj1RXWjdxkLENC4vI+FkhbTtlJN/nA3unqbuk5eIGXoXHck5PrNoCUXGBPU5syv39SBf9cXswHHjo2spqYA5Fc65FhHNmPAkaizJbWcIsUl8+HP1NAy3gmzagA4J7lvIRIURJpjCxtPbnxO2s700tKmZlgrmqNVCkATtLtDHs/xFVJc8CR9Q1kh1rSXopooHy+DRdwoe4uwlcuYuqAFTEdM6DJ9+kxIPiJKHhgB"
+   },
+   {
+    "type": "text",
+    "text": "{\"resposta\": \"As leis consultadas (CDC e LGPD) não tratam de caução paga para aluguel de salão de festas de condomínio, e não encontrei nelas nenhum prazo para devolução desse valor. As buscas por devolução de caução e depósito em garantia retornaram apenas dispositivos sobre outros temas, como o direito de arrependimento [cdc-art-049-p01] e a restituição de valores em serviços [cdc-art-020-p01], que não se aplicam a esse caso. Para responder, seria preciso consultar o regulamento interno do condomínio ou o contrato de locação do salão, que não fazem parte das leis consultadas. Se o caso envolver uma relação de consumo específica, envie os detalhes para uma análise mais precisa.\", \"encontrou\": false}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1877,
+   "cache_read_input_tokens": 4620,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1877,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 364,
+   "output_tokens_details": {
+    "thinking_tokens": 90
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

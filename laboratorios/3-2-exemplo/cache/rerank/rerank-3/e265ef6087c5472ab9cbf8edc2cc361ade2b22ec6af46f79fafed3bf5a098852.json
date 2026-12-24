@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O cobrador pode me ameaçar e ligar no meu trabalho por causa de uma dívida atrasada?",
+ "ids": [
+  "cdc-art-071-p01",
+  "cdc-art-104a-p01",
+  "cdc-art-051-p02",
+  "cdc-art-039-p01",
+  "cdc-art-104b-p01",
+  "lgpd-art-044-p01",
+  "cdc-art-042-p01",
+  "cdc-art-104a-p02",
+  "lgpd-art-055j-p05",
+  "cdc-art-093-p01",
+  "cdc-art-039-p02",
+  "cdc-art-104c-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-049-p01",
+  "lgpd-art-021-p01",
+  "cdc-art-050-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-033-p01",
+  "cdc-art-040-p01",
+  "cdc-art-006-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7603217959403992,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6832517385482788,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4704749584197998,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4215501546859741,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.40751007199287415,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.40653330087661743,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.40012913942337036,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3995973765850067,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3910937011241913,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3475593328475952,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3471429944038391,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3453625738620758,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.33967125415802,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3290528357028961,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.32170212268829346,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.31984400749206543,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3173549175262451,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3057169020175934,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2992906868457794,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2885008156299591,
+   "index": 10
+  }
+ ],
+ "tokens": 4914,
+ "segundos": 0.422,
+ "quando": "2026-12-11T15:25:43Z"
+}

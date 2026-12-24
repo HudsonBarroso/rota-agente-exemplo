@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-16T00:12:28Z",
+ "segundos": 3.064,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci4SJgQkwkcReb5RyTrJS",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS3QgKEAgkGAI4AUIIdGhpbmtpbmcSDMzrhqHWI2SZOC9r6BoMbeMZYiFQjT20hUaQIjAKppjJAtpchNPatYpI6kULGCaZEfKO7GItmeIsdlD36Bjk/0t2Lev45oJ1LKOPJyYq+gdDh19h0h71Ytzm8yle3pLL/bcLk9fXJHTAPnv4/b/MORYDCkf4CkeJtKR3ilOLWhR5lv5QpRBH7I+ZwMUpIBwD2EqQLTpY8fj1n8MIdKI4YI37sa2OIg0T+292WuTeS3T9JGANBl8NvP4zZ/atW3yUHyGFtILvCvDeGpNH22Z5Yw2tqTxR31lNAEY0xpFeTjFEI9llzxNzerkltWzuNowpEa6Nd/GQVrcywLbZFOC1KxnLtAPl5651Piay/kkaV8tDKLUNeSArN3T/6K3kWRObu78bocCyWpKBWZtK7PP/VK+Rf+fEbOgxth5RP2ZWu4WwgvvM5QeQdDiVn5CxcUAN9w4yRBdXS5lTa0JKoRmFiccx/MjCIaDo5PoxQ87cVaru8rxGqsezERN08VzwgrIIY7NcJ0nAUzaCwWJAhLLclFUhWYzLmzEhaTn4TMdmiUMldZHUpAToa9WYfwLAaXEWSgvEA0+U2VW2xvJieV1iIgI09JUrVu/AHoFM7RiSPmTwqQKjntJUUCuIm42cz5S/mQmfuLEftky6qJ+hEYP8PRMed93VlD0pZOVBNQV2WC7+tJ8vToo57WeVBoZVZTE9WJPyJxRFCGojneNC4QclrqIsE+wCnxyX7ust+rs8aRr+orRLPZdC6ODBS5/tTb/BfCBTS3y/oOyOE8BY+hJBUBMxYiejhYwpAQOonpZBEAFnGzSKRwlk9kxcn03hGNxPV2TW8cDypbhve9G93ZNGAsmcD8ekba528cwlQ5q5RlHbeKec9FYGYNxeV/NC9IWI28UcJTQD4PR/dpAEoZz+GHl2wYMFnfiMV+DVT02LhSujtUomlipOge4Sq6/OlGT8nb+a1t1qKwq5kg/+a+EvCxAfap7WMuaDbga6NdF8N2Vu6AavYoZ7u251UA8MhcoPdEuRrAvShxkNwoqSr9BhxllLldc6ge5eTVakL4MNcAS5cZgKxKkXN1dFy/c3FY5JmPWqPaPqkmMZLKiQwufSY1H1ce5wsJXGtoumg2qfJaLXkemx1OXfLQKcROfGn0WDvSoP+cGH08b0wFP/82LDLFy4+FkbrGWiuPWunTpp4qRVkHOvjGI7hyVA8sRqnySOpnHJawDJm5DsBfixlC7ANeTFVL270fR5c7qpMJ9xI1PuFHvgNJ819z2kyvASrPKEy+U/CzalNchIF9/vni8O0D2OAQU9zngaGU2pZ7zO1tfRmkV5avwDBqjT+XYp6uPXTMyNVR39EI+2mUl38RYILzplkQfSd+2g+vxk+d163IbJRybsBglgZZ9eBDaa07OHrDogevWMr9DEOWWl40eGE3VqXFY0xp3Re+JQcUolV231a7XB4HWuPcTKGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_011qWXyhH9RrAZDC1HNQZexy",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente recebeu e-mail de outra empresa citando dados da compra feita na nossa empresa, e diz que vai pedir indenização. Possível incidente de segurança envolvendo dado pessoal do próprio cliente, ainda não apurado.",
+     "motivo": "Incidente com dado pessoal do cliente (LGPD, art. 48, comunicação ao titular) e pedido de reparação de dano anunciado (LGPD, art. 42). Requer análise jurídica e apuração interna."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5181,
+   "cache_read_input_tokens": 2369,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5181,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 361,
+   "output_tokens_details": {
+    "thinking_tokens": 122
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

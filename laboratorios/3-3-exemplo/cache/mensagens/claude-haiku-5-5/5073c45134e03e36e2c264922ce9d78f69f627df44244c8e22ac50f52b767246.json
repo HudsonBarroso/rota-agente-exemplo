@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-13T18:06:12Z",
+ "segundos": 2.522,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAkwG5DMmuipiRiSfrA",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSkQoKEAgUGAI4AUIIdGhpbmtpbmcSDC6Fj+mLDN7eRTyrIRoMZn4u1frpzpDSpNvtIjBa6AJeUdvqO+dL1UDzpTF800ySC/MFJZrvSetkw0GWuoBc/ohem6ZIayAJq5rkm5wqrgn5KwcdHOeT6m4+BynpPessqFGwYO35Cf+eT+6aDOn+MS/iGJKKcGZOhJmY2UeobkC2aiwvlHcEfMkBXrarjpkg1WSt7XAD29q/YraAcFwl/5ngd5ymj9I4VgUlL0QkUg+s4lC+4MyddaijgbpshxIb3205yZ6dbNfekv9Zo7gZgBoUJpfOzt5FO2MMawDgQuVaIQFbRPF8u+YSE7RyaaGbbTxMB1MyhbsJdKKZZHxj/9wC2E+pIFXy+BVcEhag1bbw4LSZWMVD/Op/rHfbEtGtAoQ+HiSZ9PBuRQMGgT4zkvlFjFJ2WnmVkWCkcMIes6iBlrqG4EOw1v+lqqU4fxB70SITNIVeCl73BL+pK5jWTl8fm8bIHXXeZNRFeM3K84JVXb6ZFlB6B8N7VzrPNxX5pSe3wJV5y04Fw0yBaxU+/ogayJt9/hNAjend3bV+VGtY2C4r2lq9vqH97HQvV66HDc5FoDORcDEnJan70DmJeAhs+BNC9XrcvxFIY8W+mQyqSWWx7v5bLvmnwmpu2pbq+njFRErXV3TESXvq8ATdbEFndVLnlCSINzCdLmTePhg2dFOxImV9YtfShecDA5gHihKsKGoYIwkQC35WvH2RZ1Nvb9SSTfC+K1i7KhAg9wO0T8F4MlS6aMFKt5n/2fC0rn3FazySH1mMuEzKbKHR6plyERmS33j/VRS5Hdwq9SRdTzVHAOSId+E/G87o8jlSC2sJKm+CIpfaYuZuq/yiwX7D/byek+ua0pJWVedXvTiPcnnZ3aWDGY+bd1cdP9hH2OmPXBOULGflrEDTxmNXuIfiJl3fp/B1PlEHdRBHxhWxRiZeoOyWJsvSUaNa2A0vQCQscMPBd+A9dQ7NmxjfLhdYjbpsUbTjxD4IFOilc2S6g0xSefoep4gWljDyIHEWP4ZySGswc0P6IR59+8p5uLSFJXiasiWGrhAOdgfM9PcTBfJ8j0Jd1x9unEFmoFXnxadWU5qRJr5lDu7jM15wsSHQG3j1d30eqwkF0JihZZd8g4/N4wFvVoDkU98jPIBhdtYGpUJakDHuzCGd4WWIoorzqs41EQsLQRaf2DYfrXuGYjPpd9M/fmjEURh85MAeiOaDgvqw622sXJRsnp0fmcmP9aeSNnRzjbeI9HZySsn3jQeME6BsP7PrMOe0MdKWq+0nUfXQ8f5siVI9D2VBkwiLD6zg5nyOE+PHrLudykY9ISglww8Tbs2Lq7/ngUN+2aR8kXoGoAT/zR+xmKae3bdXQ64rUEafjs9ZXBrT66H8EOTKLNQn/qOeJEUSaRbUwBPahyIJ+5BKfkdm19TYEDw1W5/RC8zvy7AeDfk2h7AoIJC0LeGDNdTpyVRpLhvs/+FYHagSV1bdMkRBDfB/Wdoi146iaAbLmwFk3iP1hg0kkQcl4NAb6kPb+WsE9qAfnbPpSrqskECggc3TW82ioyfA38To9Rog2rChUlR0d1Gdyrhl+ecfSNPrDYp1X79VqqBOeIUBuhv2LJWUqCYaic+caAML97S1QARsGAuYAiiUAjpXlRrK58VKNfzt2Y58YuPcW2R34xPqRSjOlUlAa/C8YwQo/wW0ZbLfFADDGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_018jJXXBo33GtQdZudVwjiQb",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "multa simples 2% do faturamento limite R$ 50.000.000,00 por infração",
+     "k": 3
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 1040,
+   "cache_read_input_tokens": 2045,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1040,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 320,
+   "output_tokens_details": {
+    "thinking_tokens": 217
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

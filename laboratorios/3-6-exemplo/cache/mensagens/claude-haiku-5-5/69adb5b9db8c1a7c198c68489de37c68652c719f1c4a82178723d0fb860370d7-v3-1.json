@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T18:43:37Z",
+ "segundos": 5.688,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHFtRbFRgg4QnrsWEGeL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "{\"resposta\": \"Para a declaração sobre os dados pessoais, a LGPD prevê resposta em até 15 dias contados da data do requerimento, com a origem dos dados, a inexistência de registro, os critérios e a finalidade do tratamento, observados os segredos comercial e industrial [lgpd-art-019-p01]. Pelo cálculo do sistema, com início em 2026-12-01 o prazo vence em 2026-12-16 e ainda está aberto, com 4 dias restantes em 2026-12-12 [lgpd-art-019-p01]. O titular também pode exigir acesso aos dados e informação sobre o compartilhamento com outras entidades [lgpd-art-018-p01]. Para o cadastro de crédito, o CDC garante ao consumidor acesso às informações arquivadas sobre ele e às suas fontes [cdc-art-043-p01]. Os trechos consultados não fixam prazo para entregar esse acesso; o prazo de cinco dias úteis do § 3º vale para corrigir inexatidões, depois de o consumidor apontá-las, e não foi calculado aqui porque não há data de correção informada [cdc-art-043-p01]. Também não há data de início para esse último prazo no caso, então ele precisa de nova conferência se houver pedido de correção.\", \"encontrou\": true}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 410,
+   "cache_read_input_tokens": 8214,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 410,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1002,
+   "output_tokens_details": {
+    "thinking_tokens": 546
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

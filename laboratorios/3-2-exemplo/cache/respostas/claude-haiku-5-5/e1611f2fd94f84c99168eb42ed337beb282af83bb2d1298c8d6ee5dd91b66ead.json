@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-018-p01\"],\"resposta\":\"Pelo Art. 18, §1º do CDC, se o vício não for sanado no prazo máximo de trinta dias, o consumidor pode escolher entre: I - a substituição do produto por outro da mesma espécie, em perfeitas condições de uso; II - a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos; ou III - o abatimento proporcional do preço. Pelo §3º, ele pode usar imediatamente essas alternativas se, em razão da extensão do vício, a substituição das partes viciadas puder comprometer a qualidade ou características do produto, diminuir-lhe o valor ou se tratar de produto essencial. As fatias não informam a partir de quando o prazo de trinta dias é contado, nem dizem se o notebook é produto essencial, então não é possível afirmar pelas fatias se o prazo já venceu ou se o §3º se aplica ao caso de 2026-11-05.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4284,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1317,
+  "output_tokens_details": {
+   "thinking_tokens": 950
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 6.659,
+ "tentativas": 1,
+ "quando": "2026-12-12T23:07:42Z"
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "consumidor terá acesso às informações existentes em cadastros e bancos de dados de consumo",
+ "ids": [
+  "cdc-art-043-p01",
+  "cdc-art-072-p01",
+  "cdc-art-044-p01",
+  "cdc-art-104c-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-055-p01",
+  "cdc-art-002-p01",
+  "lgpd-art-020-p01",
+  "cdc-art-004-p01",
+  "cdc-art-104a-p02",
+  "lgpd-art-018-p01",
+  "lgpd-art-025-p01",
+  "cdc-art-054d-p01",
+  "cdc-art-006-p01",
+  "cdc-art-105-p01",
+  "lgpd-art-063-p01",
+  "cdc-art-008-p01",
+  "cdc-art-029-p01",
+  "lgpd-art-045-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9400800466537476,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8500444293022156,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7594372034072876,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6677531599998474,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.664322555065155,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.6038689017295837,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5655231475830078,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5036845207214355,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4919362962245941,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4895583689212799,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.46398019790649414,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4574594497680664,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.444295197725296,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.44316011667251587,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.39898139238357544,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.39448046684265137,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3858722150325775,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.36770662665367126,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.36258575320243835,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.33146196603775024,
+   "index": 18
+  }
+ ],
+ "tokens": 4693,
+ "segundos": 20.968,
+ "quando": "2026-12-22T23:06:33Z"
+}

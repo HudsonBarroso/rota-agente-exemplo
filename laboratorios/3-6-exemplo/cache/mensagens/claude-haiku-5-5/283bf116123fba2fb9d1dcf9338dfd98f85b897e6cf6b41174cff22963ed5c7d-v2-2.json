@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T18:19:22Z",
+ "segundos": 1.795,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHE3U2rfY4MKpZrthgFU",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSxgcKEAgkGAI4AUIIdGhpbmtpbmcSDGEFA4LoTBPzPVT6ahoMZcrZnbY9inK00IuHIjBXHpPneC5MKR/ncRy5EZP/qw6ONzM1ETxImw8nh/Py0Ky1SCS0mcI+AlWC0ImUcPEq4wbj6zIHbqjk5jz5P5w/QbrjYgjKApc2QGgtyxEXICaS1BuYzbbemhCiaQHS77YRa0EqWUkBWh/BTDD05zWN9oIn/wB7wIamZyC5sLaqfeMG3faJOs/7AxVpz9C83l093+2bmdjlngK+t9syAlaTdkkvvnVvDJv/EY0dm0cf3kLk45ZfpoQASsO+7RNwRd/vMo34YYG3j0I/ChCoseog5JWyaXvPdSqfocaAbHsGeGsBHnSg+6GSPWMAk4KYIjG6lKMADCtXZuDkmwxpA8er5TQLnQRoglMwtF6/aB6dN1Vnu5Nq+7McLmNsi4gYZtVlqsprzh0oFo5bwYGs6enwpDAgzcfvmTw0g1xKBcMmV9c9DddyP2ZFrf2+wx8tO2SKANhtO//cCuqZBDeHiL3HnBjATyocelUsc9q7rY8CwRdl2CGuoiohy8F2+xGeEFQWjuHEOSirH3PVpLS3pk5C84actpmFjmXBM6JoCEcou72FlO5PrP6edzvCdTWhaNvuHhhfhixpae9cidD00Jzulwzmm/0for8NNcnmnYWTaiGk4UjanFzGjpNkkvzdbC/Xyotryq59NMGeM8HoKQfuRy8sh8l6ksurYqZjd2wQUHYWLoMKukKDNbutZp6+6ehRHqESF3KiVvHz8wAJ6Pk0wOCNd5eNVzNigmysg73QzNIl3VAMd8L/w2SbcN5alz5pjueZEB/zeg0LvqiEcw94RRZkoKzfY+GK0pB+DU0JN4xzYg8E7KojBBZ+hp7uRFpJxZgKCOewE9b36c55bqazuVTT8+VMTnf8iCX7erxzIoyrCk3tGx22GOhutDSG74Wox1zUeJryXJWCkd9ELzYCONEHousVPtmcKWChbw8/sWNY1teHwxbRJCOemwKde0RgqR1QioEA/D4QB8STuHl535FdPCPj6obAiBAbEcb/+gLkdoUsl6/7J2bDDJySvokFUsbtHGJZTuqczmmW3EywhmsISPjHYEWUMPwyOiJeCluNQft/nFa3PvfycdgGMfDLY30jc++iq5y8+2w1idcmFa4PyAunCDwCkIhdmForjbDV8PeKhYZOLhdQ/2BDzqSNy5Lm310XHZDETHqAJYBVwLHCrU7u/zGMMfD6t24sWy2Ss6KwaRuMMPKoLo59GNMh8CbEefMYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01H9gweZcKP9BvqooNfcRz1B",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo decadencial para reclamar de vício aparente de produto ou serviço",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_017DBqMapSTqjSDH95c7cmDx",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício de serviço prazo de trinta dias para reclamar, nao duravel",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 163,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 163,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 310,
+   "output_tokens_details": {
+    "thinking_tokens": 114
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

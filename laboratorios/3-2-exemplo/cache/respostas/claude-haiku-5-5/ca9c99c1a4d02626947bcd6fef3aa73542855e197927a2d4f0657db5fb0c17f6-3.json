@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-006-p01\",\"cdc-art-006-p02\"],\"resposta\":\"O art. 6º do Código de Defesa do Consumidor lista os direitos básicos do consumidor, entre eles: a proteção da vida, saúde e segurança contra riscos de produtos e serviços perigosos ou nocivos (inciso I); a informação adequada e clara sobre produtos e serviços, incluindo quantidade, características, composição, qualidade, tributos, preço e riscos (inciso III); a proteção contra publicidade enganosa e abusiva e contra cláusulas abusivas (inciso IV); a modificação ou revisão de cláusulas com prestações desproporcionais (inciso V); a efetiva prevenção e reparação de danos (inciso VI); o acesso aos órgãos judiciários e administrativos (inciso VII); a facilitação da defesa de seus direitos, inclusive com inversão do ônus da prova em certos casos (inciso VIII); e a adequada prestação dos serviços públicos (inciso X). Os incisos IX e XIII e o inciso XI, sobre crédito responsável, também constam do texto, mas o inciso IX está vetado.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 5055,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 419,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 2.581,
+ "tentativas": 1,
+ "quando": "2026-12-12T23:15:31Z"
+}

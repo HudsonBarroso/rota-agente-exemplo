@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(/.claude/**)",
+      "Edit(/avaliacao/**)",
+      "Edit(/avaliar_sem_rede.py)",
+      "Edit(/corpus-conferido.json)",
+      "Edit(/fatias/**)",
+      "Edit(/indices/**)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "PowerShell(git commit *)",
+      "PowerShell(git push *)",
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python",
+            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/conferir_antes_de_parar.py"],
+            "timeout": 300
+          }
+        ]
+      }
+    ]
+  }
+}

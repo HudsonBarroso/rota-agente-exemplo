@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "confirmação de existência e acesso a dados pessoais pelo titular, prazo para resposta, origem dos dados",
+ "ids": [
+  "lgpd-art-019-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-006-p01",
+  "cdc-art-043-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-040-p01",
+  "lgpd-art-033-p02",
+  "lgpd-art-017-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-029-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-023-p02",
+  "lgpd-art-008-p01",
+  "lgpd-art-050-p02",
+  "cdc-art-026-p01",
+  "lgpd-art-020-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9408484697341919,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7649897933006287,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6383165121078491,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5555568337440491,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.536083459854126,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5184585452079773,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4502697288990021,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4405827224254608,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.43426740169525146,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4218961298465729,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.40930595993995667,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4008505046367645,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.40002673864364624,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3994797468185425,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.39511367678642273,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3899846076965332,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3703788220882416,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3572274446487427,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.34841644763946533,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2658018171787262,
+   "index": 18
+  }
+ ],
+ "tokens": 5992,
+ "segundos": 21.188,
+ "quando": "2026-12-12T22:49:24Z"
+}

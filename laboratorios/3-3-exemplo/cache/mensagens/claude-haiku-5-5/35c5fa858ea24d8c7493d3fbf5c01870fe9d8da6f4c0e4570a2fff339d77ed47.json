@@ -1,0 +1,63 @@
+{
+ "quando": "2026-12-13T17:54:03Z",
+ "segundos": 3.14,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chz9qBCxest51myv7hnoE",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS5AkKEAgUGAI4AUIIdGhpbmtpbmcSDGKbmcBuaIIyGG6QwxoMlhwYEMfoqwOMTHB4IjDNTirlF6Q5tmRRCgvJzAxi8/6zNXAG8aLMmzhs1CnkKY5/TKZOTmtG2clqQXsf7TAqgQm74qKj0KSQNvbqXoQvkU2C6JOhDahB4Oz4SRkwoZgoZsP5/F7jsr3hf9sA+MGFcN/TfArbQF5tavg8rWDXrcdWPsR+8rWvbUNM8vkRvPJJH0ToreqQBX8AWRyz5bbLmX828KRHk5y0+7FGwmwkQQdaJ3euvLYOxIkIjd+bzol5YBhRdcA4tYiiQKFCBCTALE9O/yAP0tZy0X2StbQqtcRIF3BLPoDIOV5LuJ3R4R+MPzF/pNdZQWSYPp+MsiB0yui50Dn/NPMPWxdWKO5XFC1g0egczQIFOejxLLBCMV68FwpMR4I80AE1V65ysOFzrkm/F4Zg9XgydBZpcQdZ1wQu2q5lOBmhm+17RYYUlGUc5OA3dvUqekI8zs0F/EvLFuDNkLsFGNliUL/o9sdhHCYOM/DEZ100UzdrxbEQn1ZVV6KUdOV86qT2H3jDStudKiuMD9jiGF+pRHu+YZrMAkawiEf7ILZDzqfC/GUoicxzPQ86DRcRLTrvp1oj7ORpsg84jD8PXu8aljiHQeQihRtnwwrEHLBIeH1YKqhqvz4QfPJO/qgIjKUscNYgqS8adc8eTh2sAEwQVtWqsj3ejjg6wHAKgGZA/HayoFketEFnFBI602cHPlwzEFpRu0E4MeUcRjgNF4Cf6LDKxjkt2g/FJm/q6P04lK/DO/WdAjASmEqKFsK78vV3jXFXEYd8VVi8eKnOkY5yGl80c+7VL4BcsmfifrBg/2JHb1812Wo7PAK14KLDjpmKt5wyOJp6NxfbF1qrnTNONYnKY1CRKL7hDBRWMSisGg44nazwQtN8L5DTXIhpGf37jWm9yPOwq48Z4328FKk4QKqa/2To9KWw7x7BC1Sz6vse9bkb6LbuE/pEiq9KW+v8DJjSQZjK1WeNv2zkTwP6y202NsUD5PAfLRlmu7y691IFCiuMypr/eOwKlKuQc2A6mvZLCI6tQAtlTL+aGiQwSrKQx+m4tXtmQWhU/SwDkuEjga6BjNiKEE9evddoUuDNhjn9zrqWwqxusf6t375hfqXrTra6WDiTZt4NjKNKu57GHtB/LDdQMJ2gbNjuPiaIqs2XtQbCP1ABpt5BfXVLwh0Sqbd7ihiCZrASpgO5ApHS0fhIrYPTu6uHlXZukP3BH+qEx9f0Ri9UgfBmVeIAUKDe5cnIhG9QNTP3+c5EHgngo3b/QuE/SqLBqpE6+ERMtr6eh3TiReHN6q60+53l5WoG8jxVkhqmw/LGfSgxIyShv0hhtmS9XK4YAeyGfwhhyvrln9869lc3CsW60XYGa4Ayhze2L4p8042ZN9ccOeE24bpd19t5kUaUcrcsKiwlm6Qu2B6nLG7q/a/qTS4MDch8VMtGTN0QLb01mwGHSMArvV9+8bG9AoE2nxO64eeZFGjsJ1H6nCHgiIJ5h3RrNDtA6R4LraWQMXleA/PvrXsi1BfxeUoGsyyP7ycrIf8p/CU23LXGvY6xpQWhH5y5kEN060W0Ax+r4AyQoHcco4vHtPutZbTmWumxlV2UXbmTRE2aUDkhZuNRGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014YAZNkytKaZLdtUwsQvvFW",
+    "name": "ler_fatia",
+    "input": {
+     "id": "cdc-art-049-p01"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_015KEVyszWFt8ALZWePgqd7p",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento contratação fora do estabelecimento comercial loja física",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 1343,
+   "cache_read_input_tokens": 2042,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1343,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 346,
+   "output_tokens_details": {
+    "thinking_tokens": 190
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

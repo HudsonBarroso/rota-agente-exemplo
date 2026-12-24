@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-12T23:21:44Z",
+ "segundos": 2.469,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxh1ZqdG4DLDF3K1bb3C",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "O Conselho Diretor da ANPD é composto de 5 (cinco) diretores, incluído o Diretor-Presidente [lgpd-art-055d-p01]. Os membros são escolhidos pelo Presidente da República e nomeados após aprovação pelo Senado Federal, e cumprem mandato de 4 (quatro) anos [lgpd-art-055d-p01]. Os mandatos dos primeiros membros foram fixados em 2, 3, 4, 5 e 6 anos, conforme o ato de nomeação [lgpd-art-055d-p01]. Não há data de referência informada, então não foi possível verificar mandatos em vigor."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 3917,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 226,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

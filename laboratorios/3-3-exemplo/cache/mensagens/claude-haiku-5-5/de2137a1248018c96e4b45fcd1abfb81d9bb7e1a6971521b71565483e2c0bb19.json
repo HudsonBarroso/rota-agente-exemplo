@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-13T17:56:25Z",
+ "segundos": 2.652,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzA1epuYszFhoXapBqUS",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSggoKEAgUGAI4AUIIdGhpbmtpbmcSDPsYzVLnK9feXAVk/BoMKbBSVptmajufho78IjDKnZD5svhGD0e9Sm6BeUGS2Dwm/qxew55IkazMXGfqDHmI83y8NnA3HJNO5OLyVicqnwkAyFH+k8IJl5e5Qauhf5OezhVweNIiAevDlhRCMa16Iofxf1yconm1BCEjBv7t+sF8NsoH6JXBhh5g2CDJksX3+HvUs5QTlGKTjZUv7quDZBcQwSAJtkikM4V2fGLfe02ZUMZ5t99Lw9v3SajlHLNQ687DUH+hKyJhmeU1mEikRRX7K7JVvV+JpIz4ppkcKhiHzr7kZ/9F0rjLIsb1ZhYUGAxx7RmoNdsAWxCd6Xfk3genf1GeNnw6h2lsJmavXMV6TDcrBv45N8xjt12dU6v8+MwtGJZnjL5J2yCIDmkF0TVsowvsvw3VRflL9U2dqwyBKaaBuJyBdPBJJdzpYf2Uf4Zulo1CUmS9lwScCSgfUaRWWPpdmencJEOicYOEhbtMrUV9xpTlIFtq/2TJWzH+uek2Q2xxupCAcs53lv4f5C62p4pvSlMI9paQJRkcJx6Qu7jR0bjQFBIX2sOtUibfHxqo3sbg1abZwmpf+4uvX46m4ETxIk7P2fFK7OdOzwOMCVnHAnrR63eFMARCWc2bH2DDHm9rX0nb2qSmdqLGuER9Iah2LtxGZqmlrDexgS60DKsW2oAHEc07eCKKmSAoQEOKeSma7C+irtY0SA00PCR4lDDqG+asYs4S1nGeXpWAtQYjDCeL3hpRXGwFVtszbZdmlhvR5p3fw7/GvLWqnk+Ag0qH8j34TgEUOEJv1b9FBDd95DA/NVTyj8hF9GsD0UuzS7QwgZEYQ/BMr/p1SWirgRLITd/iBDz7uhHUPU+dbKGl0Fs9Kr5AdPnVQYScz5xSnXUPvpBqDr4mIo8OtbT/O6r5Xi+5pTiRR7oUoz/SfYSB7ils2cIYUL8nemdbn2XqlfQsXjrEbn7donF/I51Drp+iaNsR/izUMDkBtMW0bUJmuMZrFiU8aXZDJMWcY1PFro8D1KdU1WfotwmGxcSMJrlddWJIAEyzfzawDlSyt1Hxv/u7+8XjMMHGRBV94+rP6eNAkPdbeK7I+L8A1BjZ5PkKpH6vZjQ6h0l2lqIP2Pzb2qttAR9fW/7NxDQomfCqLzgPmizAQ0Gf09FNW5ScVdyCdkNL9/iOVuuPmouH98+E3Bz6+4m6gxS7k1D1oYuzTtXezsUrlO7F5MKXKHoFnubPuu+PZzuZ63E6MAZmygji6Cip7/QZi4Akm3acz2mNVdx8dThM/n15iOUoP+eztFvE3rghVTH1IAuHJR+hu0pVLIYFWO1+c+w6FX/Rq39425R+n38FnWNln3hgZLIAgsQBYjXicPrswcD+AjRtnGmo2iZhHa/ziX+KGyu9nadAiYxP4UnkKcx9YHC9IsI2dPLALtgbI/WdPxzwx0WG46kgxjI+uyRz60Yr3l4kKV61Vqmo9wqAa6M66CcTu3qI7fEVHWVpQyiWVGskgFEDzRJ0W9Oz6mafFGZFFZkk6eeaFbdjcQNKZeBrZdpszjWVBmUzvaLUv0c4le2Hbj8/9bVsb5dPN2ICYByiCEaln/ny0X/3Dmnj1aKBWqpq96KkmcGcf5JPlDF2ZJncWDxFKbbYfqjxpyR94Bm8FDdkAL7/JoHrrkisHYAp30h8GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014VxBiwFyYtC5JKSyR446Br",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-01",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01G9kSTq4dpc3fkXCidGJod4",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de desistência compra por telefone 7 dias recebimento do produto",
+     "k": 3
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 301,
+   "cache_read_input_tokens": 2032,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 301,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 431,
+   "output_tokens_details": {
+    "thinking_tokens": 228
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

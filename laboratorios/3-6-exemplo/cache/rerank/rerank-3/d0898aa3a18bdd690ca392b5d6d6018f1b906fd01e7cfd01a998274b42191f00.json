@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O titular pediu a eliminação dos dados dele. A empresa já tinha compartilhado esses dados com um parceiro. O que a empresa precisa fazer com o parceiro, e pode cobrar pelo pedido?",
+ "ids": [
+  "lgpd-art-018-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-027-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-008-p01",
+  "lgpd-art-007-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-015-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-044-p01",
+  "cdc-art-030-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-042-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-033-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7606407403945923,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6788774728775024,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5276238322257996,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5037044286727905,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4896828532218933,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4766346514225006,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.47016990184783936,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4678782522678375,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4650169014930725,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4626403748989105,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4430224895477295,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.44009336829185486,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.43109452724456787,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4307914078235626,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3836185932159424,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.37299293279647827,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3544529974460602,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3245261013507843,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3231014013290405,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.29509949684143066,
+   "index": 15
+  }
+ ],
+ "tokens": 5873,
+ "segundos": 20.965,
+ "quando": "2026-12-22T19:16:59Z"
+}

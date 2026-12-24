@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-17T18:33:37Z",
+ "segundos": 2.635,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7n5uJPGBTjAnd3k7htQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS6wcKEAgkGAI4AUIIdGhpbmtpbmcSDFX3RP+HvdM8cT6r8BoMf6otPBVYbb+xawu2IjBKFzswU7n6JvgYooeHfvhfTUDbIMgNagRNkcrI0rmhTG4qjolHYDmHF/Bo5Gj/1dUqiAcY0kr6R3HoTKl+BfJTEDtpUMrpmMYNq0+EnmiPJaHqJ7hhb/pIMOmj4nyX4IEiq5b+s3keldLrWFs5ua2E8lMruIpHslwNVxgmBzvAtBe9j3h0/T5bmaR6Hva2dg/DPOhuv2z0ZZBZ7ta4G7C/rUAD+CSsFWpscFprexU8608AW65b2MrWQ7LpEZY23d7RUSVhuPKKnynazHm2pEr8u2XXhJ8DPm8UpIASHZjI3Dwt8Fs7QTAPQB1Bh9j2xdVckXJ9fRpFQZE6CDJc3mx+htrwwaLiIhp8YZUcGc9qgTqEeiSWtblJzlwYVVsE2Jkq3iw/+Js1tuRYSqiih3ynN/uqic+yHjTkwLcU8pGyXzQII2E17dewBbrcUenXaPrIQQhMhDU3pPLIbWUbTgg4CCCbHRtqV3aoi5DRMUnffSw9FW4WMMSHyoAViXvlOUaKUucz6DKoAmJPEUHQiegxK5sep6bw+ii9sxVDVjShSh3ZMAMUrU4gboj19eP+PchsINhVh0S+otmumpvnXUSnGMJJybQmxVQlHFgEJ0WgP8XppGzIZM/LHtQfbHv/vVwKMDXaDzQQoWVsSlpVaq5X/iJTrHiY4XuR2vsmK2QgCvqaCQ+Jayzg6ooEsVKU5zmsyTIkwsHEfMIqQ4jafl1p6OjMIt9wv6X3rqKmQyVnwN6dS+lz00wkitUGP2Y60cLyM1CaxMAIs9BTtdWOk+6EPyAxHckw5ydM2UES3Eiv3pO6sjYcI1/56MBwY1tc2+QdNYfpgg0NisAKbdovKTnTfnXX9kMP8GOUZwyFrfT8XTZj9c/1c4803QNg5rvXHAl25pQ7rXZ2TgpDFTd4AvASqQ6fRyaOE/YYjF/8fsrtml/eYRn0oILzHZ/7IDInhR0aPHd1iaIB97VrZyHwOPdujcl7fNlSM4uiO0DbVVNfCuZcfH2tYfCEJ2T26HEEXc1OR9vjh4MKUaBX7VkvLGkEWqNcz9d50RWJXd1XN8wuZLkh41lEifmW+/XAv1lLVBKDHGZPbzHRCAocrgZy8dugJLE3tRpzwb4p7hksFgFSzDSjuqBQNTI4UGcmf50PWOPzUrqmVZPXgxJLYF4zHSs84U12VJXfSgvCfy2ioXaKfrYWhDYeb/0jJ0Vshg8azkZg3prR7Rzf4hSaWesUNPNVOmLOEsgLdFmx1uswBX8AAxwmxfgCthaJ2nOMGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01ErhrQ9sAWMXTZ4inKW69Vq",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação à autoridade nacional e ao titular de incidente de segurança com dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_013ffWZaxo347sJmwbKUiBdh",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "sanções administrativas aplicáveis pela autoridade nacional por infrações à LGPD",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 168,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 168,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 334,
+   "output_tokens_details": {
+    "thinking_tokens": 127
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

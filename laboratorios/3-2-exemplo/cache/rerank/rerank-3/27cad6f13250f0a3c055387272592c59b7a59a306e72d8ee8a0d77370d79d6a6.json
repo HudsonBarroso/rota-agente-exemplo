@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Posso pedir para uma empresa apagar os dados que ela tem sobre mim?",
+ "ids": [
+  "lgpd-art-018-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-020-p01",
+  "lgpd-art-017-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-002-p01",
+  "lgpd-art-009-p02",
+  "lgpd-art-029-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-061-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-019-p01",
+  "lgpd-art-008-p01",
+  "lgpd-art-055j-p02",
+  "lgpd-art-021-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-058b-p01",
+  "cdc-art-043-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8554667830467224,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7805331945419312,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7541560530662537,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.6936704516410828,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.6755945086479187,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.6578332185745239,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.6549762487411499,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.6100298762321472,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5867480039596558,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.565353274345398,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5470771193504333,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5448686480522156,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5239406824111938,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5104268193244934,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.50947105884552,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.48521173000335693,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.47237908840179443,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.44468212127685547,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4102064073085785,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3198227882385254,
+   "index": 9
+  }
+ ],
+ "tokens": 4402,
+ "segundos": 0.386,
+ "quando": "2026-12-11T15:26:23Z"
+}

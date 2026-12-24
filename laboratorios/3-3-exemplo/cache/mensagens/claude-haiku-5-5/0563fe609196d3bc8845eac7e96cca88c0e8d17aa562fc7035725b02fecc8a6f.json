@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-13T18:14:50Z",
+ "segundos": 3.526,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzBR58A4GrpvSX5aHdmh",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Epwq411qNVQURq4rvb1oBb",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-20",
+     "dias": 30,
+     "tipo": "sanar_vicio"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01LwoEh6eawdKdpcW3y6SoTx",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo de trinta dias para sanar vício do produto, substituição, restituição e abatimento do preço",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 558,
+   "cache_read_input_tokens": 2028,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 558,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 662,
+   "output_tokens_details": {
+    "thinking_tokens": 447
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

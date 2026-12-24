@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-12T22:30:36Z",
+ "segundos": 3.649,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxd7MHGi1wLSa6metj7Y",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS3wgKEAgUGAI4AUIIdGhpbmtpbmcSDPslyWcn9t1Q1OzjuRoMA9+CW92SHHpwQ4lBIjDEkMZ9DvHDlt2m0f0zX1h9SnADenp9qsumCX/StzFVku2JdDQOa3ktnZVT6mXWruMq/AeZIvGjyTqk7hfHppSs+2cNCl7vx2/2AXAleJuYM+ndXIh/FSWe29r3I0zH0CVl6jO2cKUN2XxBJumHr5yAd6hhgsn07MvZzi1lZx6Qbl86+FKiGjGFcN3CDXu4Gs7/UJbvXgX6l3iskYBcgDUyJOzL0nCWtOikk0Oc9MNLRCDNM1JRCd6h2Oqth4UBPeQc12yGP6i6jiKKAZqQ3FTg4hY43dewfeu1/9BopB7SGqyicGZoZK1ulflqyT5IF+tGUi+w0nejRSYQnnFsNTdrRO9OtBbtPJ1yzqMlpTTKOUpTOcDPp8pKU57J9cP8Qn7xV9dnwM3DeP7gMstdMkbQDcKCnvZ6gVL1ri144zCR+LNF7VqQsh9n3QnALuDsTXXXtglJwqaUGx7uMF/0hUM677qePdkLfxso8DcdKKuoibrjZHsactMWP3Liacd1QE/e2l0NZC0/NkIiLIYfFw0GLYBwA4r5FySZEpvPNVeVKilKDbvfcuA4BmUIkF2FBKPhTMIgnqfRRDwk57tBjXTjluuOb5ZZVaXL+JqX/TThDmD0idolyiTs56ENXVs41l3vL1TOKfItC6/58XoOWzWuI7rhhgeqG5Vst3C1cUUuTG1k9B5VqsxlZ8M6xrpOBa4GB9Y4lu+IUQ/ILa+qxqjewd/mZC4PTdVrpY27KW3zwgHNoWL6TfRMV6u2KAMrO5kb9payJX7YFzVmbZ0VLw79Lj74qOg3Npi0pFKnigFODpVAHkhU3RByOyT2iAGHRU4MDPbQARGO60/BQmax0JItzz9Y+8VQjNIHS4IBDqFr8F5+HYmLhlia/sWfEtar3wy4ZfleK254YynxdxgkZA23BZCpusurgcfA55Vx0ZGAS2jqXOI74o6lwrAk98O3RVQr/m8ecvvrHc8SG5tL7upqJAatIZ/6BB+h2od+dZFmndvNep9bQ72NDOOQV0nP1jUGhYSV3INqcsaKWx2NoesAq3lWHQ0nhqD2Uqua8IE5t1nItRTsPrafC0so2F9ndDLfFHtwHE+/lk9SiOB8EvjDkUbpnnYxNRugw1sfJWHP4hUIoOxhoqGlXHXiL1Cef2qRNJSS7+/9IknmN81TQ8Q5H8ON3RchZVBdCBxSNUXAw3hQzpboBcM+uIR3Lr2UhpL1kPu8M4xdHqFRMx6Hr8rert7QgETSupxzweovWkr6x6CevNNekM8Dgs3j0nJbPEw8yFuma/8SshPimXY7MhK4SOKIArsK3BbGxI1sUPsQ1x/eaOH6ufLh9cRch9UCPQQ7eExPGnjffU/+0MOugX0yos2fLJogK7PHkE6Aa+bMIGlN3eLBtRXkDXx9u7sg4dJSNctfF6As4DUC4l3G9m8YAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_018z4Uw6CFXcwwQ4YHqn2jeH",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo para reclamar de vício aparente de produto durável e não durável",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01F3nnh34VAK3PFdARQUuYkn",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "início da contagem do prazo decadencial vício aparente com a entrega efetiva do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2045,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 438,
+   "output_tokens_details": {
+    "thinking_tokens": 241
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

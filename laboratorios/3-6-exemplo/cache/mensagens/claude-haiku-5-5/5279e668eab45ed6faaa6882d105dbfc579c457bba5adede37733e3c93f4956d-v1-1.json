@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:44:57Z",
+ "segundos": 3.389,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLZsCR8PQrewqKEGCt9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Não. Pelo texto do art. 49, o direito de desistir de 7 dias vale quando a contratação ocorre \"fora do estabelecimento comercial, especialmente por telefone ou a domicílio\" [cdc-art-049-p01]. Uma compra feita dentro da loja física não se enquadra nessa hipótese. As leis consultadas não trazem outro direito de arrependimento para compras presenciais, e não encontrei nelas regra sobre trocas ou devoluções de quem apenas mudou de ideia dentro da loja. Se o produto apresentar defeito, a discussão passa para os vícios do produto, cujos prazos de reclamação estão no art. 26 [cdc-art-026-p01]. Para contar qualquer prazo, preciso da data de início, que não foi informada."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2242,
+   "cache_read_input_tokens": 2338,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2242,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 597,
+   "output_tokens_details": {
+    "thinking_tokens": 325
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

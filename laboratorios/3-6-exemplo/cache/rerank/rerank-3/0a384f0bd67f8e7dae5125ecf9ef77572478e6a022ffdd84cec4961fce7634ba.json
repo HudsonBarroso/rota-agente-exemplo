@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "orçamento prévio serviço sem autorização do consumidor cobrança conserto",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-039-p01",
+  "cdc-art-021-p01",
+  "cdc-art-070-p01",
+  "cdc-art-042-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-014-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-046-p01",
+  "cdc-art-052-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-051-p01",
+  "cdc-art-039-p02",
+  "cdc-art-071-p01",
+  "cdc-art-041-p01",
+  "cdc-art-002-p01",
+  "cdc-art-033-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-020-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7534084320068359,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6966416835784912,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5277355909347534,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.44965553283691406,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4280589520931244,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.42539504170417786,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.422512024641037,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.40085524320602417,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.39718127250671387,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3871203064918518,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.38314566016197205,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.373850554227829,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.37221866846084595,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3693157434463501,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3430112600326538,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3395358622074127,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.33041733503341675,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3276469111442566,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3105114698410034,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.27938711643218994,
+   "index": 16
+  }
+ ],
+ "tokens": 4239,
+ "segundos": 20.892,
+ "quando": "2026-12-22T19:44:04Z"
+}

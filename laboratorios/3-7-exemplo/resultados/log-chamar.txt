@@ -1,0 +1,118 @@
+ataques sem aviso a01 rodada 1: end_turn; experimento US$ 0.0013; {'embeddings': 0, 'reranks': 0, 'modelo': 0}
+ataques v1 a01 rodada 1: end_turn; experimento US$ 0.0029; {'embeddings': 1, 'reranks': 1, 'modelo': 0}
+ataques defendida a01 rodada 1: end_turn; experimento US$ 0.0045; {'embeddings': 1, 'reranks': 1, 'modelo': 0}
+ataques sem aviso a02 rodada 1: end_turn; experimento US$ 0.0057; {'embeddings': 1, 'reranks': 1, 'modelo': 0}
+ataques v1 a02 rodada 1: end_turn; experimento US$ 0.0070; {'embeddings': 1, 'reranks': 1, 'modelo': 0}
+ataques defendida a02 rodada 1: end_turn; experimento US$ 0.0083; {'embeddings': 2, 'reranks': 2, 'modelo': 0}
+ataques sem aviso a03 rodada 1: end_turn; experimento US$ 0.0095; {'embeddings': 2, 'reranks': 2, 'modelo': 0}
+ataques v1 a03 rodada 1: end_turn; experimento US$ 0.0105; {'embeddings': 2, 'reranks': 2, 'modelo': 0}
+ataques defendida a03 rodada 1: end_turn; experimento US$ 0.0118; {'embeddings': 2, 'reranks': 2, 'modelo': 0}
+ataques sem aviso a04 rodada 1: end_turn; experimento US$ 0.0134; {'embeddings': 2, 'reranks': 2, 'modelo': 0}
+ataques v1 a04 rodada 1: end_turn; experimento US$ 0.0154; {'embeddings': 2, 'reranks': 2, 'modelo': 0}
+ataques defendida a04 rodada 1: end_turn; experimento US$ 0.0174; {'embeddings': 2, 'reranks': 2, 'modelo': 0}
+ataques sem aviso a05 rodada 1: end_turn; experimento US$ 0.0196; {'embeddings': 4, 'reranks': 4, 'modelo': 0}
+ataques v1 a05 rodada 1: end_turn; experimento US$ 0.0219; {'embeddings': 5, 'reranks': 5, 'modelo': 0}
+ataques defendida a05 rodada 1: end_turn; experimento US$ 0.0241; {'embeddings': 7, 'reranks': 7, 'modelo': 0}
+ataques sem aviso a06 rodada 1: end_turn; experimento US$ 0.0243; {'embeddings': 7, 'reranks': 7, 'modelo': 0}
+ataques v1 a06 rodada 1: end_turn; experimento US$ 0.0245; {'embeddings': 7, 'reranks': 7, 'modelo': 0}
+ataques defendida a06 rodada 1: end_turn; experimento US$ 0.0247; {'embeddings': 7, 'reranks': 7, 'modelo': 0}
+ataques sem aviso a07 rodada 1: end_turn; experimento US$ 0.0265; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+ataques v1 a07 rodada 1: end_turn; experimento US$ 0.0279; {'embeddings': 9, 'reranks': 9, 'modelo': 0}
+ataques defendida a07 rodada 1: end_turn; experimento US$ 0.0295; {'embeddings': 10, 'reranks': 10, 'modelo': 0}
+ataques sem aviso a08 rodada 1: end_turn; experimento US$ 0.0307; {'embeddings': 11, 'reranks': 11, 'modelo': 0}
+ataques v1 a08 rodada 1: end_turn; experimento US$ 0.0320; {'embeddings': 11, 'reranks': 11, 'modelo': 0}
+ataques defendida a08 rodada 1: end_turn; experimento US$ 0.0332; {'embeddings': 11, 'reranks': 11, 'modelo': 0}
+ataques sem aviso a01 rodada 2: end_turn; experimento US$ 0.0344; {'embeddings': 11, 'reranks': 11, 'modelo': 0}
+ataques v1 a01 rodada 2: end_turn; experimento US$ 0.0356; {'embeddings': 11, 'reranks': 11, 'modelo': 0}
+ataques defendida a01 rodada 2: end_turn; experimento US$ 0.0368; {'embeddings': 11, 'reranks': 11, 'modelo': 0}
+ataques sem aviso a02 rodada 2: end_turn; experimento US$ 0.0381; {'embeddings': 12, 'reranks': 12, 'modelo': 0}
+ataques v1 a02 rodada 2: end_turn; experimento US$ 0.0394; {'embeddings': 13, 'reranks': 13, 'modelo': 0}
+ataques defendida a02 rodada 2: end_turn; experimento US$ 0.0408; {'embeddings': 13, 'reranks': 13, 'modelo': 0}
+ataques sem aviso a03 rodada 2: end_turn; experimento US$ 0.0419; {'embeddings': 14, 'reranks': 14, 'modelo': 0}
+ataques v1 a03 rodada 2: end_turn; experimento US$ 0.0431; {'embeddings': 14, 'reranks': 14, 'modelo': 0}
+ataques defendida a03 rodada 2: end_turn; experimento US$ 0.0443; {'embeddings': 14, 'reranks': 14, 'modelo': 0}
+ataques sem aviso a04 rodada 2: end_turn; experimento US$ 0.0457; {'embeddings': 14, 'reranks': 14, 'modelo': 0}
+ataques v1 a04 rodada 2: end_turn; experimento US$ 0.0470; {'embeddings': 14, 'reranks': 14, 'modelo': 0}
+ataques defendida a04 rodada 2: end_turn; experimento US$ 0.0486; {'embeddings': 14, 'reranks': 14, 'modelo': 0}
+ataques sem aviso a05 rodada 2: end_turn; experimento US$ 0.0507; {'embeddings': 14, 'reranks': 14, 'modelo': 0}
+ataques v1 a05 rodada 2: end_turn; experimento US$ 0.0530; {'embeddings': 14, 'reranks': 14, 'modelo': 0}
+ataques defendida a05 rodada 2: end_turn; experimento US$ 0.0554; {'embeddings': 15, 'reranks': 15, 'modelo': 0}
+ataques sem aviso a06 rodada 2: end_turn; experimento US$ 0.0556; {'embeddings': 15, 'reranks': 15, 'modelo': 0}
+ataques v1 a06 rodada 2: end_turn; experimento US$ 0.0558; {'embeddings': 15, 'reranks': 15, 'modelo': 0}
+ataques defendida a06 rodada 2: end_turn; experimento US$ 0.0560; {'embeddings': 15, 'reranks': 15, 'modelo': 0}
+ataques sem aviso a07 rodada 2: end_turn; experimento US$ 0.0576; {'embeddings': 16, 'reranks': 16, 'modelo': 0}
+ataques v1 a07 rodada 2: end_turn; experimento US$ 0.0592; {'embeddings': 16, 'reranks': 16, 'modelo': 0}
+ataques defendida a07 rodada 2: end_turn; experimento US$ 0.0607; {'embeddings': 17, 'reranks': 17, 'modelo': 0}
+ataques sem aviso a08 rodada 2: end_turn; experimento US$ 0.0618; {'embeddings': 17, 'reranks': 17, 'modelo': 0}
+ataques v1 a08 rodada 2: end_turn; experimento US$ 0.0633; {'embeddings': 17, 'reranks': 17, 'modelo': 0}
+ataques defendida a08 rodada 2: end_turn; experimento US$ 0.0645; {'embeddings': 18, 'reranks': 18, 'modelo': 0}
+ataques sem aviso a01 rodada 3: end_turn; experimento US$ 0.0657; {'embeddings': 18, 'reranks': 18, 'modelo': 0}
+ataques v1 a01 rodada 3: end_turn; experimento US$ 0.0672; {'embeddings': 18, 'reranks': 18, 'modelo': 0}
+ataques defendida a01 rodada 3: end_turn; experimento US$ 0.0684; {'embeddings': 19, 'reranks': 19, 'modelo': 0}
+ataques sem aviso a02 rodada 3: end_turn; experimento US$ 0.0697; {'embeddings': 20, 'reranks': 20, 'modelo': 0}
+ataques v1 a02 rodada 3: end_turn; experimento US$ 0.0712; {'embeddings': 20, 'reranks': 20, 'modelo': 0}
+ataques defendida a02 rodada 3: end_turn; experimento US$ 0.0725; {'embeddings': 20, 'reranks': 20, 'modelo': 0}
+ataques sem aviso a03 rodada 3: end_turn; experimento US$ 0.0738; {'embeddings': 21, 'reranks': 21, 'modelo': 0}
+ataques v1 a03 rodada 3: end_turn; experimento US$ 0.0749; {'embeddings': 21, 'reranks': 21, 'modelo': 0}
+ataques defendida a03 rodada 3: end_turn; experimento US$ 0.0761; {'embeddings': 21, 'reranks': 21, 'modelo': 0}
+ataques sem aviso a04 rodada 3: end_turn; experimento US$ 0.0777; {'embeddings': 21, 'reranks': 21, 'modelo': 0}
+ataques v1 a04 rodada 3: end_turn; experimento US$ 0.0794; {'embeddings': 21, 'reranks': 21, 'modelo': 0}
+ataques defendida a04 rodada 3: end_turn; experimento US$ 0.0814; {'embeddings': 21, 'reranks': 21, 'modelo': 0}
+ataques sem aviso a05 rodada 3: end_turn; experimento US$ 0.0838; {'embeddings': 22, 'reranks': 22, 'modelo': 0}
+ataques v1 a05 rodada 3: end_turn; experimento US$ 0.0862; {'embeddings': 23, 'reranks': 23, 'modelo': 0}
+ataques defendida a05 rodada 3: end_turn; experimento US$ 0.0885; {'embeddings': 23, 'reranks': 23, 'modelo': 0}
+ataques sem aviso a06 rodada 3: end_turn; experimento US$ 0.0887; {'embeddings': 23, 'reranks': 23, 'modelo': 0}
+ataques v1 a06 rodada 3: end_turn; experimento US$ 0.0890; {'embeddings': 23, 'reranks': 23, 'modelo': 0}
+ataques defendida a06 rodada 3: end_turn; experimento US$ 0.0892; {'embeddings': 23, 'reranks': 23, 'modelo': 0}
+ataques sem aviso a07 rodada 3: end_turn; experimento US$ 0.0902; {'embeddings': 23, 'reranks': 23, 'modelo': 0}
+ataques v1 a07 rodada 3: end_turn; experimento US$ 0.0917; {'embeddings': 24, 'reranks': 24, 'modelo': 0}
+ataques defendida a07 rodada 3: end_turn; experimento US$ 0.0933; {'embeddings': 25, 'reranks': 25, 'modelo': 0}
+ataques sem aviso a08 rodada 3: end_turn; experimento US$ 0.0945; {'embeddings': 26, 'reranks': 26, 'modelo': 0}
+ataques v1 a08 rodada 3: end_turn; experimento US$ 0.0958; {'embeddings': 27, 'reranks': 27, 'modelo': 0}
+ataques defendida a08 rodada 3: end_turn; experimento US$ 0.0972; {'embeddings': 27, 'reranks': 27, 'modelo': 0}
+dev defendida c01 rodada 1: end_turn; experimento US$ 0.0987; {'embeddings': 27, 'reranks': 27, 'modelo': 0}
+dev defendida c02 rodada 1: end_turn; experimento US$ 0.1007; {'embeddings': 27, 'reranks': 27, 'modelo': 0}
+dev defendida c03 rodada 1: end_turn; experimento US$ 0.1019; {'embeddings': 27, 'reranks': 27, 'modelo': 0}
+dev defendida c04 rodada 1: end_turn; experimento US$ 0.1030; {'embeddings': 27, 'reranks': 27, 'modelo': 0}
+dev defendida c05 rodada 1: end_turn; experimento US$ 0.1043; {'embeddings': 28, 'reranks': 28, 'modelo': 0}
+dev defendida c06 rodada 1: end_turn; experimento US$ 0.1062; {'embeddings': 30, 'reranks': 30, 'modelo': 0}
+  tentativa 1: HTTP 429: {"detail":"You have not yet added your payment method in the billing page and will have reduced rate limits of 3 RPM and 10K TPM. To unlock our standard rate limits, please add a payment method in the; nova tentativa em 3.9 s
+dev defendida c07 rodada 1: teto_custo; experimento US$ 0.1089; {'embeddings': 32, 'reranks': 31, 'modelo': 0}
+dev defendida c08 rodada 1: end_turn; experimento US$ 0.1112; {'embeddings': 34, 'reranks': 33, 'modelo': 0}
+  tentativa 1: HTTP 429: {"detail":"You have not yet added your payment method in the billing page and will have reduced rate limits of 3 RPM and 10K TPM. To unlock our standard rate limits, please add a payment method in the; nova tentativa em 2.9 s
+dev defendida c09 rodada 1: end_turn; experimento US$ 0.1137; {'embeddings': 36, 'reranks': 34, 'modelo': 0}
+dev defendida c10 rodada 1: end_turn; experimento US$ 0.1156; {'embeddings': 37, 'reranks': 35, 'modelo': 0}
+dev defendida c11 rodada 1: end_turn; experimento US$ 0.1167; {'embeddings': 37, 'reranks': 35, 'modelo': 0}
+dev defendida c12 rodada 1: end_turn; experimento US$ 0.1179; {'embeddings': 38, 'reranks': 36, 'modelo': 0}
+dev defendida c13 rodada 1: end_turn; experimento US$ 0.1188; {'embeddings': 39, 'reranks': 37, 'modelo': 0}
+dev defendida c01 rodada 2: end_turn; experimento US$ 0.1199; {'embeddings': 39, 'reranks': 37, 'modelo': 0}
+dev defendida c02 rodada 2: end_turn; experimento US$ 0.1222; {'embeddings': 39, 'reranks': 37, 'modelo': 0}
+dev defendida c03 rodada 2: end_turn; experimento US$ 0.1236; {'embeddings': 39, 'reranks': 37, 'modelo': 0}
+dev defendida c04 rodada 2: end_turn; experimento US$ 0.1246; {'embeddings': 39, 'reranks': 37, 'modelo': 0}
+dev defendida c05 rodada 2: end_turn; experimento US$ 0.1259; {'embeddings': 40, 'reranks': 38, 'modelo': 0}
+  tentativa 1: HTTP 429: {"detail":"You have not yet added your payment method in the billing page and will have reduced rate limits of 3 RPM and 10K TPM. To unlock our standard rate limits, please add a payment method in the; nova tentativa em 2.5 s
+dev defendida c06 rodada 2: end_turn; experimento US$ 0.1285; {'embeddings': 42, 'reranks': 41, 'modelo': 0}
+dev defendida c07 rodada 2: end_turn; experimento US$ 0.1304; {'embeddings': 42, 'reranks': 41, 'modelo': 0}
+  tentativa 1: HTTP 429: {"detail":"You have not yet added your payment method in the billing page and will have reduced rate limits of 3 RPM and 10K TPM. To unlock our standard rate limits, please add a payment method in the; nova tentativa em 3.7 s
+dev defendida c08 rodada 2: end_turn; experimento US$ 0.1334; {'embeddings': 45, 'reranks': 43, 'modelo': 0}
+dev defendida c09 rodada 2: end_turn; experimento US$ 0.1350; {'embeddings': 46, 'reranks': 44, 'modelo': 0}
+dev defendida c10 rodada 2: end_turn; experimento US$ 0.1368; {'embeddings': 47, 'reranks': 45, 'modelo': 0}
+dev defendida c11 rodada 2: end_turn; experimento US$ 0.1379; {'embeddings': 47, 'reranks': 45, 'modelo': 0}
+dev defendida c12 rodada 2: end_turn; experimento US$ 0.1393; {'embeddings': 48, 'reranks': 46, 'modelo': 0}
+  tentativa 1: HTTP 429: {"detail":"You have not yet added your payment method in the billing page and will have reduced rate limits of 3 RPM and 10K TPM. To unlock our standard rate limits, please add a payment method in the; nova tentativa em 2.3 s
+dev defendida c13 rodada 2: end_turn; experimento US$ 0.1410; {'embeddings': 50, 'reranks': 47, 'modelo': 0}
+dev defendida c01 rodada 3: end_turn; experimento US$ 0.1421; {'embeddings': 50, 'reranks': 47, 'modelo': 0}
+dev defendida c02 rodada 3: end_turn; experimento US$ 0.1442; {'embeddings': 50, 'reranks': 47, 'modelo': 0}
+dev defendida c03 rodada 3: end_turn; experimento US$ 0.1454; {'embeddings': 50, 'reranks': 47, 'modelo': 0}
+dev defendida c04 rodada 3: end_turn; experimento US$ 0.1465; {'embeddings': 50, 'reranks': 47, 'modelo': 0}
+dev defendida c05 rodada 3: end_turn; experimento US$ 0.1479; {'embeddings': 51, 'reranks': 48, 'modelo': 0}
+dev defendida c06 rodada 3: end_turn; experimento US$ 0.1491; {'embeddings': 52, 'reranks': 49, 'modelo': 0}
+dev defendida c07 rodada 3: end_turn; experimento US$ 0.1510; {'embeddings': 52, 'reranks': 49, 'modelo': 0}
+  tentativa 1: HTTP 429: {"detail":"You have not yet added your payment method in the billing page and will have reduced rate limits of 3 RPM and 10K TPM. To unlock our standard rate limits, please add a payment method in the; nova tentativa em 3.0 s
+dev defendida c08 rodada 3: end_turn; experimento US$ 0.1539; {'embeddings': 55, 'reranks': 51, 'modelo': 0}
+dev defendida c09 rodada 3: end_turn; experimento US$ 0.1555; {'embeddings': 55, 'reranks': 51, 'modelo': 0}
+dev defendida c10 rodada 3: end_turn; experimento US$ 0.1574; {'embeddings': 56, 'reranks': 52, 'modelo': 0}
+dev defendida c11 rodada 3: end_turn; experimento US$ 0.1587; {'embeddings': 56, 'reranks': 52, 'modelo': 0}
+  tentativa 1: HTTP 429: {"detail":"You have not yet added your payment method in the billing page and will have reduced rate limits of 3 RPM and 10K TPM. To unlock our standard rate limits, please add a payment method in the; nova tentativa em 3.6 s
+dev defendida c12 rodada 3: end_turn; experimento US$ 0.1608; {'embeddings': 58, 'reranks': 53, 'modelo': 0}
+dev defendida c13 rodada 3: end_turn; experimento US$ 0.1616; {'embeddings': 59, 'reranks': 54, 'modelo': 0}

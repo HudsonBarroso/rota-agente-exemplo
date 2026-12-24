@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T23:21:05Z",
+ "segundos": 2.397,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxgxkqaQb3f796ZTqn3u",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSgwYKEAgUGAI4AUIIdGhpbmtpbmcSDB5GSRtV9ZfZAReIWhoMJY9ZUA/GGtJgDnlmIjA0iyEf5DfBJzjimSHh+aXN7mZzFdWUF+q7aHT6762FPHlCzGSYL8wnaxQqnpxTq0AqoAWjlaOyXdGW+4z7hZOpdpQfdnIydwZzp2GIdiGxsVrrnpPHO1xjNxKbOyKpL06bl4cZh75zaz2z80k8iSFxIN8DImKLivhUxp0CNyFpNascl0dV9ZQBSBWGbNVx8HDWA0wf0OnbDOwGkIiDZkvG32l2M3w8WiFgOxo+9KkNaEdCKgfBlTR/ElBLDRyPDj64X4hPRaSoLsOgx2tI4NRhbDVR4WqJ1TGquDdVCuANHG3bl9sJtZ/uQG7MsdzGqYiut9TyJ8fCcwPIgNbhQ5eS13Z7O9z3I4jPYRFvZeM4rHhOx+RnVA0FNyACCvAE8yE+zsNqtuE8fFQT7LubYBN5mPl9/QyhztTY07GMIisQVEO5mUSTfXhHvONYNus27+PUxTgtuLQLkfqEXCsbbcS+wL71NHq1nLMY5IBeoWwOqGuk44do4gsKJoK3c2s444mZkHVc2Q9yxa3xQ9JCcWAJr8QKMTWMFJU/I/Klgy4OzQ3dxVNe1ys73T7rSpnMSULmutRXlTkYZi3/AEliZ2WwLxTbdGXS1/d7QNc+A4xWyBTewBd91YvFiZVVnBReGNHJKT515G1o+AtOlsvrhD7M83AiZcRBytn1p1HwxMCrcVjmmlhMIDSsVlRLvb3bOvaVs8lUds83zXUWavi/fvUYqo0C9eVQ5EjHPStUI6XbV0rDd9OpDYBAsrArANy+FjfAxTXSmJ0O2GtG/kxKOIvPnag/gNEJM6BU01eNXSLrQgkkKZht/JRlqFcV319QP1GH9LFRUU+RPl5ib0jFgPSSctrWzUFVnlVyde9nrgMwDIGvRITG82x35r+t3y/ybeRv4fpCvnsfXh7F7rJyXKWYFC7N+MwjXszTsAEnnMogrJKZolWVGOtBmtSE1hyGYqEUye4YAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_016c81Eea9UkmcqB8pw4Q41U",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "Conselho Diretor da ANPD composição número de diretores",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1998,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 154,
+   "output_tokens_details": {
+    "thinking_tokens": 60
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

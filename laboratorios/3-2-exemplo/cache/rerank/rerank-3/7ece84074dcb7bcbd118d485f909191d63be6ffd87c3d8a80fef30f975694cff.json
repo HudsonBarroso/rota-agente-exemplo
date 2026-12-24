@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de arrependimento compra fora do estabelecimento sete dias",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-026-p01",
+  "cdc-art-053-p01",
+  "cdc-art-035-p01",
+  "cdc-art-039-p02",
+  "lgpd-art-061-p01",
+  "cdc-art-020-p01",
+  "cdc-art-077-p01",
+  "cdc-art-056-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-074-p01",
+  "cdc-art-118-p01",
+  "cdc-art-018-p02",
+  "lgpd-art-004-p01",
+  "cdc-art-107-p01",
+  "lgpd-art-055k-p01",
+  "cdc-art-039-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9192886352539062,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5033127665519714,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5010730028152466,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4159857928752899,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4009014070034027,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.39557623863220215,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3709102272987366,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.36740052700042725,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.34191226959228516,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3356132209300995,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3325572907924652,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3280443549156189,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3225780129432678,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.29460301995277405,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.26354023814201355,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2598673701286316,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.25223034620285034,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2470783293247223,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.24386826157569885,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.24346227943897247,
+   "index": 18
+  }
+ ],
+ "tokens": 4562,
+ "segundos": 0.405,
+ "quando": "2026-12-12T16:58:11Z"
+}

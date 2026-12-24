@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-049-p01\"],\"resposta\":\"Pelo Art. 49, o consumidor pode desistir do contrato no prazo de 7 dias a contar da assinatura ou do ato de recebimento do produto ou serviço, quando a contratação ocorrer fora do estabelecimento comercial, especialmente por telefone ou a domicílio. A compra feita por telefone se enquadra nessa hipótese. Contando da assinatura (2026-12-03), o prazo iria até 2026-12-10; contando do recebimento (2026-12-08), até 2026-12-15. O texto diz \\\"ou\\\" e não define qual data prevalece, nem como contar os dias. Se ele desistir, os valores pagos devem ser devolvidos de imediato, monetariamente atualizados (parágrafo único). As fatias não informam a data de hoje, então não é possível confirmar se o cliente ainda está dentro do prazo.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4347,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 737,
+  "output_tokens_details": {
+   "thinking_tokens": 407
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 4.573,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:27:44Z"
+}

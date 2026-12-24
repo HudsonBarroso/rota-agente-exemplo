@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "sanções administrativas aplicáveis pela ANPD aos agentes de tratamento",
+ "ids": [
+  "lgpd-art-052-p01",
+  "lgpd-art-053-p01",
+  "cdc-art-056-p01",
+  "lgpd-art-055j-p04",
+  "lgpd-art-055k-p01",
+  "lgpd-art-051-p01",
+  "lgpd-art-052-p02",
+  "lgpd-art-052-p03",
+  "lgpd-art-055j-p01",
+  "cdc-art-059-p01",
+  "lgpd-art-055c-p01",
+  "cdc-art-058-p01",
+  "lgpd-art-046-p01",
+  "lgpd-art-054-p01",
+  "lgpd-art-006-p01",
+  "cdc-art-057-p01",
+  "lgpd-art-047-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-031-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9225608706474304,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7027311325073242,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6738465428352356,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5940799713134766,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5932875871658325,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5853962898254395,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5636186599731445,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5493096709251404,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5169976949691772,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5082261562347412,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4993602931499481,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4741404056549072,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.46463438868522644,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.44974398612976074,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.43831709027290344,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4377266764640808,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4321496784687042,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.40689682960510254,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4039788544178009,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.39806997776031494,
+   "index": 10
+  }
+ ],
+ "tokens": 4958,
+ "segundos": 21.031,
+ "quando": "2026-12-22T16:22:15Z"
+}

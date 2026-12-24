@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T18:06:09Z",
+ "segundos": 2.61,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAkk5sHYyrpirQdmja1",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS4gcKEAgUGAI4AUIIdGhpbmtpbmcSDEUMgeB4Avld1ICF3hoMGq+2W4NRhpvosSdwIjDuzvYjEsq+2/blfxg+GJFKjly/rivuHbFAvhnpAhP/8yqf3cdc3tCwZaub0+J2GQ4q/wYslmceRGfWQCULbiSBomL2Q5gN7yjlS89JB/B6N9FoAHbl7UIAaVCA1fZ2uB0KdCXw2DieC/LWdL0ep9iy8vcNIQBi8AgNXGbFwdyFKVdjbTmXccTv7yoKDLzMd0dtedaan8dUU+3SZYKGQznSRW8986577jh6fJc5TrgZFVLQNbW0zmiRXzz0W3+XlIAgGs/nILbijtbGatXqi3GksFxL694CXUevbCYHgQS9DrBeuKUePP9U0uS7ZxoZhQVp3wZQD0yQXAUXREvHxhKscfx0sGQ0097Mv/78fyPYw0Jat7kFgu9WTvtIHtbEpiE4Nc4WO79sZuxiQRmlZDV4L19LC1T2Cy2ssZWvAtp4K7rPjhKXwIF0X3p87flC/pA4zmM7PM5o2cM1YhX1RRFfCYxjzuvJc1BU3zrWpKOYU7cfHwTbbFALf4EUbOU3vYKJ3VFqSc9roefWaXBuyjbnr2EvjZE8pL8F0CFeTrL9VO21+EO5UavnKEDzgZKRh15F9qYGz4tTynI9pjIFOFF4sDSqGQwidGNR+kDyE2cMdplEg6RRqiM04vsFyAMNNEUnpnFWqaqyBGPw1KVjXFyEHkuP2fMHvzy7UG8ZtI/RHIe9rTN79Gjl/lDnyCtUaBTNhFhkEacA0mbLUmAGYpEzru9zyabvXMnCrVNUwRHbqi8k6IBrRnGW+tlDDKe7iQUo7flkJjQBS7b+Ekx7UPK0dD8Om4gB8lY+wRBsN9lPD6Ka2GsO5js6YuON+iyIqy/T6KppU7TgQQu4u+U3aXSbAU/v+xiEPXOjHICyYv5IzHRJpbJfpGKRge34KEquVHUKwexvrcfqC1V6p6psxF76Xb1Q3SECabi57oexXXoyoOKhPHAWimcReRh/EZA2twc9oYewRPDP4h0EPE8BtwClTuM/D8iCyf9PjVqbhB07EIghL5xXL4fqMF3EUrfKAQuXIYFhCwkvcY2U3njKyayZBG3hfW2zBPB84p2DNRHDm9dyBYADgt4in32btTPIyXXh8IjY7qgG6vLSH+Xa+WJJI8o6KbR9FHj1SPlo+crVGNOA61RNbpKAfMyMfyKaBkePHLebStRAStfRBFKGNC7DbBD9JFnGN5OLu2b55L81NkNb225jgCuJftIZmpSJNoiDcPPYmubDiekbqRlkXQRq/WBXzB8BRXt0YkN6hItVlRA1GAE="
+   },
+   {
+    "type": "text",
+    "text": "A multa simples da ANPD é de até 2% do faturamento da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil no último exercício, excluídos os tributos, limitada a R$ 50.000.000,00 por infração [lgpd-art-052-p01]. Se a ANPD não tiver o faturamento do ramo de atividade em que ocorreu a infração, ou se o valor vier incompleto ou não for comprovado de forma inequívoca, ela pode considerar o faturamento total da empresa ou do grupo para calcular a multa [lgpd-art-052-p03]. Na prática, o teto é o menor valor entre 2% do faturamento e R$ 50 milhões por infração."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 1037,
+   "cache_read_input_tokens": 7201,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1037,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 344,
+   "output_tokens_details": {
+    "thinking_tokens": 97
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

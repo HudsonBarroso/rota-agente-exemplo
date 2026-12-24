@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de arrependimento compra fora do estabelecimento comercial",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-053-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-033-p01",
+  "cdc-art-051-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-035-p01",
+  "lgpd-art-020-p01",
+  "cdc-art-039-p02",
+  "lgpd-art-061-p01",
+  "cdc-art-056-p01",
+  "cdc-art-039-p01",
+  "lgpd-art-004-p01",
+  "cdc-art-020-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-041-p01",
+  "lgpd-art-055k-p01",
+  "cdc-art-018-p01",
+  "lgpd-art-018-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9201908707618713,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5877521634101868,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.46066826581954956,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4597432613372803,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4277257025241852,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.427063912153244,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.40562957525253296,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3848857581615448,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.37829533219337463,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.36804884672164917,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3666476309299469,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3571922183036804,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.34649476408958435,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3400743305683136,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3087284564971924,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2925327718257904,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2838495075702667,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2754245102405548,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.246358722448349,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2452479749917984,
+   "index": 13
+  }
+ ],
+ "tokens": 5068,
+ "segundos": 20.485,
+ "quando": "2026-12-12T23:22:23Z"
+}

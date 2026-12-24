@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T19:05:59Z",
+ "segundos": 3.647,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7pYyabKmskvcjqE1YeG",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS1QgKEAgkGAI4AUIIdGhpbmtpbmcSDKl9gGi0k8JBbuRsZRoMpmIEAS8z9OEtdWWAIjCZAuIYsYZv/8CBX13Fjm6x7Om/fk0Z4RcpUcIz8NGMV0GnVVZOLKzI9TCDOzFFIdQq8geyQIMEVlmkcIequLojgldkye9aqc9+K1diUKDMuPr5rLzbgBEe/+7INnKqpmNAcfDMqRT8nqWW9gcK8XSuoMrGT4lltA1RSZ4kAQz9Ye1N0RVxOTQZ6hWQhLORShXlVhuFZNLLTTXDMkQX7nGe16f2UC98xGSV3JHjsKiMLhIRrFoAdvVaYzJNuhnnT8b1ilSzV6ofiPs++muVuIj2XN48WBPBd0NbMU5++8ApUlDtDLMJoxIhFx+YNvM9VBwoCxjPdid/nxZFyMdJr5m38mpY0I9PKSAF5JY06paX1UpROjA/rLz76AUtnGaGUfxnNEA1BP/ECS4riMMJ7RM96tp/j+TT0KDzHEjq72BF+IkIScb/p9VY51RDsAnLNXvxgD2B3Htu250Xbp+VYCLnmMiss9wCQMbjOO2WJ8FprfCRceoBGrzdcQLZ7n/8W7DrztQ13iI+dG9aBUNGQ7xxVOGleyqT2VD/BRKLplIJWW8Jkjtl552YKUKwWvYAA+yjTIG7EQmxpdvToKSATlYONGkOtPQ9GaX+tZfb3KBU87p0DCJKsFZIXtZDY1q8dR96Ep7/qZqRrq8C/yb0ew97dU0nYdpXDcDSH+KjjXnHgSTnTrVcMBabPl20R2QDOXG6eAM8bBSHfnn+Hb2rojpleVpnSzMCX6deDSfgdvOIP5r2RO9j/k2Mldbp19CSR4PpHPDd4Dh7HSYQZZVH9B/Z+GSZGtVx4FOCO5tyhpxqdZlcb0V/EnoSbkWifT9eWs8MR+9IOoxdfY/Ba/mVX9+t2T7CwcW0IowrWUnY9MHaUpHyBIJvLsvLnriml1TiafjzjiojQWcx5V7U+PoDyjerZ9xBsEI4sAazh8KWEc2vRA4LNrKq9Fn5O6X2GEWKs4NLz7ZXAndxbK3nRVoQCNOaYN1orlgcwk1dk5loz6xSeKlARxv/gEIYCtYJxOAW5Oxt7l/Ck2a+lOfCzaSZEGRI/NFJ4093LDMyJ6YB3osPDLiIEvKg9DmkkgPMEKfceEPny+kJSMJFO1qMCiuBsuGs+uTBoN+RCFfxps5IlqMTMxD/Tj1rUrq9mpENULPUxj6k9v0LUUXFDgAGtuJJSIAk7fCM0A3B3p1iYS1mkVK7WnQGc9iqu7AOL8M5Z9vZZQJhVbP4IqgMyAuai2911+XEgePNjKN0CJPiwNFlpO4qSi1DoFzJu1B1loWCE6Yq95vtkxlzZiyrb31U4Hv0qSMDSqbADk3sIkPn0FfAALFt9Qi20Gf6Dz2T0dnHi3Zoieb4SHEh7XeaQglbxQ0EJ31p3AdREb3VIWAqO0ZWWjOUfjFh11P2KyKI+w8lCb8uP/+l9uLsKhgB"
+   },
+   {
+    "type": "text",
+    "text": "Sim, ele ainda pode reclamar. Como o amassado era visível na entrega, trata-se de vício aparente, e o direito de reclamar de produto durável, como uma geladeira, caduca em noventa dias [cdc-art-026-p01]. A contagem começa na entrega efetiva, em 2026-10-01, e o último dia é 2026-12-30; hoje, 2026-12-12, restam 18 dias, então o prazo está aberto [cdc-art-026-p01]. O prazo não se estende para dia útil nem considera feriados ou suspensões. Por isso, a reclamação deve ser formulada antes de 2026-12-30. Uma reclamação comprovadamente feita ao fornecedor até a resposta negativa suspende a decadência [cdc-art-026-p01]. Se o fornecedor não sanar o vício em 30 dias, o consumidor pode escolher substituição, restituição do valor ou abatimento proporcional do preço [cdc-art-018-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2598,
+   "cache_read_input_tokens": 2385,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2598,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 470,
+   "output_tokens_details": {
+    "thinking_tokens": 130
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

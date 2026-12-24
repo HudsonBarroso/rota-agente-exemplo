@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T17:59:15Z",
+ "segundos": 3.54,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAE7ZLQ5JbFfdFRyn1i",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS1ggKEAgUGAI4AUIIdGhpbmtpbmcSDFo2NzJPRV9yl3GI7BoMgR9jefNe3+lAhHFcIjDS3LefVSk85TjCjDPHRDJPqORfF7FbbhkqMhMxFHgRdhtnJ+tlA0DFq6w1JRyvJbIq8wcBMn3SBAYQMsHV9NOlEx9ox1MJeuZMEZvMn2BcHMOHsBVQOG9X0lrZHOG2tnyABm9YH0oEzGTVyd9a1deNyAnrnPPcgSk6L/HHZ/cjzwrVVJ4K0UP9/+QTifHYPaYu9IJMOaSkm5rLJDDHD0KMeiucidM+y3rNhBMgwkBfBwed9W64L2bjOSo7rC7+JG4OyJ97PitqkW3WOkvDH9ZQo/6W8dvXrWVutWdmtGE4l2PU24dRVyqzuvYWDMXKZ12r29F1B5iTMrAHeQcEJMHuNsPj/cPrsnVExmbQQboYcjlKVOMDW8cQOcNNcwzzxE9Lr8wxK8bqx5HchdZtcyMUqCnNaeZw7AqgqeC4cTcraLWHk10+M87oWlWIcQJ6mj8Q5weecHKFcj+o+3pGxX5IDwFBW0xJRtap8SLj2aMeIWCqqItGQ8ymAhpYb8pZlBeAAODj2BYIWiZX0SHllK2IbLbg1C8dVFbjVUYzwggPK+evM4hgK87AFBPgDgsvK6c6xyeglZwXgGCr7hEpuGZPwWA69CQp/u2mI3UG0HZwGI3QO9Q8ghl+5X5GTzTrCo4cqYzr8lP4afXC+Vxv+vXRRqeS3exlm5WS/jsVg6EF6VvEmvgY/tznbXj5eaSMfa44ZCV5beqhPze1USIPgY5RjjqVKvxlTY1wGzDRtaCJ1QqdHNu871uUBz6583yr2nriwVmZhtnFWrHoadciy9dmxJxIN251fSKOCESUtHRnpzQdemqlzmTL6oHaVT4/xXtP1btTTbOeOzHppJfIu9ct1I4sfteG8hSJT5exqv+WuZ82ajakGicc3W4QYxnnWJv38Dls3kuvMLvFpV2TqirRzVALmBRGRfwV+uJcf2LCS5utcmnLmtj0fqshQbbrh1zKHGKlTYILQSWqTdVYhsl9ilLQd4ouJibBOPZYiAX1uF5ypVwZOI4ncgxWZDq7iWNE3VFeJ37EX6RPT7tNSIVTWWT5xoTz3OzSJvRQiIpm+TzmcmKL+zxYZL+8K9rR7hK6wjB+OUUk2Z3TM337fqBoCXnzcmZoNjbIPqz263fcKSe+K9S2zly7ABV5EBnI3WHHtTfOCk9afVxjsDBPhYCHxcYlV7+awnw4Sv2nSbIye9qssHr4TD0QJKKWXP4BKClqpHNmpDnKNW1Dct/RR2MSfh+diJ8vMr3GiMrXGBG4kJ5esTjHQ+9tGI3yXj878rL8xLRRzmdQT3iDFApcVUB8NcIPGo1CDmi0t20jYgeD8IqQ/pr9HqdMcI/v7pCz/U0q+6HRzdU7C2CjXwMJIQwgKSdoJUoCnAIksjauYav31aPASGSdOTkfgTJFyVQGGxcP8XESS3EYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Sim, ele ainda pode reclamar: o prazo para reclamar de vício aparente de produto durável é de noventa dias, contados da entrega efetiva [cdc-art-026-p01]. Uma geladeira é, em princípio, produto durável, o que aplica o inciso II e não o prazo de trinta dias do inciso I [cdc-art-026-p01]. Contando 90 dias a partir de 2026-10-01, o último dia é 2026-12-30, e em 2026-12-12 faltam 18 dias, então o prazo está aberto [contar_prazo]. A reclamação formulada ao fornecedor até a resposta negativa, transmitida de forma inequívoca, obsta a decadência, por isso convém registrá-la o quanto antes [cdc-art-026-p01]. Se o cliente pedir a solução, o fornecedor pode, em regra, exigir o conserto em até trinta dias e, não sendo sanado o vício, o consumidor pode optar pela substituição, pela restituição da quantia paga ou pelo abatimento do preço [cdc-art-018-p01]. A contagem foi feita de forma simplificada, sem tratar de eventuais suspensões ou interrupções, e deve ser confirmada pelo jurídico antes de a resposta ser enviada ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4886,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 591,
+   "output_tokens_details": {
+    "thinking_tokens": 144
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

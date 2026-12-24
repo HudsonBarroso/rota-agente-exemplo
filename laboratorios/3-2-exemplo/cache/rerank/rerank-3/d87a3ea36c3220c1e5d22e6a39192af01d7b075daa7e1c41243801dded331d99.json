@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "acordo ou conciliação entre controlador e titular para resolver infração ou reparar dano",
+ "ids": [
+  "lgpd-art-052-p03",
+  "lgpd-art-042-p01",
+  "cdc-art-104c-p01",
+  "cdc-art-104a-p02",
+  "lgpd-art-048-p01",
+  "lgpd-art-031-p01",
+  "cdc-art-113-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-052-p01",
+  "lgpd-art-035-p02",
+  "cdc-art-007-p01",
+  "lgpd-art-044-p01",
+  "cdc-art-100-p01",
+  "lgpd-art-033-p01",
+  "cdc-art-095-p01",
+  "lgpd-art-009-p01",
+  "cdc-art-028-p01",
+  "cdc-art-091-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-041-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7264739274978638,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5620968341827393,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4546946883201599,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4482739567756653,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.43953314423561096,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.42342081665992737,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4105945825576782,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.40411415696144104,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3867218792438507,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.38331806659698486,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.36657828092575073,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.342959463596344,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.327377051115036,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3224046528339386,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.31960204243659973,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3097154498100281,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.30736687779426575,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3059801459312439,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.30339711904525757,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.2946443557739258,
+   "index": 17
+  }
+ ],
+ "tokens": 5045,
+ "segundos": 21.371,
+ "quando": "2026-12-12T22:43:48Z"
+}

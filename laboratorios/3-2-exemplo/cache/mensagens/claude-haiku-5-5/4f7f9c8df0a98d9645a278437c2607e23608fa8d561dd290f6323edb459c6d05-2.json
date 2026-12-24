@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:15:28Z",
+ "segundos": 3.572,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxgXpo1KukGLNECmunKc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS5AYKEAgUGAI4AUIIdGhpbmtpbmcSDM44t1PCpW4gv+M/CxoMn2rxAN4RfcHB4SuHIjBDWYd6Ys3S2D8d+eq0O6SOj1CnW38ti9Gqcs893gljQY6DIQZBzWgYwF+rgEK29UQqgQbJNefKLHjLbPzbYBC0q+YAPPBV4okdADaEy/hqtUwgnQcXqPf3tN7CeBEXNLgDl9YbQgedOpKaiP8aY2QllD/hAi9vvYsyFzaMFFj1RqdZ0bwR5d2B5s7nqpW9Tu15dAA3eSng0Xu47hdfY6D4HB6se7BwTNn0AjA/QlqtZbKRlu6g3fL5x7USMQCkIp57UMXZue14TDeLcSDIBiawSLWOSRUbga95mRBsy3ceFFT/oQVBAVgdtOnNjmIPltfnSeMKPLlykvOCDl3/9+Bg0CQjefW4KfBugcffmEuUqj3di0Ov5+EJciN7xedxSAbKE4h7YdnDXbfVWLHTVqEWVCohDbQ0tMfPlDeQwjSs2jTb7YqzWsuNBgIxXoZpUflIk3wkvSU4K8LUNbkyZbOtdKq0ccTD8hwNtzbO6xdCFPbgRFuAzCVubK/HO+1dvwEWDFWn9FHR/rcMkgsaUPCAihEgpnUMWb4Xwx2VklJCjJg5wIhgZdElmQTcv/DZmQZif4fnpAjjZEXOKDgh8XM4pGtvPQfdpiJ5anAY484FQOhAIK8LTwP+9Ms9b5BvQy2B36aMfWgo4r6mF2jwSNWV5xXp308J099udndHQQNnIC4b0BTGY17DGKHJt38aoErDiDLVybN7CoRhkzQLdn+S+JC0ehPy3TYQS+XWicJfv0oEOYqTmm2IBC9emBClw7ibl64/HO0X+D60VAC6kKYAew+Mh0AwsytCynXyTbC6zRodUo1aed4emLCn1wJkoHwbW/YQEh3XxHE9d3UgprbCr7kUl+cI/90UD6a1RUvvgjcT7TmEMQmBUbdhHXQmaMgx8n1zzzix4lsyoIl7BxkGLXgfTefklMWu/L72xUc4Z03GsbOuR4/DGKzFnoKqP/CxiCe/GxhfOfG5KmtO3xgbqAbGWi7fF3z5gqY0DcQLvXTn38ejBZGt1Sn2mtU4EO9yH9X1dqUXarcdEJHE8QBHnU4btI30Oo8cVi0Qs/XJ4fJ0HX2IIjrzRCpfIvcEYPZgafQ2GAE="
+   },
+   {
+    "type": "text",
+    "text": "O art. 6º do CDC lista os direitos básicos do consumidor, e os principais são: proteção da vida, saúde e segurança contra riscos de produtos e serviços perigosos ou nocivos [cdc-art-006-p01]. Também são direitos básicos a informação adequada e clara sobre produtos e serviços, incluindo quantidade, características, composição, qualidade, tributos, preço e riscos [cdc-art-006-p01]. Além disso, o consumidor tem proteção contra publicidade enganosa e abusiva, práticas comerciais coercitivas ou desleais e cláusulas abusivas [cdc-art-006-p01]. Há ainda o direito à modificação de cláusulas que gerem prestações desproporcionais ou à revisão por fatos supervenientes que tornem o contrato excessivamente oneroso [cdc-art-006-p01]. O consumidor também tem direito à efetiva prevenção e reparação de danos patrimoniais e morais, e à facilitação da defesa de seus direitos, inclusive com a inversão do ônus da prova no processo civil, quando a alegação for verossímil ou ele for hipossuficiente [cdc-art-006-p01] [cdc-art-006-p02]. Esta lista é um resumo e não substitui a leitura integral do art. 6º, que inclui outros incisos, como o de acesso aos órgãos judiciários e administrativos [cdc-art-006-p01] [cdc-art-006-p02]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 5014,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 574,
+   "output_tokens_details": {
+    "thinking_tokens": 67
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

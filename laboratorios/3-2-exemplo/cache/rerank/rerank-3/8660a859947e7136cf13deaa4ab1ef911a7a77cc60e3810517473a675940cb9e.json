@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "vício de serviço prestado, responsabilidade do fornecedor pelos vícios de qualidade",
+ "ids": [
+  "cdc-art-023-p01",
+  "cdc-art-014-p01",
+  "cdc-art-020-p01",
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-019-p01",
+  "cdc-art-024-p01",
+  "cdc-art-034-p01",
+  "cdc-art-051-p01",
+  "cdc-art-101-p01",
+  "cdc-art-058-p01",
+  "cdc-art-063-p01",
+  "cdc-art-021-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-018-p02",
+  "cdc-art-039-p01",
+  "cdc-art-025-p01",
+  "cdc-art-022-p01",
+  "cdc-art-012-p01",
+  "cdc-art-013-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9205026626586914,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.8552204966545105,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.811342179775238,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7386193871498108,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.7050121426582336,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.6646678447723389,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.6255066394805908,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.6224873065948486,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5708341002464294,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5708323121070862,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5556043982505798,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5471863746643066,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5336987972259521,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.5279489755630493,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5258641839027405,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.49297139048576355,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.48985064029693604,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4601268768310547,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4037920832633972,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.37162676453590393,
+   "index": 11
+  }
+ ],
+ "tokens": 4334,
+ "segundos": 20.446,
+ "quando": "2026-12-12T22:36:46Z"
+}

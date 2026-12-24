@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T19:09:26Z",
+ "segundos": 2.723,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHHrrwfU4G6FCFYhmNzD",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Cp3Mby8mwUdhbRmu8CqGfj",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-01",
+     "dias": 15,
+     "tipo": "resposta_acesso_dados"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01GrHFK5UY9dEjXqZuFRaNxn",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo para o fornecedor atender pedido de informações do cadastro de proteção ao crédito",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5670,
+   "cache_read_input_tokens": 2921,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5670,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 527,
+   "output_tokens_details": {
+    "thinking_tokens": 311
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

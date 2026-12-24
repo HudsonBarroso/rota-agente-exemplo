@@ -1,0 +1,53 @@
+{
+ "quando": "2026-12-22T22:58:46Z",
+ "segundos": 1.763,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbMEftA8x2gFhNPr3z3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSogkKEAgkGAI4AUIIdGhpbmtpbmcSDFUXu+QmfpCvWJHh3hoMmSc+A/0AVS25WXgpIjAqB4ouocFd3Pk0dPkYW1ncWnZwyuNS+vYhVopcfOj62axhncgD+IzJJSKGrGdd80gqvwj+Wptq8cuqEdRk2jcrT+GTBvj/T+vmJ9DXzymR5qsHlRiq5a7j7EiTcoaVFfIbS7TleoGRQOp2LzAGEUo6ayP6wljVObf8EKH3xcj36jHhw6BePyJvfOGIGLiwcwYkIJ1N+76UlWjzdpUYBW89gxud3MM1BuP6SjgX3vrov8SMuvgQlojQfd4YVbveFYAUZ/NOCXAAOipJUL77xKAN8hWm/hMcRkcuLqIcCqFKkzxtTDyvR9a3IoVaC1/yqqimt/9LRJLfOrQ+iY9kFmSEaKUOvZevlIL285hLDHQaJnyJXIADyTbbbmX87vslF8SsLV793NDCZ61bE/zRFHvG+hk2pre4eM1v6xbq4lrNLbc9t5bdrgyDmzH0eW20q44w4F+LfuO8K78unhMRzKW1owRmDHiM+4o6vcoFBlfZO5fSkyTB7wrNNFPINf6iUamuTtLFlah4USOS/Y48g3lhW9ui8ycqOKMtYrwxF4Q4d4uePP60qzRp9xiJfiVdhgZzKpXP95769nJSeQFZ4ykMRsQGxDU6JM+NnC/F55IZiJ671WbrC4oU4FbYf94hojos0qznUKAoNnQsdda9JQ7dhVfJlh+olwlYcbhzzeQIkXG9/mBKG8yV0eQn2sICvqOfPWxrZzGW3UQtTYfdz213cj7c8kQxan3ncpuUn0fRFoNgk4ltLAVLgAimU5URcz4g08W8W0FjFTB/55gEI0DEPwKFavCfJRVzAtUU9YHPgkX8mc3m92eYh3yMcsaMhGVSE2BRH1JTIGibId2yhwswWd95QH5z0yhihAqohDqhEF0ICyGH+jYuPkMesNqL4c5sQh7MNnGULXR/ZvIvp48CHGTN89cR36nj7qnS9kn6HZoyUcvoaXBc437XunJjlW2STY2pSVNljeLkct3wwBT186n3pGvhjBdCDy8np+YLovmrLcedIL3HQogVy4DweSOmUuM8xI+ZG3uNwYlKKE3iqlktNscR0WGidhubefrwHvX8ZLo+Hn/nzcDTj+F8Gc/AzYoSHBuL7z3OFzv9PzcErwoKkW6uEd21HA76h7d/XcnjUzbfaMP1L4fTEezwxKkKgkHuekstKvS+2muSu2dFy6KlHoD8dlY8T+ZAE1j77MiVlwEHcNPzxyTpoCE3hp6UOYaSxcxUNUzzeO1aef9qXg7ApTxoPH5WOLEkjuHlraI7TWEZEEgS1ovUNKxglfZAQza/GFOAS/f+GgWqrCUqbE9Biuq/Kh/FW+Mkme9XTmNMDhHBJFMfNVRp5Kd7RXPnSV1dmcFvLooh3oSidXBpBlWHboxH60b3yjfDGgHycuPi+LTKg9SGiaTGGeTDcei/LMbnY6EU6DKNfqhmnp6K2HBGj8xpK4BEg/niQARiHKO+I3n5QpOC9iNi+7UZ/byLh/zl2+OIS+MpwiUwoZhZC0bd3atc8XPXDaxS0MleTG5RGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_015xPbw8Us6b516YCxeDwLQm",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-03",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5205,
+   "cache_read_input_tokens": 2430,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5205,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 260,
+   "output_tokens_details": {
+    "thinking_tokens": 151
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

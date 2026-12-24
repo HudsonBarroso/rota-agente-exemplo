@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:48:33Z",
+ "segundos": 1.976,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLqvUZa8ng3N5wCKgAY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSkwgKEAgkGAI4AUIIdGhpbmtpbmcSDCrzP/SFNmxmfWm+5RoMJiPSKohVWuCIzzuWIjApfZBov1n65ygtEbGXAlnU1rmpZlffGE1506C0eZ3nH/Y0SfSZmLh0I0qJPRYDGRcqsAe7jsfoYXybvKrAlJ/sN6ylWUvvEnldAms8nCHSpc7bQfUDVFLIoBbN8SfVsPQqskp8/UN6BFadoWhblbVAmIUZEGTmIclDpmX75uNXHs2hMujhBYbdP9Gv+R/38PUjQlGvgkXfkQBJbiMLkzNJWwuy6EXqhKCBtIHHNrKR+1qtfIBGyn3t8u+pOwbXOxSI2bu7wABbyXP0jfDD0W2QZHlPPIS7VX+e0BuuHXhaHox1dHS5IR7mLfV64lWV+lNUuM94015JxshP8vtCJBvtnhhpNthKNEZWFmkS9rFRzYQ5jzBbi85cOCSgcLIoXvbqOYpoBm+TZ9QnzsHc9XBMETz7HTswo5mUAV03DEYyn9Hn4OVrzZ8rjF0DEFr3HHRTvuoRBs8n+djtMFOZDO66Tql/g6e0bnJb8lWFAL2m1Ek2atBM4brPrlMOAVJoceOW02rLXNsZm3nVs1BMpZppyjJgwqjTRiSbjmyEFHmqALP7JhLRVuiuy2aIB+OV22Gi58QFY0NXyB8qdL4svkb1VA/tmgNGXoyV/wQ7cq+JLQqZ/dahCUuNOzdy5bvaYmiDvhiGoOOocmd+Ri/NPGTy/TqEZl2lemw3K4YB7ecPGWm56nAi0LdBuAKcx6fzpC173d55LDGxKKtbsi0dRfuB0vCuXYM42ACFNVKznx7sjD3pRkeyKj1dfYBzcRpyMgqE4GNaPmsWEr91GiOmV/s00smt8mPf+0QkkGHoZ3QmWVt9Hx0t6YegUOJa4nkD+t+UsCmrG/QvD5omkUhqnmrQF2DsgQFKUJsbPCnsBmC6o/fNFk5hSK193j+Q+2D6APrqDBZqXDEgvLQiEWeEtF0Qmc3bRUgD3owqTsTqUK5RYB92v50WrLunuThOoa2T1XbnZSjcRyj3fP0lwRh2c1gT1ukbWsXTKrLhB/sJ7KyUqWkH6XuuopkH8vcgnT+6OCe6cbMqC2Ku27TErQz0EPcm+NJ94fwlo5a4eryA+4TBqnHvMQHuJepHXkdAkU5uFFO3L7vdRsC5KJwbwTH8IrYyntCA/aJM9FcY37dpQB+ji+sra4h3vrJmmVxCWLtgGDLErurnnoJC4rcLadTjIzgOQK6BYBHT5muG2pUz+2bsK74ekhoEoW6awmrV7WTptCG+WNWT+MRoeWTHFQY05IWXeWSdXIhqglrRE/PdvtyAuBxKrc/vcMofA3Dq8cl8eyCNnuhkGh27Trwz5pd2ECX3VG2wv7alW3QDYbE/mtr0clq3ehgB"
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei nas leis consultadas (CDC e LGPD) nenhuma regra sobre imposto de importação, nem sobre o limite de 50 dólares para compras internacionais. O trecho mais próximo é a definição de fornecedor, que inclui quem atua com importação, \"nacional ou estrangeira\" [cdc-art-003-p01]. Essa definição não trata de tributos. Para a alíquota ou a regra de isenção, será preciso consultar a legislação tributária e a Receita Federal, que estão fora do material disponível aqui. Se o caso envolver uma compra internacional com problema, como produto com defeito ou direito de desistência, posso buscar essas regras no CDC."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1528,
+   "cache_read_input_tokens": 2342,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1528,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 348,
+   "output_tokens_details": {
+    "thinking_tokens": 109
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

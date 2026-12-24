@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Que mudança a LGPD fez no Marco Civil da Internet?",
+ "ids": [
+  "lgpd-art-060-p01",
+  "lgpd-art-042-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-058a-p01",
+  "cdc-art-090-p01",
+  "lgpd-art-001-p01",
+  "cdc-art-091-p01",
+  "lgpd-art-008-p01",
+  "cdc-art-101-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-055g-p01",
+  "cdc-art-093-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-044-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-009-p01",
+  "lgpd-art-055e-p01",
+  "lgpd-art-014-p01",
+  "lgpd-art-055a-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.790977418422699,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4205716550350189,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4191320240497589,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.399392694234848,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3991830050945282,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.39476993680000305,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.385667085647583,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.38349276781082153,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.37869325280189514,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.37717679142951965,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3691919445991516,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.35488811135292053,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3249611556529999,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.32200130820274353,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3136514127254486,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.31253939867019653,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3054700493812561,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.29427656531333923,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2888401746749878,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.26336556673049927,
+   "index": 17
+  }
+ ],
+ "tokens": 4426,
+ "segundos": 0.379,
+ "quando": "2026-12-11T15:32:27Z"
+}

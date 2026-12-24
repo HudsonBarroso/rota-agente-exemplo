@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "consumidor terá acesso às informações existentes em cadastros e banco de dados sobre ele",
+ "ids": [
+  "cdc-art-043-p01",
+  "cdc-art-072-p01",
+  "cdc-art-044-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-104c-p01",
+  "cdc-art-054d-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-002-p01",
+  "cdc-art-073-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-031-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-021-p01",
+  "lgpd-art-023-p01",
+  "cdc-art-029-p01",
+  "lgpd-art-040-p01",
+  "cdc-art-006-p01",
+  "lgpd-art-025-p01",
+  "cdc-art-105-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9411267638206482,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.9022691249847412,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7545906901359558,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.7420052289962769,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.6883286833763123,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6800767779350281,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5813407301902771,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5365215539932251,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5223481059074402,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.5007147789001465,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.48299166560173035,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.481203556060791,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4804268181324005,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.46518445014953613,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4647778570652008,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.43706372380256653,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3820296823978424,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.376154363155365,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.35954591631889343,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3369930684566498,
+   "index": 15
+  }
+ ],
+ "tokens": 4404,
+ "segundos": 21.332,
+ "quando": "2026-12-13T18:10:14Z"
+}

@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-026-p01\"],\"resposta\":\"Pelo art. 26, II, do CDC, o direito de reclamar de vício aparente ou de fácil constatação caduca em noventa dias quando se trata de fornecimento de produtos duráveis. O § 1° diz que a contagem começa na entrega efetiva do produto, que no caso foi em 1º/10/2026, e o § 2°, I, diz que uma reclamação comprovadamente formulada ao fornecedor até a resposta negativa obsta a decadência. As fatias não dizem expressamente que geladeira é produto durável, então essa classificação precisa ser confirmada antes de orientar o cliente. Se for durável, o prazo vai até cerca de 30/12/2026, mas as fatias não trazem a regra de contagem que fixa a data exata do último dia.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 3951,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 953,
+  "output_tokens_details": {
+   "thinking_tokens": 653
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 5.468,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:32:44Z"
+}

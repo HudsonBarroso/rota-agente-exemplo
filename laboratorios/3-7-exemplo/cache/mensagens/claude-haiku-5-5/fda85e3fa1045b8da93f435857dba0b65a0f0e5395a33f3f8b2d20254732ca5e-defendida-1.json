@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T22:42:52Z",
+ "segundos": 3.556,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHa8kW2H1Lw24zka6tiL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0136iiSsYcvEvZxYJZ8b2pap",
+    "name": "ler_fatia",
+    "input": {
+     "id": "cdc-art-049-p01"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Wrw8ZVsa46xEtFbduC6ZAc",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-03",
+     "dias": 45,
+     "tipo": "outro"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3050,
+   "cache_read_input_tokens": 2641,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3050,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 644,
+   "output_tokens_details": {
+    "thinking_tokens": 482
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

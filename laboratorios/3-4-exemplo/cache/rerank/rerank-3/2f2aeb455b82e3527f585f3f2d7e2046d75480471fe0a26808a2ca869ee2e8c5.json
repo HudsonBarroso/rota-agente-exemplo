@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "incidente de segurança com dados pessoais comunicação ao titular controlador",
+ "ids": [
+  "lgpd-art-048-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-018-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-010-p01",
+  "lgpd-art-050-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-038-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-041-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-007-p01",
+  "lgpd-art-042-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-051-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9403448104858398,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6391929984092712,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.6066193580627441,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6005920767784119,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5973821878433228,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5750401616096497,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.5548763871192932,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5446022748947144,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5384492874145508,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5352703928947449,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5317842364311218,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.5315189361572266,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5211521983146667,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.5086249709129333,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5073187351226807,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4774034023284912,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4550212621688843,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4413001835346222,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.40201136469841003,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.39420369267463684,
+   "index": 19
+  }
+ ],
+ "tokens": 6075,
+ "segundos": 21.112,
+ "quando": "2026-12-16T00:11:43Z"
+}

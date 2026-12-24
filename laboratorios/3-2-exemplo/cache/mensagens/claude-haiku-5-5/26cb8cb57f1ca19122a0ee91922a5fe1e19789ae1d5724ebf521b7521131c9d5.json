@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T23:20:24Z",
+ "segundos": 2.427,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxgujPSF5E7Y7eECoT6G",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSnAcKEAgUGAI4AUIIdGhpbmtpbmcSDNihZOhyyZNUDFhsWBoMbceAb2bq8nIugDgOIjAIduULZCZ6ksV9lhYG8fRcc9nlXKhLYzP/wSuhDVRwErwupdtW0AWWlT72nnWmr6wquQbCpLDJmBiibtq9DNlOFRwPkcUvLhMyErR22zgHAfBJSc95+D5vG0HGNWwKm3IV8CVemJfAMxJKtlPqovAaoadENV+w4Ddre6ERoolT/BYIigku7k0DXa/2uE/5Jmfd1y8X2t+iZ/VQQtjpQf6ybx1hReCFeipNLqiDDXdKjuGS6TxLqslWDeY2bHkSwdadQbtDU1+MQHxd6zUCS8Y/OME3cP2LuW/mcl51OCtBFjYOPMi255Lyw8sJTSIX+HQWpxPQZxw2zXwEpXrKeGBPmgR9QHYnWt+XnJq3EsNWQnVf3V9z0+OGHWdFCWfC5vCpf5k/llrSsMe2/K2EVVlgLstEwCv30JNn/8vtpHGXjqqoEP9LUgfd20xmbSWPdP+YFnCzM2UFhqwBo207bIGyrXreTM75gknS17SvOOBVd17CyowUTGp0kgeZeh/QjHSqjy7gr2rXEE9UriXUg03lJVd2S+sIylC8SUOOpJebBZc6Xiz1LNykmVsEpfSKeIKMN8T9q3n8mOQaTUtaB6WZ+R8qou2oVfxulxKoeqjv+n7KLleHoQuxApjjwu4KAFJiEb0idyLwYcMlZ6+l3KQbEHsI2ovPSu4kneF4HzZbUUbcoSHP0zbEnhc0aCleL3Ayz18HxQPNgMss2SqZRnY69y9GWv1di7dxHvIGPI0Su8CpfdIjqeTThqYciEP1UpDcTDECwv/J5R5FfQGs6HymppA00Fjrfke9Gb/EcxNgc2w2YzJi6SBXNazxu3pH8UcHTDyp2hIH46gIUqw4s8YANhB8eZ5RbnHdK984RN5J0n0mA+pFPa6kb6MgNyLkAt9LmFwZp/s9rBaQWIVLEHxLkT0Dx+WJeopVX5QDs8A0rIW2LIL/61ZRcKUKPLRRhrC6R1YE2TO7FLsdSTLk+dBfz7NJe9/JoqTliLbC5MmWJXOv+KoX490YeCYivhufePWlgO4CP04r9czLLsgeJ0IDFIDbWlSOVEmW7sdPxVpr885h9oqM/GVlGLLGQGOV4Nfg3ElWIRW6o+dJPs3qnrZguvYuIpub6G34pbRBBg1/sCtt4N54ccj4xsKtxcGNsxGss06CvZHIgzPv4nMYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014icRMCYqVaEiAE2BF7cbVX",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "composição do Conselho Diretor da ANPD número de diretores",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1998,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 224,
+   "output_tokens_details": {
+    "thinking_tokens": 129
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

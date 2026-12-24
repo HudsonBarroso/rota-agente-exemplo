@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-13T18:16:00Z",
+ "segundos": 2.248,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzBWHUCQV38iE3FBwfmJ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStQcKEAgUGAI4AUIIdGhpbmtpbmcSDCS2axZ3AUgdna1faRoMEf7UfYC+Fz8Qw1AEIjBgXw+aUVvCV7Ztabkf9rNBArBLw5FHK7N3YTTUT7FB2AsXMwN5RsQTHvjmjvIesFsq0gb5yePdVGvKKbY8q+zxwd4h7iml3A53boSpg+TPbHlb7vhZ0WXykjUwnZ1N3aKeLJLfCQkPy2iNN9ZSzHpgE7Im9dKTxUdJL75rz06YjXL9ALupqkkFmIWdA0WAUg/c7VNpmmJzFUOoIneJIFv2W065NXwMFCCJ6W/mo2X6TvrREgcEgl9yM/H7GPWVgVbdLWx7JMADd1aW1FJYsQz5Gasvr7JJvDXXqNPkeWjwfiqDodNwzC/Gxl/Mc8P1jUEGZVvuIFmIoHrqstcCQDnZqBgDtFBD3FeRPXdkD5+nQWBJ3BJ1efTDGPb1VFmIZEJQv59zhtLXp+XtPohx7+kwwtX3EvMMCVyf53SCzmQsujERBFl//DKhqZcWiDUkuROK4iAe+y+g5mHghAcFPPpix+60nlmxZOj80Sf4lMXdD5q46qVxu2061XTEkZ/j85sd56uv2GSKU3mUDUwUJuCpWBgrY28CqL7zenWccY5E/+AUfHSleZ59qZiY3tKvSzz8ahjA1NlEuT25wC9i3jkxi4vPPmvA9FptJPgYE+uBQXUgGuxiJRfq8cNy8eo8SJQ8WGIvelLpwVgooiFdEEzuJYQY5GJvCTZal6Q9w2lOCh3RRC16fdJ501I+Nq0P0k5kUYG1KLWdidKKD0Bmu4nTikx1cZL2U3hcMtoWi/RsWzamBVDWOJ+bnmX60CelaJC172JnFnqHjYyc5chPM2XSj4LBpfvqCuvJQMI/S89PnbJBn2aU0Dn5NmSrx26Ye8aDtGD/CwrAGCqO1QRc/+ACI/OiKk3QFa6pEd52W2tlnl4skFkk0jw01/4vZzIB3GZHlJOunJ67UFRu1Py1VHe+eBpReQvpkN5o/DyhKvwFGsjBD3ib2p2STZyTXTcrcMXmiTTQNKcW1iONRMwuCW8jop3gZge2VeCVSQNo4boMVVLmZzB+eLn3nr4XpkftzrO5X9EKX+YLqDCpqHeNIGe7zSXeUH/24IuVahvSZ91zgR6sZjwu2QCmx9iM2i0UexjmIZCr0jLz53ZHtcE5KVVhCKw+gfw67h2wGxzHWuZL89x/6dVgAlJ98Zme2gLStKRim/gtCSlOFU3r2L+0bXTcxmQBfCs3LIt6jHTT0F4icANgxXDSGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DMVCMi6yavbuXktrWid94v",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício do produto não sanado no prazo de 30 dias, substituição, restituição ou abatimento do preço",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01AXgoyDwaqKV8Q911BauwYR",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-05",
+     "dias": 30,
+     "tipo": "sanar_vicio"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2032,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 340,
+   "output_tokens_details": {
+    "thinking_tokens": 123
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

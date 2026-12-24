@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-16T00:13:50Z",
+ "segundos": 1.312,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci4SQsWAsRd1Kx9xDgj3d",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjQcKEAgkGAI4AUIIdGhpbmtpbmcSDBtBx902td0yDOLK9BoM3rbFVffgWgJAP7LuIjAo3dC5hSCu3GxZPgbg7REHMXBkYpGFnNK2lJ/c5Pe/u1DNy/wLXBb+Aq6exZvSoMsqqgYSBsTrIZynblXUggsMwG9OeekverDdifKxhjfyAZl8jvFXD/J0bCdnwgiKytPkmf/j1ny+Zf3/3T9PKsaeSzzqhrswnuO5JSdqgKJ7cQlel7lfTigs9ctyaSOoB2ApiDbgF8ftixZXZxI5CXicFSXt5wVIlqX6++glh8NgJtybJ6vLuLs6J6vbvQRU2D7/Mt54q4OkSMO32lhrA8gItzN9Zq7PF0qpfwA8O66LInbzdd+9BTihPILybaObskFvfv4pkm2ai+7hPj5MKDL83pLDrrKqiJcbP8e9EmxZPBpPvf4B/bh7/6vLJ4EmJDOL/IreJS3le9X9gZ9+1dUe+6JzR8Xguq53Ybak0mV0ajNYFYOJyJ0acf+UAkBWtgZfqdCgcvKQ/bt3HSzUH5LFY3QSNQpNJ5X0+0Jf/eUNL94B7gsivaNDfZimtDUqZRR3zlLnokD8owSz/sYLbO96DTG7gDnsIfxQUms2dvEVs0Zgib2JKqWK9tulOZTXPV61veZse0qDyH8oSINnbANFDAkshR6+MBh5hKbPJujMr0V6Tb3ndhzuBNzRLLWRzMmiNkls2kxUbqSa9rioy8zD9MLEOjLuA8v8BB0reUkrYM3tz7kPer0GJV6R9fEYyL9Wybi+Pznto7wa13NTxegjTo+s1ggOug4FDWa2TRVe3DdQDomlgd+RTu1feEIWpn/FDLPUu3idS3EkuYAp5+eYGPqvCAhpP70N5fVgDXplt6gttqtDq2EIkLzc/v+/GqKwhLCYRBPqotavLAHou55LIK8ORgs/8Oa5o6HdEZH1CLr+9Y4me43H5StfnQcPBJPHEXpYqW2jFt2P1k6NLdZuIcQL1frOwmpjciMjTbtuN5PB/l5/p1fvdNtHJVXUUahiXtcraxGLOkltXPrtyt3ewRAmW11Mab4m40/xKkveq7CGT9JB+VmWZIO1ArbgTKp7EIB2x7CQQmY0+PdsS63B+5G0GtjiliMq4ZxmbZNbHrVwnSEKs+eGuc3H4ekKS6cZYYJEQgJsHC4RFzuEf+ZskAxq4rpVns8q51DU8fp3DP1wnLzn2TgAYasx5X0YAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01QZdoiT7BD691PbgDHjYmpd",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "caução garantia locação restituição depósito condomínio salão de festas",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1835,
+   "cache_read_input_tokens": 2350,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1835,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 156,
+   "output_tokens_details": {
+    "thinking_tokens": 60
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

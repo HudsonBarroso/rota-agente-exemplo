@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T22:38:56Z",
+ "segundos": 3.876,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxdkDbgyYyJLYvbZ4sjH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpgkKEAgUGAI4AUIIdGhpbmtpbmcSDEWBWDSJO40WqTHTsxoMU3gS3kqNJ6wty8uCIjDk6xVmpgqXNXL6OVsbFUJPjQ6Q0KyESLzrdoN83zCxscGJmWVsuiXLN1zb/yEI6+YqwwgeJmCQxo0h6mMjORnZ2xqMmydkNHEkUiBmSuepaWKmFAaIOW9nh0ZRNybKbA+IDr0sa3rLgSCrkHKzsrAFZzDKzhjmqDF7ChgfLed3Lgn95MA0ZUAe4f8dcskvQZFsbATjjRD6v5TzarNZxEc/6uyH6PahaB30iKi1Nd1n6YkZ2QELRlmmri96GKJ+cwG5WF9Va6usZvZGo9zj5zxIu/w0UwyyR1OKJ7wtDQePD41swbZ1QSjIOPjzT3wtA95xb2wWlXhuI/WGnYhd7jTiwoUOZ6iPGBTCM968jqsKD62LiiSvKLWBy+R7JaMaaVPTWyxAmQBjIrKBd1S/bLh2WJVOm434y2a16NZZyYEOn4RJ0uIIg7uVkPSuVe7LEDM2hgVZNf5JHEAA2CnroOa3rK9uWTjodKNgvn9WVGt26wSOtpirvGQihpuNIv9zp1uwxVMspXbFt5yjsp6eK8/2EJMM42djIl2SOdKN7KVV/OTYfmwB3eG5uqoZiQs9eU6KVTk6dTqPUb4wBHmRkA1pEvjH9HxCQTIsSH5Z2io/dS6Z72rBwo+gPmSWjQ7ae30XYAsiiF9bfmvRHjDAQOhaKxLluWJr8S9vvIkAg8X/4Mqhd5tSRD55+gbcUhpqamSYLyQIZtXmP1KcWlVSmBEwbn0dnxphNxA1ObbGAGARF4DTO3XlPYd0qSczf3UUmBh+oBe7xo6yAe6drh/V33I6VKwqCmd5NKfdemtAW8EQ7zlgoKe7D+PxVTTIWpLqDt53xYJpF1Nrlkh9SsRlw2rJqOplRiP86myKsszjXFcp4VAkNdw62d6BFRjbNjV+68qhXxZGDjP2cM15gflM8qdzp2RfxtNlITiv3Y+Mi7ftiAZsTs/BPapiOIP8A7fU7eSVM1EsqCHJP5hhJyOymqUMAV0kvUQZu+xzFwSTYqg5HjGu/Kt7qOM+QCyQkCv9fbfaUnGfVx9Q2hcoYX80jooUEh9iZu3sAWUqqnDuyFRg4EyCKbEokzHFRvKdajOm9p1/iH0ql2hI0rZVqUeDwrlYxyKDZJzW4yDDQ2OMjvQO3PWzSFf7ZGJyWByf6OjnFh5TK5qJRyhUHaGy0SVuHB/YxZQUd4c1bbDornXZxRawx4YQlHj5VgYEYItI7aPB2nSqsC2rLfyUB27bdUfG+ZLtcDD2b5J1PEkiphdvo8eCJkJcvDgS5ERXGwMyQ9X6YMFJbuSnj1t6wqNklY+NM6gyYk83prcJwKj7GqxcaLOhS8o0lG7Mcfk24QSwxobtdDW9UlGxITmbbG4YcW1ZYBJHNECGmUAEFm1LseSnxwliSf4aBATDLJOskyGAyJhKGoYUvFISPAlSMTcfQf4Oc7lgcU3EygNSa0Kj8yti+otbKrY/3SXv3OMsYD2ENY23mvHpHZavBZei16Iwhn0HVyufH6H8mGoJQRj2t+x0DlKtI1AoJHRExhgB"
+   },
+   {
+    "type": "text",
+    "text": "Se o vício não foi sanado em até trinta dias, o cliente pode escolher entre trocar o produto por outro da mesma espécie em perfeitas condições, receber de volta a quantia paga com correção monetária, ou obter abatimento proporcional do preço [cdc-art-018-p01]. Como a loja não tem mais o modelo escolhido, a troca por outro de espécie, marca ou modelo diferente é possível, desde que haja complementação ou restituição da diferença de preço, sem prejuízo da devolução do valor ou do abatimento [cdc-art-018-p02]. O cliente também pode usar essas alternativas de imediato, sem esperar o prazo de trinta dias, se a extensão do vício comprometer a qualidade do produto, diminuir seu valor ou se ele for essencial [cdc-art-018-p01]. Para saber se o prazo de trinta dias já venceu, preciso da data em que o aparelho foi entregue ao conserto; sem ela, não consigo fazer a contagem. As partes podem ter combinado prazo diferente, de sete a cento e oitenta dias, desde que isso conste em cláusula própria, o que deve ser verificado no contrato [cdc-art-018-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4749,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 576,
+   "output_tokens_details": {
+    "thinking_tokens": 156
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

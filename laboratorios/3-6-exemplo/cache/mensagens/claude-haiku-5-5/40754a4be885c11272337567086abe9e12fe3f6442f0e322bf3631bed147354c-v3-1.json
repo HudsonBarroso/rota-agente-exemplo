@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T18:38:44Z",
+ "segundos": 2.148,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHFX5wU6qXFsp3xJrogn",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzQkKEAgkGAI4AUIIdGhpbmtpbmcSDOmywSKQIjUYpnM8lRoMS7BPFo3/LriEtIA7IjBXAj/JMRhB7hJB/BOfJfhhirZLOJgkZi6d9yVZAJjbMNThiW+QMiscr1QqsC2RDMsq6gjg7tP0vwTV/aLP/lkehgpE6Qg+9pTkwzVl1wjeZK6QFFPahndknI62fPBcZVL4YN6aJdiKz0x2T2/RWVz2a8z60iBG1c1WN8+6j1iEXwcubBiTyXY3g60E7jkBRJ/q/J9KCH7PxpLUD68Q7Y+UjTXJPk9eBB28PQFzpxLgR2GcGUFYmFPgmHXP3CSjq9aQdV2BZVwFLqqS7IWtQViZj6P1VtXmsFJYturiqIattycc1FAk5z1KIw/ni47Lw02CS32H+dPW7jU0S3KaqDFctnvcDQtvMqyBk48S5bQuNQMsHUrxdKnpEi32TXkWFPGlvW2IVZ1V4t2p1FAOJcV7jygGnKv0vkS++tj3SdrdFv8bK5MIPettUXH0JgXANyJieiiH2O6Kj1xRttkTgLRyi2v2LTOo6+KZjdq+R+4aGQCpRnhecGYdzFj9J5HwlvfegQtXjZSFVIVYgyarjD/pysfIsZhNipKQu713+rnIkUDX5Fd//U64BZ+byLzOfGOcyMrMmBrVREp7vdK1kIQOWwHPySU8Dk2zOLWb7ZJy1tvORlqupkdUkzteR3bloR2pL9pDHspDACNaU5DO7/D4TmvDD1KYQCxfcjDgRv7Ed/00M+Op9lE2OUj7DGYNwt8vdv/9eH8HeRTT33FIBEOt4ATDuEVVgsfPBJdYrhzlX0/vpqFuBGKb5VOvvbObqj5/RFqmAua1Ea+KO9Jiq0BK9h+fbUiwnofxa0Tbo2a+aDvypBxKrjTLBQ6Z2xodNqnPqlA9hrFVhBzyG+jZuZpzmRvfk8kv2lP7nO+VrkFOpLh8j5oZbcViaWETEiYH3l2Shj6OIvHrJ90ViTfcdGUBAGHNRMSfUBXk//+nyMFMJQ0wY0hi8+KRqSPKuHCxJkRvYK303IrSMj3Nmo84do+0SW1goar4G+xMhBE9BswNU5KBx82fMyNmqj8m/WtYZiIdK4lJwcL7QEGba0HSi1yG/6t7r3ZopXDSLzWx1sbgMlMKRPXfs5jdTKrTbwHZ2p1b8E9TV8zOLp9I4jUG/HBaP2af1KGQLBShOeC/gHvwjaDnnZmtSb4Pe/cDAjGriVlyHx6fvsgzVBGubVJTOL7LzDi74glPSWdaUWLcqOXicEKkBEJFjLAlgoSiRe7FjYEAJ+E2POpsn4tqP9vTwSgS7aTHq4IqJ5EiFQlbkpxskEyYpGL0f2/mSFxgTKt9pprtjqE5To7O6cf4pgTARTy9ZraIQnIKEH8/9oEHXjsRoewn3hPwBCJKuFaCsLsEBOm87jdktx+ZqGUvBiZ1fLwaacol1OZwOipPwxUl12/iMMzV0zBuq6oLz1ROEc4hLQ3jobF/BxDxq7XSu283CLjsYMJo6AhekIFlr6IH+iJcfHzdqpUOqryF6LgxGm5z2+dBPPfJqRh2xNe3uA3iSQ37/tEV1dM3gFOewzUkk9WQBjiDBLypdVN6bzmMJOYMHFnz+otcxu04O4aDKymdM7uDhFMGWzaTcgDW8bbNsBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01VDfg4EUdUdV1L4t6nBWa7T",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo decadencial para reclamar de vício aparente em produto durável",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01X7NvNZvxsqwPBCKryKH5d3",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-10-01",
+     "dias": 90,
+     "tipo": "vicio_aparente_duravel"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 164,
+   "cache_read_input_tokens": 2734,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 164,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 441,
+   "output_tokens_details": {
+    "thinking_tokens": 233
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

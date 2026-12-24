@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo para reparar o dano ao consumidor pelo fornecedor",
+ "ids": [
+  "cdc-art-027-p01",
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-050-p01",
+  "cdc-art-049-p01",
+  "cdc-art-025-p01",
+  "cdc-art-100-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-018-p02",
+  "cdc-art-040-p01",
+  "cdc-art-020-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-035-p01",
+  "cdc-art-014-p01",
+  "cdc-art-021-p01",
+  "cdc-art-054d-p01",
+  "cdc-art-054g-p01",
+  "lgpd-art-042-p01",
+  "cdc-art-019-p01",
+  "cdc-art-051-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7648243308067322,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7227889895439148,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6416441798210144,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5990400910377502,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5864571332931519,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5362221002578735,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5177667737007141,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.48075127601623535,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.47873789072036743,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.47669532895088196,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.45214104652404785,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.44861289858818054,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4454561769962311,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4452647566795349,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.44347837567329407,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4348282814025879,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.42435356974601746,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4208068549633026,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.38711270689964294,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3845154345035553,
+   "index": 11
+  }
+ ],
+ "tokens": 5062,
+ "segundos": 20.998,
+ "quando": "2026-12-22T19:40:46Z"
+}

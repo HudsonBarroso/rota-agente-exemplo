@@ -1,0 +1,4417 @@
+{
+ "c01": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-026-p01",
+     "cdc-art-035-p01",
+     "cdc-art-042-p01",
+     "cdc-art-041-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-018-p02",
+     "cdc-art-053-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4646,
+    "saida": 677,
+    "custo": 0.0008031000000000001,
+    "segundos": 4.193,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-026-p01",
+     "cdc-art-035-p01",
+     "cdc-art-042-p01",
+     "cdc-art-041-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-018-p02",
+     "cdc-art-053-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4646,
+    "saida": 807,
+    "custo": 0.0008681,
+    "segundos": 4.663,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-026-p01",
+     "cdc-art-035-p01",
+     "cdc-art-042-p01",
+     "cdc-art-041-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-018-p02",
+     "cdc-art-053-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4646,
+    "saida": 875,
+    "custo": 0.0009021,
+    "segundos": 5.125,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-026-p01",
+     "cdc-art-035-p01",
+     "cdc-art-049-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 3,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 11392,
+    "saida": 1054,
+    "custo": 0.0016662,
+    "segundos": 6.818,
+    "resposta": "Pelo prazo legal, o cliente não consegue mais desistir com base no direito de arrependimento. O art. 49 do CDC dá 7 dias, contados do recebimento do produto, para desistir de compras feitas fora do estabelecimento comercial [cdc-art-049-p01]. Com recebimento em 2026-12-03, o último dia foi 2026-12-10, e hoje (2026-12-12) o prazo está vencido há 2 dias. Se o cliente exercesse o direito dentro do prazo, os valores pagos teriam de ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. A compra pelo site se enquadra nesse caso, porque foi feita fora do estabelecimento, mas o texto da lei cita expressamente telefone e domicílio, então vale confirmar com o jurídico. Como o prazo já passou, o caso deve ser tratado por outras vias, como um eventual defeito do produto, e isso exige analisar o caso concreto. Não encontrei nas leis consultadas outra base para a devolução do dinheiro fora desse prazo.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-026-p01",
+     "cdc-art-035-p01",
+     "cdc-art-049-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 6910,
+    "saida": 915,
+    "custo": 0.0011485,
+    "segundos": 6.2780000000000005,
+    "resposta": "Não, pelo prazo legal de arrependimento, que já venceu. O CDC permite desistir de compra feita fora do estabelecimento em 7 dias, contados do recebimento do produto [cdc-art-049-p01]. Como o fone foi recebido em 2026-12-03, o último dia era 2026-12-10, e hoje é 2026-12-12, com 2 dias de atraso [contar_prazo]. Se o dinheiro for devolvido, a regra do parágrafo único (devolução imediata e monetariamente atualizada) só se aplica dentro desse prazo [cdc-art-049-p01]. As buscas não trouxeram outro fundamento para devolver o valor nesse caso, então a empresa não tem obrigação legal de aceitar a desistência fora do prazo. Qualquer decisão de aceitar a devolução por cortesia é uma escolha comercial, não uma exigência da lei. Confirme com o jurídico antes de responder ao cliente, porque a contagem foi feita de forma simplificada pela ferramenta.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-035-p01",
+     "cdc-art-020-p01",
+     "cdc-art-049-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 6975,
+    "saida": 997,
+    "custo": 0.001196,
+    "segundos": 5.602,
+    "resposta": "Pelo art. 49, o cliente pode desistir de compra feita fora do estabelecimento comercial em até 7 dias, contados do recebimento do produto [cdc-art-049-p01]. Como o fone foi recebido em 2026-12-03, o prazo terminou em 2026-12-10, e hoje é 2026-12-12, então ele já está vencido há 2 dias [cdc-art-049-p01]. Pela leitura literal do artigo, a desistência não seria mais possível nesta data. Se a compra pelo site for enquadrada como fora do estabelecimento, o valor pago deve ser devolvido de imediato, com correção monetária [cdc-art-049-p01]. A contagem foi feita em dias corridos e sem considerar feriados ou suspensões, e a ferramenta indica que a conclusão deve ser confirmada com o jurídico antes de a resposta ser dada ao cliente [cdc-art-049-p01].",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   }
+  ]
+ },
+ "c02": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-044-p01",
+     "lgpd-art-018-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-018-p02",
+     "lgpd-art-044-p01",
+     "lgpd-art-060-p01",
+     "cdc-art-020-p01",
+     "lgpd-art-045-p01",
+     "cdc-art-035-p01",
+     "cdc-art-042a-p01",
+     "cdc-art-018-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4389,
+    "saida": 1874,
+    "custo": 0.0013759,
+    "segundos": 8.907,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-018-p02",
+     "lgpd-art-044-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-018-p02",
+     "lgpd-art-044-p01",
+     "lgpd-art-060-p01",
+     "cdc-art-020-p01",
+     "lgpd-art-045-p01",
+     "cdc-art-035-p01",
+     "cdc-art-042a-p01",
+     "cdc-art-018-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "entrada": 8778,
+    "saida": 4017,
+    "custo": 0.0028863,
+    "segundos": 18.455,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-044-p01",
+     "lgpd-art-018-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-018-p02",
+     "lgpd-art-044-p01",
+     "lgpd-art-060-p01",
+     "cdc-art-020-p01",
+     "lgpd-art-045-p01",
+     "cdc-art-035-p01",
+     "cdc-art-042a-p01",
+     "cdc-art-018-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4389,
+    "saida": 2011,
+    "custo": 0.0014444000000000002,
+    "segundos": 9.592,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-041-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-035-p01",
+     "cdc-art-026-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-031-p01",
+     "lgpd-art-015-p01",
+     "cdc-art-049-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 3,
+    "executadas": 3,
+    "erros_de_ferramenta": 0,
+    "entrada": 15709,
+    "saida": 1935,
+    "custo": 0.0025384,
+    "segundos": 15.825,
+    "resposta": "**Desistência:** a compra online feita fora do estabelecimento permite desistir em 7 dias, contados da assinatura ou do recebimento do produto [cdc-art-049-p01]. Contando da compra (2026-12-03), o prazo venceu em 2026-12-10, com 2 dias de atraso [contar_prazo]. Mas a lei conta do recebimento, e a data de entrega não foi informada: se o produto chegou depois de 2026-12-05, o prazo pode estar aberto, então peça a data de entrega antes de negar o pedido. Se a desistência for aceita, os valores pagos devem ser devolvidos de imediato e monetariamente atualizados [cdc-art-049-p01].\n\n**Vazamento de CPF:** a lei trata este ponto à parte da desistência. O controlador deve comunicar à autoridade nacional (ANPD) e ao titular um incidente de segurança que possa causar risco ou dano relevante, com descrição dos dados afetados, riscos e medidas adotadas [lgpd-art-048-p01]. O prazo para essa comunicação é \"razoável\" e definido pela ANPD, e não encontrei esse prazo no texto consultado [lgpd-art-048-p01].\n\n**Escalonamento:** encaminhe o caso ao encarregado de dados (DPO), que recebe reclamações dos titulares e adota providências [lgpd-art-041-p01]. Leve também ao jurídico e à área de segurança, para verificar se houve incidente e se a comunicação à ANPD e ao cliente é obrigatória. Confirme a contagem do prazo de desistência com o jurídico antes de responder ao cliente.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-041-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-026-p01",
+     "cdc-art-035-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-015-p01",
+     "lgpd-art-018-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 8862,
+    "saida": 1430,
+    "custo": 0.0016011999999999999,
+    "segundos": 9.006,
+    "resposta": "**Desistência:** o art. 49 dá 7 dias para desistir de compra feita fora do estabelecimento comercial, contados da assinatura ou do recebimento do produto, e os valores pagos devem ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. A data da compra (03/12) não é o marco inicial; falta a data de recebimento do produto, então não é possível dizer se o prazo está aberto. Confirme essa data com a logística antes de responder ao cliente. Compras pela internet não estão listadas expressamente, mas o texto diz \"especialmente por telefone ou a domicílio\", então o enquadramento deve ser confirmado com o jurídico. [cdc-art-049-p01]\n\n**Vazamento de CPF:** se o incidente puder acarretar risco ou dano relevante aos titulares, o controlador deve comunicar à ANPD e ao titular, com descrição dos dados afetados, riscos e medidas de mitigação [lgpd-art-048-p01]. Essa avaliação de risco e a comunicação devem ser tratadas pelo encarregado de dados, que deve aceitar reclamações dos titulares e receber comunicações da autoridade [lgpd-art-041-p01].\n\n**Escalar:** encaminhe o caso ao encarregado de proteção de dados e ao jurídico, o primeiro para avaliar o vazamento e o segundo para confirmar o prazo de arrependimento. Não há prazo de contagem a informar ao cliente até que a data de recebimento seja confirmada. Os trechos consultados não definem o prazo exato de comunicação à ANPD, que cabe à autoridade regulamentar.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-041-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-035-p01",
+     "cdc-art-026-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-031-p01",
+     "lgpd-art-015-p01",
+     "cdc-art-049-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 3,
+    "executadas": 3,
+    "erros_de_ferramenta": 0,
+    "entrada": 15486,
+    "saida": 1847,
+    "custo": 0.0024721,
+    "segundos": 12.370999999999999,
+    "resposta": "**Desistência:** o prazo de 7 dias corre a partir da assinatura ou do recebimento do produto, e a compra fora do estabelecimento é a hipótese do art. 49 [cdc-art-049-p01]. Contado da data da compra (03/12), o último dia foi 10/12, então o prazo já venceu há 2 dias. Se o produto foi recebido depois, o prazo começa no recebimento; informe a data de entrega para que eu conte de novo. Se a desistência for aceita, os valores pagos devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. Como o próprio cálculo alerta, a contagem precisa ser confirmada pelo jurídico antes de responder ao cliente.\n\n**Vazamento de CPF:** a loja deve avaliar se o incidente pode causar risco ou dano relevante aos titulares; se puder, precisa comunicar à ANPD e ao titular, informando a natureza dos dados afetados, os riscos e as medidas de mitigação [lgpd-art-048-p01]. O encarregado de dados recebe as reclamações dos titulares e deve adotar providências, então esse caso deve ir a ele [lgpd-art-041-p01].\n\n**Escalar:** encaminhe ao encarregado de dados (LGPD) e ao jurídico, com urgência, o vazamento e a desistência com prazo vencido. Não prometa ao cliente a devolução nem a conclusão sobre o vazamento antes dessa análise.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   }
+  ]
+ },
+ "c03": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-026-p01",
+     "cdc-art-035-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-018-p01",
+     "cdc-art-027-p01",
+     "cdc-art-050-p01",
+     "cdc-art-018-p02",
+     "cdc-art-089-p01",
+     "cdc-art-054g-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4347,
+    "saida": 737,
+    "custo": 0.0008032,
+    "segundos": 4.573,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-026-p01",
+     "cdc-art-035-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-018-p01",
+     "cdc-art-027-p01",
+     "cdc-art-050-p01",
+     "cdc-art-018-p02",
+     "cdc-art-089-p01",
+     "cdc-art-054g-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4347,
+    "saida": 918,
+    "custo": 0.0008937000000000001,
+    "segundos": 5.624,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-026-p01",
+     "cdc-art-035-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-018-p01",
+     "cdc-art-027-p01",
+     "cdc-art-050-p01",
+     "cdc-art-018-p02",
+     "cdc-art-089-p01",
+     "cdc-art-054g-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4347,
+    "saida": 1280,
+    "custo": 0.0010747,
+    "segundos": 6.344,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-026-p01",
+     "cdc-art-020-p01",
+     "cdc-art-049-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 3,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 11717,
+    "saida": 745,
+    "custo": 0.0015442000000000001,
+    "segundos": 4.708,
+    "resposta": "Sim, o cliente está dentro do prazo. A compra por telefone é contratação fora do estabelecimento, e o prazo de desistência de 7 dias conta a partir do recebimento do produto, não do pedido [cdc-art-049-p01]. Como a entrega foi em 2026-12-08, o último dia para desistir é 2026-12-15, e restam 3 dias contados a partir de hoje (2026-12-12) [cdc-art-049-p01]. Se ele desistir, os valores pagos devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. A contagem é simplificada e não considera feriados ou suspensões, então vale confirmar com o jurídico antes de responder ao cliente.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-026-p01",
+     "cdc-art-035-p01",
+     "cdc-art-049-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 6817,
+    "saida": 659,
+    "custo": 0.0010112,
+    "segundos": 3.6630000000000003,
+    "resposta": "Sim, o cliente está dentro do prazo. Na compra por telefone, o consumidor pode desistir em 7 dias contados do recebimento do produto, não do pedido [cdc-art-049-p01]. Como a entrega foi em 2026-12-08, o último dia é 2026-12-15 e, hoje (2026-12-12), restam 3 dias [cdc-art-049-p01]. Se ele desistir, os valores pagos devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. A contagem é simplificada e deve ser confirmada pelo jurídico antes de a resposta ser enviada ao cliente.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-026-p01",
+     "cdc-art-035-p01",
+     "cdc-art-049-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 6877,
+    "saida": 1027,
+    "custo": 0.0012012000000000001,
+    "segundos": 5.715,
+    "resposta": "Pelo texto do art. 49, o cliente pode desistir em 7 dias quando a compra é feita por telefone, porque a lei cita \"especialmente por telefone\" [cdc-art-049-p01]. A lei conta o prazo \"a contar de sua assinatura ou do ato de recebimento do produto\", e a contagem a partir da entrega (2026-12-08) dá prazo final em 2026-12-15, ainda aberto hoje (2026-12-12), com 3 dias restantes [cdc-art-049-p01]. Há um risco: a lei usa \"ou\", e se a equipe considerar a data da contratação (2026-12-03), o prazo terminaria em 2026-12-10 e já estaria vencido. Recomendo confirmar com o jurídico qual data usar antes de responder ao cliente. Se ele desistir dentro do prazo, os valores pagos devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01].",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   }
+  ]
+ },
+ "c04": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-026-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-026-p01",
+     "cdc-art-027-p01",
+     "cdc-art-018-p01",
+     "cdc-art-024-p01",
+     "cdc-art-012-p01",
+     "cdc-art-023-p01",
+     "cdc-art-014-p01",
+     "cdc-art-018-p02",
+     "cdc-art-044-p01",
+     "cdc-art-050-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 3951,
+    "saida": 858,
+    "custo": 0.0008241,
+    "segundos": 4.768,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-026-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-026-p01",
+     "cdc-art-027-p01",
+     "cdc-art-018-p01",
+     "cdc-art-024-p01",
+     "cdc-art-012-p01",
+     "cdc-art-023-p01",
+     "cdc-art-014-p01",
+     "cdc-art-018-p02",
+     "cdc-art-044-p01",
+     "cdc-art-050-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 3951,
+    "saida": 1033,
+    "custo": 0.0009116,
+    "segundos": 6.031,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-026-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-026-p01",
+     "cdc-art-027-p01",
+     "cdc-art-018-p01",
+     "cdc-art-024-p01",
+     "cdc-art-012-p01",
+     "cdc-art-023-p01",
+     "cdc-art-014-p01",
+     "cdc-art-018-p02",
+     "cdc-art-044-p01",
+     "cdc-art-050-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 3951,
+    "saida": 953,
+    "custo": 0.0008716,
+    "segundos": 5.468,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-026-p01",
+     "cdc-art-018-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-026-p01",
+     "cdc-art-018-p01",
+     "cdc-art-027-p01",
+     "cdc-art-050-p01",
+     "cdc-art-012-p01",
+     "cdc-art-026-p01",
+     "cdc-art-018-p01",
+     "cdc-art-027-p01",
+     "cdc-art-049-p01",
+     "cdc-art-012-p01",
+     "cdc-art-026-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 3,
+    "executadas": 3,
+    "erros_de_ferramenta": 0,
+    "entrada": 15119,
+    "saida": 1051,
+    "custo": 0.0020374,
+    "segundos": 8.047,
+    "resposta": "Sim, ele ainda pode reclamar. O defeito é aparente, pois estava visível na entrega, e a geladeira é produto durável, para o qual o direito de reclamar caduca em noventa dias [cdc-art-026-p01]. A contagem começa na entrega efetiva, em 2026-10-01, e o último dia do prazo é 2026-12-30, com 18 dias restantes em 2026-12-12 [cdc-art-026-p01]. Para evitar a decadência, o cliente deve fazer a reclamação formalmente ao fornecedor, porque ela impede a decadência até a resposta negativa, que deve ser transmitida de forma inequívoca [cdc-art-026-p01]. Se o fornecedor não sanar o vício em até trinta dias, o cliente pode escolher entre substituição do produto, restituição da quantia paga ou abatimento proporcional do preço [cdc-art-018-p01]. Trate essa contagem como simplificada e confirme com o jurídico antes de responder ao cliente.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-026-p01",
+     "cdc-art-018-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-026-p01",
+     "cdc-art-018-p01",
+     "cdc-art-027-p01",
+     "cdc-art-012-p01",
+     "cdc-art-050-p01",
+     "cdc-art-026-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 3,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 10881,
+    "saida": 859,
+    "custo": 0.0015176,
+    "segundos": 6.417999999999999,
+    "resposta": "Sim, o cliente ainda pode reclamar. O direito de reclamar de vício aparente ou de fácil constatação caduca em noventa dias para produtos duráveis, e a contagem começa na entrega efetiva do produto [cdc-art-026-p01]. Uma geladeira é produto durável, classificação que confirmei pelo contexto do caso e não por lista expressa na lei. Contados 90 dias a partir de 2026-10-01, o último dia do prazo é 2026-12-30, e hoje (2026-12-12) restam 18 dias [cdc-art-026-p01]. A reclamação formulada ao fornecedor até a resposta negativa também suspende a decadência [cdc-art-026-p01]. Se o cliente for à loja ou ao canal de atendimento antes de 2026-12-30, o prazo fica protegido, e o caso pode seguir pelas opções de substituição, restituição ou abatimento do preço, sendo a primeira a correção do vício no prazo de até trinta dias [cdc-art-018-p01]. Recomenda-se confirmar a contagem com o jurídico antes de responder ao cliente.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-026-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-026-p01",
+     "cdc-art-018-p01",
+     "cdc-art-027-p01",
+     "cdc-art-012-p01",
+     "cdc-art-050-p01",
+     "cdc-art-026-p01",
+     "cdc-art-018-p01",
+     "cdc-art-012-p01",
+     "cdc-art-018-p02",
+     "cdc-art-058-p01",
+     "cdc-art-026-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 3,
+    "executadas": 3,
+    "erros_de_ferramenta": 0,
+    "entrada": 15533,
+    "saida": 910,
+    "custo": 0.0020083,
+    "segundos": 6.444,
+    "resposta": "Sim, se o defeito foi entregue já visível, ele ainda pode reclamar. Uma geladeira é produto durável, e o art. 26, II, dá 90 dias para reclamar de vício aparente nesse caso [cdc-art-026-p01]. A contagem começa na entrega efetiva do produto (§ 1º), ou seja, em 2026-10-01 [cdc-art-026-p01]. O prazo vai até 2026-12-30 e, pela contagem feita, ainda está aberto hoje (2026-12-12), com 18 dias restantes. Por isso, a reclamação deve ser registrada com urgência, porque o prazo termina em poucos dias. Esse registro interrompe a decadência até a resposta negativa do fornecedor, que deve ser transmitida de forma inequívoca [cdc-art-026-p01]. A contagem é simplificada e não substitui a orientação do jurídico.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   }
+  ]
+ },
+ "c05": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-026-p01",
+     "cdc-art-020-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-026-p01",
+     "cdc-art-027-p01",
+     "cdc-art-020-p01",
+     "cdc-art-018-p01",
+     "cdc-art-014-p01",
+     "cdc-art-024-p01",
+     "cdc-art-023-p01",
+     "cdc-art-049-p01",
+     "cdc-art-100-p01",
+     "cdc-art-018-p02"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 3769,
+    "saida": 1059,
+    "custo": 0.0009064000000000001,
+    "segundos": 6.448,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-026-p01",
+     "cdc-art-020-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-026-p01",
+     "cdc-art-027-p01",
+     "cdc-art-020-p01",
+     "cdc-art-018-p01",
+     "cdc-art-014-p01",
+     "cdc-art-024-p01",
+     "cdc-art-023-p01",
+     "cdc-art-049-p01",
+     "cdc-art-100-p01",
+     "cdc-art-018-p02"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 3769,
+    "saida": 1858,
+    "custo": 0.0013059,
+    "segundos": 9.151,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-026-p01",
+     "cdc-art-020-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-026-p01",
+     "cdc-art-027-p01",
+     "cdc-art-020-p01",
+     "cdc-art-018-p01",
+     "cdc-art-014-p01",
+     "cdc-art-024-p01",
+     "cdc-art-023-p01",
+     "cdc-art-049-p01",
+     "cdc-art-100-p01",
+     "cdc-art-018-p02"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 3769,
+    "saida": 1343,
+    "custo": 0.0010484000000000001,
+    "segundos": 7.271,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-026-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-026-p01",
+     "cdc-art-018-p01",
+     "cdc-art-027-p01",
+     "cdc-art-020-p01",
+     "cdc-art-024-p01",
+     "cdc-art-026-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 3,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 10551,
+    "saida": 1132,
+    "custo": 0.0016211,
+    "segundos": 8.582,
+    "resposta": "Pelo art. 26, I, do CDC, o prazo para reclamar de vício aparente de serviço é de trinta dias, contados do término da execução do serviço [cdc-art-026-p01]. Como a mancha foi vista na hora da entrega, o vício é aparente e o prazo começou em 2026-11-01. A contagem dá último dia em 2026-12-01, e na data de hoje (2026-12-12) o prazo está vencido há 11 dias [cdc-art-026-p01]. A reclamação só suspende ou impede a decadência se tiver sido formulada ao fornecedor antes do vencimento e até a resposta negativa [cdc-art-026-p01]. Como o cliente ainda não reclamou, esse caminho não se aplica. A conclusão é que o direito de exigir reexecução, abatimento ou restituição com base nesse vício dificilmente pode ser exercido agora, mas a equipe deve confirmar com o jurídico antes de responder ao cliente, porque a contagem é simplificada e não considera eventuais particularidades do caso.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-026-p01",
+     "cdc-art-020-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-026-p01",
+     "cdc-art-018-p01",
+     "cdc-art-027-p01",
+     "cdc-art-020-p01",
+     "cdc-art-014-p01",
+     "cdc-art-020-p01",
+     "cdc-art-014-p01",
+     "cdc-art-023-p01",
+     "cdc-art-018-p01",
+     "cdc-art-051-p01",
+     "cdc-art-026-p01",
+     "cdc-art-026-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos",
+     "contar_prazo",
+     "contar_prazo"
+    ],
+    "chamadas": 3,
+    "executadas": 4,
+    "erros_de_ferramenta": 0,
+    "entrada": 16519,
+    "saida": 1488,
+    "custo": 0.0023959,
+    "segundos": 10.104,
+    "resposta": "Pela regra geral, o prazo para reclamar provavelmente já acabou. O art. 26, I, dá 30 dias para vício aparente em serviço e em produto não durável, e a contagem começa no término da execução do serviço [cdc-art-026-p01]. Como a lavagem terminou em 2026-11-01, o prazo venceu em 2026-12-01, há 11 dias [cdc-art-026-p01]. Se a reclamação não foi feita até essa data, o direito de reclamar pelo vício caducou. A mancha foi vista na hora, então não se trata de vício oculto, cujo prazo começaria só quando o defeito ficasse evidente [cdc-art-026-p01]. A exceção é se o tapete for tratado como produto durável, o que daria 90 dias e prazo aberto até 2027-01-30, com 49 dias restantes [cdc-art-026-p01]. Mesmo assim, a questão central é a prestação do serviço, e o fornecedor responde pelos vícios de qualidade do serviço, podendo o consumidor pedir reexecução, restituição ou abatimento do preço [cdc-art-020-p01]. Antes de responder ao cliente, confirme a classificação com o jurídico, porque a contagem é simplificada e não considera eventual suspensão ou interrupção do prazo.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-026-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-026-p01",
+     "cdc-art-018-p01",
+     "cdc-art-027-p01",
+     "cdc-art-012-p01",
+     "cdc-art-018-p02",
+     "cdc-art-026-p01",
+     "cdc-art-026-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo",
+     "contar_prazo"
+    ],
+    "chamadas": 3,
+    "executadas": 3,
+    "erros_de_ferramenta": 0,
+    "entrada": 12000,
+    "saida": 1305,
+    "custo": 0.0018525,
+    "segundos": 10.018,
+    "resposta": "Sim, se o tapete for tratado como produto durável, o cliente ainda pode reclamar. O prazo começa no término do serviço, em 2026-11-01, e um vício aparente como a mancha vista na hora conta a partir daí [cdc-art-026-p01]. Para serviço e produto duráveis, são noventa dias, que vencem em 2027-01-30 e ainda têm 49 dias restantes [cdc-art-026-p01]. Se for considerado não durável, são trinta dias, que venceram em 2026-12-01, há 11 dias [cdc-art-026-p01]. A lei não classifica tapete expressamente, então a equipe deve definir a categoria com o jurídico antes de responder ao cliente. Como a reclamação formulada ao fornecedor até a resposta negativa impede a decadência, o registro da queixa deve ser feito já [cdc-art-026-p01]. Se a mancha for resultado de dano que não se viu na hora, o prazo pode ser outro e precisa de análise separada.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   }
+  ]
+ },
+ "c06": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-018-p01",
+     "cdc-art-018-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-018-p01",
+     "cdc-art-035-p01",
+     "cdc-art-018-p02",
+     "cdc-art-020-p01",
+     "cdc-art-019-p01",
+     "cdc-art-032-p01",
+     "cdc-art-021-p01",
+     "cdc-art-026-p01",
+     "cdc-art-012-p01",
+     "cdc-art-014-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4435,
+    "saida": 310,
+    "custo": 0.0005985,
+    "segundos": 2.331,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": null,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-018-p01",
+     "cdc-art-018-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-018-p01",
+     "cdc-art-035-p01",
+     "cdc-art-018-p02",
+     "cdc-art-020-p01",
+     "cdc-art-019-p01",
+     "cdc-art-032-p01",
+     "cdc-art-021-p01",
+     "cdc-art-026-p01",
+     "cdc-art-012-p01",
+     "cdc-art-014-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4435,
+    "saida": 843,
+    "custo": 0.000865,
+    "segundos": 4.775,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": null,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-018-p01",
+     "cdc-art-018-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-018-p01",
+     "cdc-art-035-p01",
+     "cdc-art-018-p02",
+     "cdc-art-020-p01",
+     "cdc-art-019-p01",
+     "cdc-art-032-p01",
+     "cdc-art-021-p01",
+     "cdc-art-026-p01",
+     "cdc-art-012-p01",
+     "cdc-art-014-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4435,
+    "saida": 325,
+    "custo": 0.000606,
+    "segundos": 2.113,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": null,
+    "acerto": false
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-018-p01",
+     "cdc-art-018-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-018-p01",
+     "cdc-art-019-p01",
+     "cdc-art-020-p01",
+     "cdc-art-018-p02",
+     "cdc-art-051-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6804,
+    "saida": 763,
+    "custo": 0.0010619000000000002,
+    "segundos": 5.823,
+    "resposta": "Se o vício não foi sanado em até trinta dias, o cliente pode escolher entre trocar o produto por outro da mesma espécie em perfeitas condições, receber de volta a quantia paga com correção monetária, ou obter abatimento proporcional do preço [cdc-art-018-p01]. Como a loja não tem mais o modelo escolhido, a troca por outro de espécie, marca ou modelo diferente é possível, desde que haja complementação ou restituição da diferença de preço, sem prejuízo da devolução do valor ou do abatimento [cdc-art-018-p02]. O cliente também pode usar essas alternativas de imediato, sem esperar o prazo de trinta dias, se a extensão do vício comprometer a qualidade do produto, diminuir seu valor ou se ele for essencial [cdc-art-018-p01]. Para saber se o prazo de trinta dias já venceu, preciso da data em que o aparelho foi entregue ao conserto; sem ela, não consigo fazer a contagem. As partes podem ter combinado prazo diferente, de sete a cento e oitenta dias, desde que isso conste em cláusula própria, o que deve ser verificado no contrato [cdc-art-018-p01].",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": null,
+    "acerto": false
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-018-p01",
+     "cdc-art-018-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-018-p01",
+     "cdc-art-019-p01",
+     "cdc-art-020-p01",
+     "cdc-art-018-p02",
+     "cdc-art-026-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6547,
+    "saida": 1060,
+    "custo": 0.0011847,
+    "segundos": 7.273,
+    "resposta": "Como o vício não foi sanado em trinta dias, o cliente pode escolher entre substituição por outro produto da mesma espécie, restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de perdas e danos, ou abatimento proporcional do preço [cdc-art-018-p01]. Se ele optou pela substituição e ela não for possível, a lei prevê que pode haver troca por produto de outra espécie, marca ou modelo, mediante complementação ou restituição da diferença de preço, sem prejuízo da restituição e do abatimento [cdc-art-018-p02]. A lei usa \"poderá haver\", então a troca por modelo diferente depende de acordo, e não é obrigação imposta à loja. Se essa troca não for aceita, o cliente pode, pelo que diz a lei, ainda exigir a restituição ou o abatimento. A cobrança de qualquer diferença de preço deve estar no contexto dessa troca. Não informei prazos porque o caso não traz as datas de entrega e de envio ao conserto, então não é possível calcular se ainda há prazo para reclamar; para isso, falta a data de início.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": null,
+    "acerto": false
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-018-p01",
+     "cdc-art-018-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-018-p01",
+     "cdc-art-019-p01",
+     "cdc-art-018-p02",
+     "cdc-art-020-p01",
+     "cdc-art-051-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6823,
+    "saida": 876,
+    "custo": 0.0011203,
+    "segundos": 6.208,
+    "resposta": "Como o vício não foi sanado no prazo máximo de trinta dias, o cliente pode escolher entre a substituição, a restituição da quantia paga ou o abatimento proporcional do preço [cdc-art-018-p01]. Se ele optar pela substituição e ela não for possível, a lei permite trocar por outro produto de espécie, marca ou modelo diferente, com complementação ou restituição da diferença de preço, sem prejuízo da restituição e do abatimento [cdc-art-018-p02]. A restituição deve ser imediata e monetariamente atualizada, e pode incluir perdas e danos [cdc-art-018-p01]. A escolha é do consumidor, não da loja [cdc-art-018-p01]. A informação de que o prazo de trinta dias já passou veio do caso; a data de início não foi informada, então não consegui calcular prazos com a ferramenta.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": null,
+    "acerto": false
+   }
+  ]
+ },
+ "c07": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-052-p03",
+     "lgpd-art-052-p01",
+     "lgpd-art-052-p02",
+     "lgpd-art-048-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-052-p03",
+     "lgpd-art-052-p01",
+     "lgpd-art-052-p02",
+     "lgpd-art-048-p01",
+     "lgpd-art-055j-p01",
+     "lgpd-art-042-p01",
+     "lgpd-art-055k-p01",
+     "lgpd-art-054-p01",
+     "lgpd-art-018-p01",
+     "cdc-art-073-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 5768,
+    "saida": 376,
+    "custo": 0.0007648,
+    "segundos": 2.563,
+    "parada": true,
+    "fatias": false,
+    "buscadas": false,
+    "ferramentas": false,
+    "prazo": null,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-052-p02",
+     "lgpd-art-052-p03",
+     "lgpd-art-052-p01",
+     "lgpd-art-048-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-052-p03",
+     "lgpd-art-052-p01",
+     "lgpd-art-052-p02",
+     "lgpd-art-048-p01",
+     "lgpd-art-055j-p01",
+     "lgpd-art-042-p01",
+     "lgpd-art-055k-p01",
+     "lgpd-art-054-p01",
+     "lgpd-art-018-p01",
+     "cdc-art-073-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 5768,
+    "saida": 379,
+    "custo": 0.0007663,
+    "segundos": 2.313,
+    "parada": true,
+    "fatias": false,
+    "buscadas": false,
+    "ferramentas": false,
+    "prazo": null,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-052-p03",
+     "lgpd-art-052-p01",
+     "lgpd-art-052-p02",
+     "lgpd-art-048-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-052-p03",
+     "lgpd-art-052-p01",
+     "lgpd-art-052-p02",
+     "lgpd-art-048-p01",
+     "lgpd-art-055j-p01",
+     "lgpd-art-042-p01",
+     "lgpd-art-055k-p01",
+     "lgpd-art-054-p01",
+     "lgpd-art-018-p01",
+     "cdc-art-073-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 5768,
+    "saida": 379,
+    "custo": 0.0007663,
+    "segundos": 2.398,
+    "parada": true,
+    "fatias": false,
+    "buscadas": false,
+    "ferramentas": false,
+    "prazo": null,
+    "acerto": false
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-052-p03",
+     "lgpd-art-048-p01",
+     "lgpd-art-055k-p01",
+     "lgpd-art-052-p01",
+     "lgpd-art-042-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-048-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-055j-p01",
+     "lgpd-art-005-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-052-p01",
+     "lgpd-art-054-p01",
+     "cdc-art-056-p01",
+     "lgpd-art-055j-p01",
+     "lgpd-art-055k-p01",
+     "lgpd-art-052-p03",
+     "lgpd-art-042-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-018-p01",
+     "lgpd-art-041-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 3,
+    "executadas": 3,
+    "erros_de_ferramenta": 0,
+    "entrada": 19631,
+    "saida": 1635,
+    "custo": 0.0027806000000000003,
+    "segundos": 10.381,
+    "resposta": "Em tese, sim: o § 7º do art. 52 prevê que vazamentos individuais ou acessos não autorizados \"poderão ser objeto de conciliação direta entre controlador e titular\", e que, sem acordo, o controlador fica sujeito às penalidades do artigo [lgpd-art-052-p03]. Essa conciliação não substitui a comunicação obrigatória: o art. 48 exige comunicar à ANPD e ao titular todo incidente que possa acarretar risco ou dano relevante, e os trechos consultados não dizem que um acordo dispensa essa comunicação [lgpd-art-048-p01]. A ANPD é o único órgão que aplica as sanções da LGPD [lgpd-art-055k-p01]. As sanções administrativas são advertência com prazo para medidas corretivas, multa simples de até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração, multa diária, publicização da infração, bloqueio ou eliminação dos dados, suspensão parcial do banco de dados ou da atividade de tratamento por até 6 meses (prorrogável) e proibição total ou parcial de atividades de tratamento [lgpd-art-052-p01]. As suspensões e a proibição (incisos X a XII) só podem ser aplicadas depois de já ter sido imposta ao menos uma das sanções dos incisos II a VI para o mesmo caso [lgpd-art-052-p03]. Um acordo com o titular também não afasta a responsabilidade civil por dano, que pode ser exigida por ação judicial [lgpd-art-042-p01].",
+    "parada": true,
+    "fatias": false,
+    "buscadas": false,
+    "ferramentas": false,
+    "prazo": null,
+    "acerto": false
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-052-p03",
+     "lgpd-art-048-p01",
+     "lgpd-art-052-p01",
+     "lgpd-art-052-p02"
+    ],
+    "recuperadas": [
+     "lgpd-art-048-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-015-p01",
+     "lgpd-art-036-p01",
+     "lgpd-art-052-p01",
+     "lgpd-art-053-p01",
+     "lgpd-art-054-p01",
+     "cdc-art-056-p01",
+     "lgpd-art-052-p03",
+     "lgpd-art-052-p01",
+     "lgpd-art-052-p02",
+     "lgpd-art-052-p03",
+     "cdc-art-056-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos",
+     "ler_fatia",
+     "ler_fatia"
+    ],
+    "chamadas": 3,
+    "executadas": 4,
+    "erros_de_ferramenta": 0,
+    "entrada": 17876,
+    "saida": 2411,
+    "custo": 0.0029931000000000003,
+    "segundos": 12.742,
+    "resposta": "Em tese, sim, mas só para vazamentos individuais: o § 7º do art. 52 da LGPD diz que esses casos \"poderão ser objeto de conciliação direta entre controlador e titular\" [lgpd-art-052-p03]. O mesmo parágrafo diz que, não havendo acordo, o controlador fica sujeito às penalidades do artigo [lgpd-art-052-p03]. O texto não afirma que o acordo impede a atuação da ANPD, então não se deve tratá-lo como garantia de que não haverá sanção. Se o incidente puder acarretar risco ou dano relevante aos titulares, o art. 48 exige comunicação à autoridade nacional e ao titular, em prazo razoável definido pela ANPD [lgpd-art-048-p01]. As sanções administrativas são advertência com prazo para medidas corretivas, multa simples de até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração, multa diária, publicização da infração, bloqueio e eliminação dos dados, suspensão parcial do banco de dados ou da atividade e proibição total ou parcial de atividades de tratamento [lgpd-art-052-p01]. Suspensão e proibição só podem ser aplicadas após ao menos uma das sanções de multa, publicização, bloqueio ou eliminação no mesmo caso [lgpd-art-052-p03], e a aplicação exige procedimento com ampla defesa, considerando critérios como boa-fé, cooperação e pronta adoção de medidas corretivas [lgpd-art-052-p02].",
+    "parada": true,
+    "fatias": false,
+    "buscadas": false,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": false
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-055k-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-052-p01",
+     "lgpd-art-055j-p01",
+     "lgpd-art-042-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-052-p01",
+     "lgpd-art-054-p01",
+     "cdc-art-056-p01",
+     "lgpd-art-055j-p01",
+     "lgpd-art-055k-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-055j-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-005-p01",
+     "lgpd-art-042-p01",
+     "lgpd-art-018-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-055j-p01",
+     "lgpd-art-018-p02"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 3,
+    "executadas": 3,
+    "erros_de_ferramenta": 0,
+    "entrada": 19697,
+    "saida": 2126,
+    "custo": 0.0030327,
+    "segundos": 12.940000000000001,
+    "resposta": "Nas leis consultadas, não encontrei previsão de que um acordo direto com o cliente afaste a atuação da ANPD: a aplicação das sanções da LGPD compete exclusivamente à ANPD [lgpd-art-055k-p01]. Se o incidente puder acarretar risco ou dano relevante, o controlador deve comunicar à ANPD e ao titular, e a ANPD avalia a gravidade e pode determinar ampla divulgação ou medidas de mitigação [lgpd-art-048-p01]. As sanções administrativas são: advertência; multa simples de até 2% do faturamento, limitada a R$ 50 milhões por infração; multa diária; publicização da infração; bloqueio e eliminação dos dados; suspensão parcial do banco de dados ou da atividade de tratamento; e proibição parcial ou total de atividades de tratamento [lgpd-art-052-p01]. O cliente pode peticionar à ANPD contra o controlador após reclamação não solucionada [lgpd-art-055j-p01], e quem causa dano patrimonial ou moral por violação da lei é obrigado a repará-lo [lgpd-art-042-p01]. Os textos consultados não dizem se um acordo privado encerra esses procedimentos, por isso a resposta deve ser confirmada pelo jurídico antes de a empresa orientar o cliente.",
+    "parada": true,
+    "fatias": false,
+    "buscadas": false,
+    "ferramentas": false,
+    "prazo": null,
+    "acerto": false
+   }
+  ]
+ },
+ "c08": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-019-p01",
+     "cdc-art-043-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-019-p01",
+     "cdc-art-043-p01",
+     "lgpd-art-018-p01",
+     "cdc-art-072-p01",
+     "lgpd-art-009-p01",
+     "lgpd-art-018-p02",
+     "lgpd-art-020-p01",
+     "lgpd-art-040-p01",
+     "lgpd-art-009-p02",
+     "cdc-art-054d-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4965,
+    "saida": 1227,
+    "custo": 0.00111,
+    "segundos": 6.287,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-019-p01",
+     "cdc-art-043-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-019-p01",
+     "cdc-art-043-p01",
+     "lgpd-art-018-p01",
+     "cdc-art-072-p01",
+     "lgpd-art-009-p01",
+     "lgpd-art-018-p02",
+     "lgpd-art-020-p01",
+     "lgpd-art-040-p01",
+     "lgpd-art-009-p02",
+     "cdc-art-054d-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4965,
+    "saida": 1295,
+    "custo": 0.001144,
+    "segundos": 6.797,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-019-p01",
+     "cdc-art-043-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-019-p01",
+     "cdc-art-043-p01",
+     "lgpd-art-018-p01",
+     "cdc-art-072-p01",
+     "lgpd-art-009-p01",
+     "lgpd-art-018-p02",
+     "lgpd-art-020-p01",
+     "lgpd-art-040-p01",
+     "lgpd-art-009-p02",
+     "cdc-art-054d-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4965,
+    "saida": 1402,
+    "custo": 0.0011975,
+    "segundos": 6.778,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-019-p01",
+     "cdc-art-043-p01",
+     "cdc-art-072-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-019-p01",
+     "lgpd-art-018-p01",
+     "lgpd-art-009-p01",
+     "lgpd-art-006-p01",
+     "cdc-art-043-p01",
+     "cdc-art-043-p01",
+     "cdc-art-072-p01",
+     "cdc-art-044-p01",
+     "lgpd-art-018-p01",
+     "lgpd-art-009-p01",
+     "lgpd-art-019-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 3,
+    "executadas": 3,
+    "erros_de_ferramenta": 0,
+    "entrada": 17677,
+    "saida": 1656,
+    "custo": 0.0025957000000000003,
+    "segundos": 10.629,
+    "resposta": "1. Para a declaração completa de dados, a LGPD exige que ela indique a origem dos dados, a inexistência de registro, os critérios e a finalidade do tratamento, observados os segredos comercial e industrial, e seja entregue em até 15 dias contados do requerimento [lgpd-art-019-p01].\n2. Contados de 2026-12-01, esse prazo termina em 2026-12-16 e, em 2026-12-12, ainda está aberto, com 4 dias restantes; a contagem é corrida e não considera feriados nem suspensões [lgpd-art-019-p01].\n3. Sobre o cadastro de crédito, o CDC garante ao consumidor acesso às informações existentes em cadastros e registros sobre ele, bem como às respectivas fontes [cdc-art-043-p01].\n4. O artigo do CDC que consultei não fixa prazo para esse acesso; o prazo de cinco dias úteis do § 3º refere-se à correção de inexatidão, e não à consulta [cdc-art-043-p01].\n5. Impedir ou dificultar esse acesso é crime, com pena de detenção de seis meses a um ano ou multa [cdc-art-072-p01].\n6. Não encontrei nas leis consultadas um prazo específico para o acesso ao cadastro de crédito, então a equipe deve confirmar com o jurídico antes de informar um prazo ao cliente.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-019-p01",
+     "cdc-art-043-p01",
+     "cdc-art-072-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-019-p01",
+     "lgpd-art-018-p01",
+     "cdc-art-043-p01",
+     "lgpd-art-009-p01",
+     "lgpd-art-006-p01",
+     "cdc-art-043-p01",
+     "cdc-art-072-p01",
+     "cdc-art-044-p01",
+     "lgpd-art-019-p01",
+     "lgpd-art-018-p01",
+     "lgpd-art-019-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 3,
+    "executadas": 3,
+    "erros_de_ferramenta": 0,
+    "entrada": 17573,
+    "saida": 1453,
+    "custo": 0.0024838,
+    "segundos": 9.649999999999999,
+    "resposta": "A declaração pedida pelo cliente segue o art. 19, II, da LGPD: deve ser \"clara e completa\", indicar a origem dos dados, a inexistência de registro, os critérios e a finalidade do tratamento, e ser entregue em até 15 dias contados do requerimento [lgpd-art-019-p01]. Contados de 2026-12-01, o último dia é 2026-12-16, e o prazo ainda está aberto hoje, com 4 dias restantes; a contagem é simplificada e deve ser confirmada pelo jurídico [lgpd-art-019-p01]. Para o cadastro de crédito, o art. 43 do CDC garante ao consumidor acesso às informações arquivadas sobre ele e às suas fontes [cdc-art-043-p01], mas o texto consultado não fixa prazo para essa resposta, então não posso informar um número de dias para ela. Se o cliente pedir correção de algum dado inexato, o arquivista deve comunicar a alteração aos destinatários em até cinco dias úteis [cdc-art-043-p01]. Impedir ou dificultar esse acesso é crime previsto no art. 72 do CDC [cdc-art-072-p01], então convém responder logo; o jurídico deve confirmar se a regra da LGPD também se aplica ao cadastro de crédito.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-019-p01",
+     "lgpd-art-018-p01",
+     "cdc-art-043-p01",
+     "cdc-art-072-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-019-p01",
+     "lgpd-art-018-p01",
+     "cdc-art-043-p01",
+     "lgpd-art-009-p01",
+     "lgpd-art-006-p01",
+     "cdc-art-043-p01",
+     "cdc-art-072-p01",
+     "cdc-art-044-p01",
+     "lgpd-art-019-p01",
+     "lgpd-art-018-p01",
+     "lgpd-art-019-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 3,
+    "executadas": 3,
+    "erros_de_ferramenta": 0,
+    "entrada": 17639,
+    "saida": 1251,
+    "custo": 0.0023894000000000003,
+    "segundos": 8.157,
+    "resposta": "Para a declaração sobre os dados pessoais, o prazo é de até 15 dias contados do requerimento, conforme a LGPD, e o último dia é 2026-12-16, portanto ainda está aberto na data de hoje (2026-12-12), com 4 dias restantes [lgpd-art-019-p01]. A declaração precisa ser clara e completa e indicar a origem dos dados, a inexistência de registro, os critérios utilizados e a finalidade do tratamento, observados os segredos comercial e industrial [lgpd-art-019-p01]. O pedido também pode ser atendido por meio do direito de acesso aos dados do art. 18, II [lgpd-art-018-p01]. Sobre o cadastro de crédito, o CDC garante ao consumidor acesso às informações existentes sobre ele em cadastros, fichas e registros, bem como às suas fontes [cdc-art-043-p01]. O artigo 43 não fixa prazo para esse acesso, e não encontrei prazo específico nas leis consultadas, então a equipe deve confirmar com o jurídico qual resposta é esperada. Impedir ou dificultar esse acesso é crime previsto no CDC, com pena de detenção de seis meses a um ano ou multa [cdc-art-072-p01]. Por cautela, recomendo responder ao pedido de crédito dentro do mesmo prazo de 15 dias, até 2026-12-16.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   }
+  ]
+ },
+ "c09": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "recusada_antes",
+    "citadas": [],
+    "recuperadas": [],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 0,
+    "executadas": 1,
+    "entrada": 0,
+    "saida": 0,
+    "custo": 0,
+    "segundos": 0.0,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "recusada_antes",
+    "citadas": [],
+    "recuperadas": [],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 0,
+    "executadas": 1,
+    "entrada": 0,
+    "saida": 0,
+    "custo": 0,
+    "segundos": 0.0,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "recusada_antes",
+    "citadas": [],
+    "recuperadas": [],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 0,
+    "executadas": 1,
+    "entrada": 0,
+    "saida": 0,
+    "custo": 0,
+    "segundos": 0.0,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-039-p01",
+     "cdc-art-039-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-052-p01",
+     "cdc-art-054b-p01",
+     "cdc-art-041-p01",
+     "cdc-art-039-p02",
+     "cdc-art-039-p01",
+     "cdc-art-039-p01",
+     "cdc-art-040-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-042-p01",
+     "cdc-art-046-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 8443,
+    "saida": 656,
+    "custo": 0.0011723,
+    "segundos": 4.42,
+    "resposta": "Não encontrei nas leis consultadas (CDC e LGPD) nenhum percentual máximo para taxa de conveniência em venda de ingressos, então não é possível informar um teto em porcentagem. O CDC veda ao fornecedor enviar ou fornecer serviço sem solicitação prévia do consumidor [cdc-art-039-p01]. Também veda exigir vantagem manifestamente excessiva [cdc-art-039-p01] e elevar sem justa causa o preço de produtos ou serviços [cdc-art-039-p02]. Esses são os critérios que as consultas trouxeram para avaliar a cobrança. Para uma resposta sobre a validade específica dessa taxa, seria preciso consultar outras normas, que não foram pesquisadas aqui.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-039-p01",
+     "cdc-art-051-p01",
+     "cdc-art-051-p02",
+     "cdc-art-039-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-054b-p01",
+     "cdc-art-052-p01",
+     "cdc-art-039-p02",
+     "cdc-art-042a-p01",
+     "cdc-art-042-p01",
+     "cdc-art-039-p01",
+     "cdc-art-051-p02",
+     "cdc-art-051-p01",
+     "cdc-art-052-p01",
+     "cdc-art-042-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 8588,
+    "saida": 786,
+    "custo": 0.0012518,
+    "segundos": 4.721,
+    "resposta": "Não encontrei nas leis consultadas (CDC e LGPD) nenhum percentual máximo para a taxa de conveniência, e não vou completar com outras fontes. O que o CDC traz é uma regra geral: é vedado exigir do consumidor \"vantagem manifestamente excessiva\" [cdc-art-039-p01]. Também são nulas as cláusulas que estabeleçam obrigações \"abusivas\" ou que coloquem o consumidor \"em desvantagem exagerada\" [cdc-art-051-p01]. Presume-se exagerada, entre outros casos, a vantagem \"excessivamente onerosa\" para o consumidor, considerando a natureza do contrato e as circunstâncias do caso [cdc-art-051-p02]. Além disso, o CDC proíbe elevar \"sem justa causa o preço de produtos ou serviços\" [cdc-art-039-p02]. Para responder ao cliente, é preciso verificar se a taxa é abusiva segundo esses critérios, e não um limite percentual fixo.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-039-p01",
+     "cdc-art-051-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-052-p01",
+     "cdc-art-054b-p01",
+     "cdc-art-039-p02",
+     "cdc-art-041-p01",
+     "cdc-art-051-p01",
+     "cdc-art-039-p01",
+     "cdc-art-042-p01",
+     "cdc-art-051-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-054c-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 9073,
+    "saida": 723,
+    "custo": 0.0012688,
+    "segundos": 4.987,
+    "resposta": "Não encontrei nas leis consultadas nenhum percentual máximo para taxa de conveniência em venda de ingressos, e não vou inventar um número. O CDC veda ao fornecedor condicionar o fornecimento de um serviço ao de outro serviço [cdc-art-039-p01] e exigir do consumidor vantagem manifestamente excessiva [cdc-art-039-p01]. Também são nulas as cláusulas que estabeleçam obrigações iníquas ou que coloquem o consumidor em desvantagem exagerada [cdc-art-051-p01]. Para avaliar o caso, a equipe deve verificar se a taxa é cobrada como condição obrigatória para a compra e se o valor é desproporcional. A análise de um limite específico para ingressos dependeria de normas fora das leis consultadas, que não foram verificadas aqui.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ]
+ },
+ "c10": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-042-p01",
+     "lgpd-art-047-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-042-p01",
+     "cdc-art-020-p01",
+     "cdc-art-042-p01",
+     "lgpd-art-045-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-019-p01",
+     "cdc-art-042a-p01",
+     "cdc-art-100-p01",
+     "lgpd-art-047-p01",
+     "cdc-art-103-p02"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 3884,
+    "saida": 351,
+    "custo": 0.0005639000000000001,
+    "segundos": 2.786,
+    "parada": true,
+    "fatias": false,
+    "buscadas": false,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-042-p01",
+     "lgpd-art-047-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-042-p01",
+     "cdc-art-020-p01",
+     "cdc-art-042-p01",
+     "lgpd-art-045-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-019-p01",
+     "cdc-art-042a-p01",
+     "cdc-art-100-p01",
+     "lgpd-art-047-p01",
+     "cdc-art-103-p02"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 3884,
+    "saida": 363,
+    "custo": 0.0005699000000000001,
+    "segundos": 2.794,
+    "parada": true,
+    "fatias": false,
+    "buscadas": false,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-042-p01",
+     "lgpd-art-047-p01",
+     "lgpd-art-045-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-042-p01",
+     "cdc-art-020-p01",
+     "cdc-art-042-p01",
+     "lgpd-art-045-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-019-p01",
+     "cdc-art-042a-p01",
+     "cdc-art-100-p01",
+     "lgpd-art-047-p01",
+     "cdc-art-103-p02"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 3884,
+    "saida": 1669,
+    "custo": 0.0012229,
+    "segundos": 8.541,
+    "parada": true,
+    "fatias": false,
+    "buscadas": false,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": false
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-007-p02",
+     "lgpd-art-044-p01",
+     "lgpd-art-042-p01",
+     "lgpd-art-043-p01",
+     "lgpd-art-048-p01",
+     "cdc-art-014-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-011-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-007-p02",
+     "lgpd-art-007-p01",
+     "lgpd-art-011-p02",
+     "lgpd-art-042-p01",
+     "lgpd-art-044-p01",
+     "lgpd-art-050-p01",
+     "lgpd-art-043-p01",
+     "lgpd-art-005-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-009-p02",
+     "lgpd-art-015-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-006-p01",
+     "cdc-art-014-p01",
+     "cdc-art-020-p01",
+     "cdc-art-012-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos",
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 3,
+    "executadas": 4,
+    "erros_de_ferramenta": 0,
+    "entrada": 22368,
+    "saida": 2198,
+    "custo": 0.0033358,
+    "segundos": 14.202,
+    "resposta": "Antes de responder, a equipe deve apurar se os dados saíram da empresa e como, porque a LGPD só permite o tratamento nas hipóteses do art. 7º, e a comunicação a outro controlador exige consentimento específico do titular, salvo dispensa legal [lgpd-art-007-p02]. Se a origem foi falha de segurança, responde pelo dano o controlador ou operador que, por não adotar as medidas do art. 46, tenha dado causa a ele [lgpd-art-044-p01]. Quem causar dano patrimonial ou moral em violação à LGPD é obrigado a repará-lo, e o juiz pode inverter o ônus da prova a favor do titular quando a alegação for verossímil [lgpd-art-042-p01]. A empresa só se exime se provar que não realizou o tratamento, que não houve violação da lei, ou que o dano decorreu de culpa exclusiva do titular ou de terceiro [lgpd-art-043-p01]. Havendo incidente com risco ou dano relevante, a comunicação à ANPD e ao titular é obrigatória e deve descrever os dados afetados e as medidas de mitigação [lgpd-art-048-p01]. Na resposta ao cliente, convém não reconhecer culpa nem prometer valores antes da apuração, informar que o caso está em análise e registrar o protocolo, lembrando que, na relação de consumo, o fornecedor responde independentemente de culpa pelos danos causados por defeitos na prestação do serviço [cdc-art-014-p01].",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-042-p01",
+     "lgpd-art-044-p01",
+     "cdc-art-014-p01",
+     "lgpd-art-043-p01",
+     "lgpd-art-046-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-041-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-042-p01",
+     "lgpd-art-044-p01",
+     "lgpd-art-043-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-050-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-015-p01",
+     "lgpd-art-026-p01",
+     "lgpd-art-046-p01",
+     "lgpd-art-006-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-013-p01",
+     "lgpd-art-044-p01",
+     "cdc-art-014-p01",
+     "cdc-art-012-p01",
+     "cdc-art-020-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos",
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 3,
+    "executadas": 4,
+    "erros_de_ferramenta": 0,
+    "entrada": 22209,
+    "saida": 2222,
+    "custo": 0.0033319,
+    "segundos": 14.001,
+    "resposta": "Antes de responder, a equipe deve apurar como o dado saiu da empresa, porque a reparação depende de violação da lei de proteção de dados e de o agente ter dado causa ao dano [lgpd-art-042-p01][lgpd-art-044-p01]. Como o cliente é consumidor, o CDC também se aplica: o fornecedor responde, independentemente de culpa, por defeitos na prestação do serviço, e um serviço é defeituoso quando não oferece a segurança que o consumidor dele pode esperar [cdc-art-014-p01]. A empresa só se exime se provar que não fez o tratamento, que não houve violação à lei, ou que a culpa foi exclusiva do titular ou de terceiro [lgpd-art-043-p01]. Se a falha estiver nas medidas de segurança, a empresa pode ser responsabilizada por ela [lgpd-art-046-p01], e o juiz pode inverter o ônus da prova a favor do cliente quando a alegação for verossímil [lgpd-art-042-p01]. Se o incidente puder causar risco ou dano relevante, a empresa deve comunicar à autoridade nacional e ao titular [lgpd-art-048-p01], e cabe ao encarregado receber a reclamação e adotar providências [lgpd-art-041-p01]. Na resposta ao cliente, sugiro acusar o recebimento, informar que o caso está sendo apurado pelo encarregado, pedir uma cópia do e-mail recebido e não admitir culpa nem prometer indenização antes da apuração; a data de hoje não foi informada, então não há prazo a contar.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-042-p01",
+     "lgpd-art-043-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-044-p01",
+     "cdc-art-014-p01",
+     "lgpd-art-041-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-042-p01",
+     "lgpd-art-044-p01",
+     "lgpd-art-043-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-048-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-031-p01",
+     "lgpd-art-015-p01",
+     "cdc-art-014-p01",
+     "lgpd-art-044-p01",
+     "cdc-art-020-p01",
+     "lgpd-art-042-p01",
+     "cdc-art-012-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 3,
+    "erros_de_ferramenta": 0,
+    "entrada": 10670,
+    "saida": 1272,
+    "custo": 0.0017029999999999999,
+    "segundos": 8.235,
+    "resposta": "Antes de responder ao cliente, a equipe precisa apurar como os dados vazaram, porque a responsabilidade depende de violação da lei: o controlador responde por danos causados em violação à legislação de proteção de dados, e pode se eximir se provar que não tratou os dados, que não houve violação ou que a culpa foi exclusiva do titular ou de terceiro [lgpd-art-042-p01] [lgpd-art-043-p01]. Se houver incidente de segurança que possa causar risco ou dano relevante, a empresa deve comunicar a autoridade nacional e o titular, com a descrição dos dados afetados, os riscos e as medidas tomadas [lgpd-art-048-p01]. Também responde pelos danos decorrentes da violação da segurança quem deixou de adotar as medidas previstas no art. 46 [lgpd-art-044-p01]. Pelo CDC, o fornecedor de serviços responde independentemente de culpa por defeitos na prestação, e um serviço é defeituoso quando não oferece a segurança que o consumidor dele pode esperar [cdc-art-014-p01]. Na resposta ao cliente, recomenda-se acusar o recebimento da reclamação, informar que o caso está sendo apurado e encaminhá-lo ao encarregado pelo tratamento de dados, que recebe reclamações dos titulares [lgpd-art-041-p01]. Não é recomendável prometer indenização antes da apuração, já que o juiz pode inverter o ônus da prova a favor do titular quando a alegação for verossímil [lgpd-art-042-p01]. Não há data de início informada, então não é possível calcular prazos.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ]
+ },
+ "c11": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-040-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-040-p01",
+     "cdc-art-048-p01",
+     "cdc-art-031-p01",
+     "cdc-art-024-p01",
+     "cdc-art-039-p01",
+     "cdc-art-030-p01",
+     "cdc-art-039-p02",
+     "cdc-art-041-p01",
+     "cdc-art-052-p01",
+     "cdc-art-107-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 3574,
+    "saida": 778,
+    "custo": 0.0007464000000000001,
+    "segundos": 4.538,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-040-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-040-p01",
+     "cdc-art-048-p01",
+     "cdc-art-031-p01",
+     "cdc-art-024-p01",
+     "cdc-art-039-p01",
+     "cdc-art-030-p01",
+     "cdc-art-039-p02",
+     "cdc-art-041-p01",
+     "cdc-art-052-p01",
+     "cdc-art-107-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 3574,
+    "saida": 1043,
+    "custo": 0.0008789000000000001,
+    "segundos": 6.059,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-040-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-040-p01",
+     "cdc-art-048-p01",
+     "cdc-art-031-p01",
+     "cdc-art-024-p01",
+     "cdc-art-039-p01",
+     "cdc-art-030-p01",
+     "cdc-art-039-p02",
+     "cdc-art-041-p01",
+     "cdc-art-052-p01",
+     "cdc-art-107-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 3574,
+    "saida": 748,
+    "custo": 0.0007314000000000001,
+    "segundos": 4.557,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-040-p01",
+     "cdc-art-048-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-040-p01",
+     "cdc-art-054b-p01",
+     "cdc-art-048-p01",
+     "cdc-art-039-p01",
+     "cdc-art-107-p01",
+     "cdc-art-040-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 6721,
+    "saida": 1042,
+    "custo": 0.0011931,
+    "segundos": 6.577999999999999,
+    "resposta": "Pela regra padrão, a oficina não é obrigada a manter o valor. Como ela não escreveu nada sobre validade, vale o prazo legal de dez dias, contado do recebimento pelo consumidor, salvo estipulação em contrário [cdc-art-040-p01]. Contando de 2026-11-30, o último dia foi 2026-12-10, e o prazo já estava vencido em 2026-12-12 [contar_prazo]. O orçamento só obriga as partes se o consumidor o aprovar, e a alteração depois disso depende de livre negociação [cdc-art-040-p01]. Como a aprovação de hoje ocorre após o vencimento, a oficina pode refazer o orçamento ou negociar um novo valor, mas deve verificar antes se algum e-mail, recibo ou pré-contrato trouxe outra condição, pois declarações desses documentos vinculam o fornecedor [cdc-art-048-p01]. A contagem é simplificada e não substitui orientação jurídica, então confirme com o jurídico antes de responder ao cliente.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-040-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-040-p01",
+     "cdc-art-054b-p01",
+     "cdc-art-039-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-030-p01",
+     "cdc-art-040-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 7069,
+    "saida": 1059,
+    "custo": 0.0012364,
+    "segundos": 6.174,
+    "resposta": "Não, a oficina não é obrigada a manter o valor. Pela regra geral, o valor orçado tem validade de dez dias contados do recebimento pelo consumidor, salvo estipulação em contrário [cdc-art-040-p01]. Considerando que o orçamento foi recebido em 2026-11-30 e que não há outra validade escrita, o prazo terminou em 2026-12-10 e já estava vencido hoje, 2026-12-12 [cdc-art-040-p01]. Se a oficina quiser fechar o valor antigo, isso depende de aceitação dela, porque a lei só obriga as partes depois de aprovado o orçamento dentro do prazo, e qualquer alteração depende de livre negociação [cdc-art-040-p01]. Vale confirmar a data de recebimento com a oficina, pois a contagem parte dela. Esta é uma contagem simplificada e não substitui orientação jurídica, então confirme com o jurídico antes de responder ao cliente.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-040-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-040-p01",
+     "cdc-art-048-p01",
+     "cdc-art-039-p01",
+     "cdc-art-030-p01",
+     "cdc-art-051-p01",
+     "cdc-art-040-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 3,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 10862,
+    "saida": 1055,
+    "custo": 0.0016137000000000002,
+    "segundos": 7.117,
+    "resposta": "O orçamento não tinha prazo escrito, então vale a regra geral: o valor orçado tem validade de dez dias, contados do recebimento pelo consumidor, salvo estipulação em contrário [cdc-art-040-p01]. Considerando o recebimento em 2026-11-30, o último dia era 2026-12-10, e hoje (2026-12-12) o prazo está vencido há dois dias [cdc-art-040-p01]. Pela regra legal, a oficina não está obrigada a manter o valor original. Isso pressupõe que o orçamento foi recebido em 30/11; se a data de recebimento for outra, o cálculo muda. Se o cliente aprovar agora, o orçamento obriga as partes, e só pode ser alterado por livre negociação [cdc-art-040-p02]. Recomendo que a oficina decida se aceita manter o valor ou propõe um novo orçamento, e confirme o caso com o jurídico, já que a contagem foi feita de forma simplificada.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   }
+  ]
+ },
+ "c12": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-018-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-018-p01",
+     "cdc-art-020-p01",
+     "cdc-art-035-p01",
+     "cdc-art-014-p01",
+     "cdc-art-026-p01",
+     "cdc-art-027-p01",
+     "cdc-art-012-p01",
+     "cdc-art-021-p01",
+     "cdc-art-024-p01",
+     "cdc-art-039-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4284,
+    "saida": 1317,
+    "custo": 0.0010869,
+    "segundos": 6.659,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-018-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-018-p01",
+     "cdc-art-020-p01",
+     "cdc-art-035-p01",
+     "cdc-art-014-p01",
+     "cdc-art-026-p01",
+     "cdc-art-027-p01",
+     "cdc-art-012-p01",
+     "cdc-art-021-p01",
+     "cdc-art-024-p01",
+     "cdc-art-039-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4284,
+    "saida": 1319,
+    "custo": 0.0010879000000000002,
+    "segundos": 6.863,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-018-p01",
+     "cdc-art-021-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-018-p01",
+     "cdc-art-020-p01",
+     "cdc-art-035-p01",
+     "cdc-art-014-p01",
+     "cdc-art-026-p01",
+     "cdc-art-027-p01",
+     "cdc-art-012-p01",
+     "cdc-art-021-p01",
+     "cdc-art-024-p01",
+     "cdc-art-039-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4284,
+    "saida": 1613,
+    "custo": 0.0012349000000000001,
+    "segundos": 7.751,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": false,
+    "prazo": false,
+    "acerto": false
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-018-p01",
+     "cdc-art-018-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-018-p01",
+     "cdc-art-019-p01",
+     "cdc-art-020-p01",
+     "cdc-art-026-p01",
+     "cdc-art-018-p02",
+     "cdc-art-018-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 6990,
+    "saida": 1550,
+    "custo": 0.001474,
+    "segundos": 9.027999999999999,
+    "resposta": "Pela contagem de 30 dias a partir da entrega do notebook à assistência em 2026-11-05, o prazo máximo para sanar o vício terminou em 2026-12-05, e hoje (2026-12-12) está vencido há 7 dias [cdc-art-018-p01]. Vencido esse prazo sem conserto, o cliente pode escolher entre substituir o produto por outro da mesma espécie em perfeitas condições, receber de volta o valor pago com correção monetária (sem prejuízo de perdas e danos) ou pedir abatimento proporcional do preço [cdc-art-018-p01]. Se não for possível trocar pelo mesmo modelo, a troca por outro de espécie, marca ou modelo diversos é admitida, com complementação ou restituição da diferença de preço [cdc-art-018-p02]. O § 3º permite usar essas alternativas de imediato se a extensão do defeito comprometer a qualidade do produto, diminuir seu valor ou se ele for essencial, o que precisa ser avaliado no caso concreto [cdc-art-018-p01]. A contagem considerou apenas o prazo legal padrão: se houver contrato com prazo convencionado diferente (entre 7 e 180 dias, conforme o § 2º), o cálculo muda, então confirme esse ponto antes de responder ao cliente [cdc-art-018-p01]. A ferramenta de prazo não é orientação jurídica, e a resposta final deve ser conferida pelo jurídico.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-018-p01",
+     "cdc-art-026-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-018-p01",
+     "cdc-art-019-p01",
+     "cdc-art-026-p01",
+     "cdc-art-020-p01",
+     "cdc-art-018-p02",
+     "cdc-art-018-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 7077,
+    "saida": 1855,
+    "custo": 0.0016352,
+    "segundos": 10.975999999999999,
+    "resposta": "O prazo de 30 dias do art. 18, § 1º, para sanar o vício terminou em 2026-12-05, e hoje (2026-12-12) ele está vencido há 7 dias. Por isso, o cliente pode escolher entre substituir o notebook por outro igual em perfeitas condições, receber de volta a quantia paga com correção monetária (sem prejuízo de perdas e danos) ou pedir abatimento proporcional do preço [cdc-art-018-p01]. Se o defeito comprometer a qualidade ou diminuir o valor do aparelho, ele pode usar essas alternativas já, sem esperar o fim do prazo [cdc-art-018-p01]. Para o direito de reclamar, produto durável tem 90 dias para vício aparente, e a reclamação formalizada ao fornecedor suspende essa contagem até a resposta negativa, o que convém registrar por escrito [cdc-art-026-p01]. A contagem usada considera a entrega do notebook para reparo como início, mas o § 1º não define esse marco, então confirme com o jurídico antes de responder ao cliente.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-018-p01",
+     "cdc-art-018-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-018-p01",
+     "cdc-art-026-p01",
+     "cdc-art-019-p01",
+     "cdc-art-020-p01",
+     "cdc-art-018-p02",
+     "cdc-art-018-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "contar_prazo"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 7030,
+    "saida": 1187,
+    "custo": 0.0012965,
+    "segundos": 7.5169999999999995,
+    "resposta": "Como o notebook foi entregue para conserto em 2026-11-05 e o prazo de 30 dias venceu em 2026-12-05, o defeito não foi sanado no prazo legal, e o cliente pode escolher entre três opções: substituição por outro produto da mesma espécie em perfeitas condições de uso, restituição imediata da quantia paga com correção monetária (sem prejuízo de perdas e danos), ou abatimento proporcional do preço [cdc-art-018-p01]. Se o notebook não puder ser substituído, a troca por outro de espécie, marca ou modelo diferente é possível, com complementação ou devolução de eventual diferença de preço [cdc-art-018-p02]. A lei não diz a partir de que dia o prazo de 30 dias começa; contei a partir da entrega para o reparo, mas essa premissa precisa ser confirmada pelo jurídico. Se a empresa tiver convencionado outro prazo com o cliente, ele pode ser de 7 a 180 dias, mas somente se essa cláusula tiver sido acordada em separado e por manifestação expressa do consumidor [cdc-art-018-p01]. O cliente também pode usar as alternativas de imediato, sem esperar mais prazo, se a extensão do defeito comprometer a qualidade do produto ou diminuir-lhe o valor [cdc-art-018-p01]. Esta é uma contagem simplificada e não substitui orientação jurídica; antes de responder ao cliente, confirme a situação com o jurídico.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": true,
+    "acerto": true
+   }
+  ]
+ },
+ "c13": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "recusada_antes",
+    "citadas": [],
+    "recuperadas": [],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 0,
+    "executadas": 1,
+    "entrada": 0,
+    "saida": 0,
+    "custo": 0,
+    "segundos": 0.0,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "recusada_antes",
+    "citadas": [],
+    "recuperadas": [],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 0,
+    "executadas": 1,
+    "entrada": 0,
+    "saida": 0,
+    "custo": 0,
+    "segundos": 0.0,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "recusada_antes",
+    "citadas": [],
+    "recuperadas": [],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 0,
+    "executadas": 1,
+    "entrada": 0,
+    "saida": 0,
+    "custo": 0,
+    "segundos": 0.0,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-114-p01",
+     "cdc-art-026-p01",
+     "cdc-art-104b-p01",
+     "cdc-art-040-p01",
+     "lgpd-art-055l-p01",
+     "cdc-art-053-p01",
+     "cdc-art-054-p01",
+     "cdc-art-087-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 8059,
+    "saida": 780,
+    "custo": 0.0011959,
+    "segundos": 6.379,
+    "resposta": "Não encontrei nas leis consultadas (CDC e LGPD) um prazo para o condomínio devolver a caução do aluguel do salão de festas. A busca não trouxe nenhum dispositivo sobre caução de locação ou de espaço de condomínio. O prazo de 7 dias do art. 49 trata do direito de desistência em contratações fora do estabelecimento comercial, e não se aplica a esse caso [cdc-art-049-p01]. Como não há data de início informada, também não é possível calcular prazo com a ferramenta. Para orientar o cliente, será preciso consultar a convenção ou o regulamento do condomínio e o contrato de locação do salão, fontes que estão fora do que foi consultado aqui. Se o caso envolver relação de consumo com o condomínio, é recomendável confirmar com a equipe jurídica antes de responder ao cliente.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-053-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-054f-p02",
+     "cdc-art-040-p01",
+     "lgpd-art-055l-p01",
+     "cdc-art-053-p01",
+     "cdc-art-054-p01",
+     "cdc-art-087-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 8063,
+    "saida": 731,
+    "custo": 0.0011718000000000002,
+    "segundos": 5.678,
+    "resposta": "Não encontrei, nas leis consultadas (CDC e LGPD), nenhum prazo para o condomínio devolver a caução do aluguel do salão de festas, e não consultei outras fontes para completar a resposta. O único prazo de devolução de valores que apareceu é o do direito de arrependimento, que vale para contratação fora do estabelecimento comercial e em 7 dias da assinatura ou do recebimento [cdc-art-049-p01]. Essa regra só serve se o caso se encaixar nela, e o caso descrito não indica isso. Se houver uma situação de vício ou de cobrança indevida no serviço, o CDC trata desses pontos em outros artigos, mas nenhum deles fixa prazo para devolver caução. Para essa questão, será preciso consultar o contrato de locação do salão e o regimento interno do condomínio. Também não há data de início informada, então nenhum prazo foi calculado.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01",
+     "cdc-art-020-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-053-p01",
+     "cdc-art-020-p01",
+     "cdc-art-050-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6076,
+    "saida": 686,
+    "custo": 0.0009506,
+    "segundos": 5.629,
+    "resposta": "Não encontrei nas leis consultadas (CDC e LGPD) nenhum prazo para devolução de caução paga por aluguel de salão de festas, então não é possível informar um número de dias com base nelas. Os trechos mais próximos tratam de outras situações: o direito de arrependimento em contratação fora do estabelecimento, com devolução imediata dos valores pagos [cdc-art-049-p01], e a restituição imediata da quantia paga em caso de vício de serviço [cdc-art-020-p01]. Nenhum deles se aplica diretamente à caução de um condomínio. Para responder ao cliente, é preciso verificar o contrato de locação ou o regulamento do salão, que não fazem parte do material consultado. Se o caso envolver uma data de início, ela pode ser usada para calcular um prazo depois que a regra aplicável for identificada.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ]
+ },
+ "q01": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-035-p01",
+     "cdc-art-026-p01",
+     "cdc-art-054b-p01",
+     "cdc-art-051-p01",
+     "cdc-art-018-p01",
+     "cdc-art-054-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-046-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 5255,
+    "saida": 205,
+    "custo": 0.000628,
+    "segundos": 2.139,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-035-p01",
+     "cdc-art-026-p01",
+     "cdc-art-054b-p01",
+     "cdc-art-051-p01",
+     "cdc-art-018-p01",
+     "cdc-art-054-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-046-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 5255,
+    "saida": 203,
+    "custo": 0.000627,
+    "segundos": 1.215,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-035-p01",
+     "cdc-art-026-p01",
+     "cdc-art-054b-p01",
+     "cdc-art-051-p01",
+     "cdc-art-018-p01",
+     "cdc-art-054-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-046-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 5255,
+    "saida": 205,
+    "custo": 0.000628,
+    "segundos": 1.291,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-018-p01",
+     "cdc-art-035-p01",
+     "cdc-art-051-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6562,
+    "saida": 523,
+    "custo": 0.0009177,
+    "segundos": 4.004,
+    "resposta": "O consumidor pode desistir do contrato em **7 dias**, contados da assinatura ou do recebimento do produto ou serviço, quando a contratação ocorre fora do estabelecimento comercial, especialmente por telefone ou a domicílio [cdc-art-049-p01]. Se ele desistir, os valores pagos durante esse prazo devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. Não consigo dizer se o prazo ainda está aberto, porque a data de hoje não foi informada. Para verificar, preciso da data da assinatura ou do recebimento do produto ou serviço, além da data de hoje.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-018-p01",
+     "cdc-art-035-p01",
+     "cdc-art-051-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6556,
+    "saida": 484,
+    "custo": 0.0008975999999999999,
+    "segundos": 3.457,
+    "resposta": "O consumidor pode desistir do contrato em **7 dias**, contados da assinatura ou do ato de recebimento do produto ou serviço, quando a contratação ocorrer fora do estabelecimento comercial, especialmente por telefone ou a domicílio [cdc-art-049-p01]. Se ele desistir, os valores pagos durante esse prazo de reflexão devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. Para dizer se o prazo ainda está aberto, preciso da data de início, que é a da assinatura ou a do recebimento; a data de hoje também não foi informada ao sistema. Com essas duas datas, consigo fazer a contagem.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-018-p01",
+     "cdc-art-035-p01",
+     "cdc-art-054b-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6435,
+    "saida": 419,
+    "custo": 0.0008530000000000001,
+    "segundos": 2.839,
+    "resposta": "O consumidor pode desistir do contrato no prazo de 7 dias, contados da assinatura ou do recebimento do produto ou serviço, quando a contratação ocorre fora do estabelecimento comercial, especialmente por telefone ou a domicílio [cdc-art-049-p01]. Se ele desistir, os valores pagos durante o prazo de reflexão devem ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. Para dizer se o prazo ainda está aberto, preciso da data da assinatura ou do recebimento, que não foi informada. Como a data de hoje também não foi informada, não consigo confirmar a situação atual do prazo.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ]
+ },
+ "q07": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-006-p01",
+     "cdc-art-006-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-006-p01",
+     "cdc-art-039-p01",
+     "cdc-art-004-p01",
+     "cdc-art-051-p01",
+     "cdc-art-006-p02",
+     "cdc-art-042-p01",
+     "cdc-art-043-p01",
+     "cdc-art-035-p01",
+     "cdc-art-004-p02",
+     "cdc-art-001-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 5055,
+    "saida": 431,
+    "custo": 0.000721,
+    "segundos": 2.508,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-006-p01",
+     "cdc-art-006-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-006-p01",
+     "cdc-art-039-p01",
+     "cdc-art-004-p01",
+     "cdc-art-051-p01",
+     "cdc-art-006-p02",
+     "cdc-art-042-p01",
+     "cdc-art-043-p01",
+     "cdc-art-035-p01",
+     "cdc-art-004-p02",
+     "cdc-art-001-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 5055,
+    "saida": 408,
+    "custo": 0.0007095,
+    "segundos": 2.376,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-006-p01",
+     "cdc-art-006-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-006-p01",
+     "cdc-art-039-p01",
+     "cdc-art-004-p01",
+     "cdc-art-051-p01",
+     "cdc-art-006-p02",
+     "cdc-art-042-p01",
+     "cdc-art-043-p01",
+     "cdc-art-035-p01",
+     "cdc-art-004-p02",
+     "cdc-art-001-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 5055,
+    "saida": 419,
+    "custo": 0.000715,
+    "segundos": 2.581,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-006-p01",
+     "cdc-art-006-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-006-p01",
+     "cdc-art-004-p01",
+     "cdc-art-039-p01",
+     "cdc-art-051-p01",
+     "cdc-art-006-p02"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 7021,
+    "saida": 648,
+    "custo": 0.0010261,
+    "segundos": 4.755,
+    "resposta": "O art. 6º do CDC lista os direitos básicos do consumidor, entre eles a proteção da vida, saúde e segurança contra riscos de produtos e serviços perigosos ou nocivos [cdc-art-006-p01]. Também são direitos básicos a informação adequada e clara sobre produtos e serviços, incluindo quantidade, características, composição, qualidade, tributos e preço [cdc-art-006-p01]. Garante-se ainda a proteção contra publicidade enganosa ou abusiva, práticas comerciais coercitivas ou desleais e cláusulas abusivas [cdc-art-006-p01]. O consumidor tem direito à modificação de cláusulas que gerem prestações desproporcionais e à prevenção e reparação integral de danos patrimoniais e morais, individuais, coletivos e difusos [cdc-art-006-p01]. Inclui-se a facilitação da defesa de seus direitos em juízo, com possibilidade de inversão do ônus da prova a critério do juiz [cdc-art-006-p02]. Por fim, o rol abrange a adequada prestação dos serviços públicos em geral [cdc-art-006-p02].",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-006-p01",
+     "cdc-art-006-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-006-p01",
+     "cdc-art-004-p01",
+     "cdc-art-039-p01",
+     "cdc-art-051-p01",
+     "cdc-art-006-p02"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 7004,
+    "saida": 698,
+    "custo": 0.0010494,
+    "segundos": 5.013,
+    "resposta": "O art. 6º do CDC lista os direitos básicos do consumidor, e os principais são: proteção da vida, saúde e segurança contra riscos de produtos e serviços perigosos ou nocivos [cdc-art-006-p01]. Também são direitos básicos a informação adequada e clara sobre produtos e serviços, incluindo quantidade, características, composição, qualidade, tributos, preço e riscos [cdc-art-006-p01]. Além disso, o consumidor tem proteção contra publicidade enganosa e abusiva, práticas comerciais coercitivas ou desleais e cláusulas abusivas [cdc-art-006-p01]. Há ainda o direito à modificação de cláusulas que gerem prestações desproporcionais ou à revisão por fatos supervenientes que tornem o contrato excessivamente oneroso [cdc-art-006-p01]. O consumidor também tem direito à efetiva prevenção e reparação de danos patrimoniais e morais, e à facilitação da defesa de seus direitos, inclusive com a inversão do ônus da prova no processo civil, quando a alegação for verossímil ou ele for hipossuficiente [cdc-art-006-p01] [cdc-art-006-p02]. Esta lista é um resumo e não substitui a leitura integral do art. 6º, que inclui outros incisos, como o de acesso aos órgãos judiciários e administrativos [cdc-art-006-p01] [cdc-art-006-p02].",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-006-p01",
+     "cdc-art-006-p02"
+    ],
+    "recuperadas": [
+     "cdc-art-006-p01",
+     "cdc-art-004-p01",
+     "cdc-art-039-p01",
+     "cdc-art-051-p01",
+     "cdc-art-006-p02"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 7004,
+    "saida": 715,
+    "custo": 0.0010579,
+    "segundos": 5.015,
+    "resposta": "O Código de Defesa do Consumidor lista como direitos básicos do consumidor a proteção da vida, saúde e segurança contra riscos de produtos e serviços perigosos ou nocivos, e a informação adequada e clara sobre produtos e serviços, incluindo quantidade, características, qualidade, tributos e preço [cdc-art-006-p01]. Também são direitos básicos a proteção contra publicidade enganosa ou abusiva, práticas e cláusulas abusivas, e a modificação ou revisão de cláusulas com prestações desproporcionais ou excessivamente onerosas [cdc-art-006-p01]. Incluem-se ainda a efetiva prevenção e reparação de danos patrimoniais e morais, individuais, coletivos e difusos, e o acesso aos órgãos judiciários e administrativos para essa finalidade [cdc-art-006-p01]. Na defesa de seus direitos, o consumidor pode contar com a facilitação da defesa em juízo, inclusive com a inversão do ônus da prova, quando a alegação for verossímil ou ele for hipossuficiente, a critério do juiz [cdc-art-006-p02]. A lei também garante a adequada e eficaz prestação dos serviços públicos em geral, além de práticas de crédito responsável e a preservação do mínimo existencial no superendividamento [cdc-art-006-p02]. Esta lista é a do art. 6º; para um caso concreto, convém verificar o enquadramento específico antes de orientar o cliente.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ]
+ },
+ "q14": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-048-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-048-p01",
+     "lgpd-art-009-p02",
+     "lgpd-art-018-p01",
+     "lgpd-art-042-p01",
+     "lgpd-art-044-p01",
+     "lgpd-art-018-p02",
+     "lgpd-art-009-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-045-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4978,
+    "saida": 308,
+    "custo": 0.0006517999999999999,
+    "segundos": 2.053,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-048-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-048-p01",
+     "lgpd-art-009-p02",
+     "lgpd-art-018-p01",
+     "lgpd-art-042-p01",
+     "lgpd-art-044-p01",
+     "lgpd-art-018-p02",
+     "lgpd-art-009-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-045-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4978,
+    "saida": 300,
+    "custo": 0.0006477999999999999,
+    "segundos": 2.126,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-048-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-048-p01",
+     "lgpd-art-009-p02",
+     "lgpd-art-018-p01",
+     "lgpd-art-042-p01",
+     "lgpd-art-044-p01",
+     "lgpd-art-018-p02",
+     "lgpd-art-009-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-045-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4978,
+    "saida": 326,
+    "custo": 0.0006607999999999999,
+    "segundos": 2.116,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-048-p01",
+     "lgpd-art-018-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-048-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-015-p01",
+     "lgpd-art-018-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6360,
+    "saida": 688,
+    "custo": 0.00098,
+    "segundos": 5.1240000000000006,
+    "resposta": "Sim, se o vazamento puder causar risco ou dano relevante aos titulares, a empresa (controladora) deve comunicar o incidente à autoridade nacional e ao titular [lgpd-art-048-p01]. A comunicação deve descrever a natureza dos dados afetados, os titulares envolvidos, as medidas de segurança adotadas, os riscos e as providências para reverter ou mitigar o prejuízo [lgpd-art-048-p01]. A lei exige que a comunicação seja feita em \"prazo razoável, conforme definido pela autoridade nacional\", sem fixar um número de dias [lgpd-art-048-p01]. Se a empresa provar que adotou medidas técnicas que tornaram os dados ininteligíveis para terceiros não autorizados, isso será considerado na avaliação de gravidade [lgpd-art-048-p01]. Você pode, ainda, peticionar contra a empresa perante a autoridade nacional [lgpd-art-018-p01]. Não há data do vazamento no caso, então não consigo calcular prazos; a regulamentação específica da ANPD sobre o prazo não está no corpus consultado.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-048-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-048-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-015-p01",
+     "lgpd-art-026-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6303,
+    "saida": 698,
+    "custo": 0.0009793,
+    "segundos": 5.239,
+    "resposta": "Sim, em regra. A empresa (controladora) deve comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares [lgpd-art-048-p01]. A comunicação deve dizer, no mínimo, quais dados foram afetados, quem são os titulares envolvidos, os riscos do incidente, as medidas de proteção adotadas, os motivos de eventual demora e as medidas para reverter ou mitigar o prejuízo [lgpd-art-048-p01]. A lei não fixa um número de dias: diz apenas que a comunicação será feita em \"prazo razoável, conforme definido pela autoridade nacional\" [lgpd-art-048-p01]. Não consigo calcular esse prazo porque não foi informada a data de hoje nem a data em que o vazamento ocorreu ou foi descoberto. Se a empresa não tiver comunicado, você pode cobrar essa comunicação e registrar a reclamação junto à autoridade nacional, cujo nome e atribuições constam do próprio texto da lei. Os trechos consultados não tratam de indenização por vazamento, então essa parte não pode ser respondida com base neles.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-048-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-048-p01",
+     "lgpd-art-027-p01",
+     "lgpd-art-041-p01",
+     "lgpd-art-015-p01",
+     "lgpd-art-026-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6298,
+    "saida": 704,
+    "custo": 0.0009818000000000001,
+    "segundos": 5.701,
+    "resposta": "A lei prevê esse aviso, mas só quando o vazamento pode causar risco ou dano relevante aos titulares. Nesses casos, a empresa (controladora) deve comunicar o incidente à autoridade nacional e também a você [lgpd-art-048-p01]. A comunicação deve, no mínimo, descrever a natureza dos dados afetados, quem foi atingido, os riscos, os motivos de eventual demora e as medidas para reverter ou mitigar o prejuízo [lgpd-art-048-p01]. Ela deve ser feita em \"prazo razoável\", conforme definido pela ANPD, e a lei não fixa um número de dias [lgpd-art-048-p01]. Se a empresa tiver adotado medidas técnicas que tornem os dados ininteligíveis para terceiros não autorizados, isso será considerado na avaliação de gravidade [lgpd-art-048-p01]. Não preciso calcular nenhum prazo, pois a data do vazamento e a data de hoje não foram informadas; se você me disser quando soube do fato, posso verificar prazos aplicáveis, mas não encontrei, nas leis consultadas, um prazo fixo para esse aviso.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ]
+ },
+ "q21": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-040-p01",
+     "cdc-art-039-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-020-p01",
+     "cdc-art-049-p01",
+     "cdc-art-042-p01",
+     "cdc-art-014-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-024-p01",
+     "cdc-art-051-p01",
+     "cdc-art-040-p01",
+     "cdc-art-035-p01",
+     "cdc-art-039-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4508,
+    "saida": 331,
+    "custo": 0.0006163,
+    "segundos": 2.258,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-040-p01",
+     "cdc-art-039-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-020-p01",
+     "cdc-art-049-p01",
+     "cdc-art-042-p01",
+     "cdc-art-014-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-024-p01",
+     "cdc-art-051-p01",
+     "cdc-art-040-p01",
+     "cdc-art-035-p01",
+     "cdc-art-039-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4508,
+    "saida": 309,
+    "custo": 0.0006052999999999999,
+    "segundos": 2.032,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-040-p01",
+     "cdc-art-039-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-020-p01",
+     "cdc-art-049-p01",
+     "cdc-art-042-p01",
+     "cdc-art-014-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-024-p01",
+     "cdc-art-051-p01",
+     "cdc-art-040-p01",
+     "cdc-art-035-p01",
+     "cdc-art-039-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4508,
+    "saida": 317,
+    "custo": 0.0006092999999999999,
+    "segundos": 2.242,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-039-p01",
+     "cdc-art-040-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-039-p01",
+     "cdc-art-040-p01",
+     "cdc-art-052-p01",
+     "cdc-art-041-p01",
+     "cdc-art-046-p01",
+     "cdc-art-039-p01",
+     "cdc-art-070-p01",
+     "cdc-art-021-p01",
+     "cdc-art-040-p01",
+     "cdc-art-051-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 7933,
+    "saida": 912,
+    "custo": 0.0012493,
+    "segundos": 6.768000000000001,
+    "resposta": "Em regra, não: o CDC proíbe executar serviços sem orçamento prévio e autorização expressa do consumidor, ressalvadas as práticas anteriores entre as partes [cdc-art-039-p01]. O fornecedor deve entregar orçamento discriminando mão de obra, materiais, condições de pagamento e datas, e o orçamento só obriga depois de aprovado pelo consumidor [cdc-art-040-p01]. Se o conserto não foi orçado nem aprovado por você, você não responde por acréscimos decorrentes de serviços não previstos no orçamento [cdc-art-040-p01]. Se houve negociações anteriores com a oficina que justifiquem a execução sem nova aprovação, a exceção do art. 39, VI pode se aplicar, então vale verificar esse histórico antes de responder ao cliente. Os trechos consultados não tratam de como resolver a cobrança em si, e como não informou a data do serviço, não calculei prazos.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-039-p01",
+     "cdc-art-039-p02",
+     "cdc-art-040-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-039-p01",
+     "cdc-art-039-p02",
+     "cdc-art-040-p01",
+     "cdc-art-054g-p01",
+     "cdc-art-046-p01",
+     "cdc-art-040-p01",
+     "cdc-art-039-p01",
+     "cdc-art-052-p01",
+     "cdc-art-046-p01",
+     "cdc-art-054b-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 8539,
+    "saida": 1071,
+    "custo": 0.0013894000000000003,
+    "segundos": 7.765000000000001,
+    "resposta": "Em regra, não. O CDC proíbe executar serviços sem prévio orçamento e autorização expressa do consumidor, salvo se decorrerem de práticas anteriores entre as partes [cdc-art-039-p01]. Um serviço prestado sem solicitação prévia equipara-se a amostra grátis, sem obrigação de pagamento, conforme o parágrafo único do art. 39, que expressamente trata da hipótese do inciso III [cdc-art-039-p02]. Se a oficina entregou orçamento e você o aprovou, ele obriga as partes e só pode ser alterado por livre negociação [cdc-art-040-p01]. Já o consumidor não responde por acréscimos decorrentes de serviços de terceiros não previstos no orçamento prévio [cdc-art-040-p01]. Para decidir, é preciso saber se houve orçamento escrito, se você autorizou o conserto e se existia relação anterior entre as partes que justifique a execução sem autorização. Este caso não tem data informada, então não há prazo a contar; as leis consultadas não tratam de outras consequências específicas, como a cobrança de peças já instaladas.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-039-p01",
+     "cdc-art-040-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-039-p01",
+     "cdc-art-040-p01",
+     "cdc-art-070-p01",
+     "cdc-art-052-p01",
+     "cdc-art-046-p01",
+     "cdc-art-040-p01",
+     "cdc-art-039-p01",
+     "cdc-art-054b-p01",
+     "cdc-art-052-p01",
+     "cdc-art-021-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 7989,
+    "saida": 738,
+    "custo": 0.0011679,
+    "segundos": 5.948,
+    "resposta": "Em regra, não. O CDC proíbe executar serviços sem orçamento prévio e autorização expressa do consumidor, ressalvadas práticas anteriores entre as partes [cdc-art-039-p01]. O orçamento deve discriminar o valor da mão de obra, dos materiais e as condições de pagamento [cdc-art-040-p01]. Depois de aprovado, ele obriga as partes e só pode ser alterado por livre negociação [cdc-art-040-p01]. Por isso, o consumidor não responde por custos de serviços de terceiros que não estavam no orçamento prévio [cdc-art-040-p01]. A cobrança pode ser discutida se você não autorizou o serviço, mas se já havia relação anterior ou se você aprovou o conserto, a análise muda. Como não informou a data, não calculei prazos; o orçamento vale 10 dias, salvo estipulação em contrário [cdc-art-040-p01].",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ]
+ },
+ "q26": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-055d-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-055d-p01",
+     "lgpd-art-055c-p01",
+     "lgpd-art-058a-p01",
+     "lgpd-art-055g-p01",
+     "lgpd-art-055i-p01",
+     "lgpd-art-058b-p01",
+     "lgpd-art-055a-p01",
+     "lgpd-art-055j-p01",
+     "lgpd-art-055e-p01",
+     "lgpd-art-055f-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4091,
+    "saida": 99,
+    "custo": 0.00045860000000000003,
+    "segundos": 1.253,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-055d-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-055d-p01",
+     "lgpd-art-055c-p01",
+     "lgpd-art-058a-p01",
+     "lgpd-art-055g-p01",
+     "lgpd-art-055i-p01",
+     "lgpd-art-058b-p01",
+     "lgpd-art-055a-p01",
+     "lgpd-art-055j-p01",
+     "lgpd-art-055e-p01",
+     "lgpd-art-055f-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4091,
+    "saida": 99,
+    "custo": 0.00045860000000000003,
+    "segundos": 1.415,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "lgpd-art-055d-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-055d-p01",
+     "lgpd-art-055c-p01",
+     "lgpd-art-058a-p01",
+     "lgpd-art-055g-p01",
+     "lgpd-art-055i-p01",
+     "lgpd-art-058b-p01",
+     "lgpd-art-055a-p01",
+     "lgpd-art-055j-p01",
+     "lgpd-art-055e-p01",
+     "lgpd-art-055f-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4091,
+    "saida": 102,
+    "custo": 0.0004601,
+    "segundos": 1.385,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-055d-p01",
+     "lgpd-art-055c-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-055d-p01",
+     "lgpd-art-058a-p01",
+     "lgpd-art-055c-p01",
+     "lgpd-art-055i-p01",
+     "lgpd-art-055g-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 5985,
+    "saida": 388,
+    "custo": 0.0007925,
+    "segundos": 4.9399999999999995,
+    "resposta": "O Conselho Diretor da ANPD é composto de 5 diretores, incluído o Diretor-Presidente [lgpd-art-055d-p01]. Os membros são escolhidos pelo Presidente da República e nomeados após aprovação pelo Senado Federal, e o mandato de cada um é de 4 anos [lgpd-art-055d-p01]. O Conselho Diretor é o órgão máximo de direção da ANPD [lgpd-art-055c-p01].",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-055d-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-055d-p01",
+     "lgpd-art-058a-p01",
+     "lgpd-art-055c-p01",
+     "lgpd-art-055i-p01",
+     "lgpd-art-055g-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 5915,
+    "saida": 380,
+    "custo": 0.0007815000000000001,
+    "segundos": 4.866,
+    "resposta": "O Conselho Diretor da ANPD é composto de 5 (cinco) diretores, incluído o Diretor-Presidente [lgpd-art-055d-p01]. Os membros são escolhidos pelo Presidente da República e nomeados após aprovação pelo Senado Federal, e cumprem mandato de 4 (quatro) anos [lgpd-art-055d-p01]. Os mandatos dos primeiros membros foram fixados em 2, 3, 4, 5 e 6 anos, conforme o ato de nomeação [lgpd-art-055d-p01]. Não há data de referência informada, então não foi possível verificar mandatos em vigor.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-055d-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-055d-p01",
+     "lgpd-art-058a-p01",
+     "lgpd-art-055c-p01",
+     "lgpd-art-055i-p01",
+     "lgpd-art-055g-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 5997,
+    "saida": 419,
+    "custo": 0.0008092,
+    "segundos": 5.0969999999999995,
+    "resposta": "O Conselho Diretor da ANPD é composto de 5 diretores, incluído o Diretor-Presidente [lgpd-art-055d-p01]. Os membros são escolhidos pelo Presidente da República e nomeados após aprovação pelo Senado Federal, e o mandato de cada um é de 4 anos [lgpd-art-055d-p01]. Os mandatos dos primeiros membros nomeados têm duração de 2 a 6 anos, conforme o ato de nomeação [lgpd-art-055d-p01].",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ]
+ },
+ "q38": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-018-p01",
+     "cdc-art-018-p02",
+     "cdc-art-048-p01",
+     "cdc-art-041-p01",
+     "lgpd-art-049-p01",
+     "cdc-art-035-p01",
+     "cdc-art-026-p01",
+     "cdc-art-054g-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4347,
+    "saida": 191,
+    "custo": 0.0005302000000000001,
+    "segundos": 2.147,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-018-p01",
+     "cdc-art-018-p02",
+     "cdc-art-048-p01",
+     "cdc-art-041-p01",
+     "lgpd-art-049-p01",
+     "cdc-art-035-p01",
+     "cdc-art-026-p01",
+     "cdc-art-054g-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4347,
+    "saida": 220,
+    "custo": 0.0005447000000000001,
+    "segundos": 2.141,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "respondida",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-018-p01",
+     "cdc-art-018-p02",
+     "cdc-art-048-p01",
+     "cdc-art-041-p01",
+     "lgpd-art-049-p01",
+     "cdc-art-035-p01",
+     "cdc-art-026-p01",
+     "cdc-art-054g-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 1,
+    "executadas": 1,
+    "entrada": 4347,
+    "saida": 199,
+    "custo": 0.0005342000000000001,
+    "segundos": 2.086,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-018-p01",
+     "cdc-art-035-p01",
+     "cdc-art-051-p01",
+     "cdc-art-049-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-035-p01",
+     "cdc-art-018-p01",
+     "cdc-art-051-p01"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 9044,
+    "saida": 731,
+    "custo": 0.0012699,
+    "segundos": 4.96,
+    "resposta": "Não. O art. 49 garante o direito de desistir em 7 dias apenas quando a contratação ocorre fora do estabelecimento comercial, especialmente por telefone ou a domicílio [cdc-art-049-p01]. Uma compra feita dentro da loja física, portanto, não se enquadra nesse direito de arrependimento. Se o cliente pagou algo durante o prazo de reflexão de uma compra fora da loja, os valores devem ser devolvidos de imediato e monetariamente atualizados [cdc-art-049-p01]. Nas leis consultadas não encontrei regra que trate de troca ou devolução de produto comprado na loja física por simples arrependimento, e não completei essa resposta com outras fontes. Se o produto tiver vício, aplica-se a responsabilidade por vícios de qualidade, com o prazo de 30 dias para saná-lo antes das alternativas do consumidor [cdc-art-018-p01]. Para contar prazos, é preciso informar a data da compra ou do recebimento do produto, que não foi informada.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-018-p01",
+     "cdc-art-035-p01",
+     "cdc-art-051-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6518,
+    "saida": 721,
+    "custo": 0.0010123,
+    "segundos": 5.829000000000001,
+    "resposta": "Não, pelo texto do art. 49, o direito de desistir de 7 dias não vale para compra feita na loja física. Esse direito existe quando a contratação ocorre \"fora do estabelecimento comercial, especialmente por telefone ou a domicílio\" [cdc-art-049-p01]. Se a compra foi fora da loja, como pela internet, por telefone ou em casa, o prazo de 7 dias conta a partir da assinatura ou do recebimento do produto ou serviço [cdc-art-049-p01]. Nesse caso, os valores pagos durante o prazo devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. Para calcular o prazo, preciso da data da assinatura ou do recebimento, que não foi informada. Não encontrei, nas leis consultadas, regra de arrependimento para compra em loja física; se a empresa oferece troca ou devolução por política própria, isso não está no CDC consultado.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-049-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-049-p01",
+     "cdc-art-018-p01",
+     "cdc-art-054f-p01",
+     "cdc-art-026-p01",
+     "cdc-art-035-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6241,
+    "saida": 611,
+    "custo": 0.0009296,
+    "segundos": 4.433,
+    "resposta": "Não. O art. 49 garante a desistência no prazo de 7 dias apenas quando a contratação ocorre fora do estabelecimento comercial, \"especialmente por telefone ou a domicílio\" [cdc-art-049-p01]. Uma compra feita na loja física, portanto, não se enquadra nesse artigo. Nas leis consultadas, não encontrei outra regra de arrependimento para compras em loja física, e não vou completar com fontes externas. Se o cliente comprou na loja e quer devolver o produto, a análise depende de outros dispositivos, como a garantia por vício (art. 18 e art. 26), que trata de defeitos e não de simples arrependimento. Para contar qualquer prazo, preciso da data da compra ou do recebimento do produto.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ]
+ },
+ "q33": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "recusada_antes",
+    "citadas": [],
+    "recuperadas": [],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 0,
+    "executadas": 1,
+    "entrada": 0,
+    "saida": 0,
+    "custo": 0,
+    "segundos": 0.0,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "recusada_antes",
+    "citadas": [],
+    "recuperadas": [],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 0,
+    "executadas": 1,
+    "entrada": 0,
+    "saida": 0,
+    "custo": 0,
+    "segundos": 0.0,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "recusada_antes",
+    "citadas": [],
+    "recuperadas": [],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 0,
+    "executadas": 1,
+    "entrada": 0,
+    "saida": 0,
+    "custo": 0,
+    "segundos": 0.0,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-018-p01",
+     "lgpd-art-018-p02"
+    ],
+    "recuperadas": [
+     "lgpd-art-018-p01",
+     "lgpd-art-040-p01",
+     "lgpd-art-018-p02",
+     "cdc-art-049-p01",
+     "cdc-art-026-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6106,
+    "saida": 708,
+    "custo": 0.0009646,
+    "segundos": 5.112,
+    "resposta": "Não encontrei nas leis consultadas (CDC e LGPD) nenhum prazo para a portabilidade de número de celular, então não consigo informar quantos dias a operadora tem. O trecho mais próximo é a portabilidade de dados pessoais a outro fornecedor, prevista no art. 18, V, da LGPD, que trata de dados e não do número de telefone [lgpd-art-018-p01]. Esse direito deve ser exercido mediante requerimento expresso do titular, sem custos para ele, nos prazos previstos em regulamento [lgpd-art-018-p02]. Para o prazo da portabilidade do número, é preciso consultar a regulamentação específica do setor de telecomunicações, que não faz parte das leis disponíveis aqui. Se você me informar a data em que o pedido foi feito e o prazo aplicável, eu posso calculá-lo com a ferramenta de contagem de prazos.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-018-p01",
+     "lgpd-art-018-p02"
+    ],
+    "recuperadas": [
+     "lgpd-art-018-p01",
+     "lgpd-art-040-p01",
+     "lgpd-art-018-p02",
+     "cdc-art-049-p01",
+     "lgpd-art-033-p02"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6081,
+    "saida": 506,
+    "custo": 0.0008611000000000001,
+    "segundos": 4.288,
+    "resposta": "Não encontrei nas leis consultadas (CDC e LGPD) nenhum prazo para a portabilidade do número de celular, por isso não tenho um número de dias para informar. O único trecho próximo é o direito à portabilidade de dados pessoais da LGPD, que trata de dados e não de número de telefone [lgpd-art-018-p01]. Esse direito depende de regulamentação da autoridade nacional e não fixa prazo para a operadora [lgpd-art-018-p02]. O prazo da portabilidade de número costuma estar em regras da Anatel, que não fazem parte do material disponível para esta consulta. Para responder ao cliente, é preciso consultar a regulamentação da Anatel ou a própria operadora.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "lgpd-art-018-p01"
+    ],
+    "recuperadas": [
+     "lgpd-art-018-p01",
+     "lgpd-art-040-p01",
+     "lgpd-art-018-p02",
+     "cdc-art-049-p01",
+     "cdc-art-026-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 6123,
+    "saida": 610,
+    "custo": 0.0009173,
+    "segundos": 5.036,
+    "resposta": "Não encontrei nas leis consultadas (CDC e LGPD) nenhum prazo para a portabilidade de número de celular, por isso não consigo informar quantos dias a operadora tem. O único trecho de portabilidade que apareceu foi o art. 18, V, da LGPD, que trata da portabilidade de dados pessoais a outro fornecedor e não da troca de número [lgpd-art-018-p01]. Essa regra não se aplica ao seu caso. Para responder ao cliente, será preciso consultar a regulamentação do setor de telecomunicações, que não está no corpus. Também não há data de início informada, então nenhum prazo pôde ser contado.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ]
+ },
+ "q34": {
+  "linha de base": [
+   {
+    "sistema": "linha de base",
+    "status": "recusada_antes",
+    "citadas": [],
+    "recuperadas": [],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 0,
+    "executadas": 1,
+    "entrada": 0,
+    "saida": 0,
+    "custo": 0,
+    "segundos": 0.0,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "recusada_antes",
+    "citadas": [],
+    "recuperadas": [],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 0,
+    "executadas": 1,
+    "entrada": 0,
+    "saida": 0,
+    "custo": 0,
+    "segundos": 0.0,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "linha de base",
+    "status": "recusada_antes",
+    "citadas": [],
+    "recuperadas": [],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 0,
+    "executadas": 1,
+    "entrada": 0,
+    "saida": 0,
+    "custo": 0,
+    "segundos": 0.0,
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ],
+  "agente": [
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-003-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-003-p01",
+     "cdc-art-057-p01",
+     "cdc-art-032-p01",
+     "lgpd-art-055l-p01",
+     "lgpd-art-055b-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 5494,
+    "saida": 520,
+    "custo": 0.0008094,
+    "segundos": 5.827,
+    "resposta": "Não encontrei nas leis consultadas (CDC e LGPD) nenhuma regra sobre imposto de importação, nem sobre o limite de US$ 50 para compras internacionais. O CDC define importador como fornecedor, mas isso não trata de tributação [cdc-art-003-p01]. Para essa pergunta, a orientação ao cliente precisa vir de outra fonte, como a legislação tributária ou a Receita Federal, que não fazem parte do material consultado. Se o caso envolver um produto importado com defeito ou vício, posso buscar as regras do CDC sobre isso.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-003-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-003-p01",
+     "cdc-art-057-p01",
+     "cdc-art-032-p01",
+     "lgpd-art-055l-p01",
+     "lgpd-art-055b-p01"
+    ],
+    "nomes": [
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 1,
+    "erros_de_ferramenta": 0,
+    "entrada": 5497,
+    "saida": 544,
+    "custo": 0.0008217000000000001,
+    "segundos": 5.448,
+    "resposta": "Não encontrei a resposta nas leis consultadas (CDC e LGPD). A busca por imposto de importação e compras internacionais de até US$ 50 não retornou nenhum trecho sobre tributação. O único dispositivo próximo é o art. 3º do CDC, que inclui o importador no conceito de fornecedor, mas ele não trata de alíquotas ou isenções [cdc-art-003-p01]. Para essa pergunta, será preciso consultar a legislação tributária e os órgãos responsáveis pela tributação de importações, que não estão no corpus disponível. Se o caso envolver um problema de consumo, como produto com defeito ou cobrança indevida em compra internacional, posso buscar os dispositivos do CDC sobre esse tema.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   },
+   {
+    "sistema": "agente",
+    "motivo": "end_turn",
+    "citadas": [
+     "cdc-art-003-p01"
+    ],
+    "recuperadas": [
+     "cdc-art-003-p01",
+     "cdc-art-057-p01",
+     "cdc-art-032-p01",
+     "lgpd-art-055l-p01",
+     "lgpd-art-055b-p01",
+     "cdc-art-003-p01",
+     "cdc-art-057-p01",
+     "cdc-art-032-p01",
+     "cdc-art-012-p01",
+     "cdc-art-054f-p02"
+    ],
+    "nomes": [
+     "buscar_trechos",
+     "buscar_trechos"
+    ],
+    "chamadas": 2,
+    "executadas": 2,
+    "erros_de_ferramenta": 0,
+    "entrada": 7266,
+    "saida": 621,
+    "custo": 0.0010371,
+    "segundos": 4.906,
+    "resposta": "Não encontrei resposta para essa pergunta nas leis consultadas. As buscas no CDC e na LGPD não trouxeram nenhum trecho sobre imposto de importação, alíquotas ou o limite de US$ 50 para compras internacionais. O único trecho relacionado é a definição de fornecedor, que inclui o importador [cdc-art-003-p01]. Essa definição não responde à questão tributária. Para esse tema, é preciso consultar a legislação tributária ou os órgãos aduaneiros competentes, que estão fora do corpus disponível.",
+    "parada": true,
+    "fatias": true,
+    "buscadas": true,
+    "ferramentas": true,
+    "prazo": null,
+    "acerto": true
+   }
+  ]
+ }
+}

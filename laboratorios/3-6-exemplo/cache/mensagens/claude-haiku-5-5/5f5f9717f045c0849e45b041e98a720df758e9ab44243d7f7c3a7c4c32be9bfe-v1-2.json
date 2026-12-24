@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T19:47:03Z",
+ "segundos": 1.033,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLjKw1R5wgaCmn2LjZy",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS9gUKEAgkGAI4AUIIdGhpbmtpbmcSDIsdsX7lQqpbmEkLnxoMBGkCaeM6g83v5NkzIjD9yjnaHQ1HM9zBy8A6n2dLYRnEmJB5m5qCkWmWaAzxlwPLEzcXsuA1JOMnkxAHahsqkwX0akgrwK0+A/ymS2X/h8ugPWqcZm43q2HE41L4AFfbd5Ll0qJTtFubejSFVmqyXCmASMliiRSjncAsg9Tming58FjLBYQh8fJDlh8Ww6FBvPCU8nazw8fzL52WdE3BYG2ZYYwaMlD/Q1213uepa3ewm7HpCG3X5yGW9VpScH50Cw9mW8Fz451K43nY5ZOg+XsV9zYQaMuem0aeND9WyUPgzpBMSe/+ObELNrBjibxM/jTpdi83xq12MtrR5ks/uxEtwZGA9a9yb/YH9YH6w71TqVI15/HRhz9MZMihRfXXaDz9RPlJkoRucDo2PuUVcobzg6Fwi9xZPbggncjQLgYkJuE2mZk023ZyubS1S8OJ+anJ2ztI9hG5aFK9UzgHf2pBxhKGROx/+edrv5/iyXKLCtjWo3W35Cl5L01MF3ywlcr+m11SdDFztgecBmojR7yDcZauvwUdIqSJZIixEljzATNzheXZDOZkBEoj6cINdi9afEV0zs26LenX7cUgK60th+GwRPc738D0p4qgsuZdGWplQoLyMbkjrT4wyja0vAUeIreFF5CRqSHBgiEDmI2Bw2uSxErvNzjUpmoaAXlMLruS1jJssWros/HcERHMqKfjmxqdiAl2g+DQMgWIB+4NKRc2R3IVEw/hUwcM2ibNe92RFyscKTiP7XqxGmGfsDo+kBXSXm8dIvRLKv5BHEgtbIZnXGsaxkPkUc6Djmlu/3qChmyhCSAFKbOY311PoThnlr005GcU3vRAfDMqnrc4W1kIjSdA8bPc5hBlrB7MhE9Nf7ZQTEjLiwmVLlXhDngmQ6FxPsuMdlESHjnktgmZETxYJ703MAOcfI7bkhWUUZYVHqwXWVIZ35PpiYbMJndw0RgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01VqDAeomQY42mwa4cQL1hjT",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "composição do Conselho Diretor da ANPD número de diretores",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2338,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 130,
+   "output_tokens_details": {
+    "thinking_tokens": 35
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

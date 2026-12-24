@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "venda casada prática abusiva cobrança de serviço não solicitado",
+ "ids": [
+  "cdc-art-054c-p01",
+  "cdc-art-060-p01",
+  "cdc-art-042-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-033-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-054f-p01",
+  "cdc-art-039-p01",
+  "cdc-art-039-p02",
+  "cdc-art-042a-p01",
+  "cdc-art-065-p01",
+  "cdc-art-037-p01",
+  "cdc-art-051-p02",
+  "lgpd-art-011-p03",
+  "cdc-art-059-p01",
+  "cdc-art-107-p01",
+  "cdc-art-067-p01",
+  "cdc-art-041-p01",
+  "cdc-art-051-p01",
+  "cdc-art-071-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.742398202419281,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5175212621688843,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.45395946502685547,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.45346081256866455,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.44932547211647034,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4416520893573761,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4292493164539337,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4148494601249695,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4067552089691162,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4012010991573334,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.38683533668518066,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.36050164699554443,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.35906606912612915,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.35489621758461,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.345624715089798,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.342104971408844,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3300725817680359,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.32089298963546753,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3203595280647278,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2578710615634918,
+   "index": 10
+  }
+ ],
+ "tokens": 4134,
+ "segundos": 20.369,
+ "quando": "2026-12-22T22:47:32Z"
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "cadastro de consumidor acesso às informações arquivadas e correção prazo de cinco dias úteis",
+ "ids": [
+  "cdc-art-043-p01",
+  "cdc-art-072-p01",
+  "cdc-art-073-p01",
+  "cdc-art-049-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-044-p01",
+  "cdc-art-104b-p01",
+  "lgpd-art-009-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-042a-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-026-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-018-p01",
+  "cdc-art-104c-p01",
+  "lgpd-art-023-p02",
+  "cdc-art-040-p01",
+  "lgpd-art-055j-p05"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9411064386367798,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5735496878623962,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5196436643600464,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5073134303092957,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.49499213695526123,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4691081941127777,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.46718522906303406,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4347382187843323,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.35221678018569946,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3456752598285675,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.33961403369903564,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.33781617879867554,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3354942202568054,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.32548606395721436,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3206176459789276,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3184051215648651,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3126932680606842,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.30052998661994934,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.28877943754196167,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2758544087409973,
+   "index": 13
+  }
+ ],
+ "tokens": 5352,
+ "segundos": 20.954,
+ "quando": "2026-12-17T18:36:18Z"
+}

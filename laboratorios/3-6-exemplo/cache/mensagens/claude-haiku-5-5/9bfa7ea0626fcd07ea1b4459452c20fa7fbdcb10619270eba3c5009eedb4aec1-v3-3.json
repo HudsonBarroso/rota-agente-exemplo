@@ -1,0 +1,76 @@
+{
+ "quando": "2026-12-22T19:07:23Z",
+ "segundos": 2.1,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHHhrDWLt5vwWPc3Chsr",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSkwgKEAgkGAI4AUIIdGhpbmtpbmcSDDfAEXaePr1KPe6TVBoMESJlx1K5U6UE+hRZIjBT94w8iIVyi/fSbg2/GgNLhKtjUSyTfruyISqiYexBEHaEkpG7czQQhqk5agrxh1AqsAe40ZzOIpgfs/3uFkttp+xIIacfpO9KaOSwiqIcekFompXisF/QJ1oSM/d3rjR0bedbPlfy/KakaF+KTSMZhllZZdDSBxSkj4GFVVOcoQfyQBSmLrfkFw0YACiHosFhRUfVjbN2g8D92j1+7e67ANdRBWdkVvumYHCSitsu+dOGmxiZ9iCB7iyzch3g1oLdrK74fnNNs0AQK27bHqPkj9G76hJtqCeLjHT2zBvtC++pKd2unt8bQQXuu71Z2oZ5XZ6lrR9Mf3xgcdUjRjZ+hWHDWo6gVJTZnIVqO0xyRt47rH2LmtRU3nafygBwK698y6NajhU4SQinm3KPJXWvM6aEmb+CWLKe9Kg4IVR25yY9BBIjkpwNQP9CNiTH15LVxZ5Yg0W69Ls8Rzeu3RUDY3+5I9PqEIn2Nyg+YAI8xawlbbAq6fCrO1jkVgc22bJ8QSx4L6kZyRi4509U0a6eDbZV78Y/v2nVcFwjigf9ReX6EhA+vdnlJ7Nf82QXgr1m3hs72qLLiUHH8Do/JW4lzJbRDGmsL0LhY4Pqpmjfju+kxPeiMhEpU/bRzi2TB8PG1Mxy2dErw83+182pfGuH8bBnp0PhNUIRP/baHBcPX0hzQqHTczxMCOg4pzvGBLLxsxCwCXllAhS7/OVEndZQCoX+GAbl09xx4OK42e0np8wvDuY9N8BzAuu/A6KNb/GYZuxVaTJYXuFeNfg8SJ3t2+VLnP9dfOxAj0nGaYe54VG4TfNcbu7WBboDU45LFbyhLU2WA1dKdV3sUlvp5zHslMuEy+PZPLG8KQftVGSpIz1ZYq+4TNLdFRppXr6iuF9PD8Wl3KvaEDCSfpvhjSXtYwTobn3I6BokZBwiFPaRigUy2AW55imE7fGja8xvB/MXGwX+KwEoBWCHpupa3pMWc9KwwMo0lur2N6mDPoasUTEUdPOpFBbP+1Iv5p8V1DDg0CKGOJl5Rn5c0bRRtMdNDboW1Rp8XzL0AVnm+l0dWgrFGo56siSegRV3K8YqS/uCUwBu66ebUOE80Xnce/5WphTB72YIHajDlnEE5bHiMBl1260B5mbnRg7PaMeLtsTKSFzDxwdMLKeYSeduKAznfiHseg+XVb6sVwaiVS1ehPxthgQ6c5A6t3nHGaOg0+J0zP/sbIDnTsIoIqiHpLStLCYUiKkFZRl6OQEYvtBZnfl+8+X6DR4hMM/0dThYfJVVpuf99Yku2JaHO8NOB4/UW21GSSjuJU7X3M6dX/HM2Mh7bRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01GBp9zwjdDoB6DT771MWvkj",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação à ANPD e ao titular de incidente de segurança com dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01H7iWyFQx4Qn4GnTaUNTvwf",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "sanções administrativas aplicáveis pela ANPD por infrações à LGPD",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_019mfJTSuhCDpG4nkq3uLb2c",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "acordo ou transação com o titular para resolver infração à lei",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 168,
+   "cache_read_input_tokens": 2734,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 168,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 422,
+   "output_tokens_details": {
+    "thinking_tokens": 131
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "condomínio aluguel salão de festas caução",
+ "ids": [
+  "cdc-art-039-p02",
+  "lgpd-art-055l-p01",
+  "cdc-art-040-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-053-p01",
+  "cdc-art-087-p01",
+  "cdc-art-116-p01",
+  "cdc-art-030-p01",
+  "cdc-art-054-p01",
+  "cdc-art-074-p01",
+  "cdc-art-107-p01",
+  "cdc-art-048-p01",
+  "cdc-art-051-p02",
+  "cdc-art-115-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-046-p01",
+  "cdc-art-052-p01",
+  "cdc-art-054g-p02",
+  "lgpd-art-028-p01",
+  "cdc-art-011-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.30903032422065735,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.29255348443984985,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.28640109300613403,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2776351273059845,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2759668827056885,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.27343428134918213,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2710503339767456,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.265758752822876,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2655649483203888,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2646069824695587,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.26232752203941345,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.26199015974998474,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.2603837847709656,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2603554129600525,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2589101791381836,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.24826563894748688,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.24811707437038422,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.24758678674697876,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.2458726465702057,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.244104266166687,
+   "index": 18
+  }
+ ],
+ "tokens": 3324,
+ "segundos": 20.951,
+ "quando": "2026-12-12T23:11:47Z"
+}

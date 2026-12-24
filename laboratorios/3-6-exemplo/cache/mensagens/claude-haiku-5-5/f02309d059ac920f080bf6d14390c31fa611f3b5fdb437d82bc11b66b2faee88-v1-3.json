@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:40:49Z",
+ "segundos": 3.596,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLFd3sSBca6ytZj2bSV",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei, nas leis consultadas (CDC e LGPD), um prazo específico para a companhia aérea devolver a bagagem ou indenizar o cliente por extravio. Os trechos sobre serviços tratam de responsabilidade por danos, sem prazo para essa entrega [cdc-art-014-p01]. O CDC prevê 30 dias para sanar vício de produto, após os quais o consumidor pode escolher substituição, restituição ou abatimento [cdc-art-018-p01]. Não é claro que esse prazo se aplique a extravio de bagagem, e a equipe precisaria confirmar isso. Como não há data de início informada, também não é possível calcular um prazo com a ferramenta de contagem. Para uma resposta sobre prazos aplicáveis ao transporte aéreo, seria preciso consultar outra fonte, que não foi consultada aqui."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3674,
+   "cache_read_input_tokens": 2359,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3674,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 599,
+   "output_tokens_details": {
+    "thinking_tokens": 295
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T19:34:33Z",
+ "segundos": 1.872,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKn1P1s1E4DSauFdVL3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS+wgKEAgkGAI4AUIIdGhpbmtpbmcSDKUa1EF6JgE0zuLUBhoMcxGFLlFzMGhTVyg6IjBcXy0KinH5tirR0IwrNmph1DnAVtc6C2PSakw1WTWvq1mjc9LtHm2uzoYgPrNDiCgqmAg6DkPTCIR3BV1p3nk2yG3cWNqUhZmyZ7bzwuHaXhW935OJDvfIU8uHlFEbWk41hScsAr36UnD6WgNP59Qs/CSEpnLyemfj6fc6ll3bX1X5nc4VZGrOHzJaZS7gB2KLMfF+L89L/7FbgA/QDxXR59j/Zo7GkGtUaTTFgsLS+JDhlU9MIovP3j18Pg9NFfFi1fLWXwK2goBs0Ttl0K/NI0Ua0AkEcev3UI1xIaujCQYGfpMQivTm3xnsa/qqt7Bd1tVcWNgjz584V0wxV//bfaVpv5ym6uTAKsI9EzErTC8JZZwF20lvb/GRAuZ+JTNdgCIIbJzIZn9NuKFoxsMeEZqL9k36NrnWI43Enbzcbk+XRcvw7PD+y49UifpexSuTotbn2Hv/rvyCji5tLBkCT4v6Ce1v3IwCJuRsn+vVofzVD3Q0wt/T7dqWZn5lMeL1ZMDE0ySEbIkjjU+/H/q2BmUXvdfepVywrMqfUc4fW4w9B4kR1/vxq/cenu/gwQigyw4o5e9axKP2fNnhDskBaTfgcFexecKrqRp3r4QAkBX7tRiUPb5MpF+5dmD6Gv7Xg9YQ4HDzMuRxOANdQAVd85xrzh8LNOpl3roKRLRVI9FdcSHW3mel9xRH9zaGRVEYFZTg/3qI/b5Do2NLAjPWScfhlFs46dQ/ew0ZqrLQBP2A2ddr5fL+obNOba6jnCZ3IXC9MaRa2Wo07N0pcVqx+IwK5tQxhdqzR5M2W0G4H0zotM4xWYX82BJ8LQkWZn826jx8ilnaxhp7Fo5dgq9Spcg5K/hDz0lyzIoLWFSqe1PC911uFAeFq4lZSg4X1b6WuYb/G0reSzp/3pknOqHv0Dm2iVi/W1bI/vHOZ4kKle/O5YcDXH2gDuhDQVoBeTMyRLQeczLxPaIr7+09AcNsaTz1sAsnyLcadqmCegTbfwfJ2WW3cLw8bP048+GFkdOW64Sgq/hkjE/5MKOb6FrX7VBlvAxS9HfvaSWZX8oOel0odwpkyno+zAQMbn+20UZaK4GIlTwLlDNzzrcoYV75n7GZMTR65XBwGdP+cw7zCkGgyafFRvRkbYlimCthvvU6pmf3FkU+E9deR2d3rC/CKbPF7Ak1xkxvKRiameYqlEtBBy4X84jqeXqF7KqzLdqMYC+UxzQRByq/3neJMfZxZVnY1EpJzyRdmbaqOO8lZ8X/44kCg0ayNr75YGWdccBQYAXph2m1CcEuGrgUTLmOaBHnG7PShqVHdLldxdgWb8tKYi3AKkeO1cRj1ih2J2bz8oFtcY18hJpBYzaKcdo4XYf367Hb17cCF+d86CNtD11FqKsmwBqTVG4Bt9Z0NQiQZZq73uwSnpbZsIK9mHlCPIoNaG0g5svUZUWGsG+f1fY6uv6rBgQYynR8GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0132an6pcd4qXNSHhLSYpRcx",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação à autoridade nacional e ao titular de incidente de segurança com dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 156,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 156,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 256,
+   "output_tokens_details": {
+    "thinking_tokens": 150
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

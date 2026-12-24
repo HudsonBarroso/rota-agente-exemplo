@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T23:09:05Z",
+ "segundos": 1.179,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHc8vVmsd6M3ARdDgoY2",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSsAYKEAgkGAI4AUIIdGhpbmtpbmcSDMYrc5Q5go95PYoAzBoMQP2iMf58bhuCkrX/IjCb13Qo9hLw4pOC0fUJB2BHURxudsqsbJKrlkorMfIRUu6YjVAp3P+FOQYD4YvKsCIqzQUdFM25XiakWPjgchYK7npbwK8v8SORyw+YhTYEMf+ZOwr0HMuu6W/01u7U6ZdJW0rK2lKDNG1oe2a1ic8vBqdXsl6agTNwTfDg3efFEUMMV5HphLS7mAkcM9pQ8niWG9PEYBTCL4+M7vcqfWmBAbc1J/PuS8iP2n2Yq/ldb4nADB1hwedfoSKNWJ7JINSn8ugv+HTAVsNwJ4ncZl9icRK48oeIK++2o1Jn9X+/6AkPm++Clz0i4VKHJI5qfex2L1ZsTRd1o/qIkDVCGZ3XPrbmwfiOgc3i9nehWVlAc6PCGxbksCei1P+iF84HInmswbKh1mZGUZHS10VFfYKATM1yNG7gB5Id4c1ugr7DAJhvpJxu63RLnbkHlZlV+kcamSE3L8usRHSWY25hcBf/cZJZZp+e58JFxdxacgverQs39NIgSCS6qCjmOZXaiw348Q4RHREry9MhOzOcl0r/QveDOEe2f/79JPXkeLii+iS718QBjf9+g/1SVj+ixoZ4C/y9AMgEhj4iyWACKo62QVlJz+USX11MKY8Dv3migxRXYG+b256ceBaadvfBbfbT1b/S3a/LXCeQ/TgUXaMbR077Vfkp4a9G8AhZjIzE8BpCOAeuDPA49Lhv0zGmJtNowCf/h3jUtmQvveu6shbycGAqTIHKn4fB9NORTXcFcPGH+7GLuvyYCs5wOfiavSyVpgBc9t9aEbZRcz/Olnpg5TrGLwJsvACcABE3WPZOXyKv81Ef/i0UA/M/S9j5+XSBvyJgGXJAnIOqoZYqwd69O1QZYLACLhXMXUYluiPrjtHpf7GfGJurxYqGbEW+aa9ZFx+cRmMHAHXF1G+H4bIK9NSUDJDSUTViwbl306jvvQRjE0d/oAXdS0W5e2X4G08V5nHIFE3FqTHh291GMyMncGSHAjo3uk3lLbQH25vbshlShHuZqBkmdQzw7Bc7MvgYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_017tH3toKnAZj37Yo7fntn5x",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "devolução de caução aluguel prazo condomínio salão de festas",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 129,
+   "cache_read_input_tokens": 2468,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 129,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 147,
+   "output_tokens_details": {
+    "thinking_tokens": 51
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

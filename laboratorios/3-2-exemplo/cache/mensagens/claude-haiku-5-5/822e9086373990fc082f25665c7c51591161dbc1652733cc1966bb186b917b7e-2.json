@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-12T23:17:38Z",
+ "segundos": 2.679,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxghSYaCDi3AgPLz6ZNo",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStgcKEAgUGAI4AUIIdGhpbmtpbmcSDOXPhgzLEmkCiPiclBoMbjD7nULNiYOAQL8kIjC1PmbBpq+IQdUAAoEuiP65Wm7fLq+NNqkR/rh9haO7JhB/Mvl7TAVtLYm+NOrRgyMq0wZNxqhY9z/zNyeIYtYlOr7uSceFrpF+d69B76hQL0qPmkp7oQwo2pZsfAH4UMTZDQH3W1qnw9m5IEFQP6VSl/qwkCY7hbsjj11SgraWukucqRP36H5/X1yclTecONHULGEG/lPCcamnW2uT4dFctGc6eH6fIE7EdWpfFA9/xHdKXKo57Ey92F3bp4m0sh4p9Bd3YTiDrXwlxLpm7iBiEGZ9Kwz1sABbDm5VWAAxWUcKTK4nFYwI3pmhW5DPeZfd2ohUgUz9gVjyPzM4HyZ23Tj4vALjmoiD+M9NV6MbpX0J1dkrG03Orow5g5k/clEtmWUrKhlKA/Hip5MOQ6S3Bk3EN4VIBZEfFRIyWmF+RMbGZWx3WRgB4bKz+YnsKhkXAZJAJMhfSIrWg/V+WhnZ12QTDoXlqRhPDWv21TjkJC2QNhIilGErWbEb0PXlm8ST9jeQTJVb1LUQ3Af0niC27LaeGIIxxp1jNcth+SMjh7nb5CGuCm0z5oed5i1Lmk7zXEvKi1zVYh/HYG8armsMLrBCSSBfApygnupdyPrntVDFKuXELXF3m76nBjRXQF8f34m+T5U4se4X94yq9rj/InULGGE4x46YwLnEoJ8zEZMJaVsS5/7D36vuDlEFIHBX154+Zf94pSzDmplYCfIt6sLaDYLwKof/jjNBfqu6N4eKweJB+GWltk+bI0dZ68yjceRzADwH8ZEimUiPHSw8JhXFGx5XbJwGCfD88H/lC8EzZhsk6gJrpWTMwfa8myf4fDcw0MVV6ZlN1PDg/I9WkELYMdPLcWbcAtY5xOL9XudU6gnPWzykEklxfAU5Nis1F9ioxJCasKZJl75OqBXoTGpBTkA/za86CA52jCzXJeLv9P5SyHnjsAg0qSwBbIDLFhs1FMUs1IJvtMuPYPYiCw2wr8e+KpZxpPdZnbUsEHT/20mJYxSNPeML5NmkdwqOri9caqxmgbzBfK/zGESiZwTJZqT1FPeG9GvKWXxqgpFVJU9oR68sr0N6idV0cZmX/eXSSQDz17u7f/1yl+zJcpCV9FMf4+RZwfpXP/9l4EF9kTfEzhkGxRmVDp5NA0Lc/Age5t3VPdHoansL9/7QfvZn03rUkktKZuKM4D9BxqOKVxDGDhgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CfXj6GgggZ7vmodAdx2ijA",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "serviço sem solicitação prévia do consumidor cobrança obrigação de pagamento",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014pVWeAmXi6E6Nt7GuQ7mso",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "orçamento prévio conserto veículo aprovação do consumidor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2005,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 313,
+   "output_tokens_details": {
+    "thinking_tokens": 117
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

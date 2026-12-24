@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"lgpd-art-019-p01\",\"cdc-art-043-p01\"],\"resposta\":\"Para a declaração sobre os dados pessoais que a loja guarda e a origem deles, o art. 19, II, da LGPD prevê declaração clara e completa, que indique a origem dos dados, a inexistência de registro, os critérios utilizados e a finalidade do tratamento, observados os segredos comercial e industrial, fornecida em até 15 dias contados da data do requerimento, ou seja, a partir de 1º/12/2026. Essas informações podem ser fornecidas por meio eletrônico seguro ou sob forma impressa, a critério do titular (art. 19, §2º). Quanto ao que consta no cadastro de crédito, o art. 43 do CDC garante o acesso às informações existentes em cadastros, fichas e registros sobre o consumidor, bem como às suas fontes, mas as fatias enviadas não trazem prazo para esse atendimento, então essa parte da pergunta não foi respondida.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4965,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1227,
+  "output_tokens_details": {
+   "thinking_tokens": 866
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 6.287,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:47:24Z"
+}

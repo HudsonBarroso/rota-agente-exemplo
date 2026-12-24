@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-13T17:59:21Z",
+ "segundos": 2.62,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAEdiYd4u7g39sub9yb",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS5ggKEAgUGAI4AUIIdGhpbmtpbmcSDII76seM0QYIqeRHuxoMl1KyEpkOcxpGuZtoIjDsfFw4CMxZB8ArIFWu7QxyXVc6AXCc2IHi6VhOPhRoI8ymoAOimSXd3npobnmCvRAqgwiJzHSmMO5/bIJ72cig6AoaPCZg6lkZBA8M0d3SMXggumNP1HHkPrAh6O6gIL2OE3CNDydjyroNQTSj7eqw4YuTSQX2MHQemBrM58dKSZ7eVEbca9zESjA2av4i5dymB1slXAQGw7uGdGTOO3RTaV8kINed54fzwXmPYaafLuTQUE62x4kiKDusjO/L9yh/XlW3jSxadKBsTRwJA3naz8lcnNExGC15w1Z8uL7EDZR7o/Gr/c5q+9NfjF5D/aC+QJy70fGEz+AUvIJjve4tzGVejQTOiPokbxzxO6G6orhWdoSIrOfMxhqVY3NEf48OJx4GVb82zL83HpX7WIiEpz/CCLXtcOkVRFoxYuwBAf85/8JGGHq/Vb8XkCe35A1Rd/gKhiqNr1O4RfY27OERCW5Bc9JyOg1wRCxaJWOP8t/NlJf11H+gWbBCxjEECt4KILinuSvhCoa+YobnUKFDezdXrwlowzkimHfDgi1f2y+LOlnxQWZRoS3m5De8X3toMnxulhSSIRX99Iu7c6HdzRrg4qISqMbYfbeY4gMiVCtoY3HEWeUQJ644WqU4i1XDyY0S84f/N94/RUPnkZcvMZwMisPK9wD8lz76HniMTyC6Ww7CXHWTMNrx5R7e2HEiIyn8azrAYuPgNiPHob04u7vQFpLfXo+4TvbaUTemASKBiAO1UX727FCzarHQbAmZyXkkmi6csHyIEbeGGClEvhU2W3Lp4AiyhaYCWDbDtq/HrcbcPSfOssUy+ph/jve5Sa49wPMIRuS1TXT/lGvZvAxPZeYeGuN0+nwiuyeGovAokAVGRMMPdR95qEB5Om0fpz1I7E6RvaYc7gM3J139xRHZuKMZ82czN/GcDzeEma5AKXHlFHWrea14lj4xQ6Uh7QDOeSqXmd4jXhWhIAzKKJiHoe/PnoeESYjox9GndX1z/grn9Cus9QHLeaEeaLKQga83ust6BF1CipiIhnkKinwM6lgxc0j/zOzEW8XM5HX/2Hs04B3zuAr4TipmZ0xBTX291W1kxH2SsDGlq7kyQyUYUQYu3A7jy2KZoQQnWKXqksn3gY6QoSyfxihie0WTcdGUxHClBLlCGt1xK/Aa8D7jU9+vSCqTNqZIIlBpCIymRD4W4oNEFYhSBDKs9w93SZBheHiR7lhHOxH8TNxFpeVoXkm2quEs0+zHT2GjILYcDsd+9oJPp6GuD5zN50cWA4c8QwLACnfSteWnPElQYHNSet3ECuosaY6TjIyfGwbsmhvonz55fceR1IvQUUK1zzTR9BjdSveFMqmJZ3fCpkF+YSJ/zAql+EjUV/D1Ip93RdK9MlyZP2Yfo2DtVoBsCfYIwxCTYiAt5Eh5oVjeP4WkXZ+QGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0173Ci9LuEiknzCQQGxjwE9c",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo decadencial para reclamar de vício aparente em serviços não duráveis",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014VCzAc81KP8pWXY7158PqJ",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício de serviço prazo de reclamação início da contagem da garantia",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 163,
+   "cache_read_input_tokens": 1877,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 163,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 398,
+   "output_tokens_details": {
+    "thinking_tokens": 204
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

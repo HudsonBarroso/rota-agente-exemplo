@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-13T18:07:36Z",
+ "segundos": 3.125,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAs635skoo2oyiBV5m7",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS9QcKEAgUGAI4AUIIdGhpbmtpbmcSDPP0kbCkr1DcS+FQKRoMN/sGApvTPCiRpdZVIjDWRnj/RFYzuMv92WwaVfhy8A6QWDI2/iPuwRorGg8yojA36HtBAa0mfLj9UvnO3KsqkgeYO89Ur9EfP74Z9YMwmhG8LbVLhaqZSZUX/asdyUZhTe4vaMbb83DMG5R70XizptNNLCPw/4tigGuQ27JgfNl6LkSi6Rz6rz4txxXHK55bN+lEckaI/Byks4tKHRQKABt5j/NRKqoip46s4nDQEDfB1gEQZtsbHBnXfRYL0YbFA9jwFXeUTRjyY6KPIoTDyZcI9+mCt7cE37gTXB9ucsYbmLwh2eo5DVN3EPyo4OIEVCJLTIEGWTwa+5aV6JjwJtAAIKOJudqGa6+dN+ESPAiXwXyKjmxUXHrZ/E6bW4rwIfS9JLzgEPNv+mTNUP/YHqzpo0/4J/9UXDqQJ9WNk/N0kymfheKx5mufzoJZztP3lWRHeRJ1go4313NXqrgNA8DlSdpMcuDHsaUCjefoIQLdtqb9UT2s0+rCLaMO/VvjGHr8uH2x/b4b3nOsFQcuGu2Rt2J/JJJmHjDDNzTRd8esEA1JGQ7ErGwq0Kcqc/dFW4CIsbMJVSxpkCOIREd05jwSInn+yMzBUaglpzWuBzzxTyPJrUakZtuu7M6pmoDxMv+cj8oAvfHFI5FV5d7JCjjMVM+XclG4Zs7il+9KFiBbCtdcKjXFT7BaXLgS9VqgGW0NjZPyUS9Z5oD2zloYuJuuqGDQZUQjgj2zgHGnURRex/Dj6K+9U4bFvAdF6HJJdSZRnkx8YCxPt91CeSpMH3/Ic5dhf3L38UAd8elgAOXMAPfpW+hDQCfPVwNzeFTzWgVvRgUPuXIymxZAi4hZGPt2y+DwquZxcjhZhhXlLa4qSc61NRDctLouJeiKrp+VLZvbU0CJ998i6ocbWU161KIqk66DGXtla+f5Q0yzr7PVq4jADGgxCl3MAiGMK9o4AmvdYKSP9v/eNRjwcBSTbajLmnjRbDxQ9vVwLZfTY4BqgDz63wl7j+yh9n/gDY6ORXLt7uFaXHi928mw5M71eKBQvmOuW/20N94DKg9694peBRrt4vPKlHQ9p+dlxUsbx69GxsiBlKqtJA6RvVUolmplHHqKL9xgYHu1GynkEmZ3aT/8s/wu4X2Y2QwelWkTTBNNpfqBdE+YDq92rqAkxTjPddpLyENJ+3iTiQ1n6ElFJ0Y34OzCkH+KeWKjiO3NKDFyp7ayf4da2Qsr+CZy4TVQiEBhaOzOy2I7f7FBYw42gPm1D1FZZcY5nWak9dKI77XbxaGcSxA2y0Sl+KqLl83/ZBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01QeWtXqg8DoMh8N1VR9MN6E",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "valor máximo da multa simples",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DMGxZKQ34dP4exYR21P1gc",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "multa simples limite faturamento sanções administrativas",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 108,
+   "cache_read_input_tokens": 1877,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 108,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 336,
+   "output_tokens_details": {
+    "thinking_tokens": 165
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

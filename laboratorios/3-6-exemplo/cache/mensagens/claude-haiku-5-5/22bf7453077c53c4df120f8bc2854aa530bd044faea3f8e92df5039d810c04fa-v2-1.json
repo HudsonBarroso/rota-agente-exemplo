@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T18:09:29Z",
+ "segundos": 1.676,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHDHm35QSd2dE4YVgv6G",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpgcKEAgkGAI4AUIIdGhpbmtpbmcSDCBkTQ53ijtogLxf0xoMa+n4lHNyd70Zae+EIjBOISSD4rI1b1Fxw528F17+ZaESvEmwdFvLdFpAKAZOBQiGvUx22Lxtaxua9eD1vYMqwwZ5OI1EoXXaSmh/kgpPaGL9LOUXCXwSGaeYYIq3SSM5YYWtY9pYMTKB/2afrp4D78rvoHqnNSakVFcvkbhBCGi3d+a/XenwhZwQkwvdp1H9/4icmhU4svINCNPRMv3T2KVGoIM+9XVFMFyUTYO5cQzXRpSZjEIBRLldKtMpcffqy6xmXC/EaqGiUrMcWdbsYEjwk/dcFhTn17r7ofkdlKeDgpeIRXinJZAEPG9L477osDdKBTjpYhJx8MhaWnRlFVWNIeSaX34FpeXabsDv4dbLIW0xncQUlsdSwV8HsDpn4cZHgpyk6NOzmAqaPAGqZS3FyWK3sQ+COzLJy/GtcyvBy6B5I74a4HLHAE1Mo9FoB8uO6ixFulTsvlie+zbrJjtCkp9IpKKNmPEv6qLrX0uTzhxgPmPOfHyo365iRzYh/EdDg2IyGA4QS+s3VeXj8qr91qzeoZxIrsCIRNlpF9qLXRMI5BPIPhg35TRWVa7Q6ZONddap7oa1Z+Atw5KgTPqY85zz+2M7JnK2elnDXXoIVdHJft+NWCtazec9Hc0ztiS1SclLuGxiXmFnLi5k1JxPxyFOTz2AiYQVAumYKQoPNj/ifCoxHF++AY6ehhAo4Vh04Zyi6YranJX+ZpCheYxLrfz8Yb7jq1RONELDEmbuINgXhMNaAByZfrXnRxI8ugbPD7M47HXXNJr+N1VpHF84mOBvZl7Jtx4FBRvFggVqIuXUU6qhQDpw+75CGtNQdotsJmwyBwhkr8THyKd7WPjos62OPvzI6KCtiW9au8S3kcB3DEpv+bM1+LZZuPu/DSRVv3aJiZPOXMMiAnL+mXr7UcyS0CU/hRya62BtDRa8kbyZQMHz42EjqckElQOaReoIfOU9f1627ZcjRmHwiHGJ0XcHouv9YpDjCmbpAjtftnusfLOxXwdpTw1SnxcU5Umt0dQiNvZDbg0aQxJ2B2LEtDxlj++DjE1D+5SO0/Fhr+b5UBFH8rqKpbT60WjkximREEMEodbI+Y5Bah0jCs0CRGU1NbKB5RneVuSD8wGDKVArhW6yFrqSVAS62vAyQmXYIm/BxcYxSyMqD7X9Atp7E8xW0oCKfEacq0PZpkN1EHH/GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01GMVMFF1ubihszmbLgqu4GV",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "incidente de segurança com dados pessoais comunicação à autoridade nacional e ao titular",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014rATjiBrjJU5gwQcWVpj5G",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "sanções administrativas aplicáveis pela autoridade nacional advertência multa simples bloqueio eliminação de dados",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 168,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 168,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 316,
+   "output_tokens_details": {
+    "thinking_tokens": 100
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

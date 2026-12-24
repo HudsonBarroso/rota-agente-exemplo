@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:42:08Z",
+ "segundos": 2.451,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHFn7g4pBjVdrTNffcFM",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSqQoKEAgkGAI4AUIIdGhpbmtpbmcSDBqudWVWEVqkCfiL1BoMAPu752s6qqOxXNp7IjAAmu8Qylh3Tq+OETvB4rmsavR+eVUYk4NickBm/2RSVQEwoorFBmtZ3hPghtTKSHAqxgn6nvplb0cIsgidMNXbBgDoe0DNmWsmLFRw6iRxbgUi8tC5wl74/eQ3ghy3gYiezOAj04xdEloISF8cBm/MYT3+FppkR+Dn2eTWQaVfusXidoq7eBwJEuMT+HarB3J0HNsDQgrUDwmgI5B3o3uEiJJ9Tt/nFVSaeXeJnxNK/QDWpOANIFDsy4qvMT+Jv0nqBOajCcrpRRqNcRRU2+ibevtx4vWUL0fE211vufjl+AesXC3i8OHfgm9wrLV1onH3Ro5xxET9ZVjA23/7Yz8J2ci05gKkH9qkaE25D8MZvaTTVbMMoufipy+K4HQA8sIPLex+qh174dVSzmEQvKhPe4HAbmx8woParsHYWzF+loqCDHWfjFfYOk8a4s2LdrsaFerkpfHBOsoNjVPBmPz5fBIqVMKfWcYdE1Ti8Z6wRVuk8IMif1uQezyzjYz3+nL9jv6wN+GAijzMJu+kfv6f5Fsa8JqG78V1gn5Hu3I8QuBAeRhaJfkm6nhITndc+4VJZ/S4bs/gaf4sVyzgALX35qut0QREfolSw7GxlBOk/SgnMEK/pNullH+GX1IeiEg/kRJsI6oBwQ7ZhnBrURv50CFgMBa6+hJz1K3GAoSAqYbBGvB4d9EWoJNiusC29VBjTzL6grW0eXOeQh0xdoI5MQ2rStUFsEDc1wZomrCzA40pRM3ajy0C5BUgtgseN+tMFa4+mDeAF7r9u2+67Vx/YVAr5aMw/JpRcTrpCOL1alFuTmf98iooPu80QTjtQ03KSOKrsfq9HIjc03oaLTiNNymxMn1XpmqqzRxczVvkeZR7cHr/v51E3snJtoPWYKXb8qO9FTVsZwcJF/flHbLOtgcdTFqNtUSi1Ng4ioO4wF2O15oGB65A+nGYCCTUjCPMeBoaEZVrwlEFMe8bgDgltykjGNIPynRZ5wEU5OJahWu2Tnhkdz+/tM7e1SUcRK0mZrLh+u5gBdImtqakyH54wIfeH4xiqlx6XbknVzU62bsuY+ysrM7TXjtREYFGTfD6Tv4CcS/k5vDaRfKp0wUuF5YgJJ8mH4cyutuaIQsz1p642w+DWW/oZgXqoHdv0/NH6S+IficwSN7nPHFUQSyRanK17Ajo4vMigu+HJv2180JV3yMnTPZsZdQyaFc28Gynulrf8SmsygmHT2r+YbjieP9RdZo3E+5gQ28vfnF4in7O5kr0LK6hwNk1R1Q545mmqHT8ZOXhjdWOyF75HvFgambxTX4jb2mdtfAvHtRGtFGg3WshiVrk1RoEuXx6SV6TB+WRFjxFtfv4uUjTbCrQVj7gfEBEvtwvcU4k+RBsBS0oUc4ucE1yq3v4rBswiQQv5D0WM8b02w3PTMVlKU2hsgLTEJKxBn6/D0ET5QGw1/NplKZJbAkdVkVTZ4IGv7jurdJpKP4iDezs88w260kG9QK5rjHxLFNKalCPYHsdWDDQGji2S0ELIgG37VOayNC2tdwfcj7gIvynHe5PSNy5X6tRKOZdf/guMkNhbl9ORU4s4cfOV/l3MctpqtA0Oa+dUJwkcvcHeklskVfPTaADyk91KLlMotIU3KszpyPgpvhizdr7N/g7jjVtIgLt1POwWNzxRpCq+X+k8FnTaX66jeNYyAe1FQXkGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01QskQmnPhgxLMKVhHSmS5oz",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "medidas de segurança, técnicas e administrativas para proteger dados pessoais de acessos não autorizados e vazamentos",
+     "k": 3
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 8250,
+   "cache_read_input_tokens": 2902,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 8250,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 340,
+   "output_tokens_details": {
+    "thinking_tokens": 224
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

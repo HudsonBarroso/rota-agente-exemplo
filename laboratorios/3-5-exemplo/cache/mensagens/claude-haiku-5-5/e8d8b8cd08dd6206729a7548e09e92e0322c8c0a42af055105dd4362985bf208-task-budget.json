@@ -1,0 +1,57 @@
+{
+ "quando": "2026-12-22T16:34:56Z",
+ "segundos": 3.684,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiH65UD9iSFQBPWAFETCT",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Pela regra padrão, a oficina não está obrigada a manter o valor: sem estipulação em contrário, o orçamento vale por dez dias contados do recebimento pelo consumidor [cdc-art-040-p01]. Recebido em 30/11/2026, o prazo terminou em 10/12/2026, e hoje (12/12/2026) está vencido há dois dias [cdc-art-040-p01]. Como a oficina não escreveu nada sobre validade, vale o prazo legal de dez dias, e não há outra estipulação que o estenda. Só depois de aprovado pelo consumidor é que o orçamento obriga as partes, e só pode ser alterado por livre negociação [cdc-art-040-p01]. Portanto, a aprovação de hoje depende de a oficina aceitar o valor antigo ou de as partes renegociarem um novo orçamento. Se a data de entrega do orçamento for diferente de 30/11, a conta muda e deve ser refeita. Esta é uma contagem simplificada; confirme com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 25,
+   "cache_creation_input_tokens": 2737,
+   "cache_read_input_tokens": 2386,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2737,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "iterations": [
+    {
+     "input_tokens": 25,
+     "output_tokens": 654,
+     "cache_read_input_tokens": 2386,
+     "cache_creation_input_tokens": 2737,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 2737,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "type": "message"
+    }
+   ],
+   "output_tokens": 654,
+   "output_tokens_details": {
+    "thinking_tokens": 286
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

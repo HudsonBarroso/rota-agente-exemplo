@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T22:59:43Z",
+ "segundos": 1.676,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbRPhxytWHEWY4HUrEb",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS8AYKEAgkGAI4AUIIdGhpbmtpbmcSDARnzySmZEkw7M0GLRoMEVfiedsnmm7oLb0uIjAsh78tC3GGvReruxkNBdIZ2c1bmWTeTk2CTJKYksOqG0GyRBRRzam6FPrPBtrLU5cqjQb9jQGPwapFHAPZoEySlMputoUw+XDjdDyZ1hyk7WOj/vP+5KTOB7gKu09l0Yq1oGInOeeMBctj+Ge4pW3YJVCaOAEWS5d/0NMe8cYXEF4uSKJyn7C4ODq/wo3uEsXhbvBXj9NLHWP0sl/3k6sUVzK6QyWNlul1MYjIjitKumr4Mn5d+6ZqkBJFV4Rcnpd2XbeHTpmhiHhJAE/7VgRIOrNmKHoj057k7mz2WiEAym2I+e0LI5MPjD8oVv/jgyKED8652rlqpo1RSCvDk8FsJ1jnBT2n/IQ+XkjhbLkS2IyC+7g3SAFZQ04XlmQdaaprjFSsSYNIQj/KgokKOQY06feV5B4nhV/zyHMT/8mjZpMVoIhwklAgIMzJ5ck2P7RIBCJZ/vaSYylLog6mZVlGsOUA8IdHPBz42EVtCyORCrIakFZgRqF9RNArPGl0HXT2OEm+aj/mfBbNVF2I5a0C9hEu5WzA8yiwoiecVKdXLzaF78ozAXbFps4Vn5HgmRaefDjXNLKMhyAkv6bAaVFmhOnDfb4AtVbCy3U8Td3Qa2UULdYMn7dZWo2Yl33JWbqzPw5sjH9MDNJOYCwMwQRk6nVHdezSCVb8RbAxywl7RMsSMI/3Yy4H//mvQTAsnjUn6hUUeIvQeAlChD2I59VlOgDdapHH4/52hAv1FtQ2i8XeAuq60J+mBYGz06rhOr2lZ3FpejjgFu6S/0iE3YzUOm4e7ySRKv/jGDitKhtGcgrjvYCFrUF6WC1BnE0ZzmK94A1idMp1zySO6nerSxWZr1cwuCFjhXWHcli82IzLbnDb7gp826/eDk6BPkZLthKPaAgr1Db7OWTML/2WETqR/vJe8xuTnJvKiNtGhTy+MhyiVjapzKU6abb4goWPW6YHK9JYKY4XBxSE61sCAnoYYzMY4hdtpWxItKXoEYapwm6ocQKfbwRuPi864YVpnFlXHlOzXBJ5w8WqJXPTwJANyf+09sdwECIfXpcHb+OsJrG/i/C7lvSEvDdIoxmTCjtnF77QgXFU8byiNHZlaUG8GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01VZrALs34J5bU1CP3HepdhJ",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "taxa de conveniência cobrança percentual máximo ingressos",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DoGR3iUgj7uqagccpTjRdH",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "cobrança de valor não previsto no contrato vantagem excessiva",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 239,
+   "cache_read_input_tokens": 2468,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 239,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 259,
+   "output_tokens_details": {
+    "thinking_tokens": 70
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

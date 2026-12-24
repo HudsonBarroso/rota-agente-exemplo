@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:41:31Z",
+ "segundos": 2.637,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLJieZ9mhD44oxFeiqx",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStwkKEAgkGAI4AUIIdGhpbmtpbmcSDBi6yBKLPnP6+C+yfhoMSm4w5gLBRKB/uwWkIjBnVr/fiwzv3CpNCXcNmMmxrowyW66EBORgepJ/fTFZz2at1Vt0zzIaPhAoagfuPGUq1AjNvgppfZFRwSueY4E7VxJ+4OOY/jzYl9ap7e1LGBfDOlxJdKDKdfHphAfpuTZ1yDrVCcq6gK973zp/KsgLtWWWKwPRgeVaItdzXyaw6ZJksjyaLsVSDwDYitKdAQkIEg6CPz1wG1prgFiuDx210IeHuFg9fJP9U3PuejI2PdA6Pon9S4XeSu60ZvRZrkxW01mfmfXv5T4JXMztOz+Ryks+9LbE88hiMHj5nhkCMfo46Kg/CrqFDV4nOP8OnDHmvu0+qSoSdxdOQX0SuDtx+GJssDIO5lHMPCcskMSd5x2Ypy6dqokNuxvEqkDZjn/oBTU4QMNSLHuAUSvtrAOLsrKmoG2PGgJTwlODUKp/qDejsWR3w30ZmHk27zh/GJ5Xbetwqq5OmJ1T+AkfT0AbewwpnMl5lk6k7gL7TOu9f9fuGOwX2YO65hja419EEvqGgCw0VCRQff7oJYUu3GFL3w4WSAo9SPD4e8mJgzr+xMzGs/0zEBrplwobIdN/3Lqb8Q8//79GIHykVrrlxwkrFYUG0B0S+xxzrExL2h2BGzGCU0zj7oNznTtktu9L6CzGKGy57gVEttIs0peKsZStxpzgaRMe2gaX9cqVMY9CAeZVEVeeTw+nxjwNeKMs56usFQ0/P1b3SKrnKXCL+ghIfP+34IBykciu1PDcRJgEVv6D8FFFx1OXSidUjDNAhm3wpp2L+7oewFSe8ILUVIsDyiA5zu6UNbxZTfHpVBPlGWET8tg2tak1x6hHjCtRDlnfH2E13sfvyYoOsxI4n/48j2FQU6sABgZ0WLqTt9nRUt4JFtsWndFeDyHl3Gdh/yvvF6JBYm9AYAbThcGwlzp1kNqQPypogeaI59fWpjRdEPvCAKgcFj+6vd03pnFOCnaj35G73HxYyJla9OVV4WUg0YS7MuVtlAl1dFTlYF+3LAMmqw6mJg6S7W48pAQyuh3k0v5F3N3YIMCyzZB6HVNB7UT4zm5pCCzSm9twpoucvV/m26yoP/0+d2YcFL7axQl/aFQq8OM4X4D9j89g5oVrHMHBx9J1610sLRaBoSdabmivCWXY43bipu7vIkZ5FPzjIWy2MJSwZUWhumbrzcCUktOOwyCTsnVS+e1sYBzz68RY8rHlNnzF1lxjG6VAbQkb/Q+xchnl1gIT9COS0idgftyP8lR8ogR16DFpVvsYcLffWafSAiU6QA81BCjpT514Q02U3+bwRbwaF+5IFszGFzq8u/33RSvfIr+0FvuHr5yEtCJT/sClKWtuyLF7sL+eWvIis555EkX7FkO68NDUQkPAp0OjOhmOeHJ+SruAOempymabcrDG7BlRxeaZoROG4d9WAM0c5bNzbzRDwN9UCadLWFrdvinRyKB93IF1CCTVNmMez/SeSs4bagpo0hJyklp1+qRbpbFHVGgfJv5gRnTO/YofxaEiS4pQq8O/N1sPD7JXvvscYwYhMKvdPH4uy1i53FR7GAE="
+   },
+   {
+    "type": "text",
+    "text": "Sim, a resposta está atrasada. O pedido foi feito em 2026-11-20 e o prazo de 15 dias corridos para a declaração completa venceu em 2026-12-05, então a empresa está 7 dias em atraso em relação a hoje (2026-12-12) [lgpd-art-019-p01]. A declaração deve ser \"clara e completa\" e indicar a origem dos dados, a inexistência de registro, os critérios utilizados e a finalidade do tratamento, observados os segredos comercial e industrial [lgpd-art-019-p01]. O titular também pode exigir acesso aos dados e a informação sobre os agentes com quem houve compartilhamento [lgpd-art-018-p01]. A contagem foi feita de forma simplificada, sem tratar feriados ou suspensões, e deve ser confirmada pelo jurídico antes de responder ao titular."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3525,
+   "cache_read_input_tokens": 2389,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3525,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 464,
+   "output_tokens_details": {
+    "thinking_tokens": 162
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

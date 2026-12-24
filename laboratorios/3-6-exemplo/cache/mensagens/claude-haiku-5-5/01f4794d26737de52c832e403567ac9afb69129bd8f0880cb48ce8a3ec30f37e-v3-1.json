@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T18:40:51Z",
+ "segundos": 2.24,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHFgTKLjp9t5311NPbS2",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSswgKEAgkGAI4AUIIdGhpbmtpbmcSDA8lWOxttwUYrx8ICRoM0HLDV7hbAP28UDQIIjA2t/pTzC+cx/e8ZlN7ZlFGKyZaeEnmTz9qwfDzMlYZ9xkIr3PdI9aZar30hwF98jIq0AebiYWY54B7bsyY6wlKAsUclv9GJajvjwuiXsNk3GzPUOH74DTUlVJF6Z0fGLLXPGFKtYUQUuVHsUpAhudiOGmoWGiAqDLHjnqPGBfKgeT1m7AHRMxjlgLDQVKsqLjd7gaZZvUkLGY2h2lvILVx+ccOVyQXASSYR6L1wG8nHFsJa5B1NN4GChIqKzXpOz9OWKUL/FGx0MI2Ybc8o+Fkd2JkRdQPZWSjAOsXk7NlJ+DRZwqEQh6V8Bos5ftzb3fOCQGO0ZABFjxblCpW+FToif6Jg6+pbpPVc/ahtkpzNoj1wDilAQ9lZghQGDBevI7YZu75DnP60sbzNoGc2f/3PDLNEOajCCK0mNcAw2oULExghdwKs2LcDi6yCM5RRR8QfCe4USXrFidnASZ1cCpeUDojnZ09itQjTMpsV7SSLav4QZR/JgwPSQjIiQQWtHX0QzZ+9k8Rc3HvngwtAck9u8ZkrdLZd2rPk/RRSolKa7694oV2JrXAeZvoknyTcUlnJzBO0XuFWC07W61Bk8ZU/i4SF/mikhHeHKr6MD407ih08m59x7hG63TdcyCMtx1Aw1xPqMarfGbXJjLpr6H1yH1T5HOKfUMNCMBROFOF/rsfzXTCdDTWT8RH8bcXOmoQmn/rbyDcu/ZF8TgdU5dCjHZ/+zjU4dxaPbE/gzXXeVOn3RhqM8zU1uS23TYwiM8pb4TPrMTAab1Xo0xfp22beGd5UBSNSsTxfoyEO73EsgIv80JOQ/MWzTXFfWwIMIC16WLKcBr7SY3MODupDfM0OMmVhmL3mNNgWKzAW5NAYSNGw7Ai4gzQ/FBzL/pO60nI6JF+53CY4RHJut7J6d7sgJ0I/z6Za3cjrqL3CPNpQx3bshi4LaAsaEq8bY1qteu69X/ZrWEicudfnQq25FXsSVE4GipdQSHZcah7EGbX2GNU4ONjAVfGPf95z9MI6PtHmOV/Mmjmpi1g6r7s/nN2KNYNe9EGgIfTnUdDLowbNQf1etj691cutIrTQHf8VDkhiFV5Qro9B8EkD8Q8I5SJsKhCB9PLStMIiFTssryofp04PoGwe08/s5WUytp7MO2GZioo+JlVB6xvQnC5UbzxP4n4GJ4Lwh312e8XWakmpKoyHjOSUCx3WZGftLYfeFmEknacIva7LbN5T83oNmdRZ7WHCAYjtaPD7teL+t1x6UtyM1W3kEKaCq/FPQzr5TMEuVAUsCDQccx/WG8u9cjJjwE8ah8Z9Hwi4mmg1MdbMBPXaTjteJFl7mV4VOedH6fUUWvOmJ8z1ViBb9x1h0jL15+VGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_013ra3Sz96v9sNRvxCDE8ykG",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício não sanado no prazo de trinta dias opções substituição do produto restituição da quantia paga abatimento proporcional do preço",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0126yQtNhp1KFnFcKg2Ptx9h",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "substituição por outro produto da mesma espécie em perfeitas condições quando o modelo não está mais disponível",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 174,
+   "cache_read_input_tokens": 2734,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 174,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 369,
+   "output_tokens_details": {
+    "thinking_tokens": 145
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

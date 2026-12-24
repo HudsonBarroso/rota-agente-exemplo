@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T18:31:57Z",
+ "segundos": 1.511,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHF18bdCyY12owPX9RgF",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSmQcKEAgkGAI4AUIIdGhpbmtpbmcSDBadstc7XOwYqf1PnxoMcItmCziTAcD5boKyIjCHRqhir0pdzyPlB5gOUJZbbHizs9f2jz93qYLTAlS2UvKRSX8+cw4jZQmqgsaWbzYqtgZB2RIrfaNEqbJIw8N5gz6bZdsXh0wvQy6ywcKhMuvlwN9+PXSV+ixEJWUvMdma6qz6n2h/629Q07YCX6L5phBZK7+N0ud6UA/4h7jxrkee5PhkGhHOmLG0U6k3wgylDBdcARCGJiPLFk/sCEsgdNpH3YJvVnXHE0XTsZjg3lcLLJOGxNEY9f25IVAapsBKZt2F5lpXjWJRZ9XD3w5vEAzbPJ/sPkAtm1kChZYi/O3Td8x0RTdEJsz3nCzogSGSTQLEljhr6DLuvw74RbhLS8Env4bKhjMtNuPWSq0nWA2DlvicJjTM1q0WFeuhxw8+mG7c1B6xm8vNuoglVWwxMNlyyp0uL0hljVifrzHnvsR+PEtDqAOzJRuC4nFSYSWWZEYlY6gAmvFHUr0827fqzGE7yiQXirhkMULtEIP6oD6GP0id2OAMIE45L7ZMI/fbCZ1IHH9GZRhdSZ06+K28TCsp8SlkGu6EM2ZUHBTkiDY4z7ygy6jfw06GMkwe6Sz+GE2V/oolOrowPnQG5hOnsJIKZ3Vp/8eiSbYQ09TBJgpnt/KGo8HT7rFfM76S+Z6AhPlOMDRSyh2rNz2BYBPQSlnkGUKQ8YZ5BGOm9PMPYZvTLx5n1SjdSneBJt08PSBgtuZg6uWyJ1csvOGAfpsXHZUsy/goCmjh+C6v+CiW2oXQkdUek2vXM4q2uYjC0WtdB+N5JkiJyMVQGhOKzWIWq/7LXC5VWFkNZJZ0kFpqS3OoLGojaI8Le3KLix1of8cewP+1XNCD0EXZ0lwpH3qwUxiNnQA5OWllKvCPnPWviyBvruKGbd52KcsO++fN2JhMKcn/Kv0JnPrt9SKNL+X4IgvFteBfdzFf5S43/+kkuy/FxnlyEs4h9gK9gUFemWki5k9UC9grWyyBtsW01zgfO1srLnzbf72P1Oum0HR7XnzvLH2QuJaRnud1WreQW2qCxfvArucwg1vhTxzBT8jNyJQjMnF/vz+1ePP5nwkLZ/jKh2bNBK/HhrvoUz6iVW69CjfZy+xc9A2qDD8sUDE0Mc2vlOe6zVb4tA+Xlu8AsUXyLlBKXT/sulFte3BxN+zhopJ4VjmiRQ4YAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01R9Fb2WwsdJowXgd9tKUGzo",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação de incidente de segurança com dados pessoais à ANPD e ao titular",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_011rxQgYB1pi9PEBCLQo3za4",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "sanções administrativas aplicáveis pela ANPD advertência multa simples bloqueio eliminação de dados",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 168,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 168,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 304,
+   "output_tokens_details": {
+    "thinking_tokens": 93
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

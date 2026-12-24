@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "multa simples 2% do faturamento limite R$ 50.000.000,00 por infração",
+ "ids": [
+  "cdc-art-057-p01",
+  "lgpd-art-052-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-053-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-077-p01",
+  "cdc-art-069-p01",
+  "cdc-art-073-p01",
+  "cdc-art-066-p01",
+  "cdc-art-074-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-055f-p01",
+  "lgpd-art-014-p02",
+  "cdc-art-050-p01",
+  "cdc-art-056-p01",
+  "lgpd-art-052-p02",
+  "cdc-art-079-p01",
+  "cdc-art-059-p01",
+  "cdc-art-063-p01",
+  "cdc-art-041-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9232961535453796,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5657780766487122,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4827452301979065,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4818592071533203,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4368855953216553,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.38158509135246277,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.37324339151382446,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.35857105255126953,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.34399598836898804,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.33177879452705383,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.33131828904151917,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.33109548687934875,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.32881250977516174,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.32593590021133423,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3054528534412384,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3047366738319397,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.29142284393310547,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2756126821041107,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2468937486410141,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.24304987490177155,
+   "index": 12
+  }
+ ],
+ "tokens": 4088,
+ "segundos": 20.934,
+ "quando": "2026-12-13T18:06:43Z"
+}

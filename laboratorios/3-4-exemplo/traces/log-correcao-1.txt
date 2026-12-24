@@ -1,0 +1,6 @@
+  c01 rodada c1: end_turn, trace 5a5621cb1cf318dcfccff98ee73b9557; novas {'embeddings': 1, 'reranks': 1, 'modelo': 2}, US$ 0.0012
+  c03 rodada c1: end_turn, trace c751c38611769bfc9dd41b25873439ec; novas {'embeddings': 2, 'reranks': 2, 'modelo': 5}, US$ 0.0021
+  c04 rodada c1: end_turn, trace d01ef1ca02800a0b98ab8ccca9597967; novas {'embeddings': 3, 'reranks': 3, 'modelo': 7}, US$ 0.0029
+  c05 rodada c1: end_turn, trace 49cdb2d418346038359caa05e8655ee8; novas {'embeddings': 5, 'reranks': 5, 'modelo': 11}, US$ 0.0049
+  c08 rodada c1: end_turn, trace de412eb5b967296802d627594e2068f6; novas {'embeddings': 7, 'reranks': 7, 'modelo': 13}, US$ 0.0062
+  c11 rodada c1: end_turn, trace f5e5042f5d95b7b74aef1154f8afd87e; novas {'embeddings': 7, 'reranks': 7, 'modelo': 15}, US$ 0.0071

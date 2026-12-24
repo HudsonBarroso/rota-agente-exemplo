@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:26:19Z",
+ "segundos": 4.486,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHEa1EfPELkcQSUQgroR",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_016ZqTbtf63w2tvU4aXXy61Q",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente recebeu e-mail de outra empresa citando dados da compra feita com a nossa empresa. Ele afirma que vai pedir indenização. A origem do vazamento ainda não foi apurada.",
+     "motivo": "Possível incidente de segurança com dado pessoal do próprio cliente (LGPD, art. 48) e pedido de reparação de dano (LGPD, art. 42). Exige avaliação jurídica e eventual comunicação."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4923,
+   "cache_read_input_tokens": 2750,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4923,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 824,
+   "output_tokens_details": {
+    "thinking_tokens": 600
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

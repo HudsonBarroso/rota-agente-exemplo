@@ -1,0 +1,57 @@
+{
+ "quando": "2026-12-22T16:29:22Z",
+ "segundos": 6.156,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiH5eeoghnr31sM2uH96a",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Pelo art. 26, I, o direito de reclamar de vício aparente caduca em trinta dias para serviços e produtos não duráveis, contados do término da execução do serviço [cdc-art-026-p01]. A mancha foi vista logo na entrega, em 2026-11-01, então o prazo terminou em 2026-12-01 e, hoje (2026-12-12), está vencido há 11 dias [cdc-art-026-p01]. A regra de vício oculto, que começa a contar quando o defeito fica evidenciado, não se aplica, porque o defeito era visível desde o início [cdc-art-026-p01]. A decadência só se interrompe com reclamação comprovadamente feita ao fornecedor antes de resposta negativa inequívoca, e o caso relata que não houve reclamação até agora [cdc-art-026-p01]. A contagem foi feita de forma simplificada pela ferramenta, sem tratar de eventual suspensão, e deve ser confirmada pelo jurídico antes de a resposta ir ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 25,
+   "cache_creation_input_tokens": 2766,
+   "cache_read_input_tokens": 2384,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2766,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "iterations": [
+    {
+     "input_tokens": 25,
+     "output_tokens": 1116,
+     "cache_read_input_tokens": 2384,
+     "cache_creation_input_tokens": 2766,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 2766,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "type": "message"
+    }
+   ],
+   "output_tokens": 1116,
+   "output_tokens_details": {
+    "thinking_tokens": 760
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-13T17:52:43Z",
+ "segundos": 2.656,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chz9jH8VM2FkoHNvzb6UU",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS4ggKEAgUGAI4AUIIdGhpbmtpbmcSDNTvXicMTvYsdMO6/RoMkWAu01CS2Q7Gbd7LIjDb6IO19D4K0z15XjlaJG/KAA388SmijSBWoykDTqYkxkK3BVp/iylLi8C/fsLds9cq/wdI9jSFZgq4UCKxBmhIrS4l6OnmUbQGS6FY7G/kfPosHAYDyMUiISnOPnYR+rMKNf37SOKyOG8WQFpcC/6PHNma4yC6TuzM6/jw4tr4IbeY4YgVkIY5LuJrvYhRuwmMIXH8VcKhr+SXE9F70Jkg4zmiWfqOkrei0HZ7K8ynWGpOHGrzjqZkh6YBw/uIgfv34y6QEHi919E3sfExbUNHo1ZyCVe1tg7MJDN44mkXQcdhGSAIzYdZXeFM8tQZJBo4Hf0PbAvgtTgj37a4o4FR812N1c6jghfqI3/YPUKwZ1yauH8+d/280WNX7U9vFGDbeg2cm5pxH4TZOI38OG96y0NMFZpHzwwsQZrsF+yGSd7B20i8zMI0eW9TNGjbaBZIub7IPdmS4IWs8KpqrLkLixOuoSxrzobBrBN4jUbVfqMeZw3TvgqIYXJLtdMbb2EaBI/0hrsk0vFlu+mobhxJfGKkhhww2n4Hka33xfhy25wKR/2b2q/qo5GCWWF6a3t6qpD5rxY3N5TNAOe0W86rUqLz085hHjGtkYavYKz8Ndi4cIbKYrXooa2EctpAhFwmVTwub6CU3cdUva66Ga3vrLZZt2P0zIf3TsNGjhg6WtjRnz+X4W4osATq4SNQcc6Lx8m6vUyi/0OVlnBXs5534AQh3sDcV0rgfs9peQpugX96OdbswblgWCB2HVoRax92wonYSFWbQzbwtPfv17HP/4BamJ+/1ntnDveF7szVOBlB6V5bgqucJ1f6DY8vgJol1uLUjPN5MA1TR4E2ZlSGqdL71lYUqbqFlBS8R3RCFaZlt3Y6Xu7XQTfAL6TGPmPnywe7ljcHQfL3qAw6RysHc+ciB3QU0BzoYRIyc0jx2iabIr48xZf7kNP4VL2h3kKXMamFgjfYRiFz1cMcGPP2YKZdkWdZi/BZtIc0uFLCLH1qK12QkQ9Bv4KMCtKmxqCJFufNJYAyUMhoSU6Wsx2eYrONP8+g3cDIZl8rbhFE6VvaCl9p6k/a/ZVTM2x+JjgevqBO//BrhWkH1rJRW2eMMJMA6nOtzPrloHMb8r+mzdnT66svjy2QNZLj/3iVppfPutFIatgwWoYyepiUxVUYX8QUWh5H3fpRdxvy/RoJQO2x0AZQRRUzc5C8NUZmKyCUHYtm40FzVXMT/twJnVZDmlvSnGI+mz3E0dB+2wxozqF69zlHeniuVwXXayMhuO6FdYKzOhs7JzZUlVwbaq6hln/fqt1XVAfwF/43QjMPlb49qPEFnQ/McdCIsMp8YubuoRUgFjD/H45f/tOOKbnnR96ry/aYc8Vp6ERx9ZYpcaK76RWQHCfcKi9MGCkOUEVGNJDSGLxJThM61CvwU6SqXvkYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01HNrwZX5bB67H3FBCU8kKQX",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de desistência compra realizada fora do estabelecimento sete dias recebimento do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Wa8hYmMQF8JbZZknJ5ZduW",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-03",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2054,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 393,
+   "output_tokens_details": {
+    "thinking_tokens": 183
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

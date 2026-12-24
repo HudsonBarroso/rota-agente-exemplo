@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T17:57:03Z",
+ "segundos": 3.718,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzA4NCcu7TEig2dgwnrt",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSiAoKEAgUGAI4AUIIdGhpbmtpbmcSDAd+KBfaRk9FDEeQ/xoMAG56jPZ57hSbv6GGIjDuyGGWL2txf4geBYeTS9DY3AyNhAyclbGCe61IQC5h3/RHCguYTGc95jHH2BwUwfIqpQk4P6Qp1VAhCsA55hHO3rSrQP5YGXVNnpilPMVNJpLKbKeWp1O8xPgYCfpjGEUqvl3jR4QZVuZuCksK2k/rZh4g2cQC4qtx9ZHEET6bKXlbucJwHjkQn3le3ZzgA0Wu/OfVoiQcEJ3Z1iTwiO6bxnEorTs6e3hQN6ghYtuY2UrR3uqAxb4OQYK0wsWmNZow8NhFw1IoPvm2r75aKsyGzsbzQ8l0REoHlXIL3HlS/ezEuqLSiJPX4XnJMi0eUbl4HJNfLKrwSwAWDnxR+Kgx7AOnlPW7yIOC0+4WBKR+q8xxUHyuMCxoiZCNOcJ0gLHJAsdDmR14FjWY30ys/cW2R88F9MFiivX9DQb9+VbbLosnYfyU4dfXPUQd2GaM/CPZnTzQ+xRxWByNs/CSOaYxVxrqDGIRVq232g8EoWKm2VwiycrWagD4PvImZvwHqdD9PD99PLlvdiasWhKSjKuFy5/jJFb/XyQ9bn+gE0JJU27QVtq/4eMu3ZbqprOIvwE22Qe1xGWDUxRy/PXb5iFwMurrMfV/DHSZ3ERURnPyqt7IKd8F7N2M54CVnxsOjoCK6kaVYOY7tiBD0a7fSNeAkztFLWLROyRldjwcDBF8l3fUPNjoKRJ9KYQ1343u07xL+T52JXzjwaOzZcfOyX01NypLb00Z0TZ5+fiB9pJ6yRkNikQlbpdCFi8xOIgB7SS0wRA495tp1/Xt8c6rEwAKg7GoO/zjbDHpUu1XaDfBgZL8upfCMUEHBNS/hgbmdC7Ao4npJENDxBsmC7lxZdAKSoIAxY+GT86mD8mk71bz6zkg5HQrn1GS1uZJH9ezqCp/Ynhd+tPWVlbdMpFOGM/BCX5hK87h13f2pCzMlZKE0Q1qvfmYzF7Bq1Ft2WqYM1H3MXYdfN5gMmePskRxWExiokyYCE6Q6JlK3wEG/eeJnskpfN8/OPv/HZdzs3ORx7svzPLLBb6glQT8X8QnMCsvesWk0D+7sSQrZCWEKnFA9emyQ9kxaNgErkbLdNO0F45onFo//f6NBUeQBVf4dwMrddwPJV2APEWwXLtUFPpsCcZRcJbbszwGn/MD36RVPSvUMomDSXY1a/darTKkiiiTcdfKszpMGwnjy17thzApXgMNmJgye07SY82hCsh5nWoSg86BtX3LY76uP4Q/xqqHBTBqK3sa4455jhd7yjyRtnLXM8jX/2oBUD8fKEH3oc5fKnLOy9nMrxB5szep66mp2omMglXV976ETApgmyovLspLmhBhFYL7zNThy1qD177d3V61ZvKvQJjbFGzztL/l3G8RySwnbDr0+uM/jr+ZVEuXZcE5NH3r/4gkqkpgfiTF4gQnrrMMXzWq9w59K0POmDwTx0a5R/Dm4QE+dMe3CYPaeYBnw4V3WOkx0JqgkGc+HL+Ag8jUhqnf6B4Mk8rsKR1FAWb3Ru+bGr/ojXlyKxJ70BApcP46XtwIMdY1suxpr1Jb2gnW0ZAbN5PAm+EQrjZC3ImFQwwcxC85XUHwb5F6xLUBl+hvGJ6nLLczlIN0VAF63wqBXQ/QmXD78Ob1GMBJw/pq30jjU51etRS9jQvUvF6YhkryGAE="
+   },
+   {
+    "type": "text",
+    "text": "Pelo CDC, o prazo de desistência de 7 dias conta a partir do recebimento do produto, e só vale quando a compra foi feita fora do estabelecimento comercial, por exemplo por telefone ou a domicílio [cdc-art-049-p01]. Se a entrega foi em 2026-12-01, o último dia do prazo era 2026-12-08, e hoje (2026-12-12) ele já está vencido, há 4 dias [cdc-art-049-p01]. Pela regra da ferramenta, a contagem é em dias corridos e não considera feriados nem prorrogação para dia útil, mas a própria ferramenta alerta que é uma contagem simplificada e deve ser confirmada pelo jurídico. Se o problema for um defeito do produto, e não uma desistência, a regra é outra: o direito de reclamar de vícios aparentes caduca em 30 dias para produtos não duráveis e 90 dias para duráveis, contados da entrega efetiva [cdc-art-026-p01]. Não encontrei nas leis consultadas o caso concreto, pois não sabemos se a compra foi fora do estabelecimento nem qual é o produto, então essas informações precisam ser confirmadas antes de orientar o cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2866,
+   "cache_read_input_tokens": 1994,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2866,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 619,
+   "output_tokens_details": {
+    "thinking_tokens": 193
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

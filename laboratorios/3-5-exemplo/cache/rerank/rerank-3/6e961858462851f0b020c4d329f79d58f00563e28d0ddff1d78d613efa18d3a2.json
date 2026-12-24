@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "consumidor acesso às informações existentes em cadastros de consumo prazo correção",
+ "ids": [
+  "cdc-art-043-p01",
+  "cdc-art-044-p01",
+  "cdc-art-072-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-042-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-002-p01",
+  "cdc-art-054d-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-104c-p01",
+  "cdc-art-018-p01",
+  "cdc-art-073-p01",
+  "cdc-art-006-p01",
+  "cdc-art-055-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-008-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-029-p01",
+  "lgpd-art-025-p01",
+  "cdc-art-038-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9384127855300903,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.668658971786499,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6550194025039673,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6401539444923401,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.6176890134811401,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.43814095854759216,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4273184537887573,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.40966492891311646,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.40208566188812256,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4015832245349884,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3950389623641968,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.37017393112182617,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.36130067706108093,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.35079583525657654,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.34518975019454956,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.31230631470680237,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.30374857783317566,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3019421696662903,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.299384206533432,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.27598750591278076,
+   "index": 17
+  }
+ ],
+ "tokens": 4488,
+ "segundos": 20.268,
+ "quando": "2026-12-22T16:32:04Z"
+}

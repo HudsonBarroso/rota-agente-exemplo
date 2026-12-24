@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "vício de serviço prazo de trinta dias para reclamar, nao duravel",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-049-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-024-p01",
+  "cdc-art-014-p01",
+  "cdc-art-058-p01",
+  "cdc-art-020-p01",
+  "cdc-art-104-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-018-p02",
+  "cdc-art-040-p01",
+  "cdc-art-023-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-044-p01",
+  "cdc-art-077-p01",
+  "cdc-art-118-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-032-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9113292694091797,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7739062905311584,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.515974760055542,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4623824954032898,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4374650716781616,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.41302114725112915,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.41054442524909973,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4065421223640442,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3869130611419678,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.378092497587204,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.37372681498527527,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.36853283643722534,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.36730825901031494,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.36034971475601196,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.35616084933280945,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.34059450030326843,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.31766197085380554,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3089412748813629,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.26637959480285645,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.25037288665771484,
+   "index": 16
+  }
+ ],
+ "tokens": 4184,
+ "segundos": 20.887,
+ "quando": "2026-12-22T18:20:38Z"
+}

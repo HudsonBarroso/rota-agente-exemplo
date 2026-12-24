@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:28:56Z",
+ "segundos": 4.09,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKLzRmBqX7gXNJTkeZo",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "O cliente pode exigir a correção imediata do dado inexato, e o arquivista deve comunicar a alteração aos destinatários das informações incorretas no prazo de cinco dias úteis [cdc-art-043-p01]. Ele também pode pedir acesso às informações arquivadas sobre ele e às respectivas fontes [cdc-art-043-p01]. Os cadastros não podem conter informações negativas referentes a período superior a cinco anos [cdc-art-043-p01], e, se a prescrição da cobrança já se consumou, esses sistemas não podem fornecer informações que dificultem novo acesso ao crédito [cdc-art-043-p01]. Os trechos consultados não dizem a partir de que data se contam os cinco anos, então a data do fato gerador da dívida precisa ser confirmada antes de afirmar que o registro está fora do limite. Deixar de corrigir imediatamente informação inexata que se sabe ou deveria saber ser inexata é crime, com pena de detenção de um a seis meses ou multa [cdc-art-073-p01]. A data de hoje não foi informada, por isso não foi possível calcular prazos."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4875,
+   "cache_read_input_tokens": 2368,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4875,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 736,
+   "output_tokens_details": {
+    "thinking_tokens": 341
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

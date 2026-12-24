@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Quais sanções administrativas a autoridade nacional pode aplicar aos agentes de tratamento de dados?",
+ "ids": [
+  "lgpd-art-052-p01",
+  "lgpd-art-051-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-046-p01",
+  "lgpd-art-053-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-055j-p02",
+  "lgpd-art-044-p01",
+  "cdc-art-056-p01",
+  "lgpd-art-029-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-054-p01",
+  "lgpd-art-052-p02",
+  "lgpd-art-018-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-055k-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-032-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-004-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9409796595573425,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7316554188728333,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.6689692735671997,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6396400332450867,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.6389764547348022,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5749999284744263,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5578255653381348,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5473104119300842,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.5300077795982361,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5255139470100403,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4972440302371979,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4899631440639496,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.46766185760498047,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4549453556537628,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4490831792354584,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4460122287273407,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.44253402948379517,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.43255239725112915,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4140351116657257,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.40456950664520264,
+   "index": 19
+  }
+ ],
+ "tokens": 5045,
+ "segundos": 0.489,
+ "quando": "2026-12-11T15:37:44Z"
+}

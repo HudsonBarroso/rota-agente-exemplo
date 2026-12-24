@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T18:48:26Z",
+ "segundos": 2.296,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHGFyZw2dE9mniLXH71H",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS7ggKEAgkGAI4AUIIdGhpbmtpbmcSDGp08+fQ9LgkAP+i+RoMkf4CvqEHdGbbWbXYIjDLCI8bchzv71b86OEHgJ0hjbQ3aEPs1jojSAXyF+D54QFWJGDkvP49F09ibR5et0YqiwgB0tzM/e0Ts4AGEvTQ4CdxLfMSdM0keZJj7RxykJ2fAz0eXeEfSlATBHHndS7Bbp2duJfqqIjaa5nU1XmqOzrtb/4Pym6mWnJPZZWYtvTsnE0aP+w8T+7ForxkHJjhwgPSOCb90YUprP+znJVW17rI7gGlOZ56CFvre6ZFGNsv1co4e1AcxsiPdbo76l7ZCrg7Bmr+NYKQ8c9ecWFW89sx1dWdHaSVqTuPab8pjpWdo8pemqtG4kYSbgIDi4V4RAYZWAVv+Ky1UbH2LNy0abM2cMYR2VQ7UIOZn9+XkImpRYxKasMMio2kpdPb42xuQUIflLJ7uLtAbKWZRKNekiBhuYvoqXTLdBxz3bbItasFLB39wfqxj5Nw5S9+67UDUeU9Bz3WTLmAqK8msheIA8JuEa1CZYt9Ps3vsJzCoShTurVgciPor4SdI+iiZxa6Oe/VnCSzxp9/+D3vT5Jvi2JZ+wpYTWJFDuYHLqhud8YN3bXZtb3PtyE6421i6uDuI3bTjd62yaxfOXutES01DYjnTycC83xZRiCm5f3if6S19EpwdLXWvW9kX7991xXEEt2ezSXKHFaqd6XFC0mG3rO2nL8GI8m/s8Rt/OY7fIwLItK6p3txk3J8liHht7xa9G9RQPkIlgbOUad/Wm2gH27X2CAqsZglJiz5TA9WnVfpRTFBypkmiMkN/ZDTlxt/FRupJQJvK12oPj4U/Xhn7aHmP7bQsgp+ulDkd0d/5d65a1xZIXSyvXLCinRG7cgHgGHRDor+NH7AyM7cdAce2NxN4COVGRmkQCkRQzGO8LdWlk9lT3MyX+pz0MbyVr4Pipc204aqG9WX64XhdISC1LtDqnSdE+TPRbw9PIVq8dV3RA9c3NgGCvSztT7ViGDaYIlZsDt/mOeoNyCkqdsb6hLG413UKR1p7NNGoSir0nI7wQThOOhNhWjnuGMwgQdJjfQ1qQQ7HcfeVDG+1XneAs5DY0rlmW3KQvsjN8VSZ9rqsOyJg1C89GXE/OjisG02rYIcsqVMUkO7OVvbFlGWL5NF9oZY9KVRQWgtPlvnsPHk/XAuM6iLiLRQ7lcgo1WCw2RTqhYkAlLqvRrymAizoOTWWTroMTl4+6+Gz/0fXk44Gau5il7qxoufHILKt2+Y6K4JLBOZ092i8I+hJ2IgKhphl+ueolAhTxlLRL4ZnyN/nO8Btg8PROetx6kRlUIsRvfRpfOJxOW0oy1wS3fQpVJt7+vZfiirUYWBcb4+oFRCXnEgK5AprveWu3+IBgkzqlP1iuv0c22y4PUNLNM/01v35FPL7geZu4oVMgStB919N7qeC+h710QbdIOAWe7daY8aXx+okRkXVYXyVooFwLVGp38FCH4NGztmyecYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "{\"resposta\": \"Não encontrei nas leis consultadas (CDC e LGPD) nenhuma regra sobre caução, aluguel de salão de festas ou prazo de devolução por condomínio. Os trechos recuperados tratam de desistência de contratos fora do estabelecimento [cdc-art-049-p01], de vícios de produtos e serviços [cdc-art-026-p01] e de prazos de reparação de danos [cdc-art-027-p01], que não se aplicam a esse caso. Para responder, será preciso consultar o regulamento do condomínio ou o contrato de locação do salão, e informar a data de início do prazo, que não foi fornecida.\", \"encontrou\": false}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1760,
+   "cache_read_input_tokens": 2863,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1760,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 368,
+   "output_tokens_details": {
+    "thinking_tokens": 130
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

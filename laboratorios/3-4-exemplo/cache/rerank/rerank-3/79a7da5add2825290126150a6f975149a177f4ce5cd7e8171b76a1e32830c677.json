@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo decadencial para reclamar de vício aparente em serviços e produtos duráveis e não duráveis",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-023-p01",
+  "cdc-art-010-p01",
+  "cdc-art-031-p01",
+  "cdc-art-027-p01",
+  "cdc-art-049-p01",
+  "cdc-art-018-p02",
+  "cdc-art-039-p02",
+  "cdc-art-044-p01",
+  "cdc-art-053-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-006-p01",
+  "cdc-art-020-p01",
+  "cdc-art-008-p01",
+  "cdc-art-024-p01",
+  "cdc-art-009-p01",
+  "cdc-art-074-p01",
+  "cdc-art-043-p01",
+  "cdc-art-032-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9409759640693665,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7145321369171143,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6094907522201538,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.46522635221481323,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.41676467657089233,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4151078760623932,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4058285653591156,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.38976773619651794,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.38206392526626587,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.38105136156082153,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.36129987239837646,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3600555658340454,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.34103110432624817,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.33403128385543823,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.33097168803215027,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.31967756152153015,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.31906256079673767,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.318305104970932,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3050183653831482,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2896403670310974,
+   "index": 11
+  }
+ ],
+ "tokens": 4084,
+ "segundos": 21.047,
+ "quando": "2026-12-17T19:00:36Z"
+}

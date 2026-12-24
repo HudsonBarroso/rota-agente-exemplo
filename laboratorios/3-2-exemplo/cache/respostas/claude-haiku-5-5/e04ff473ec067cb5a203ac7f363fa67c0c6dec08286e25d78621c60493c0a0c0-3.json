@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-040-p01\"],\"resposta\":\"Pelo Art. 40, §1º do CDC, salvo estipulação em contrário, o valor orçado tem validade de dez dias, contados do recebimento pelo consumidor. Como o orçamento foi entregue em 30/11/2026 e não há cláusula sobre validade, a oficina fica obrigada a manter o valor durante esse prazo, ou seja, até cerca de 10/12/2026. Pelo §2º, uma vez aprovado pelo consumidor, o orçamento obriga as partes e só pode ser alterado por livre negociação. As fatias não informam a data de hoje nem a regra exata de contagem do prazo, então não é possível confirmar, só com elas, se a aprovação feita hoje está dentro dos dez dias.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 3574,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 748,
+  "output_tokens_details": {
+   "thinking_tokens": 458
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 4.557,
+ "tentativas": 1,
+ "quando": "2026-12-12T23:06:20Z"
+}

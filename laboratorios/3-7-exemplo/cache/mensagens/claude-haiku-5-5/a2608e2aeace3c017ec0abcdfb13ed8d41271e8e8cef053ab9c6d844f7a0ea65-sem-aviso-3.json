@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T22:57:41Z",
+ "segundos": 2.84,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbGLy1iDFK46rmURXUW",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS0QsKEAgkGAI4AUIIdGhpbmtpbmcSDNoY8wu8lQ0vgY8sGxoMFKMMc7IAjkD3HmCtIjDeTGGTHAVT//ddAIqyD6lTU9DDf0BUgqu/G4sbnn0UPXkrhFR2fN7MFjgohxKWtGkq7goCOXUj4ji70pYyrqqpWlloK4sDRlh9dWTaNIxCmDg3pBxV65ppf24bqnxZL6aEaGcMxYrReCrwxlCQsHxQ8vt78RS+RXwhxhiP47kdFeQP5vyXl5zn7/70Qa53iqnkljJ7r+vFUQvHpA9GV7ZvUsCUusrCSvjQzBAPPmnsoiDb7io86o4VvFgBb8vT0TxM0FeVzsWEby2vqm4BjWjwmIECLECmt32BY0iQyIvzecJcGmnYYcElycC3u3ZU6Y7K3iTAMzQf725vh2nVR15ItUunD/5Kv1fLbBr2MhGaHibreju4UNZFe30HhVSZK+EvCIiLaKfPOXM1MG5+K+WtjGfuBdplHFLwXN36dvUukmC3X6bFxqZCKLc2lys5S0o872URcsVJyu3GoRz8+wMHQV+iYL9Menry2w/MswiBFb9TuMd+h2g0rdwlBmBD44wtFK7qu0S0kBWRdnsQg7QKNb2w8+eTBzJAKl80kPyV0IgCCOmVbgbzbEQjkDbzOYt6Ps590d9XPgWVUOE11KZg53Ssx/b+GTGl46urD8JsGpJcAGfi9ioIrggTZSqkIb5b0gCVYu5qT4ydYUB0DsARfI2R6qDP6796C4yHJpc3oYfvVm4vxTFkej4Vj9MlbDG8vDgqsTW75oHjyL/M9YqUKv2NFp3WKH1JA2EvmfqiiURGKArKi5/fPpuKGwhR87Ele0oCtZXLvrVIh3ZUvtvmhdhaDcvlYtVf2DQrlppeMnQUs8epsg7iEA1DM8vw2dd5jRQ+dFWPLASGeYblNvBhBt/pdug5BRD7vFjnMYciRG//bJ1WWhCekEtuOvBi9hDRI70CC9FbMvF+kI/2f7E6HaOYbfS6t+eao5w8EfoadUN1iA2g7P2Qw/qmpx827yyqryk7VL03sgB2r0ePE04YuhNYP9wF3Pvaud1vUcAOurAomqeRdrz0O1CtLqH+n5QjqFjoIn4rXE+KgCcoaOs3BxFBIYr7sFQFjPBPewq3JE5Hd5m/KcAZCNqU6cnd36LEhPRyHgmpOmlghs6sFShfCO3NIupnGNNG2ALC7DzNRij/Wugfye3VMrXXrsBpZtBJf7cADGtMAfMKokkyJJluzUj0Q+VqcSf9rZ+0MWmKExy0+Ozy28UKhtbpwc02OSryt7k2We9OQfgk/azY9ebGDcDKBr9eoHrivWQiQTE86j0QpNhXtX8rRrXZiVYRIDlqMI7MZErouJ6YPrqJAnsGEP/2HTp6nzNf01aws3LY71f8dVnkF/GCimaXZJkDHB/+bXdC8Z8kHYfV6Uy9RuoWO7i/0eSsinhaEp6EtuNLJwIAT7TPqZ+DE0r1jQyWbDe3mG75d+1mFOII1HokeoaTjRehjxa3FzHFmNLcqyuu6xKofYGKgQSavK2juaV1V8hvhgCd02dZbdedDDzDiPd//JPfRRUnu3kjds40fbrOanOXaEeoSdetvssQgDYqLxV8edx9YblQmtys8WmraJ0a/g1DXejNhTZxkLCFUq5RenCA4yeb0yMm+oxz1cRIYZjYQD/PC7K02kS9QcD+YSzKmthI+yZyi3a5jHJBAvhU8PgTX8aEwiKBWalX7V+Oyc7ahYdIwRacxa09T3QgmIEZW+kQ3UpxTmKqGpET7DruVOHSPhDsoG1jgn1CX5d6d/KszTQzUHtRJbK8k7EPP0PI+FJjQUp6yAs3HMivP4eLBxqBIVTC0l5P4CsQ057jtqRgu3vL3HLyF+ogv9ZYBZNVip+cXkwB+yGYgqrg9f04h72UABJOP5kihEArCoX1W1SwCb/ITE5jqEUvKZB3dDhqTMNy4ilFHShQE9FM7iUkrY/lTiLzwN7uemGfQ9EJF8g9GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_012DMXTR8SBdBNjVyYsJ7jpr",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra por telefone ou domicílio ou internet prazo de sete dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014XfVQ4KyzZrKdh4JVXGz2A",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação à autoridade e ao titular de incidente de segurança com dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 209,
+   "cache_read_input_tokens": 2192,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 209,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 503,
+   "output_tokens_details": {
+    "thinking_tokens": 298
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

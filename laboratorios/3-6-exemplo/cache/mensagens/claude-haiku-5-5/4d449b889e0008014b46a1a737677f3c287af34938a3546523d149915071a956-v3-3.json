@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:13:02Z",
+ "segundos": 1.534,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHJ8sysN5ZnJYjViKwhM",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS8wYKEAgkGAI4AUIIdGhpbmtpbmcSDA+egGzT1XYNcNrVFhoM4tWqKJUwwkJ2+bj/IjDR4TL5Kl6tTdtz6M9xWhnQWTUenNGT9ytnN8VZjMz8KYRRECT5sD7E06JlWWiVkqkqkAawGFRPVBHjlBQIK9ykAQfEsSDX5Hv1q46iszI188KenB/LWnSvFTBXSSE0LNsjV6/3kP2jdINedluRr+Y0du1VzTmqy7yjtW7fd5BMtReiQ9c6XuGsuYCo7X9G9XfBCYNIw4GnOqbSVbJ6YbtMXX3gAYw9mcQjgd1JQoFot/03L4Tjy/Rjh7PdTGmNGsQRuPggZciY+V91GXF4/1bXuVsYr2KfUo0XG099DBRAtn1g+J0TeVqZO/NTNrlMRwcSkVZ8bVvIKojgnaeBSkJ/65xLF7BTyD/lDikLZsagQ234wq2HxVAgER88MdTQNIGzxNUW2Hz7nvqr29+bALIqSgQg7rlQrx/hwQyzGAE4vM3jrui8NZMBjkDvcWoBVHGqx8D0yhvqsqKLJ3AH0+9t1fsUO2iUg0uHFHPCfrOlDbcD+esaWAyLYbfkLL/c23BJnGeZlQFZ/j389gUVhY6lJlkmiyrsY4Cq+0l7UpY6rbFYbb9xhCjxolqGiyzinlCz//P41KmKB0GijJYjGoaMbHRpC6+KUeUjMdLCgm/YCcR7oxtJWjTaifG9iTQOHDfFSH9ldx2f/UZEMXCHG9ipwap4rreQtNI5hY+BoUU/gSbZfR+jcDtjt6ZdKpuoQ9JRHeiVHgsvDcXZbRUgfeIIIpgFGSvWLybentTw4jd3hpzVPiR1Pvo8HJQaNJ7nO5yBUTcP932iHfHqIAthDGy5Rm5LpaPftl+w+ylVvnmzt9yNSqnWWkPmbOXgjdK8agryMKf4s4JeniW3PR9Y+KqliV/bGFE9mkRf81rTNQjntPcACLR2hknvARP43WddHj/b40BlqDJFonXAII3kMFng4GmNpL16tlGfq4/+uyNbff0qtVDqDsBo36KWauxAA9pZVEBOguOP4lcySKxfc5CuYBN8GKURfxc2vVCsc+LtnuLaxZkXYqY+seIvJ+j1uKra+MRYh8fQxcRec934FxQnaRJF2E6HyCXBL0BInfDe+qd3qW0Kq3AtYcmL5/ZI0dDFCYknQZVCc8cn2DsY7NtN8w0oGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01EJBy3XGZpm4XjkGCi6CkU5",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "devolução de caução pagamento aluguel salão de festas condomínio prazo",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01XARw6QVGtiuWrKyNNrBZ5o",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo para devolver valor pago pelo consumidor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 129,
+   "cache_read_input_tokens": 2734,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 129,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 258,
+   "output_tokens_details": {
+    "thinking_tokens": 70
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

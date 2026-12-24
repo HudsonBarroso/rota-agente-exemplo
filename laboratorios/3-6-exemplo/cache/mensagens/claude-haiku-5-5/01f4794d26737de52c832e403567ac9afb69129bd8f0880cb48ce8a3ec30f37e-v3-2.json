@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T18:53:27Z",
+ "segundos": 2.2,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHGeDFZxyz4XUX7XKxQy",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSxAgKEAgkGAI4AUIIdGhpbmtpbmcSDAv8DzMCMXdqmjHzFBoM9K3ZI6OD4ePNLJnoIjDQM1zYalbypo1gwzQZGR75ZOsZ5vDUd6TF55Ic24uLMp08NmKc/TUHE6nke1nLLXoq4Qfz/P4OdxlLD+3t85fj8Bw8y20ayWNVLvqS7oa2MZrYu1ukXB0Nn8LTgpN/OUmspmMo9MEcvGtDLrhR9MMo1l2LTBBFuZ7x0jiBa4P4bLFkiVJgS86KRjm03eUqSJCbclae0CmKZB62vytMXE15Il2xnKzEiT5T1/oQoXutTM9VPc0ORXW1AH07L/TWIrRC1UZHXX6txsaGIdWczdmmvoHvWa4lKaPcIJkiBV38yvIpA4kLQHUMR3DTfjGk0PRlbr5ms98YFKyoOWqt2twPHWhrHoPEz30ANfoeaqyTwEOmFqa+5c/Rjl0g8N1i8Xrpvf7aTSatb9pAEZVT1MA2VMkAN9CvzLbnQ+DhFIS7rAkKKDCxF/AAFWZ+mGIx2GYTqOw3NfXgGh5FonhCHREaku5XQVjvVpyhdeeH1pk2L52DOApznA240htgiFk5/cY95J/K/GyNsMzCgzJIRDQf/DeRITaMGWO5Uuz3NnPoDicb1fHq0vmyzRxDgG6NDXb22RsXZyURvbaVPW0WkFtL1ZLqV/wgWsUldilfBnWTNc17PelRKvQwSeAXWyT4S7T30e+nSfI05Q+IdlNj4az5Zd8AG2tT7scsioYw6JjcqNtJum3yEZnMK37ZsoY9e02S66ZhuHvIxZlFC0WO8lR1RcmcWz8Gbt4hzjQf+9t0m5v9aPx0L/ns0fNEu1GDZWywhfj2ZmW5LKWA5HeJ0vHBZ14pCuoEc+KAcZyAX/MYI+W17y4r9XQtC0ePHHlETNDSi5dkKdt2YaNMffegvptuzwMF2oogF4xpDhTUS1u33yq1+H3MwdCG/GelqfNYU8VOI9JUne70hLAq8KtvgXssE78rkFN4GFX+T6dcJ/oTsB7D/jw8SAqdaR4DPfqxgjo12nygqs1DKjESDSGxyedtt5ztsR/fqYknQnnPyByEsPYLbrzeWHKhP9KZeVrcqSMkLrWZdK65FqotDVh4gDvX54H8gaA+vJTC/v8P9flHYfwzSDXruuDrzvq4e1+LVBagjFAx/YYZzRzNZNSPKXDKuhAThZ9Zn9b2iuvjnYG+dOJnBIISnBMghDquu4G9mkgtfwAiq0lewtNmYCR3uz7ykXoW2tc2h01yLM1aTNnYKytu0U89GCdydZ2hdOj0xh2Ji8wpmnVL9ruupXRh6OiwEILqwIB0u8P036AWACAADOMTTJhddqPniXbHblSMW62GPqQy+grsMrd5r8+7dwgFUp5HIGPjOmhxodknIJ742/oB9W5z8GWDnAjv3bAwNYG36n40g3RkLmz9x1oeuQrzoMJpLVYTvKOqj5q3ADuoHT17GyMYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01NuJV9WvcU2r69jVWJidxWz",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício não sanado no prazo de trinta dias substituição do produto por outro da mesma espécie restituição abatimento proporcional",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01EBDJeBEBAgAaYCykenTFVh",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "substituição por outro de espécie diversa ou modelo diferente quando não houver produto disponível",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 174,
+   "cache_read_input_tokens": 2734,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 174,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 383,
+   "output_tokens_details": {
+    "thinking_tokens": 165
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

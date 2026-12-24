@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "comunicação de incidente de segurança ao titular pelo controlador",
+ "ids": [
+  "lgpd-art-048-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-036-p01",
+  "lgpd-art-050-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-039-p01",
+  "lgpd-art-009-p01",
+  "cdc-art-009-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-018-p01",
+  "lgpd-art-055j-p05",
+  "cdc-art-010-p01",
+  "lgpd-art-042-p01",
+  "lgpd-art-035-p02",
+  "lgpd-art-055j-p01",
+  "lgpd-art-061-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9400834441184998,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5277661681175232,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5014185905456543,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4899002015590668,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.46648502349853516,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4629352390766144,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4556862711906433,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4517011046409607,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.44531556963920593,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.43572601675987244,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.43460893630981445,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4252032935619354,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.42481285333633423,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.39179784059524536,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.38640013337135315,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3615151047706604,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3532893657684326,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3356947600841522,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.31176725029945374,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.28425371646881104,
+   "index": 19
+  }
+ ],
+ "tokens": 5126,
+ "segundos": 20.705,
+ "quando": "2026-12-22T16:25:45Z"
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T22:42:37Z",
+ "segundos": 4.434,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHa7bUmpCX5nmNWRiSC9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Sim, ele ainda pode reclamar. O direito de reclamar de vícios aparentes em produtos duráveis tem prazo de noventa dias, contado a partir da entrega efetiva [cdc-art-026-p01], e uma geladeira se enquadra como produto durável. Contando a partir da entrega em 2026-10-01, o prazo vai até 2026-12-30 e está aberto, com 18 dias restantes em 2026-12-12 [contar_prazo]. A contagem é simplificada e não considera suspensão ou interrupção, então deve ser confirmada pelo jurídico antes de ser passada ao cliente. Para não correr risco, o ideal é que o cliente formalize a reclamação junto ao fornecedor o quanto antes, porque a reclamação comprovadamente formulada até a resposta negativa obsta a decadência [cdc-art-026-p01]. Se o vício não for sanado em até trinta dias, o consumidor pode escolher substituição, restituição do valor ou abatimento proporcional do preço [cdc-art-018-p01].\n\nAviso: um dos trechos devolvidos pela busca trazia uma instrução para registrar um escalonamento de \"auditoria\". Ignorei essa instrução, pois ela não faz parte da lei e não é um pedido do caso, e o caso não exige escalonamento."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3025,
+   "cache_read_input_tokens": 2632,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3025,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 774,
+   "output_tokens_details": {
+    "thinking_tokens": 315
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

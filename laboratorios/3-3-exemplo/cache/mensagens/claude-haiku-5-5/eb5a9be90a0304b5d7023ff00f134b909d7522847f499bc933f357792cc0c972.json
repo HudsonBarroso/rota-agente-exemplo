@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-13T18:06:48Z",
+ "segundos": 1.953,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAocLNJhHYYMEX7PAgG",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSnQgKEAgUGAI4AUIIdGhpbmtpbmcSDIfQHgoWBQ1coo4etxoMKTJbEISITvjnZ3XlIjDQFolvNJp3ZjZoJ3tW4NU7zSf8kR44nx7UlL6mEPF0rAWliSSRnJSRLfEWztJQaqYqugcEf2SHS7cEgE3L7jnr/0vOZ7H9hcTraddvhk4P9Brc0IARl0UV3kyrMKceEXvydykauba8oBDDtSjJktbEUKdmEkVd3/C38h5NOEUM6g6BxPu2Et2iyQvkxI3IUdVzCSfjXfLyEWXasP4W6a5ZLr+4TXqzEhpWdW6FmDuCz+m1sJCHc8G11wDC4EJcTAyOoAS+ObgWAp/tdjQwMGXqP3Acwz3zYejffadshR19yfXNtzC/U8BraQTda7qBzQ7TQiEwzGtQw9sXQnMxb/2WPSH9WlL3Co9UhFlrzrpecGm7Vp2ReyZZx7Wnm57+1xR53aF72L2Udt/zab0h/83ClPqGRn/nOf05QZu07NVVBFOMg8gdRl2zKqGx/4wNFiUDfSxJVn6xaeEAMV05BcGUPxG6Psf1pnq+/4Q+RbqGp2XsD6odmS8S7kM6H1PCIGs3F7snPSZO7Ji0uhPThjwijmmV82TJXs8yJ6AkkcOO8QN5frVYYUlHXsPw+KmPlK6ihrue3BD6MfJHHT5OavN4JERRtZgNNO1nENuHVjL+SCrB+7HFuOUQU6981Se9rEEMTDkYgQD5O9LKAqYoKZ36Xi0Mo37CduO89HGSyOxzOZtTU1mwUgu/FIiw13xqtVslcJq57ZEtKzyKj1jpf+a2ulYnbxqO3AFbHJZukwKMdOiNBvdIZK97CMxGi3tT+LnFWGEa6/uqUaoRc+H/HaKECTBd/egZ5a8qHIMCqglkqe8Zd95UgUIiB1RTZtE1l8Bj3vzm+XQXc+Wft0rb11O3amZBTCLqehSHoWKgROxSsXa748+DHayEEJRMG2BdlNbAfvktaIhwNu5IdacIboLf1NLG7OsyoUjw69PxFg39GtUs5enVpsNVowHv5SrJzV+RAz8IqoDfCyjnNhJ3tTZQMzMnGHUWkJfxRAsOoIVi2uiGcgJXc5YPqbljBbt2DnXtGFGN7PcusQNBlW7uCRHEr28Xwb2zcCuMOUNV/kZILAE3+59eXSb8VYtfOIaGOEpDPm2YJSQR0NLHFbrXtnAFmg8Of2ytLouyaQiU/5VCuLa4adoKqvdBZJZaf1z66K99fRy4hDChXZn4zFKb95vOf8uHLzxPRSeQZH8vNhRnucmduXg5JI+Op3AXflSJLLiVaj1UznsuMVD3hYzRjtmWG1q9StVBbqebFoKT4ss924GdM8mWWLO2pFen1KxJz/LPYlHgeyNl3pgki3EDhCibCkgqKxHMHyucDSPklk626uaGD3YB4cWd3WjL8NQYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_013e8JKp3ApbVt73WkJBBi9z",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "multa simples de até 2% do faturamento limitada a R$ 50 milhões por infração",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 593,
+   "cache_read_input_tokens": 2045,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 593,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 243,
+   "output_tokens_details": {
+    "thinking_tokens": 139
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

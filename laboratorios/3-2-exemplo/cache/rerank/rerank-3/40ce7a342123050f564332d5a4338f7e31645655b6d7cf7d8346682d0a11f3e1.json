@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O que é publicidade enganosa?",
+ "ids": [
+  "cdc-art-037-p01",
+  "cdc-art-060-p01",
+  "cdc-art-067-p01",
+  "cdc-art-036-p01",
+  "cdc-art-066-p01",
+  "cdc-art-033-p01",
+  "cdc-art-068-p01",
+  "cdc-art-069-p01",
+  "cdc-art-006-p01",
+  "cdc-art-030-p01",
+  "cdc-art-063-p01",
+  "cdc-art-038-p01",
+  "cdc-art-035-p01",
+  "cdc-art-010-p01",
+  "cdc-art-031-p01",
+  "lgpd-art-027-p01",
+  "cdc-art-039-p01",
+  "cdc-art-055-p01",
+  "cdc-art-073-p01",
+  "lgpd-art-033-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9401302337646484,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.796579122543335,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.7512874603271484,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.7421459555625916,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.7249048352241516,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6714345216751099,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5971869230270386,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5776990056037903,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5737476348876953,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5140407085418701,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5134398341178894,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5006172060966492,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4901404082775116,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.47704172134399414,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4699988067150116,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.451375812292099,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.42533281445503235,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.37507638335227966,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.37147408723831177,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3193628787994385,
+   "index": 19
+  }
+ ],
+ "tokens": 3174,
+ "segundos": 0.52,
+ "quando": "2026-12-11T15:23:01Z"
+}

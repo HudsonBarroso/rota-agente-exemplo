@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "orçamento validade prazo fornecedor obrigado ao valor",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-052-p01",
+  "cdc-art-050-p01",
+  "cdc-art-018-p02",
+  "cdc-art-039-p01",
+  "cdc-art-026-p01",
+  "cdc-art-031-p01",
+  "cdc-art-041-p01",
+  "cdc-art-054g-p02",
+  "lgpd-art-054-p01",
+  "cdc-art-018-p01",
+  "cdc-art-024-p01",
+  "cdc-art-030-p01",
+  "cdc-art-079-p01",
+  "cdc-art-020-p01",
+  "cdc-art-032-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-054g-p01",
+  "cdc-art-054b-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9121875166893005,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.66860431432724,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4863913059234619,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.48426562547683716,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.46663567423820496,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.44882968068122864,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.43808144330978394,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.43764665722846985,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4320804178714752,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4058492183685303,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4053356349468231,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3970705270767212,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.37666386365890503,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.375040203332901,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.35584449768066406,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.34778374433517456,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3400012254714966,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3392360508441925,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2963523268699646,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2459639459848404,
+   "index": 14
+  }
+ ],
+ "tokens": 4065,
+ "segundos": 21.109,
+ "quando": "2026-12-22T18:26:56Z"
+}

@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T19:26:54Z",
+ "segundos": 2.334,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKCAG7L82DaEe3f3NvV",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSlwkKEAgkGAI4AUIIdGhpbmtpbmcSDDjVE0C1fFEfenWbWxoM+AAvcc1cIlnr7XcQIjDaSCZVBC65U1LZokNZD8ikPUf/x+g46qTz+u3jatIetSgVDvo1iwypluIJbieygS8qtAiM0yhSVEouy9sv3U0Yh6Uvjb0AsYMI1OWmul4NBOfWbCMgD26IFXJkx/Q4G47mV/wJku5eO1u0shvNU7pJYJA3wyJzeHBpKaETLkVP1dDCJ9z+PuilvXiEf6IaIEFf7AwP7bBAxL0BTus3oN3nwwyhgO+3c5FnIszurtB9/0BavWCMOryyTfd6vbAU0LA97DSJ5B3kvQ+lUmUYfzTn54+bbILwAOvytfa9EIEk/dZCggJJwUoUTyj9FRWdpBEyhteV4AbuQBXXlKeR8TtYX/JvCssMq40aXChuiYky196RTknJqfbT0kxTErntUFOFs2cVb6mve+w2KzPjct6d0SFqTkVgLGS00m8Ep4E1n7bNRt90r+m3J8GJLIxPOKvYhUobeLV2VUhf1hMR4hWtdbcGkdMhZcb6PvS/wJcZ1Ifi2mOd4HnHjYxU03tjCVRBKDXZolV1CboOL1iwlL5xwwU402xzWjBpxa6ulKOTbJ0EhSSK2gcjrowVc3ket827iZrbXG9D/W3jS6mQm2mLAtg1U4g0nOJKnjOzRgllmctfv1WRl6IdEFumOQNJyIbULXI2RJj3u0a5PskPaBwbC0B9H0qZz57vdyA0wg5AE2jWpkB0RX8wdtrSDrc7UG8V7B0bO9aGtFDi9fjleeWKB7mi5P8AS4yk1AcepjsZ0MIW+NcwLxS5UpASiZ016nhIL/OkMAB77qJ4P5jv1Qo1NdWGSzyP0TsyWnrAy5VaRH1wghfSBKO7OzAI3Qm+HxElBYbFHgoYAfQ8ceB0wOBK2UsfX9y3vV3AKbR87f6AbjdlgHDryF479I09nsr7zKdIzcFUB4f+K4IGX0hG/2xE889YCin22ZzGw6ZhY0mN6PHh6qgWeuRWmuW+VuljdHF9jllzYqEX9uivq2yotBmo84rc+SY7RarMn7LM8hcQSanIjz2MTiI412eYF3DjbzYY647g1mdDHF/DTyBG7jovmwJdRvA15ZTEo/HZXRg7+t4oYYdzjhhxXM/5HAc+nj47fNnYmvAVeZ4WLPMsYsNDzPzU12VMobw/iydE+nxQZqUqtogY5oVxiFNI5KUebeVnANWc7+sCmQqiaTM3o7+9TWApkV5Qprr0TvewFannwzgD9AxKwTiQcwXUMH4rZXCviaXLGAy1z2zKfth8NUFobOZofNfzRJmoaDmwl28HrSCcWe5HYO+PGeby2cjU2NpuJ/MehjWg83nVO0Xvc/6VXRu2HQcQsnF2Ykk18tZiwtqpGFzl5zf1XP2YWCXNlBy1H3jQRQbQcGTqGnsu+Qg87cPH/slPoX/OUuuPRWJCx9pefge+ky+mK1xMobR0xPdEcANCvANqlZXb9tQsRdOFxieza7U7ENABu8Hl0QbCyiTx+QZGK+jI7vZBYk/UwfnIF/rvWcN3lEC8DUVlXxgQwMRyVnBybhgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01MGRGSm4T7D3mqcg3oP9Qp8",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente recebeu ligação de golpista que sabia a compra feita na empresa e o endereço dele. Ele pede que a empresa comunique a ANPD. Ainda não se sabe se o vazamento ocorreu na empresa.",
+     "motivo": "Incidente envolvendo dados pessoais do próprio cliente. A comunicação de incidente de segurança à ANPD e ao titular cabe ao controlador (LGPD, art. 48), e há possível pedido de reparação de dano. Precisa de avaliação humana."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2374,
+   "cache_read_input_tokens": 2377,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2374,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 390,
+   "output_tokens_details": {
+    "thinking_tokens": 141
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

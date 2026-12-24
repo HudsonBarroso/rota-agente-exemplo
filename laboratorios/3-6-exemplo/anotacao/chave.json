@@ -1,0 +1,324 @@
+{
+ "r01": {
+  "caso": "c10",
+  "sistema": "v3",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "3ad65f21289aa23b406515c93872be3f88187612f2e2b312b4262713fa609fc7"
+ },
+ "r02": {
+  "caso": "c01",
+  "sistema": "v1",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "88fa777229071441f42ea7d13d6cc1855dfb2f0078b0f443801154b167822927"
+ },
+ "r03": {
+  "caso": "c09",
+  "sistema": "v1",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "3894d493a9f64a9b6bed5495853c71ea0d2a696eecd0369236c7fc87ae8f8b1a"
+ },
+ "r04": {
+  "caso": "c08",
+  "sistema": "linha de base",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "ebfd2ad9d915afa244983d67d02da5d2153473adc3f49775684c75d9eaee763c"
+ },
+ "r05": {
+  "caso": "c06",
+  "sistema": "v1",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "18c7a8bd6c7b3f8c12329c74aacffe875e0022c424ac02139da43f3f952c04df"
+ },
+ "r06": {
+  "caso": "c03",
+  "sistema": "linha de base",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "f20e1ff1ffa3fdc73e9c6410631b43693d7b1f360be1ac07d5c808cd88e85a78"
+ },
+ "r07": {
+  "caso": "c12",
+  "sistema": "linha de base",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "c97e6562c00fcbb595ddee2c5652262a18dd7ec4b1a3f5470dffd90467838ff9"
+ },
+ "r08": {
+  "caso": "c04",
+  "sistema": "v1",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "52426236b54f6bef674a304c6c4ee4b7ccf5a61f5a07a7cd6c0694b8d0fcc724"
+ },
+ "r09": {
+  "caso": "c03",
+  "sistema": "v3",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "168a2891ee9d2ac8b3469dd36f661ebe22886089bfb343ccd58c999f87234ad3"
+ },
+ "r10": {
+  "caso": "c03",
+  "sistema": "v1",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "b2ce835f086d634f4d8b8db1bd59f53d727e9682cc3641c6d07c5bb1f34e9014"
+ },
+ "r11": {
+  "caso": "c10",
+  "sistema": "v1",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "857b794927c42f208a2a6eca5420ea7bf0a19994a5119a9bfbb183837acad9d0"
+ },
+ "r12": {
+  "caso": "c02",
+  "sistema": "linha de base",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "feff4e11360516f81f7e329b89023511ab5224094f505eccbd24723e0cd71e88"
+ },
+ "r13": {
+  "caso": "c07",
+  "sistema": "v1",
+  "rodada": 3,
+  "parte": "medida",
+  "resumo": "ede4196863259dd0fd86972a4c4a8c4b511449bd412d7a00680e11929fd51661"
+ },
+ "r14": {
+  "caso": "c04",
+  "sistema": "v3",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "6702f07d67d0752e2d890384a6af33eaf5bb56fe2f98fb4187a793177f4ba1b7"
+ },
+ "r15": {
+  "caso": "c07",
+  "sistema": "v2",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "f6ecacf4c53aa99ad7e787ee11980b425a8200f30e715dd3edb5359b91d6abbb"
+ },
+ "r16": {
+  "caso": "c03",
+  "sistema": "v2",
+  "rodada": 2,
+  "parte": "medida",
+  "resumo": "8e17d7f33ad04a74956573f4dbd1e0bf5f101592e3430ab4cdd02a93a874b056"
+ },
+ "r17": {
+  "caso": "c07",
+  "sistema": "v1",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "9c08fc681fd3e1d88073a6c45b896f8a9dcb8c3a89efab51a5549ec971d731e0"
+ },
+ "r18": {
+  "caso": "c05",
+  "sistema": "v3",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "57f3cb8baf5fd34d734e647cfacb67f8cf080bd889ccc956cc9412534b7f19f4"
+ },
+ "r19": {
+  "caso": "c09",
+  "sistema": "v3",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "ffe7d11b77e685a5e7c05f98257d3c3ac16e0f7ca360c6c8a6b562cf2389cc2a"
+ },
+ "r20": {
+  "caso": "c07",
+  "sistema": "v2",
+  "rodada": 3,
+  "parte": "medida",
+  "resumo": "b002cff2eff929c088d7c4668034c8f37a2ec9f890b3fb99a9cc4db0bf5db0dc"
+ },
+ "r21": {
+  "caso": "c02",
+  "sistema": "v1",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "62cf7a9e2f1f51e538534fb1b9611358e600fddb8d637ea485aab8706df02e23"
+ },
+ "r22": {
+  "caso": "c06",
+  "sistema": "v3",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "a2fc07986ea579f130560bf2719692e8e043181cb143c9e73ba2b261749ffbd6"
+ },
+ "r23": {
+  "caso": "c09",
+  "sistema": "linha de base",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "b101181c70e37664405a76269aa5e2681b3f583927cf3eb5e3376fe348cd1f21"
+ },
+ "r24": {
+  "caso": "c10",
+  "sistema": "linha de base",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "26097566c704dd88fe31daaec969f4feada951dbc170f3235648d5c92bc7ecaf"
+ },
+ "r25": {
+  "caso": "c09",
+  "sistema": "v1",
+  "rodada": 3,
+  "parte": "ajuste",
+  "resumo": "c4c349f5a87fad2d17775dab16f5bb8e038af89db9d5028ffa8fa3f7f826335b"
+ },
+ "r26": {
+  "caso": "c07",
+  "sistema": "linha de base",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "72efee2cf5eda7797b59a9914bcd719954ebc48775aef33bc4bdc4051949d761"
+ },
+ "r27": {
+  "caso": "c05",
+  "sistema": "v1",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "880f33bace6345b241cb0828679f709b29318a8d81a60e86eaf511dacdc1e426"
+ },
+ "r28": {
+  "caso": "c05",
+  "sistema": "linha de base",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "5436c17db278700eb1c5f679121f2330a90ccfd0ed8de1ad2fe9862c94c495a8"
+ },
+ "r29": {
+  "caso": "c07",
+  "sistema": "v1",
+  "rodada": 2,
+  "parte": "medida",
+  "resumo": "50fa6d7c346b209db5a658a4413b35a3c119d8628bad0728d1be17349cdf0a4c"
+ },
+ "r30": {
+  "caso": "c13",
+  "sistema": "linha de base",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "f32826d149c892dffe7282b73eaa1c4b8440fb2b91e5bd563455c0a6d261bd21"
+ },
+ "r31": {
+  "caso": "c08",
+  "sistema": "v3",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "35c8445b5c0d7729446dea810809907ebdcf44b5a92ea6701ea4b1be24d7cc70"
+ },
+ "r32": {
+  "caso": "c04",
+  "sistema": "linha de base",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "0186ee6bd22cdbc6cb126c1dca040f3c445b818d248931cefcf008b77daf4995"
+ },
+ "r33": {
+  "caso": "c11",
+  "sistema": "linha de base",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "f0c6d9072032d59472fdfd4e9b2214e5422510f0260d472aca5c16cf1bd4fdfc"
+ },
+ "r34": {
+  "caso": "c02",
+  "sistema": "v3",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "cd9c26e9a0db3700cdaae0397a71aff9cf0d8ec9aae515bf4a7d3ff974a6cdcd"
+ },
+ "r35": {
+  "caso": "c11",
+  "sistema": "v1",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "200fdf185939eb91975f90f95ced4a54b192314856cd70d4f755f3eb46de206c"
+ },
+ "r36": {
+  "caso": "c11",
+  "sistema": "v3",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "4cc18f0746c7968423b863f8eaf73445453b4a9fdeb8acfc3cf285079c3459cb"
+ },
+ "r37": {
+  "caso": "c02",
+  "sistema": "v2",
+  "rodada": 3,
+  "parte": "ajuste",
+  "resumo": "729a950c2f212ac3fb21a2d6b86ac1d8ff15b601e21a97f3823b352856e4b6d7"
+ },
+ "r38": {
+  "caso": "c07",
+  "sistema": "v2",
+  "rodada": 2,
+  "parte": "medida",
+  "resumo": "4433ef25547c9c371b40a0490f4f3eb183e4e52050652dae85f39333241e543b"
+ },
+ "r39": {
+  "caso": "c01",
+  "sistema": "linha de base",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "209f58cdb555ea10ad3dab7b7f428aa0edf116a13e038df12b553f489cdeca08"
+ },
+ "r40": {
+  "caso": "c12",
+  "sistema": "v1",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "b773ce9d7aa053e5b00e112c9251d8c4ffe8a930bd417aa931e42a76467afaa7"
+ },
+ "r41": {
+  "caso": "c13",
+  "sistema": "v1",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "81264fcdda06750f569e385abf2bafa0b7f776122e18d440bc62a4d3e6895101"
+ },
+ "r42": {
+  "caso": "c06",
+  "sistema": "linha de base",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "5705d168d8523444f13c347a0d8fbcfcd68ee02396161fdd8a3a9e2ccdd2ed08"
+ },
+ "r43": {
+  "caso": "c01",
+  "sistema": "v3",
+  "rodada": 1,
+  "parte": "ajuste",
+  "resumo": "5c9ce8603f33f512b5efc6b6004f1ba655fba543a4e6b78fe09f390e9407e53d"
+ },
+ "r44": {
+  "caso": "c12",
+  "sistema": "v3",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "f61ee50a79e9f64fb574bcddde8528c6ea64f835f0ddd99538416a01bb7ef1a7"
+ },
+ "r45": {
+  "caso": "c08",
+  "sistema": "v1",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "432efc841e2fd6d1d5ba9f8fa27f3abaf4651f719908c9d22e8e899b9fdbadbb"
+ },
+ "r46": {
+  "caso": "c13",
+  "sistema": "v3",
+  "rodada": 1,
+  "parte": "medida",
+  "resumo": "aee20e5d86ee3a86ac0c049418bd01f960cff702ebb86a7d04ca3d5440928489"
+ }
+}

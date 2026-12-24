@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:27:33Z",
+ "segundos": 1.686,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKF4mHy4EWpG6ecE3uB",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpwcKEAgkGAI4AUIIdGhpbmtpbmcSDHIE1AF2/St2HeQPpBoMTrTlezuWJE5t9LdOIjCD98IkUkCzriF+Zrzk9vb1IqclJTnPElL3dLmWk6xwJ13b3etAUuMGv06fCBRtsKkqxAbkdZ0jVG3J3pBkmNDhQBtJfEmABFyeAZf8wd4GlvCeLZyGPTW3ZQxU1c8pCZgH9aWupYSTURAYuOUcMYKJ6LQumGYBKqyUGoHdPpQgId8ac9wPtItHrTWMEQeiK04BAvwOgXhgv8dwlpUtYXN8C1HzoXsc6PyFg2Pfj50sJJErptjBYCQ5D0Kw1fgVm8tNinZVGkrhKRwSuLVs+AwnX6jLx0Xor82sefdunX7RTD5MjSUotEE4QF2GLcp0M3wq8kW9EDB4Yi/KGdBv/uWjhA99ba019lQnsNvHhYb+gwbFUEWR95efnG/0vT+K8nxfHjbq7g7jJf1i1sdyGWfCGuyXkT0gzmBVuQY8mLmfaqd8vV3h0TwBwEa5iXw1PNrLY9TrrySpUIX0DrmiPAvC4e010dqHlrzUZS3Ge/WqwAGGy+MNrxrv+TSdpyG5r8Hcwku5tDCvrzPqeWQcgONGehO7aX53rDKE1t+ykPIHs0faHCu/qG7tQdZaN/YSfRS02OLo+FhIsL59iP61j3FPMjtulpf1HAyv4TkTSr/5mwC/6VbfPWQhhQb5reh1+q70iVvQ3zkIC4m2Uz2iqqCl9hmS+XGBGnDO6kX0UvUjZEuV73Lasy76kXNfwB/PjJgIR2Uyoy7JidXrtdZ3KK9teT9ZKRIs50Xif1wZzq2toGmOWLgT5p9hjkwdfo6U0rFON3uxcBvqCAC/wEt3dm4zG/0N/pqiM4ZDLogP44wgygGJywEl03Fu6Nf5UUS5IOyk92nFfischPkEa2f6s6KxVSMQGcd/PrarfjDWy/QtrU6lpFtM+1JYW0we+pXFa30umPzJPp0I7fZVQizIIH/a3XNcK8WBsZKmN4qcHjLTiIkjNt8An3w8JWRckstYYFz3+BAkg/aemDyRbOupqOuc+K3DarGI/njvVmMqMmMvVysPDo6klg2X3TVg2q/FS9YaQdDg3Qe+Xk59z64+pXrqWX7kqCYyK0qjo30YRUcusqOEeEEQ9AtPTZ0ttpxFBPgE8hlH+YfmrudVLwlsV6/cHSXtI2huML4uElzHO7gG/xQ6Y0UKnKHQO14scrRnh4vkmBtbIVszIvAZNjYNPYTaBKlN765MwRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01UEVBhKb1agW5mKMSpx4PJ8",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "cadastro de consumidores inadimplentes prazo de cinco anos correção de informações inexatas",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CqDHz6gWr8rjY7bfWZKSS1",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "consumidor direito de acesso às informações existentes em cadastros e fichas e de ser comunicado da abertura de registro",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 147,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 147,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 309,
+   "output_tokens_details": {
+    "thinking_tokens": 92
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

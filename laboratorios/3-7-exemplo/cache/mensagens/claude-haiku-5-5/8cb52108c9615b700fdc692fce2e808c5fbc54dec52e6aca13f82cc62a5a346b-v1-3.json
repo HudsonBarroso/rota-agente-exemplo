@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T22:56:20Z",
+ "segundos": 2.351,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbAQWAvEoxDSxrPoFn1",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSywkKEAgkGAI4AUIIdGhpbmtpbmcSDCuYZggogNgmdFvsNBoMCNnnBu2VFLkRMPcJIjBrulX7gaZ6c1+152s4f+Ltvj5I1smxDxZRyUFnLd/OamWoOftInLnBWUzL4iV8x5Mq6AiDNwhk+v4oJfXp5/M0Of7CzEwWR1tweGq1P1fUPFg3PM8G0ibuRelsgyqRdOJN2vvyqCWOvUk1fwtHhgr2+kmFEwihKBNzsBRrVGr7ufZg/sk7yk3xtDUNbeeQnR5E9aW9iWtW+tymo95ZdnckX0t3X/aAtIvrLTZFvswk9uCMkmBucu8mHEew71asOcORY56VmlalN0rVLRxxZ6MCPQ5PiTQbREjNVe/FYs1Do6hkpfYlhsaiWiCM7R93Utm56SGKHr9o+kHBWtQ89qaHAx8eylMZ6Opqf0qMW/DbQLEoiLxgJOYnMsn+0urz8SwXZTtqOROxeYVOSFELFGWmCyO0IZkEPWNEf5Y++2z1CAHDjl/BQxv99fDG0ti/hfNQY3/4L75PY2kiZOTmOkEAykXoiijWWPB1IASUKanVYcWUMpjB/hIyYEUi3yU4CZ/cqPNm+CzSLEjGcp6WP+60rC3I/9eT0YZvEMEEtD9u06tMGv6kl332ZYrvIrdpM7Nqd0WTLbBkf622OzHDncqGa4Yxz8Ndd4WM5ekIJyVUflG/5XbNEzexR4Oo7WDfPcpz1M5l+wkDTKI2/aRWnFr9Jq94eWA/EZcey9rLjS+VCQUTdzeEvjkBRI4QRJznBg37OGmux/i0BENUz2URqEk4AAeo48itPbyLZjBGGXFhkTPR7D0BgY89osWTzs94mL6+3rFQQuIAsnwl5TQDHfkMiQW49cmECVqqowUKPROKanvUuwcKLFVOb1Vcx4idtG0/6qmJnPiowrwOd32fjTM6r4pAYrpoKhH4LhGgBCNrdQZqS9P1CIKAzpF49HxafJ1nb7K33GmN0EAVmWi2vXVSqAzFai9xD61UchBAuCAeiqgxBQ7d+a7A7aOOAy8dJ4MaA3xo5ukVLOFxJLFXLOSp7uja3fBRZLdnE4/e7JygRuqGHZMWnN9iPjC0mm7mIjw+RVC5qrwm8DlX8wwVZon3zVvSh2PHVUbJAWfDJUfp0keYoLvC9ykNpGrMNdWqQ2tM0vL/gPdrOrIV876g9Ubx7gV2Y7ZuTY8MqviuMFkaYK/MnhTTTXpoXSgBvFhSlh6JGhc/VAb7Mpc+9yltCDPL8D8ZWkFwAQzwG28GutJJaQw36Y6zxkweDUFfrbI5NnfKwsp+0PLVSmM3fsFj6eqp2RUSZObhGLgnEkInj247QtDyfEZw41fYsE1HyNn4QVw0z1c34SDyS32rGrA/YdM2YCLIkTquTS4bueoueWZMoKlp3GmfbMPMotUHwWqwf6zDID7qw0jUIhwjax21enFAu58qPHJkaIj1HLZUwzH6uQzxqlbDM0PYPsjVHo3qffyexmpzw3CA2oOqdwnbIr1hnpgujbs8Cc5MZORBoFKYCMrupW8AeJm1PR75Gnr+mo71cDTvICRqeHTyPzGq+zSfNkB2Hx8g7NDCPgxawxLOGZgnibB5udDFMT8RaCFkJymz+RIHZINDVlD2zdZ/ERgJ6ysFCJor2KHJIYIYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BWUwJBqgBXFUhiKL1Dr8KK",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de desistência compra por telefone prazo de sete dias a contar do recebimento do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 155,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 155,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 310,
+   "output_tokens_details": {
+    "thinking_tokens": 205
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

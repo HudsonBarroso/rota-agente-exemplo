@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-13T18:15:21Z",
+ "segundos": 2.974,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzBTQodxj2kJN7bdbDmp",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSyQsKEAgUGAI4AUIIdGhpbmtpbmcSDCyQCn3morCCS+EoTBoMFweG/axlqRBAvrYlIjDmCuLB++Lvlyz7MRYzaQTzKFsGDQvJK2bJL5tG3pQoOCIkXGoexrai4Gzy5qnws4Aq5greS692FAkG/Yipk+7ZVdDwWrUQ3rT9me1Yolq1GIimQNsQAscgUWuF8Td+z1UMQkjhzxThnUcGEA8xJq2dhmEOYrSxmlqwVrl8HnZEJRMjYt74zQZDvwBvMCVcle7NNECLxM4AfaDQpQr0tmUkr+w7j8UTSFtmSVXQQ5nvppKDITPJJp9ghcgNtoc6cy1mn3x2mqb4by1R95xCC50bqGY3sLXvfj98eezluxBDHo2z2sNAEghk+hcH4WvXUDeJIt5TcwbSfSvunmC5jsVknNwHF1TjHGuMPR7kubKdMP8CUxMWkjw0JpTpuHfvXz87OyRdKNI5tIz8Db/SgJdDe2HU5JoHt6ItBLgVoN0rq7I7lMiVIDKBE6ZR08Yjd4pRsesoSjjzG8EOPVAkH3fRy3hiWaU3xR2DtwUbj6kGV/n8mMlssDM1IjvQL1tPTwR1O7yTDG/3IsXRSKnybg72CVjuc2B844u3V06G9U5tTMdiOXabO7bZx/zePMsLAqrIBqIHc8OBxKqIaZAjQLAM7Xwp2Pjm3vhf9LWiH4d/XvUK8f6RMkanYfx33oQBqVdLqWeZAFT4CaRgjJ4dt0CefD7FsL+tSZhdKoCb1vDL1b1Y3VNd1RlAmXreaEGbzIj65K9BYJoYQ+dVI90t+X5IcjPDouqaPY23B19Zm0Vj3coqNoVYAMacQjhJ4eHRn1YwxtMkbALXyxDPqRvZPAoc2z7FFJVfUtpv3Af0A3dUlHWIgQjJsHHxruLjlmI+DvuyLAV9asns/Z+kKd79COKa0jThLlYug66J9QDDrlO81ulfUIWx2itlx0dBXxi+5bLkol7SMhHbTODfNo8b0AUe0Rn8DNHIzsptusBu+KwMRpfogHMdyMYVpA5oBG/cZK++6PBDMwmjYjPgbL2wZevqzmlg1qOPzb9qhp/O/PZNyeCgYiJ6I+02bMwARaYIWAcS/XA53t9OVHzpWATVl4gTUU14jZy+pzHUl4mg0M8R27ctQiEnq+UjtWlm1EgTGkXUcawEv61QAkij0DO2lA0qQTGg8o1Ps3cPwtdybvcWb3LZBThyfgohzMbMwxErlYbOgcXy6tIoIYCN1Zn7YQTP60n8yx9W5wbRrXMw6MrqBRfdiSEZdKL+fS3pKzc5AMIMp4ajwxo1adNdERXnm7xfCn3l8kTOOZR+Zda9fJM1oNV0WHx1KK+WSMY9X6SIBTsBtPjf10nsy3vpt4YSVsgbPWKPSsc+ycAA3leQQ5rbnoSyEFXkvwgO3hBHLtS8SvfRFyOJnIpauJm9e7TjjMc1IuW9VBCttWoWQCAm77kcMQh/rIAcdmqCMPcvYV0H56RvTC5jUGXVxEqxsXJkl21WqwD3fF5Z6ygAhSGuYFyFpJ9eEyZVhDMbK/h0k2JaRHyiWVOeK4AnTOvfPl5J+PyVhAdYODzQx01rHhA7JxIRtqXhAEMiaNw5XeqTvTRULTv3jSVF3OVZ8Lz8biQiEyfkyNeqU2+TEfugBNFSzbqUqXsIE+uXtcYMv/Fs/TsCgeUhnC7VtoM1LN4YP3cOz+bUHjI3omF0k7FD5USXYmvjK5mvyaZmeSGcjFndzK67JNHxrD+batziDe7jnHR0tKr2sB2fxu6AekrlQ6kiQruBa7hCOUGJZ8m/vCCIC4aWTsuDDhKg3Rl1Wk0T5gv6tRKMDPSMvCFCOTq9anxTs991MY2ucb7d1V21DoLJ3xj96ofzYjFEv6oENpK6R0yQgz+dCQogNoDD9IJg6DJn1qjxL0GDU27SI7KXEOq7Hizl9Txm+OHFZGseDqItDVPZw+k3gbLtunsfVSJnm5ZA8k7z7ICkzmlawcGmCRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01YBKeQkL4J2i9QuicUnM6Sg",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo de trinta dias para o fornecedor sanar o vício do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01SfVRnNrK7ZK6H93gw9uVBW",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-20",
+     "dias": 30,
+     "tipo": "sanar_vicio"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 125,
+   "cache_read_input_tokens": 1877,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 125,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 512,
+   "output_tokens_details": {
+    "thinking_tokens": 306
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

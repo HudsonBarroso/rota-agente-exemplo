@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "reparação de dano patrimonial moral causado por violação de dados pessoais responsabilidade do controlador",
+ "ids": [
+  "lgpd-art-042-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-048-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-050-p01",
+  "cdc-art-025-p01",
+  "lgpd-art-054-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-006-p02",
+  "cdc-art-027-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-010-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-016-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9290220141410828,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7861531376838684,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6277788877487183,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5838701725006104,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5338398814201355,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5280599594116211,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.5212081670761108,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5105385184288025,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5072654485702515,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4843122661113739,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4747852385044098,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.43789273500442505,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4373842775821686,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.41836339235305786,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4050959050655365,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3972857594490051,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.37788230180740356,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3646712899208069,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3607010543346405,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.2990313172340393,
+   "index": 15
+  }
+ ],
+ "tokens": 5062,
+ "segundos": 21.081,
+ "quando": "2026-12-22T18:15:44Z"
+}

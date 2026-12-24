@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-16T00:14:40Z",
+ "segundos": 4.19,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci4SUJ67UxBZJykAVsRgu",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Pelo art. 49, o cliente tinha 7 dias a contar do recebimento para desistir de compras fora do estabelecimento comercial, \"especialmente por telefone ou a domicílio\" [cdc-art-049-p01]. Com recebimento em 2026-12-03, o último dia era 2026-12-10, e hoje é 2026-12-12, então o prazo está vencido há 2 dias [contar_prazo]. Se a compra foi feita pelo site e entregue em casa, o enquadramento como compra fora do estabelecimento parece aplicável, mas a lei consultada não cita expressamente a internet, então vale confirmar com o jurídico. Se o prazo tivesse sido exercido, os valores pagos deveriam ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. Como o prazo passou, a desistência por arrependimento não se sustenta pelo art. 49, e a resposta depende de outras regras, como as de vício do produto, que não foram analisadas neste caso."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2837,
+   "cache_read_input_tokens": 2394,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2837,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 645,
+   "output_tokens_details": {
+    "thinking_tokens": 292
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

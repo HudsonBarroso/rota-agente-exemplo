@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T18:46:26Z",
+ "segundos": 3.61,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7o4WG8enXhUhvNbUgoP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSqQsKEAgkGAI4AUIIdGhpbmtpbmcSDMTczO6aiAkyeahP+hoMfutGulur8BI2t1mRIjD6ReG2IPU31G+VvTAO8NQIJWE0veKNcftLy5orEbp4NesP+tiKvFLQi8oVn9ynnWkqxgovk2eedrc9eDx4wasnYIPnr76NkWPeX5mZMXZMcvL4q5KO21/ggXgXQqTjk/cIAmMfJ2drtB/c1S0Qek5+/cWVy40LaYcvjoZRzCX1THiYwMhnTd1GnFo9wQADBgCNJfCmH2eMoVN/OhoWjNZTfvBntAxTNhG+NmhkHA0PY1dW9ggp/c0e0THFWiIAWKKN5jop/IFE38/7NM5kbQZeDNwyNhaMEK6FjGpe/j6sgY8xCkpKVbjH+kg9x1jWwf+RdQhRjSvsZEh0jPS7oxjISqEvr7IxPycFhS625qW8FJ3HarLt9drlnhiTrrSPNwtk2AZpm5uNyYH/ClrK2ZnzEDSd2mg1ptr4rrdaGefEGZVtQuQ0DUnaa1vOR71FlAEg3wzVtKSGZQaY4vFbHtNw3VJbwk7sWfqmKxGALRcfRbLSyBebOingR24sqAxWP8qKnEjuaTRpZDCoMWwzRRLH0gf33IJDu7KT2mO8vzLBPQ9uvkHdhdd3QnPkeYXjs4rhJbpxBJ/zTqfpjSlFwmEBdE6Z7VJoGckdpl87xqSDfvLJuuqYi8xs3y4qjPpo9dwe0XvbFPj+y9SCNbrL6A18vO0G47qiPhQlhFkp5joBJ9nwar8c+esnY+vYm/yJUkt7YJq1Ed+H3/3IKURe0HtK2kSOTfBeYzpV6hmmkFmIBwhE79y6/bGFUpQ3y2zD/V6ksrTyNEuQ2DeZOeP+Ii9jd8Ho2KDak0CEEZXWNxvcSrwzEZ59gmZsjVgiT1KFgNDdYXRXLQ2FNHKkkw+pU+6md5faq+Xiv7fSpFXrF95FAwj89fxzWzgnT6I+O2kAvykO137Ap5pIcXtsvld8oSNx2UhbBOZUK7MgzTRCzzeGNlXyGxzOVGpLNhX5dEUOmpiYGdlAEytIaia6KwJ8qf+tDbgRIWyqNkAs+BliUTo5cujyhhKFhPXX7vIDXdmpfHNtqY9shZcz7Ya00gBVG4hZnPDgl+zs2Xl0KCJM7CQFDdiGA7gauTnQ4wWtDzHnjunVnDiIS8d6VQmzrW4rX6E/G8E9y68981xBUId04ICLr1JAwyKe4dqZ5Qwlro/ag2xvZjb+cjQEcT2jYf5QFzr8KOzcDc59ZrMPCQPzALZcKgzkelov3LDKQKYJ2ScZH7Ehkvhpona6itSyOOWQyRgrNx2cf6D8ZqwIp9zMgWTzsbuNzCnC08YjeNRdWo357xuSGwo66i9C+hik1d0nnFVcaTsCnnf6X27kFQ/3NHtIFsDWh5zZeoZ00uIMWzyyukr0UzigmxHwp4lWqP+yTY5ssZjroPpcDZ2Bi/fNZuLIb+sNCwAeCAviGdX58JEjepKtfqBQklaRNI4vU1mhC9cHZg8FTR4dQMOrQilSLRtzTppUsxu/WNRy2H8rMcv9I3HNjPxKRoZIifatXpUf0/xI2fG+h/0EJMj+4ZvdhxPCY6JELvpK19wI+19zq5V9JBBuF1WtUpBgTuWbpDFkISTiRtGngNdx0sjrrlICV5lS87ZcLhbMeN3762ysa9Vked2wMYSI1VOV5PwqjJzTuzIK+zvJWycSxSaeK+BxBH8glu0WLcswLUw/3Unbp7Sj6J6bM943ttA7Q8fR7a9MzzIMqBrfJw6IKa8bqSQEFm92KMaEX9nqcUAXy8pmEA7rkb3ZkuGggZzJVBULLSXi1BJeyepL/Nv8XLw+J44YaI9IzJT94Lb0Lv8KXpWwTSsZF6NB1AEM+2+9D/PVOPeTBzhM2gjCgaNTDwFiJalSmLWwOcM5f9zShXkT5B8fLvKLrdJd2EU5Qsg7bxAYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "O cliente pode escolher a substituição do aparelho por outro da mesma espécie, em perfeitas condições de uso, desde que o defeito não tenha sido sanado no prazo máximo de trinta dias [cdc-art-018-p01]. Como a loja não tem mais esse modelo, o CDC permite substituir por outro de espécie, marca ou modelo diferentes, com complementação ou restituição da diferença de preço [cdc-art-018-p02]. Se essa troca também não for possível, ele pode optar pela restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de perdas e danos, ou pelo abatimento proporcional do preço [cdc-art-018-p01]. A contagem dos trinta dias depende da data em que o aparelho foi entregue para conserto, que não foi informada, então não consigo afirmar se o prazo já se esgotou. Informando essa data, posso calcular o prazo com a ferramenta própria."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4503,
+   "cache_read_input_tokens": 2395,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4503,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 572,
+   "output_tokens_details": {
+    "thinking_tokens": 240
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

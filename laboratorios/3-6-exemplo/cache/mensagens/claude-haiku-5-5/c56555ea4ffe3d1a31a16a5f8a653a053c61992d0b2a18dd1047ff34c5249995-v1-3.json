@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:36:48Z",
+ "segundos": 2.006,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKwuNdkbW9f5xA3J8Wk",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS4QgKEAgkGAI4AUIIdGhpbmtpbmcSDIPa0VFNqAmDXHz2iRoMUCxnZJdwRtxs5HTwIjAIH45ZmmbrddxoIWo7OBwHCwUqLlmiOof8qzAKpL6CLZT6e3UT/CZyPJtN3yOuXpkq/gc8EQJ3BU87GSDrAXjMui+W3TMhDwRIClY61gPA3Bt8LJFFj7TSwarZma9iuuPlP5QAMOamQLHbvzfQagpDTb2RaFqlOeG4g1sD5puW7MgGGnEVO8vEVuJQS+z5ce8geGiZlSpXW4F0lfU7lJEmBz0tigrL8s0XlkWbz4qcID751ePYYAonFUF+2Nz3ObTPIVK42okQbBTHiV/BtkWBi4mgmEINSyf6ILIqFfW1bZn/OhwUC1lHD0asv37qMpdOKo65d6Mcv7por2fk/jQTIR2zAYI5JO1sKsO8Pp4HlFhbGjJpUIPCrJux7/vbima3QYNH1mDBrwfvDHWDUIBuGMATSwQqhQ5MzSIlwGPrZj78iQRiM3nGUdsOaLwzQIUIKxRNrG607m5SchtatigPXh38noA3MA7Qjh7BnxGMqZJBEZY6cFzz5ly2AGlgqZ/JiV4SxAYAJcKo7GdetUHdjWA37J+ttbGZ5231hBepSSU2470bmn0DRAFB3heZT1BgJ3EfAOfl/HjCA5hadxbIwrJbEVuojzrz90Cu+e0gsZJ+hYUPKvTgFG1QqsEGqBa63ax2KhRShhawko+0TT5BmrA4ufao2GKvLjOubYirSls4hnamBS5U+1APDmhCQkxDmhEq1v8B+oBB/jMsuusVUc0QxfMUGNcBZbegpz9vH3n1k2n3qreSOetggyASEBfeNIp0cl8yU4aM27PhBEG3nQzHtwi9y8SLDKH+VFf28jb/iJmdjI2wTeRIGPge8K5DyA0iIPe8DKKR3jA4sKPBOdDm3taVw1Tgj478WeGNbmf0bpN3wV3hf3SHTjeWUcmVux0v56v/Vb1osPSW04baQbht78n0YlsTa4GHvmnHLWYgbWnw/bsdquW/IN59Izk3in+3ZxeHzHrCoayNZUkjpXiVdeLWESnJqE4abXTnC0otbAyq6nbYtIVMiJ7JXYzMb4sdIhxf/AcM41QHaq3f6manyDx6V64UWJGMv42RLzAw9CvWhh8jpZlxWgIfOLIpRZimiKlbyQzlp54mZ8mbWdROGgmE+eoQDmbeBu3s2wOh+cWHhItiVtg3owbyWAaeeGYCG+fbZELO2IdKTcdCzUc8fINboOm228aFiSADYJK+LqgcAD9V2JnOzYTXsZAFvQRO/DstELLSWojSqr6Uiuuuk2GRWDDJ3TUVD4v6YIFEYJ1RXrBSQkCFvo72y4/cmUNFjgKXB1qxY/4O6HoX4cc9B/vcr/FStcfMxbjVp6qposaRqmUulHiociBWcxZYpW5Dw4dPNoqCi30ZOw4ilCg83zaQxTuconPngKCl5cbZJRlvaBcxwjjtdJdmKQgDJe0CAH2dj+D06DaVwIX0QBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01QwzARSzLjsTYiBwbJyFFSE",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de desistência compra fora do estabelecimento sete dias devolução de valores pagos",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01PVLg18MwKztGUbNSjTEMVX",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "revogação do consentimento do titular de dados eliminação de dados tratados com base no consentimento",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2392,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 377,
+   "output_tokens_details": {
+    "thinking_tokens": 172
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

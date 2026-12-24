@@ -1,0 +1,66 @@
+{
+ "quando": "2026-12-22T19:05:57Z",
+ "segundos": 3.755,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHHbNzyi1hSe1qY1D49p",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01VgaVcZYPA4ygeXrD3oW68H",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-01",
+     "dias": 30,
+     "tipo": "vicio_aparente_nao_duravel"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01KjVwzCLnnLHBC4npyawdYf",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-01",
+     "dias": 90,
+     "tipo": "vicio_aparente_duravel"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4656,
+   "cache_read_input_tokens": 2897,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4656,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 731,
+   "output_tokens_details": {
+    "thinking_tokens": 502
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

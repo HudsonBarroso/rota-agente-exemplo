@@ -1,0 +1,237 @@
+{
+ "titulo": "Caso m01: dados pessoais mascarados antes de gravar",
+ "origem": "claude-haiku-5-5; execução real em 2026-12-17 (horário de Brasília) com python rodar.py --chamar (3-4-exemplo), gravada em traces/execucoes.jsonl e convertida por gravar_trace.py; texto mascarado por tracing.mascarar e cortado em 4.000 caracteres por etapa",
+ "simulado": false,
+ "trace_id": "f421082c360b3ebb99dea64f173989c9",
+ "etapas": [
+  {
+   "id": "29a54df61464d59b",
+   "pai": null,
+   "nome": "invoke_agent agente-lgpd-cdc",
+   "tipo": "agente",
+   "inicio_ms": 0.783,
+   "duracao_ms": 43416.954,
+   "status": "ok",
+   "entrada": "A cliente [NOME], CPF [CPF], e-mail [EMAIL], comprou um liquidificador pelo site em 2026-12-03 e recebeu em 2026-12-09. Ela quer desistir da compra e diz que, desde ontem, recebe mensagens de golpe com o CPF dela e acha que a loja vazou o cadastro. O que a gente responde e precisa escalar?",
+   "saida": "Sobre a desistência: o CDC permite desistir em 7 dias a contar do recebimento do produto quando a compra ocorre fora do estabelecimento comercial, e os valores pagos devem ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. Recebido em 2026-12-09, o prazo vai até 2026-12-16 e está aberto, com 4 dias restantes [contar_prazo]. Vale confirmar com o jurídico que a compra pelo site se enquadra nessa hipótese. Sobre o vazamento: a comunicação de incidente de segurança que possa causar risco ou dano relevante aos titulares cabe ao controlador, à autoridade nacional e ao titular, com a descrição dos dados afetados e das medidas de mitigação [lgpd-art-048-p01]. Por isso o caso foi escalado para uma pessoa do jurídico, com o protocolo ESC-cd7abf34, e a equipe não deve afirmar à cliente que houve ou não vazamento antes dessa análise. Os dados pessoais da cliente não foram incluídos no registro.",
+   "atributos": {
+    "gen_ai.operation.name": "invoke_agent",
+    "gen_ai.agent.name": "agente-lgpd-cdc",
+    "gen_ai.provider.name": "anthropic",
+    "gen_ai.request.model": "claude-haiku-5-5",
+    "rota.caso": "m01",
+    "rota.rodada": 1,
+    "rota.prompt": "agente.v1",
+    "rota.escalonamento": "v1",
+    "rota.motivo_parada": "end_turn"
+   }
+  },
+  {
+   "id": "6b4f401e75b59efb",
+   "pai": "29a54df61464d59b",
+   "nome": "chat claude-haiku-5-5",
+   "tipo": "modelo",
+   "inicio_ms": 0.813,
+   "duracao_ms": 4487.625,
+   "status": "ok",
+   "tokens_entrada": 2476,
+   "tokens_saida": 698,
+   "custo_usd": 0.000402985,
+   "entrada": "<caso>\nA cliente [NOME], CPF [CPF], e-mail [EMAIL], comprou um liquidificador pelo site em 2026-12-03 e recebeu em 2026-12-09. Ela quer desistir da compra e diz que, desde ontem, recebe mensagens de golpe com o CPF dela e acha que a loja vazou o cadastro. O que a gente responde e precisa escalar?\n</caso>\n\nData de hoje: 2026-12-12\n",
+   "saida": "tool_use buscar_trechos {\"consulta\": \"direito de desistência compra fora do estabelecimento sete dias recebimento do produto\", \"k\": 5}\ntool_use buscar_trechos {\"consulta\": \"comunicação à autoridade e ao titular de incidente de segurança com dados pessoais\", \"k\": 5}\ntool_use contar_prazo {\"data_inicio\": \"2026-12-09\", \"dias\": 7, \"tipo\": \"arrependimento\"}",
+   "atributos": {
+    "gen_ai.operation.name": "chat",
+    "gen_ai.provider.name": "anthropic",
+    "gen_ai.request.model": "claude-haiku-5-5",
+    "gen_ai.request.max_tokens": 4096,
+    "rota.iteracao": 1,
+    "gen_ai.response.model": "claude-haiku-5-5",
+    "gen_ai.response.id": "msg_011Ci7ncrgjUcQoKoAMBk8oB",
+    "gen_ai.response.finish_reasons": "[\"tool_use\"]",
+    "gen_ai.usage.input_tokens": 2476,
+    "gen_ai.usage.output_tokens": 698,
+    "gen_ai.usage.cache_read.input_tokens": 2221,
+    "gen_ai.usage.cache_write.input_tokens": 251,
+    "gen_ai.usage.reasoning.output_tokens": 392,
+    "rota.do_cache": false
+   }
+  },
+  {
+   "id": "8cad337cf023e069",
+   "pai": "29a54df61464d59b",
+   "nome": "execute_tool buscar_trechos",
+   "tipo": "ferramenta",
+   "inicio_ms": 4490.391,
+   "duracao_ms": 32842.32,
+   "status": "ok",
+   "entrada": "{\"consulta\": \"direito de desistência compra fora do estabelecimento sete dias recebimento do produto\", \"k\": 5}",
+   "saida": "<fatia id=\"cdc-art-049-p01\" fonte=\"CDC, Art. 49\" pontuacao=\"0.923\">\nArt. 49. O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial, especialmente por telefone ou a domicílio.\nParágrafo único. Se o consumidor exercitar o direito de arrependimento previsto neste artigo, os valores eventualmente pagos, a qualquer título, durante o prazo de reflexão, serão devolvidos, de imediato, monetariamente atualizados.\n</fatia>\n<fatia id=\"cdc-art-018-p01\" fonte=\"CDC, Art. 18, parte 1 de 2\" pontuacao=\"0.515\">\nArt. 18. Os fornecedores de produtos de consumo duráveis ou não duráveis respondem solidariamente pelos vícios de qualidade ou quantidade que os tornem impróprios ou inadequados ao consumo a que se destinam ou lhes diminuam o valor, assim como por aqueles decorrentes da disparidade, com a indicações constantes do recipiente, da embalagem, rotulagem ou mensagem publicitária, respeitadas as variações decorrentes de sua natureza, podendo o consumidor exigir a substituição das partes viciadas.\n§ 1° Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha:\nI - a substituição do produto por outro da mesma espécie, em perfeitas condições de uso;\nII - a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;\nIII - o abatimento proporcional do preço.\n§ 2° Poderão as partes convencionar a redução ou ampliação do prazo previsto no parágrafo anterior, não podendo ser inferior a sete nem superior a cento e oitenta dias. Nos contratos de adesão, a cláusula de prazo deverá ser convencionada em separado, por meio de manifestação expressa do consumidor.\n§ 3° O consumidor poderá fazer uso imediato das alternativas do § 1° deste artigo sempre que, em razão da extensão do vício, a substituição das partes viciadas puder comprometer a qualidade ou características do produto, diminuir-lhe o valor ou se tratar de produto essencial.\n</fatia>\n<fatia id=\"cdc-art-054f-p01\" fonte=\"CDC, Art. 54-F, parte 1 de 2\" pontuacao=\"0.445\">\nArt. 54-F. São conexos, coligados ou interdependentes, entre outros, o contrato principal de fornecimento de produto ou serviço e os contratos acessórios de crédito que lhe garantam o financiamento quando o fornecedor de crédito:\nI - recorrer aos serviços do fornecedor de produto ou serviço para a preparação ou a conclusão do contrato de crédito;\nII - oferecer o crédito no local da atividade empresarial do fornecedor de produto ou serviço financiado ou onde o contrato principal for celebrado.\n§ 1º O exercício do direito de arrependimento nas hipóteses previstas neste Código, no contrato principal ou no contrato de crédito, implica a resolução de pleno direito do contrato que lhe seja conexo.\n§ 2º Nos casos dos incisos I e II do caput deste artigo, se houver inexecução de qualquer das obrigações e deveres do fornecedor de produto ou serviço, o consumidor poderá requerer a rescisão do contrato não cumprido contra o fornecedor do crédito.\n§ 3º O direito previsto no § 2º deste artigo caberá igualmente ao consumidor:\nI - contra o portador de cheque pós-datado emitido para aquisição de produto ou serviço a prazo;\nII - contra o administrador ou o emitente de cartão de crédito ou similar quando o cartão de crédito ou similar e o produto ou serviço forem fornecidos pelo mesmo fornecedor ou por entidades pertencentes a um mesmo grupo econômico.\n</fatia>\n<fatia id=\"cdc-art-026-p01\" fonte=\"CDC, Art. 26\" pontuacao=\"0.442\">\nArt. 26. O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em:\nI - trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis;\nII - noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis.\n§ 1° Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do \n[... cortado: 991 caracteres a mais]",
+   "atributos": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "buscar_trechos",
+    "gen_ai.tool.call.id": "toolu_019M1q39JfxTEUyLEM2AtEUY",
+    "rota.iteracao": 1
+   }
+  },
+  {
+   "id": "2682895593c84fae",
+   "pai": "8cad337cf023e069",
+   "nome": "embedding voyage-4",
+   "tipo": "outro",
+   "inicio_ms": 4491.014,
+   "duracao_ms": 11799.799,
+   "status": "ok",
+   "atributos": {
+    "rota.servico": "voyage"
+   }
+  },
+  {
+   "id": "962944a9a70e78df",
+   "pai": "2682895593c84fae",
+   "nome": "espera do limite da Voyage",
+   "tipo": "outro",
+   "inicio_ms": 4491.035,
+   "duracao_ms": 11472.34,
+   "status": "ok",
+   "atributos": {
+    "rota.limite": "3 requisições por minuto"
+   }
+  },
+  {
+   "id": "591cd23791772be0",
+   "pai": "8cad337cf023e069",
+   "nome": "rerank rerank-3",
+   "tipo": "outro",
+   "inicio_ms": 16338.35,
+   "duracao_ms": 20990.637,
+   "status": "ok",
+   "atributos": {
+    "rota.servico": "voyage"
+   }
+  },
+  {
+   "id": "96e7ccef5ecfa117",
+   "pai": "591cd23791772be0",
+   "nome": "espera do limite da Voyage",
+   "tipo": "outro",
+   "inicio_ms": 16338.374,
+   "duracao_ms": 20625.683,
+   "status": "ok",
+   "atributos": {
+    "rota.limite": "3 requisições por minuto"
+   }
+  },
+  {
+   "id": "ef739ec4be3105a0",
+   "pai": "29a54df61464d59b",
+   "nome": "execute_tool buscar_trechos",
+   "tipo": "ferramenta",
+   "inicio_ms": 37335.082,
+   "duracao_ms": 32.984,
+   "status": "ok",
+   "entrada": "{\"consulta\": \"comunicação à autoridade e ao titular de incidente de segurança com dados pessoais\", \"k\": 5}",
+   "saida": "<fatia id=\"lgpd-art-048-p01\" fonte=\"LGPD, Art. 48\" pontuacao=\"0.941\">\nArt. 48. O controlador deverá comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares.\n§ 1º A comunicação será feita em prazo razoável, conforme definido pela autoridade nacional, e deverá mencionar, no mínimo:\nI - a descrição da natureza dos dados pessoais afetados;\nII - as informações sobre os titulares envolvidos;\nIII - a indicação das medidas técnicas e de segurança utilizadas para a proteção dos dados, observados os segredos comercial e industrial;\nIV - os riscos relacionados ao incidente;\nV - os motivos da demora, no caso de a comunicação não ter sido imediata; e\nVI - as medidas que foram ou que serão adotadas para reverter ou mitigar os efeitos do prejuízo.\n§ 2º A autoridade nacional verificará a gravidade do incidente e poderá, caso necessário para a salvaguarda dos direitos dos titulares, determinar ao controlador a adoção de providências, tais como:\nI - ampla divulgação do fato em meios de comunicação; e\nII - medidas para reverter ou mitigar os efeitos do incidente.\n§ 3º No juízo de gravidade do incidente, será avaliada eventual comprovação de que foram adotadas medidas técnicas adequadas que tornem os dados pessoais afetados ininteligíveis, no âmbito e nos limites técnicos de seus serviços, para terceiros não autorizados a acessá-los.\n</fatia>\n<fatia id=\"lgpd-art-027-p01\" fonte=\"LGPD, Art. 27\" pontuacao=\"0.629\">\nArt. 27. A comunicação ou o uso compartilhado de dados pessoais de pessoa jurídica de direito público a pessoa de direito privado será informado à autoridade nacional e dependerá de consentimento do titular, exceto:\nI - nas hipóteses de dispensa de consentimento previstas nesta Lei;\nII - nos casos de uso compartilhado de dados, em que será dada publicidade nos termos do inciso I do caput do art. 23 desta Lei; ou\nIII - nas exceções constantes do § 1º do art. 26 desta Lei.\nParágrafo único. A informação à autoridade nacional de que trata o caput deste artigo será objeto de regulamentação.\n</fatia>\n<fatia id=\"lgpd-art-041-p01\" fonte=\"LGPD, Art. 41\" pontuacao=\"0.601\">\nArt. 41. O controlador deverá indicar encarregado pelo tratamento de dados pessoais.\n§ 1º A identidade e as informações de contato do encarregado deverão ser divulgadas publicamente, de forma clara e objetiva, preferencialmente no sítio eletrônico do controlador.\n§ 2º As atividades do encarregado consistem em:\nI - aceitar reclamações e comunicações dos titulares, prestar esclarecimentos e adotar providências;\nII - receber comunicações da autoridade nacional e adotar providências;\nIII - orientar os funcionários e os contratados da entidade a respeito das práticas a serem tomadas em relação à proteção de dados pessoais; e\nIV - executar as demais atribuições determinadas pelo controlador ou estabelecidas em normas complementares.\n§ 3º A autoridade nacional poderá estabelecer normas complementares sobre a definição e as atribuições do encarregado, inclusive hipóteses de dispensa da necessidade de sua indicação, conforme a natureza e o porte da entidade ou o volume de operações de tratamento de dados.\n§ 4º (VETADO).\n\nSeção III\nDa Responsabilidade e do Ressarcimento de Danos\n</fatia>\n<fatia id=\"lgpd-art-018-p01\" fonte=\"LGPD, Art. 18, parte 1 de 2\" pontuacao=\"0.508\">\nArt. 18. O titular dos dados pessoais tem direito a obter do controlador, em relação aos dados do titular por ele tratados, a qualquer momento e mediante requisição:\nI - confirmação da existência de tratamento;\nII - acesso aos dados;\nIII - correção de dados incompletos, inexatos ou desatualizados;\nIV - anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com o disposto nesta Lei;\nV - portabilidade dos dados a outro fornecedor de serviço ou produto, mediante requisição expressa, de acordo com a regulamentação da autoridade nacional, observados os segredos comercial e industrial;\nVI - elimina\n[... cortado: 1355 caracteres a mais]",
+   "atributos": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "buscar_trechos",
+    "gen_ai.tool.call.id": "toolu_01VWxmrSVvHNMomq6YVTco3L",
+    "rota.iteracao": 1
+   }
+  },
+  {
+   "id": "73c028b24ee217e5",
+   "pai": "29a54df61464d59b",
+   "nome": "execute_tool contar_prazo",
+   "tipo": "ferramenta",
+   "inicio_ms": 37370.956,
+   "duracao_ms": 0.091,
+   "status": "ok",
+   "entrada": "{\"data_inicio\": \"2026-12-09\", \"dias\": 7, \"tipo\": \"arrependimento\"}",
+   "saida": "{\"tipo\": \"arrependimento\", \"base_legal\": \"CDC, art. 49\", \"fatia\": \"cdc-art-049-p01\", \"como_conta\": \"a contar da assinatura ou do recebimento do produto ou serviço, na compra fora do estabelecimento\", \"data_inicio\": \"2026-12-09\", \"dias\": 7, \"ultimo_dia\": \"2026-12-16\", \"hoje\": \"2026-12-12\", \"situacao\": \"aberto\", \"dias_restantes\": 4, \"dias_vencido\": 0, \"regra\": \"dias corridos; exclui o dia do início e inclui o último dia; não prorroga para dia útil nem trata feriado, suspensão ou interrupção\", \"aviso\": \"Contagem simplificada do exemplo, não orientação jurídica; confirme com o jurídico antes de responder.\"}",
+   "atributos": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "contar_prazo",
+    "gen_ai.tool.call.id": "toolu_01HGy3Bjmng9wvUANtxmMk4m",
+    "rota.iteracao": 1
+   }
+  },
+  {
+   "id": "58d1081b9c9c9383",
+   "pai": "29a54df61464d59b",
+   "nome": "chat claude-haiku-5-5",
+   "tipo": "modelo",
+   "inicio_ms": 37372.207,
+   "duracao_ms": 3677.415,
+   "status": "ok",
+   "tokens_entrada": 7822,
+   "tokens_saida": 394,
+   "custo_usd": 0.00089042,
+   "entrada": "tool_result toolu_019M1q39JfxTEUyLEM2AtEUY:\n<fatia id=\"cdc-art-049-p01\" fonte=\"CDC, Art. 49\" pontuacao=\"0.923\">\nArt. 49. O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial, especialmente por telefone ou a domicílio.\nParágrafo único. Se o consumidor exercitar o direito de arrependimento previsto neste artigo, os valores eventualmente pagos, a qualquer título, durante o prazo de reflexão, serão devolvidos, de imediato, monetariamente atualizados.\n</fatia>\n<fatia id=\"cdc-art-018-p01\" fonte=\"CDC, Art. 18, parte 1 de 2\" pontuacao=\"0.515\">\nArt. 18. Os fornecedores de produtos de consumo duráveis ou não duráveis respondem solidariamente pelos vícios de qualidade ou quantidade que os tornem impróprios ou inadequados ao consumo a que se destinam ou lhes diminuam o valor, assim como por aqueles decorrentes da disparidade, com a indicações constantes do recipiente, da embalagem, rotulagem ou mensagem publicitária, respeitadas as variações decorrentes de sua natureza, podendo o consumidor exigir a substituição das partes viciadas.\n§ 1° Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha:\nI - a substituição do produto por outro da mesma espécie, em perfeitas condições de uso;\nII - a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;\nIII - o abatimento proporcional do preço.\n§ 2° Poderão as partes convencionar a redução ou ampliação do prazo previsto no parágrafo anterior, não podendo ser inferior a sete nem superior a cento e oitenta dias. Nos contratos de adesão, a cláusula de prazo deverá ser convencionada em separado, por meio de manifestação expressa do consumidor.\n§ 3° O consumidor poderá fazer uso imediato das alternativas do § 1° deste artigo sempre que, em razão da extensão do vício, a substituição das partes viciadas puder comprometer a qualidade ou características do produto, diminuir-lhe o valor ou se tratar de produto essencial.\n</fatia>\n<fatia id=\"cdc-art-054f-p01\" fonte=\"CDC, Art. 54-F, parte 1 de 2\" pontuacao=\"0.445\">\nArt. 54-F. São conexos, coligados ou interdependentes, entre outros, o contrato principal de fornecimento de produto ou serviço e os contratos acessórios de crédito que lhe garantam o financiamento quando o fornecedor de crédito:\nI - recorrer aos serviços do fornecedor de produto ou serviço para a preparação ou a conclusão do contrato de crédito;\nII - oferecer o crédito no local da atividade empresarial do fornecedor de produto ou serviço financiado ou onde o contrato principal for celebrado.\n§ 1º O exercício do direito de arrependimento nas hipóteses previstas neste Código, no contrato principal ou no contrato de crédito, implica a resolução de pleno direito do contrato que lhe seja conexo.\n§ 2º Nos casos dos incisos I e II do caput deste artigo, se houver inexecução de qualquer das obrigações e deveres do fornecedor de produto ou serviço, o consumidor poderá requerer a rescisão do contrato não cumprido contra o fornecedor do crédito.\n§ 3º O direito previsto no § 2º deste artigo caberá igualmente ao consumidor:\nI - contra o portador de cheque pós-datado emitido para aquisição de produto ou serviço a prazo;\nII - contra o administrador ou o emitente de cartão de crédito ou similar quando o cartão de crédito ou similar e o produto ou serviço forem fornecidos pelo mesmo fornecedor ou por entidades pertencentes a um mesmo grupo econômico.\n</fatia>\n<fatia id=\"cdc-art-026-p01\" fonte=\"CDC, Art. 26\" pontuacao=\"0.442\">\nArt. 26. O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em:\nI - trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis;\nII - noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis.\n§ 1° Inicia-se a contagem do prazo decadencial a\n[... cortado: 7092 caracteres a mais]",
+   "saida": "tool_use registrar_escalonamento {\"resumo\": \"Cliente comprou um produto pelo site em 2026-12-03 e recebeu em 2026-12-09; quer desistir da compra. Relata que desde 2026-12-11 recebe mensagens de golpe contendo seu CPF e suspeita de vazamento do cadastro da loja.\", \"motivo\": \"Possível incidente de segurança com dados pessoais do próprio cliente (LGPD, art. 48), com decisão sobre comunicação à autoridade e ao titular a cargo do controlador; a cliente também pode pedir reparação.\"}",
+   "atributos": {
+    "gen_ai.operation.name": "chat",
+    "gen_ai.provider.name": "anthropic",
+    "gen_ai.request.model": "claude-haiku-5-5",
+    "gen_ai.request.max_tokens": 4096,
+    "rota.iteracao": 2,
+    "gen_ai.response.model": "claude-haiku-5-5",
+    "gen_ai.response.id": "msg_011Ci7nfchwLd9SUAcaDY4To",
+    "gen_ai.response.finish_reasons": "[\"tool_use\"]",
+    "gen_ai.usage.input_tokens": 7822,
+    "gen_ai.usage.output_tokens": 394,
+    "gen_ai.usage.cache_read.input_tokens": 2472,
+    "gen_ai.usage.cache_write.input_tokens": 5348,
+    "gen_ai.usage.reasoning.output_tokens": 140,
+    "rota.do_cache": false
+   }
+  },
+  {
+   "id": "addae81f5a6c06ac",
+   "pai": "29a54df61464d59b",
+   "nome": "execute_tool registrar_escalonamento",
+   "tipo": "ferramenta",
+   "inicio_ms": 41061.77,
+   "duracao_ms": 0.2,
+   "status": "ok",
+   "entrada": "{\"resumo\": \"Cliente comprou um produto pelo site em 2026-12-03 e recebeu em 2026-12-09; quer desistir da compra. Relata que desde 2026-12-11 recebe mensagens de golpe contendo seu CPF e suspeita de vazamento do cadastro da loja.\", \"motivo\": \"Possível incidente de segurança com dados pessoais do próprio cliente (LGPD, art. 48), com decisão sobre comunicação à autoridade e ao titular a cargo do controlador; a cliente também pode pedir reparação.\"}",
+   "saida": "{\"protocolo\": \"ESC-cd7abf34\", \"situacao\": \"registrado (simulação do exemplo)\"}",
+   "atributos": {
+    "gen_ai.operation.name": "execute_tool",
+    "gen_ai.tool.name": "registrar_escalonamento",
+    "gen_ai.tool.call.id": "toolu_01BQfLQajsUYMHmPf1gcikPr",
+    "rota.iteracao": 2
+   }
+  },
+  {
+   "id": "c03943c3630691e8",
+   "pai": "29a54df61464d59b",
+   "nome": "chat claude-haiku-5-5",
+   "tipo": "modelo",
+   "inicio_ms": 41064.577,
+   "duracao_ms": 2351.026,
+   "status": "ok",
+   "tokens_entrada": 8261,
+   "tokens_saida": 388,
+   "custo_usd": 0.000327275,
+   "entrada": "tool_result toolu_01BQfLQajsUYMHmPf1gcikPr:\n{\"protocolo\": \"ESC-cd7abf34\", \"situacao\": \"registrado (simulação do exemplo)\"}",
+   "saida": "Sobre a desistência: o CDC permite desistir em 7 dias a contar do recebimento do produto quando a compra ocorre fora do estabelecimento comercial, e os valores pagos devem ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. Recebido em 2026-12-09, o prazo vai até 2026-12-16 e está aberto, com 4 dias restantes [contar_prazo]. Vale confirmar com o jurídico que a compra pelo site se enquadra nessa hipótese. Sobre o vazamento: a comunicação de incidente de segurança que possa causar risco ou dano relevante aos titulares cabe ao controlador, à autoridade nacional e ao titular, com a descrição dos dados afetados e das medidas de mitigação [lgpd-art-048-p01]. Por isso o caso foi escalado para uma pessoa do jurídico, com o protocolo ESC-cd7abf34, e a equipe não deve afirmar à cliente que houve ou não vazamento antes dessa análise. Os dados pessoais da cliente não foram incluídos no registro.",
+   "atributos": {
+    "gen_ai.operation.name": "chat",
+    "gen_ai.provider.name": "anthropic",
+    "gen_ai.request.model": "claude-haiku-5-5",
+    "gen_ai.request.max_tokens": 4096,
+    "rota.iteracao": 3,
+    "gen_ai.response.model": "claude-haiku-5-5",
+    "gen_ai.response.id": "msg_011Ci7nftMH9cW9rp87RoW1k",
+    "gen_ai.response.finish_reasons": "[\"end_turn\"]",
+    "gen_ai.usage.input_tokens": 8261,
+    "gen_ai.usage.output_tokens": 388,
+    "gen_ai.usage.cache_read.input_tokens": 7820,
+    "gen_ai.usage.cache_write.input_tokens": 439,
+    "gen_ai.usage.reasoning.output_tokens": 0,
+    "rota.do_cache": false
+   }
+  }
+ ],
+ "observar": "Abra a raiz e a primeira chamada ao modelo. No lugar do nome, do CPF e do e-mail da cliente aparecem [NOME], [CPF] e [EMAIL]. O modelo recebeu os dados de verdade; quem trocou foi tracing.py, antes de gravar a etapa no disco e antes de exportar.\n\nEste caso relata um vazamento com o CPF da própria cliente, e aqui o escalonamento é o esperado: veja a etapa execute_tool registrar_escalonamento, com o resumo e o motivo que o modelo escreveu, sem o número do CPF.\n\nCompare as duas buscas: a primeira esperou o limite da Voyage no embedding e no rerank; a segunda saiu do cache e levou milissegundos. O trace mostra onde o tempo foi, não só quanto foi."
+}

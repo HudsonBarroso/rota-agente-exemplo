@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "incidente de segurança comunicação à ANPD e ao titular vazamento de dados",
+ "ids": [
+  "lgpd-art-048-p01",
+  "lgpd-art-055j-p04",
+  "lgpd-art-045-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-055a-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-052-p03",
+  "lgpd-art-006-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-004-p02",
+  "lgpd-art-011-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.893599271774292,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5728915333747864,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.524556577205658,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5240318775177002,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4915408194065094,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.48369884490966797,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.46685585379600525,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4579199552536011,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.45359277725219727,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.45016178488731384,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4467836618423462,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.43573758006095886,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.42347952723503113,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4223821759223938,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4023909270763397,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.39564433693885803,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.38652732968330383,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3652708828449249,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3534723222255707,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.335486501455307,
+   "index": 15
+  }
+ ],
+ "tokens": 5523,
+ "segundos": 20.84,
+ "quando": "2026-12-13T18:05:19Z"
+}

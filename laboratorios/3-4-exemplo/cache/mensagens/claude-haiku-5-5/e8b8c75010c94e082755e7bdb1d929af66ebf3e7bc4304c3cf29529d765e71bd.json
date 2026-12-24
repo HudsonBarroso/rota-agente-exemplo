@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-16T00:05:33Z",
+ "segundos": 1.671,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci4Rn9sPPDccPcBtKV1CK",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSmggKEAgkGAI4AUIIdGhpbmtpbmcSDOadnrMHZl5gwMEmEhoMEHSXD1EKBxh1OwZKIjDN64DtyBOxAjy5YAtzgC07WWE3GlJMrwan9VEQHU2g3v6Tbc+tWYwu9aRyp1LEPRsqtwe/z66UjxCdLMigl//GxOQC7D0DwUZ3fnlId1ZOFkTPIK2lkc4AUDrmpCEzNjsaiyH5emx01ctLF3h7YbE6f0dgMCJYRNlF5p1/03WFyUM2vAkZAcJ0PfChHX1chua2bKgqILuewI9X9l93nwq2i5qYpf1m5pgjPq7+QlcFmEPdJmHDTXYEkZUz4ptDMY8HWwHfH1zori/zrm4f+HGaV88YOdHKgGHIe9/uvD10IObWBgFjeDBHc+ldzSLj/9xqxSIP+3ah+lFIg1XkYM/wlNRQPQbQSuc0GYkVkJZKccmLS3fO/ipguo9IHI6bfvvjLtWt99QYps61pZLUKglM2QUnQFaNjCShHX5FOZ0PdibM8UQdwUcWBjCLhxOdsoFoVle9M2H+5zW/Up7vTOzQQvpxK9YLoqBD8NiGEkq96XAXoPFXQJbNSjdbX5vLojxrxBSOGBo0gN1dnsjyFbjZIj4q4x7dCF/XR+qHtWOp3KcQiwGckokjrfscqWBXUmAm+7NOskojnzoERI8g05d0hH+T3TEOhW3Cbj5VU6BDvBm/tZ5sVAZyus7i0110+/reNoMI6gtILUCIqWl1ayKuMgk84S8TWJr9sowvJkfL3hqGgJmlTsNPdOxZx2+zAw3zhkW9WZ+gF6adUZ35qRVciDS0JZEcEddbYQ4VbOs+ADFe10poWvfA6N7D87SkGI44/xiJTbyhIV1HpMdVQrcP54WIkSwK6TBsw65Dbo6SQrxGSCnbXZ87d1NRzE8UBMSwyTvv+f4eRlw2FTkTxjsHjzGhBmHgB4Fld0+vATdhWWIlrbpuMDo728Ms4FrXpJWGzGeASa+Me2uFsw9BHxuIaYvkPY8bQezQVyZhCfvMpaS4BsvgzrMIcYPFd95wzLVD2o9Kbup5CkuhR/KH7dy0vf7Tkzx+5ALnEjC6W39Pkrac1+6AKncjsGHkSsEtV5Q91v1M5nDxzMVWYtC7DR8NdbjOXWnS0ldocD2bSRGvS6kS9vrNW3c3CIJ8Ha+WIr8B2KCF6w27rRM3LAQqe1JH7VsC6qmuR/wT3Jkn7qObDdKSE1xojxeIbMrp9XHlBECKvqJYlRizzWbsRujBbNqazHtEowerfXpnhwZbVoXASx2a+lWWeAke9wF5RQ/BxPqOikOv/nM2MS3USu1DSTqBW4bvrmyHj2JFmQG+1LoXLvwFrLN6o7qFR09kcJsoBH4hSvWU16sOy9wZsV1quKFBYn3BHDbfrmcdtdEFisIfirKYWzGdb33BhHIYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01JTj1cf4zcMs7k5o44bamps",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício não sanado no prazo de trinta dias opções substituição do produto restituição da quantia paga abatimento proporcional do preço",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 174,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 174,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 254,
+   "output_tokens_details": {
+    "thinking_tokens": 136
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

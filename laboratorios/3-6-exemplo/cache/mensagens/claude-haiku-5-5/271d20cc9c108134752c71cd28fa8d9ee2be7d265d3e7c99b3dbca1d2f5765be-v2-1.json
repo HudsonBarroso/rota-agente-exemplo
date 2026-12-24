@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T18:08:50Z",
+ "segundos": 2.859,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHDEnihZFUFJCy9GePtf",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS6QgKEAgkGAI4AUIIdGhpbmtpbmcSDJcttzshTVPuJBPsJxoMMJJ+aXjzaGJwOqBfIjAQUplyXDuSJjyqvLZQYOnJ2AypAroNcfMM0QtiYsVrvSBZbawrLfZW/LsLLmtpNSIqhgiCq4Q+ojcgCcRdLY7vI0fAFbYEiK2Oo355lRzOU7W9ACjte+vODmnXQUWFQ94ZwSSHNd7wiHA1mtr0OF7bbGUYn7/TKyCjysw9j9s54ZZqzlupKlonw5p+49LTAfK0wIRFYTHKjh5/gMEadEY1lZPYPnpw6O/LO8JEn0pthgjOghbZUhqFJJFOj22xiy5hM5TfMshHB+I0GH4sPp5T5gaadx1dWXjNlA9Uw+deDVqeIdxlYd2QmTLHJVStrDCCTc8HQcWxU0IhHdis2p12Cs736KosVOQvbXNRsI8k4hzU8vgtoSHy/2DX+RnVdJMVwtVVyDYHTh7NwmCM6KtDWhL5EQAuLwNyc3vo9h/4wOUwjr9DeREKtVOUo+f4woYEhIBKvzzSp8VAZBpbNhHffHLrcjOVGXESsXbb19h1Eq+AOtxcn5mwLV3kJClKhKV8thpAIjbX2h9NWVjiGcZ01jh8Z91AMW4tLPKIcFjOWEAKGXNaaChe6ey2ixOe1bhHM1MtPgu/hghmIzZhJlIFsDFL6VxoZLBVQQMgXYftpe/ViUKDgfQP7NetVni+g7YjBnnPe3AJxosrR3VIIQ+vDgU4GJQ+mzzempSUrgDRNPMmCFY5K+5zubnY/ZPVJIu47TB/RY2OtS9j/s2CyL1xd7mtpMobqFzzy+CYxBpBroNX2ULjoEwYYJXRpii3Cd3XyuoShdHQ8BXCZNu2p7HPY8Hah4h1VWikCLRu5V+mMZZxcer6smH4ypCE9/4hthMixq7y4/pv/LxDiZt/wIvFGBlPyG+pWh+Nc+qkb+45h5gxAHt1mhSaSK4wof6/irh1ySsR84klHf/pjoSfz30JDLf4aEnHv7jh2eDvOgYYpZCOGLJKq7xGwVB1Tdo/uyNrTgTPdqD3r08ZOg18c/F+dgtiTw3Wq5fiX2/GruAOcYcTGOEhBOvP0ZSbkEjDrTYHjUUOx4Y8EzovWTz/3+UeJuCBdO3ODBAS6UaycL4iogeif41gu4MTBw9ID1K7KKlNOSN0+DDIq4K3K6CUl9AnRpzF23j/DN8yVkQq7JpxhHmny0FfPs7ORGHhQyIa0cllvG2YR64yDr9cMdUeNowsBOlSPSY/iXLdgtzlcucY55Z1xWlct7bZekTSiMzTlEh+k//3gHjOeTXbVB3+tSuC6W+OKYt3qirfBNz+MwxewFdu4qlK32si1q6M4yPIu0uDkx83lwIsMwgPmgCe1aCzZ3zv7TRTy6rUPAVW/ZsfPu4EQ+lBIBZ2Ef6Cv9pJPKCtExLNT2Y8kWHSTDkvbIevMdP5TJl+bVQhLMR2Jj9NIAod2tytz5vY8IDVrM0ioAUnUbvfsjk7zGTRKMnUPyO2Sv955ieOT32hGAE="
+   },
+   {
+    "type": "text",
+    "text": "{\"resposta\": \"Sim, ele ainda pode reclamar. Como o amassado na porta era visível na entrega, trata-se de vício aparente, e o direito de reclamar caduca em 90 dias para produtos duráveis, como uma geladeira [cdc-art-026-p01]. A contagem começa na entrega efetiva, em 2026-10-01 [cdc-art-026-p01]. Pela contagem de dias corridos, o prazo vai até 2026-12-30 e, na data de hoje (2026-12-12), está aberto, com 18 dias restantes. Uma reclamação formulada ao fornecedor dentro desse prazo obsta a decadência até a resposta negativa, que deve ser transmitida de forma inequívoca [cdc-art-026-p01]. Este prazo trata só da reclamação; o pedido de substituição, restituição ou abatimento segue o art. 18 [cdc-art-018-p01].\", \"encontrou\": true}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 461,
+   "cache_read_input_tokens": 4905,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 461,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 461,
+   "output_tokens_details": {
+    "thinking_tokens": 133
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

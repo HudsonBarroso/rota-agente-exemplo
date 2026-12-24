@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Uma empresa deixou vazar meus dados. Ela é obrigada a me avisar?",
+ "ids": [
+  "lgpd-art-018-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-048-p01",
+  "lgpd-art-061-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-031-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-058b-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-009-p02",
+  "lgpd-art-006-p02",
+  "lgpd-art-042-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-038-p01",
+  "lgpd-art-018-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7595693469047546,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6199689507484436,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5893377065658569,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5866526961326599,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5619916319847107,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5496943593025208,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.544600784778595,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.522426187992096,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5163781642913818,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5153499841690063,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4873817563056946,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4855729043483734,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.467388778924942,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.43952831625938416,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.43767833709716797,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.42231547832489014,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4218575954437256,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4109736382961273,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3954283595085144,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.36454281210899353,
+   "index": 4
+  }
+ ],
+ "tokens": 4681,
+ "segundos": 0.374,
+ "quando": "2026-12-11T15:24:22Z"
+}

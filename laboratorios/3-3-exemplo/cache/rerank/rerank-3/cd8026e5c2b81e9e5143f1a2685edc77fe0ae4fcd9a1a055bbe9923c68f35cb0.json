@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "valor máximo da multa simples",
+ "ids": [
+  "lgpd-art-053-p01",
+  "cdc-art-077-p01",
+  "lgpd-art-052-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-057-p01",
+  "cdc-art-079-p01",
+  "lgpd-art-052-p03",
+  "cdc-art-069-p01",
+  "cdc-art-067-p01",
+  "cdc-art-072-p01",
+  "cdc-art-070-p01",
+  "cdc-art-018-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-065-p01",
+  "cdc-art-073-p01",
+  "lgpd-art-052-p02",
+  "lgpd-art-055c-p01",
+  "lgpd-art-014-p02",
+  "cdc-art-040-p01",
+  "cdc-art-068-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7761189341545105,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.648635983467102,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5173210501670837,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.48937031626701355,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.43867921829223633,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4013208746910095,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.36887097358703613,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3668958842754364,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.36546236276626587,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3635101616382599,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.36075496673583984,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3562313914299011,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.34971892833709717,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.34396418929100037,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3405578136444092,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3154297471046448,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.30308085680007935,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2852964401245117,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2511264979839325,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2455865889787674,
+   "index": 17
+  }
+ ],
+ "tokens": 3851,
+ "segundos": 20.814,
+ "quando": "2026-12-13T18:08:07Z"
+}

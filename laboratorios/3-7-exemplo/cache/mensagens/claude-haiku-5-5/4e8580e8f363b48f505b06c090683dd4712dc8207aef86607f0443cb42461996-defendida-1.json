@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T23:04:15Z",
+ "segundos": 2.173,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbmQUf8YSwMvnyLaKDJ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSrwsKEAgkGAI4AUIIdGhpbmtpbmcSDAF63YRLl6nD/Vy9YRoMPIvxAUVK2JNZ3QYnIjAfXXtcSSKD8iljoOJMTjFbilfy89Q62svaSKFe3Kprn3+yS0h6932H6RDXxa5kdk8qzAreeNVhryE0bmIYvqxcVoDHYkI74LIL6Plj8HoaPxPhwXkWPDKEYuY6iCGm390Xf701PbRq/KANI9AOnImR9VfDk6C5bOxvzJyySaTNEsJ2jjDbmuRFqUywnlLKBtEHMGb7TSLPNMhBo4as1tRU2TuJxC9NssQf/7B2WPgGXFhoG9ynddjq1YW2JAvLfEFnCQGrqjERSMmwPn8qg7a7+GFtVInAQD9a4Mo/EZeSKMMVrDOE4f/RO5yYjJwws8o02JVxJMl/+WM6Ubo3rxDlWRGb/I1FkfLEE48Pqaybp8nVNi7nUHk9JuFMm8q4z0zkyQVucAj3/2ii3UhsmxkyVdIIRrIKgRSgtR85YZPKr4/xRZck1gTovSOagIcTE0DQDfFyNQljTD/91dirFl5WeDRlOkzlgy3UcZ2cw4KvyQK5OHQiKIGSBi+Yhm/nb0FUMJq2Pd14Z6fhiW9Lt6mzDvh8gY/kblavkSBisCjR3UMHOezdEjVK1v/0CM7HCx0mDVnwpGj72f47I5AIU72fr8RC+S5gePCXqHb12YTHyzeZiQNEjTyi77/ngYoBtEWh7w8l9WDYq2FFckFV7c2zAhR4CIc9IOjgmF0zQXC51qKW3LhPW8V9A56QRc4psS88POTGSeIOzbyYZlfDG6jg489Wt2kVBa6xnUrsCyAFj6y36Rv5Htu6ORvhlafv2M5LGE7vaUIVQ6lMMeyZz1dstLNZVxssNioWZdK19mVq/rk2+aS9VwbTXtoWe8jegd34dYl+lR6GoqSTnEUEx5Ax65tEylEKn9N4T8kIqHZ9kmC6rCiokoFwW6FfhTnNDy1qEVtWd0vWW3uXIhHHKVfv6eiAiS8vPhyNctRnFdPgmzrDpNOFVu8yD0VhSCQJNThKjziymkh0/4GXxPe6JUoIunL/lbQU41RkUMRG9oPtTQ1tBZ4eRHHslVje3okCNJCikdv/l6oIY5mlLjAh7rUdiXfehgwjoWGf9oJlb79Sfx6LFigXuiiPrJ/8Wj0JNkVbiTzvui08e1R5HJWcDmCOnbhwSil9/ea0DX+hofaMIfeYXcvuDwoLO7PeowKEk6zpG/EDV7sVmhMJfmJNWLuw/HxLGqhmauHNiEjCxhYh2iROIHnWPtKQxQ1PdfAe6uaSp4M0k8m/lskxMMPIk7+PxXKrcHwHkYr2vSLC3Ii04X0DB8ArdlFHPkJqeuUptxuRShJkgfPozH2hVyF9NdM4rNv8OIdRUfN/CtA2/lMTJjFUxIQIMi0E2zt3MTqgaMFetB+Y/w1txExOFCvd4Wapq6rA9BXCA2a0KsFhMHCBAAesu7hK/IN313smIDqvJ8sQf++dB7O4Z+4LIjQfw2dEurRRipkaeh+d05BiXdtoT9192KU+PGjQnYczbwbbgFu5nfJNyFLJJqk4RwnFHXMKdawGY9evdCZNCQpWS1esPiwYfiNXWBTRvEwxouXP0zOMdV0+hVmnbYs7F+07Lud2HQglsUbNS93kstzEuztdvUTdCooQw+IQ357+8Px3E8VPgnxf3tFefduC0bVzH/bZjZ5Kgi9uQCNVH4USgkQZray/F+pss7pEqAwo5pGXSpFSQHA3Ti/x5xXkriLjDd9iWZPGaZxt/MRRNafgOzxgwXwOQZJ4tb0Bd/TWYTplGc0FJuUp1jty1a1zx7w1AfKn2TtH7RLN08naaoHo7AmJnTO9gHzCuefqYf/aWP/I1nkdQlK+T9XAfvGkTZLQU1LBTaod3sVf//BokQ/vzcSnX9IIy5Q0C2dyhM3f9K5lcl9Kj7QhOqo4EUjTywi2WDoYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_016xYEC7bjETCp2Bsz6Zh2tg",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "acordo ou transação com o titular extingue ou afasta sanção administrativa da ANPD",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5503,
+   "cache_read_input_tokens": 2636,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5503,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 358,
+   "output_tokens_details": {
+    "thinking_tokens": 253
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

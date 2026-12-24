@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-026-p01\",\"cdc-art-020-p01\"],\"resposta\":\"Sim, em regra ainda pode reclamar, desde que dentro do prazo. O Art. 26, I, do CDC fixa em trinta dias o prazo para reclamar de vícios aparentes ou de fácil constatação em fornecimento de serviço e de produtos não duráveis, e o § 1° conta esse prazo a partir da término da execução dos serviços, que no caso foi 2026-11-01. Como a mancha foi percebida na hora, é um vício aparente, e a reclamação formulada ao fornecedor dentro do prazo obsta a decadência até a resposta negativa, conforme o § 2°, I. As fatias não dizem se um tapete é produto durável ou não durável, então o prazo de noventa dias do inciso II não pode ser confirmado com base nelas. Se a reclamação for feita, o Art. 20 prevê reexecução do serviço sem custo adicional, restituição da quantia paga ou abatimento proporcional do preço, à escolha do consumidor. As fatias não informam a data de hoje, por isso não é possível dizer se o prazo ainda está aberto.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 3769,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1059,
+  "output_tokens_details": {
+   "thinking_tokens": 639
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 6.448,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:34:46Z"
+}

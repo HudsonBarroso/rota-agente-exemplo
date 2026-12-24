@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-16T00:06:11Z",
+ "segundos": 3.95,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci4RpqG3M6jY4SJA8THsA",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS9wkKEAgkGAI4AUIIdGhpbmtpbmcSDAGtqJAPNALezk3zGRoMPMMocmtpLd1B6VdPIjAGYUBzXScC2qPGYidMDP9Q9DPQoAEoiPr3BwCQRAGUY/ImoUl16kpQncjVRdOmcJEqlAnFf4tJmwXcZF4gg7/sHsD3jUw8yhY/UNxfChpuj0bcuCSxSGHHTsLIb0oOHiiBFUXlUCx0uljewU0GTed5fRrgIx17NmS4WjEiGmINkHdDXW9VVmpPsaWuQBbIGTsrj4cpqkw1Z9/kEQx/xUF+OnMF9eigh7k2QCj7lYbCHqF1YEpoE33v63ea7mW2dz+YP0AS4lQBsOxuZFrCcPmwqmhzoyjV2A0UdlSYQnwjkReR9e4lmHvaFrFrebqyDdYMmM5V8rAEVhqFc855F6JZKKM4QJN38RA2jZrGh/63MHK7mPq3F4DFzBzV0AcR2TaW27NvrV2ajDaSZwyf84shLCJOjDQFtNFTzw88jcza5ES1MNikk/ZYtShEsr8mgjdSBLLo2r0UbBHD1nWHjUjaiLEy3Z7Tc8t+TOP8IOPIwdV22iomdOEFXfodGPB1IYVZXxF41A4/Eg7rmRynw1XSf0urDA7qj5wMP/XdxRyqGXzDvn/pkSfQ2MIudVCBhFdMy4VZR/k4hLTxdcHze8HvWnvuXI9G7tdJWzgX/dhnRLwSJ1g40FZgiNx1klzHE5k3HaGulyed/Mi6DQAVJQPED+bRATu+Iu14jggcA5Y5B/rS6KxSGUNw74wvrbBLXKjllAuN7vvxEe8PDMcCkBylTC4yvEUJMkdlTnwENCCWZZNKe8OyPsdmy122XogvgBBMulqtN6Xt83nf1j6L0HaPuCfen3YZgx38vtIsYpxnBIyuKi+xFc0ZEUgicGmfGGZQ7nysGofzg+1FdcKCh3s71AKBlndIAWl/yDJu7mHonlVuXn8/zVxtpNk39EEyDu22J2V4rTYMyPDEweIBEsFF4oIjcOiSrCgaU36XvpGJ+VHDlAnZQi7EUvqVT2ZVgOMdEo9M2Zwmb17zFHr2myWyYhTG+Crmr6SizYQRwDZCKD4w8ldnkBDkH2PR0kQ/yyk6jsRchCFC+dRxTGlxffvuzQMo2WEKVn5F8UsNe8tT0E269+z5W/3mUZlbmI4UdUfQCoOGquVoocrkz0Nj7u3s7uwhHvc/6ziqHViRfvapj1NaDPORYeujcfbLLVQ039FpBtJXmD8ZQQlyuxg3GfuIvhMBNqkcqNJEDaJhidSKfSy7Q31YLAE3+DFpgl1LugcDHYr5AqKvaEOQbju8oZ0j0CrwEYjHLoEaZK6wIeMS+pMO2H+l6VhgxpCj4fQLbs3fyTG0BRuZsJ/+HWPmnEwk+G2lokkK86mIScWsW9cR1Bkw2aHhudpmoAX4NH2srabmDXdtPq2jOCz+4sG7keEpnHKNiyYp97eLLskURGkkx+kt1E1JieeWZElZnmLc1vynacl9x1KlzJWJ7SGi37oIhe0mVvahnpl5/6BEECorfGaQ6pOh8QhFUkr4eOZm0SAGCYhCw5Y7pmS7EmKaLHPmGMzmTMF25HtcVw1cRML7LVqw0XbZzKyZLffAIHG6rvFJ/9gg5kLR8ygc4FGBGLBAPr4X+Ebaunbc04J4Lhm8hCunOc2BSDaXS2zAEqGQKrbEN99cwNDPfa/5CWeKtXk5f23qNx30VBgB"
+   },
+   {
+    "type": "text",
+    "text": "O cliente pode trocar o aparelho por outro modelo, marca ou espécie diferente, desde que a loja pague ou devolva a diferença de preço, quando não houver o mesmo modelo [cdc-art-018-p02]. Essa substituição só se aplica porque ele já escolheu a troca (inciso I) e ela não é possível; isso vale sem prejuízo das outras alternativas [cdc-art-018-p02]. Se o defeito não foi sanado em até trinta dias, ele pode, à sua escolha, exigir a substituição por produto da mesma espécie em perfeitas condições de uso, a restituição imediata da quantia paga, monetariamente atualizada, ou o abatimento proporcional do preço [cdc-art-018-p01]. A restituição pode vir acompanhada de perdas e danos, se houver [cdc-art-018-p01]. Se a extensão do vício comprometer a qualidade do produto, diminuir seu valor ou se tratar de produto essencial, ele pode usar essas alternativas imediatamente, sem esperar os trinta dias [cdc-art-018-p01]. Não tenho a data de início do prazo, então não calculei prazos de reclamação; se precisar, informe a data da entrega ou do envio para o conserto."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2478,
+   "cache_read_input_tokens": 2395,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2478,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 610,
+   "output_tokens_details": {
+    "thinking_tokens": 175
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

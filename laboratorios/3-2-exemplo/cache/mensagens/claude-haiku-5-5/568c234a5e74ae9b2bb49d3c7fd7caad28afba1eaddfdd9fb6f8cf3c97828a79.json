@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:25:57Z",
+ "segundos": 3.71,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxhLBGLmeXwGJPrXUQP9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSngkKEAgUGAI4AUIIdGhpbmtpbmcSDMQRFQuIhYhWrIMMJhoMS+7PC+RLzPXA08QbIjCV9CSVSj1klKu8atOVqaeahxdjNyt0Pd54tqj2qd1t4WixBOpvuWLbv/O0fhZzh9cquwgZ3ToyeOed4kq7DR9Zu2EL8chLYvKoargBecd8x2i3euqqf1CIMQPJN1o+xTi9T2Ah/5s4sy9oPAnETg3hxPrQBg1APCWdpSJZ9kF8QzjvM1Vmgj4APepG+MzRU54Ey419MT3h+iW8X+WAq/ml8HF/8Jrfhro8OnZeK+fua7uqsexLP0kKyY39gUIbtsHHmLp/YbPQ6dmjxaoPSWl8NBy9jeUkZY522IC4/kpB2jLK9ZhpZZkbqUoCn5LIGlywvNRt7q+tSvA9w+5iY8XG2dNL7DphnL0Sxl8nQbiSSX5DCVxZ3iSTsEhWOYCBb0T//QFXvi3+3O0MvTgOWwytbdOKTPaxh7BicLcRvfm8hGh0wU9YDzcVrkvIgIUM2P6Rk5P3iNb18WoaLFBem+W/c5gRBxiKSxoJeA9MtZGBCchhF+C4Xks/eeNrjMYJm6k2Rs3cguhurGEoViloVEhCL/8cgxrUOl6y+K6yNXIlydA/YUULijt3hxjmZlWFUMhKcCPWyyjcV53ECQ2BzCB2xvZHFMnNUvAPJ3/1JotYPJgk/9vkOolb0glCrUwke0Gfvkr2feRz1knTATtHQp/+pzs3ZUy7IwGW2px6BT5T4Nv3BtRIrlrAAWKiqG/qnAIP0Cg+10zWywEX2gQbAS7TMkBD+DyogL0j/mqNu1wMQxNyCC2zjY+LdzSN1vF98KsuN3B6MnqWDYhrPvOgH1fs2aTBF6HDhy8+dmK4ssRkg27YzdctAaCZhHmXSTPTwELh27BV3qC+E+SJRvcrAMi4ttGPybbouheMDh56/elUfodo0XLYQkzh4lI77tno34SHdvpL5P8ftpUcLJQxLtNQ09aJlRQDsq5+UIV4SWO+ZL7nO71KZ9tk7amfjOB1U2LyOvppniHHZ7ThWOCz0wMQA/TUfk0hTpYuZ+vZ/BPxQxm/fT4hNuQI9k2WXbVD80iGdkrD/zzyhQwLfioMVW0ELMkatuw0RXaLP3UD3i81t0OAA9QPo+rTj1Wt2TUeugVoO9f+q9yn3MijtXYq9vtHyLVjT0BdLcvyPIPs0MGw7QUcZnbUZFw2oJMQZWlUiuJYaeHTR+/KeQxs/Dvd7GRxZQQwK+VJidaDRqnH4gQco7B5g1njHGxSqnz4PhhygQoxjJXdC6qsiolyTZ4eH2dqUCNQO9fiZUs8Gc0ni3z98GkrUC4D67HVmch+IOK6pNX9TGoglDs2HbhIbHJkNrH5nCm0R6p3gA8VibI2ORFIG1JJYJJP21+c7XSs+FQC08WMJGxWfN3FXp0KhkpSFbUX2E+l5asEBfp3mfYt3Q0pwqOQ4puxs7dMalP2RNNQNSk3qgqxo3R71U4daUPbSX5tngOWrZhnoOiacereNKzx7mvTdEPW9WsZ8Bt+cDolFaXlfIlKTk/gcNmHcgCZ84xRgXLqgoatmLZOwzte/IIYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei nas leis consultadas (CDC e LGPD) nenhuma regra sobre imposto de importação, nem sobre o limite de US$ 50 para compras internacionais. O CDC define importador como fornecedor, mas isso não trata de tributação [cdc-art-003-p01]. Para essa pergunta, a orientação ao cliente precisa vir de outra fonte, como a legislação tributária ou a Receita Federal, que não fazem parte do material consultado. Se o caso envolver um produto importado com defeito ou vício, posso buscar as regras do CDC sobre isso."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 3492,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 373,
+   "output_tokens_details": {
+    "thinking_tokens": 168
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

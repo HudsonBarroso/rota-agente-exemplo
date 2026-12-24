@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-17T18:47:50Z",
+ "segundos": 3.362,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7oAhVUvBMoXEZza2XNv",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS8QsKEAgkGAI4AUIIdGhpbmtpbmcSDIserN1lHGCXTahThxoMsjPJDBYm52UpKlfzIjAMk2N2pE5F6oS/9exmmeB2vdRgMf4rvnca6xYKoQXroG4vkmkBdxyy7sEUTeCgOfQqjgvJb9JmP8/FF9uI7pMYmQlHji668BhfHl5AXc873W0KW2e8y+HfnClsqYQmsce0I9JSZW09ZFvzumk8DLB9Fbk9SSyRfuEqa3n1loFG9Gy+Ai1KPFxkRgdQuEAMff0RcLbo23JGaSpydJDK2qU/qsf+pCI09N1dH9Zl6gmj6CZskrRhcRKl7ffZEO6y9EAbi5EVtaH3GNMyIFh+9PRdRyg0y1zatt6MSaHM8E5GCOl1xUL/0yllkJdUXiR/mD+bp5qUeQksRQE0BoXudCtNQMc6yVYGyz2Zx71ghIPeMVL6WR3Jx0x7aFMNBXuJuw8laU3fowvVZYluY94vFsy8NOA5x26gaNC77mmRQxWKxancnmCHKnYt26gUSRwU0uvv4WVvqBuXNPB+tzlQWSeM/GpU5XII/oPbQI343sdVADvsZ6F2Ymjj4qb96SEtoRswIIhNLcYtyv9hmAzYeUGkp7l7PywNSC9w75pZQfyoXEqaidGoPTTOUfbgSxf9uNIos1J/vhZHNQeB3TUBcdJoq7DgY018bUy8JdhPv6XLtCVgmwnXg0e6e2Ktl5FTViWIWfOEzE089DwG3nTbn0DuQfnvKZM5vzaBGi3NCWMAUSab3/TJpFrk63Hi9C6QCg0iEyp3yhMG+lY67PWWQU+wWjix5hZBIoV8Xp355VkEALUUGBUIIx5nPunHXMFCFizbgNAyJuyWDfeEEoeBp5Df33MsN+kwLfBlHulMXVbx0rlcCc4MH6Aepd+c5RYMuJhP+kAz73v+Yyewu33sIiIFM17GjDdICQEQUtOTBWpifFbhvgSY5FhnDyVxY9XAV9RVWjCj49BCQKGB1IBQ8vPKAXVzdEC0Q9nuH+VLQz6xsaPGV76yohw+5zC2hzfrPmlIpWsTH+HwnGPUT70yU+XYOSYNWL0ZHrKEw251crmBtSHHB2Q4MLMIj1hjwTRGyGfgVdYXQeR7yT+yU4KFj98j6QHO9pS+huVSbQRswHhxC52U5eCrbpTTXx5x7AyTBadXzTfDHlhXNjjHe1h96dZHAdP7OQy31SbzWPAA8mutLNK5qhtD1OgHHzLTZyPzq9NGAkl+uCDi7lKU5zaow2Y26FxkHKffPYJj6Ff8Hnwvfubo2z8czet/+Q1yagkDw1m57lQjSsj8y4R+z/4vQVndOUiqN9Sh8Bqxnk163fJWr0QNGmo4F/eKz+nZ+22uF8GjtJUx4raPck3sVOe3OB8wpbjFTXmmW8hLnvis91/HzzBzULGStjsanpYPcipbNxB3T5hlD+1GDVJP4KwQ4AaLjCG8euLq7KqEDq/3Moqo+m2bLwS3+7T1pD0NCBlCl7rkYxIrZcJy/2zJcyzsfuj4WWa06D/0nzGEJNjXOwM33dnodOS505VcRYqT4KdzIwibVkuNv/ZNq1tp31EQQQatutJJO6zds3hN41RNKXpmqjCmb2txC/wCE8jDAHt/obnDPYO42tq95jkl+C0eertNhSSCvSZNXnhoWpQ06F9xflGgmkCTCdo2TkQ/XzAP3cOauxQQ4Si05w9KXhDyJ1/XP42Y/3Oos9KjoNuXTj7mYUVhA+/OMkIWV89dNPBhPalHDA6WxtzxoFwpFKj+YIU0C16goMJNvx0ti/gUJwgcTYwDEYij+yqbidiVD1Rp5I1wWzyytFxld+Oi7jgjCHDaZL7K2yg3Pggt1qLMXOaxfPzWmZrFKxbYoOo49A4To3gg3o2YGh/amEk6Bk/i7gLEhovo7zsE5e9hX7CulFyKToLJEkLy2w2vyuTzj/9wekpRXrtW0HncVf14oyFEPIDNhqcOaqAome7rnQz6Qd2aVqvLEctNHjETue9IgvbxDjPYyYtQzgSt5Z9KlgzqtYnNRamFZVRY/iWhGcEsDiAwiBgYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CuKRN5YS7UC43PYDkdVUaj",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "acordo entre controlador e titular afasta ou substitui sanção da autoridade",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5271,
+   "cache_read_input_tokens": 2389,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5271,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 365,
+   "output_tokens_details": {
+    "thinking_tokens": 264
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

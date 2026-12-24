@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "percentual máximo de cobrança abusiva ou vantagem excessiva ao consumidor",
+ "ids": [
+  "cdc-art-039-p01",
+  "cdc-art-051-p02",
+  "cdc-art-042-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-039-p02",
+  "cdc-art-060-p01",
+  "cdc-art-051-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-057-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-037-p01",
+  "cdc-art-052-p01",
+  "cdc-art-041-p01",
+  "cdc-art-071-p01",
+  "cdc-art-004-p02",
+  "cdc-art-067-p01",
+  "cdc-art-047-p01",
+  "cdc-art-051-p03",
+  "lgpd-art-055c-p01",
+  "cdc-art-054c-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6114240288734436,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5604432225227356,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5470114946365356,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5361728072166443,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.493061900138855,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.48784148693084717,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4733063876628876,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4547008275985718,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.44857481122016907,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.42563608288764954,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.40206974744796753,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3963475823402405,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.39281827211380005,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.38659214973449707,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3734946548938751,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.36287760734558105,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3367483615875244,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3256365656852722,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3138342797756195,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.24626825749874115,
+   "index": 18
+  }
+ ],
+ "tokens": 4393,
+ "segundos": 20.999,
+ "quando": "2026-12-12T22:54:17Z"
+}

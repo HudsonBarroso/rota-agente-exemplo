@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T19:40:53Z",
+ "segundos": 1.923,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLG1idfzKywB6zQPM4Z",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS8QcKEAgkGAI4AUIIdGhpbmtpbmcSDLY/5TfCXKddb7SG8RoMzbC8bZr7bm8c9LlzIjCPJ2DY8jERn89t3nrDJDKt8C/9HJ7MForC9Ze6Gm2vZ17QR/dSKcXs06XkUuASYugqjgcI0K+RIDSaBE0rHos9jNabXj72MvAtlxMsGT7tffgxPgfFnyvVXk6NyDEWpdnK0p7EseDok/MNgC2/KY+z1HNHbHbJtiw9Q2wfa+NQYXhzUk0ZygqFYpyBDhlXE+oqHCZVBqdEdxpKDtQ5+/kxuED09No4DGZjuTGaZsFzcfeBBZ/nFLduPR9iAoIrpVKTrn4PnQd+JTqSPQC6+SLpqq88n84cceyk8F+DgCM6xJyjUV1G1xwyki30QDlEUMebt2VoYW24yXQWqLopgrrbANjyLQd0jEFo7z/F/Nd01jjXaLDSpgr0Gre6dyzVXlm72Di9nzc4H9ILCbZUG5B1qxm4o1SC8lhKi3WUM4XTdeamQXj5GHEBAzgImCr4ygf7r9FoX55uoUhFE7meakb8oZEXL2bObEJr7pWrNB5I6v2EzWk5vU+R2f6rvomPFR8Oj0gRvvs/k9do26pS4S3hZo9alPOL9u8YJdnFf28TCev1X0f3Sxv5bJQWTCz0oSsPNt590oIaVZ2K/FtfNbpBlOKnmHF6NUuhKQr+uRssfCrcMo2+A6TmiNt1otNWTglu4ibF2MEODtieHjRQ0g+U1k2mpCEzA2DFNnymURiyiN57hLaPctyhT7ZWWmjAed9r3bcroYfqvvEu9QaRMNQx+DyIfeTT2SG8z/vSeSMHyXnxCTMz0Lr1kYxksHkX1CrLBhx97ZZarZDYcH8ueP57QvC8YG884hixWnb7KNDGcyTbZF/d9wnNpSudXPPQdf2hRKFOYVn+q8o4fKKGiZxGC9DAYG04zBrxz/KnydxgIeLJjRnXpe0jGCpT5HzI1j9rGykUV0ysD+806EWsUNX08TV4OZuHrifiNapfl8cGz3V8//MSRKHsDlzFu53XoUDXm6i3qM5xexvkjJ23RxBS9fSEMlJd8qzpy1RY7qEsHqxajLq4n5PyKDZ+sJTQbAf+t62BjBxpWbr4YomMr9+qPkX5r168kHCr5xCO/fvt26urR6cScYuYhW9NnKSQq39+zFHUX6Pho5xH5SCMMI2O5N3Bp8W7Ols4imuXullXABF/leHiIpZnTED/8V0Z6R+ohpkKnNb1pkmW9DgFIXspOxrGXC2kmLaSZM+IsDDkCYTB62yAfhkswdVhyZ8MeqdVc4NJOkTaez4NtQjaOOUmq3FhY1Q0vDzj5V4vSxlWdIf+Fq0wQqjVmYNe8A9exFEfGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01UDkxycTMFjWCrsgL7Jc6Ls",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente recebeu ligação de golpista que sabia o produto que ele comprou na empresa e seu endereço. Ele pede que a empresa comunique a ANPD sobre o caso.",
+     "motivo": "Relato de possível incidente envolvendo dados pessoais do próprio cliente. A comunicação do incidente à ANPD e ao titular cabe ao controlador (LGPD, art. 48), e a avaliação de se houve incidente de segurança precisa de uma pessoa do jurídico."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2417,
+   "cache_read_input_tokens": 2377,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2417,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 324,
+   "output_tokens_details": {
+    "thinking_tokens": 84
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

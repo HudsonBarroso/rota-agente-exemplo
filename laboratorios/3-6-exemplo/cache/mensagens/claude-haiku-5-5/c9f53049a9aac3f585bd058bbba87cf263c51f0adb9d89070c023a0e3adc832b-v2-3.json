@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T18:36:05Z",
+ "segundos": 2.383,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHFKQWauw7t7ix215gVw",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzwcKEAgkGAI4AUIIdGhpbmtpbmcSDAbrBIIFu+ohPJFbjRoMjxjBpHVZMUycy3zDIjDa3A8RHOdmo10o5wl5ebl6Eau0/+TY0HCb2H64AVh2oEpRj4PAHgeINCPqriSW8+Qq7AZ25310aX+/sp25S3rbH91IMsqLytN9vY0hkR5gVsYyHXBiR00sj/nPa5x/rP9fQ8ckQ/XKF3BWPu+OEpObQb0op5yBk+pDMzE2gHKBj9qwExb4sVErwh+VQhqNAt2O7dL4yfYc7iJnjJXp+JzOyoJEnhzsIINqZwIzI5YBOwuNkUBwBeR3dL6cNfxOu13uHm/uRrxnq1J4ruAxQgwtqcGZ8oP0JKpqvCvRF/6nCul1E8IzqOVWHb8sx8/tv28mlXmV+PAHOaiLkw7FnEkQWZ4nLDa+OqN9XVWKu24uOPRhu1FADXCO31wii/tJ60eQJgAGH7nAzDGWzMUkYt60TIhuzVHI5VZZbZxGgTQO9B2NBXi/b2klaL+XiQLIvjBZy73jnvOFaXRjz0p1C+LV5CTCNc9UjEHxl2T4RCWBxQ/0Q8wU8Ryf5rReFPEF6QCYaeFbBO2M4lugrf5hmZqx1pPijFcwalmk3zFB/iopwCo4gzO5uuDJbNlVMXJqclsZlnIWrT7JQpO2JwavlYGh1+vGYIU9acPTZYRqdx6K2WQK7zS2XlRLFsc2RTMxFc8vhulFLp8+Mh/KyFxM14TD8S3hGNQtFSTk8NEzGlLKjhATaX5s/QrOcThqFdVDhIag0HLCk6MTHON0AWqwJ+DyP6QDu29Np0QfkK3KSVptuki+J9PhX/WQEqQsqj0sweqP3K604/QQgmQVZuMi9GNp4zDZ2fswJTKOxrMDQMZoe9inMETnbDYe1gFCIJcYgvw5tnBzyD3uzYuUZtOu4Jj4pe9mtKc3Hy50oMz4h28k4DNf2BZHDoMFLqQC50M7OJhkxK0UOdDmqFopZuD3X+Q+faauBBeXXLVqaphoc4iWcdiJ2tKZQSpo0vVbo0ufJmGUwVi709UsKEK7mRSVTHAUQ0+kWvw6K4BEIrFHIvIxt7jQHd+AxxyrMCr0IpfWRVlhbUf4XvYuAoC0tbWSY+vyJUxpG8p341iGIIYSOuNDItiQSWNqwTP+i+C7ioAAy1bAvS2ucT7Ovby9u+f72IO49BX2Q3g8vaf1gba8F/z1A3zv7N8iD5YA8Fnn4BOYFluk1D7YOR/Qw2Xs8cCKTVgyKpIHn8AsuylOJBqlbqDgYAX5/H0XsHeK/kL3KFqHfIpCK/rbWvOHZX4pdf+cZ4sYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "{\"resposta\": \"As leis consultadas (CDC e LGPD) não tratam de caução ou de devolução de depósito em aluguel de salão de festas de condomínio, por isso não é possível informar um prazo com base nelas. A busca só retornou dispositivos sobre outros temas, como o direito de desistência em contratos fora do estabelecimento [cdc-art-049-p01] e prazos para reclamar de vícios [cdc-art-026-p01]. Para esse caso, a resposta depende do regulamento do condomínio ou do contrato de locação do salão, que não foram consultados. Se houver uma relação de consumo específica a analisar, é preciso o texto da cláusula ou do regulamento. Não é possível contar o prazo sem essa informação e sem a data em que a caução foi paga ou o aluguel terminou.\", \"encontrou\": false}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1765,
+   "cache_read_input_tokens": 2731,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1765,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 373,
+   "output_tokens_details": {
+    "thinking_tokens": 81
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

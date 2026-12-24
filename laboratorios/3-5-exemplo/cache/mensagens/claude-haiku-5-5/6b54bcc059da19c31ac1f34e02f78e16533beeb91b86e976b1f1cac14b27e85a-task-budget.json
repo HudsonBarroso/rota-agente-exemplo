@@ -1,0 +1,77 @@
+{
+ "quando": "2026-12-22T16:29:24Z",
+ "segundos": 2.447,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiH5f6KqxZxRAckKtr6Y7",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSvAgKEAgkGAI4AUIIdGhpbmtpbmcSDNNZBYVYY2k3Zx5U0hoMpmu9dWvQq+LWjsCjIjCtoPbqOX4U58i9Fj1XOj8tjdie+44dRrrV8K73/p0g3Oyz+jmYWqgLHS3D2dmPBBMq2QdfUnZmVLLpPj3NWt9S1mUNc1UXSwX6vEG0NJnal6W7qz5i39BMIskRgG+fdq1BIzTY4Y/NnmQZzeMnz8nYkfaGr9UKk5uu6bnzE3bJvO6Qdm2Oar4EndR7Lo8dlIBVWCwz/gUvvHcLcfqcLhr4i3+v4vzd7zwkeHVP1jXHFF7drfNyaLYuDCJvex4A+rKIkpc4Fl2sO02S+VHNDhKp2Mh0aCbMbNTJKJUOiCo+7Q/ACy140GEwsu6Za1/dm19o7i2jJzXZqH0NHEzmGxQUdSK1byRjTIX8eXcHFtGk56itVf3diL9rwKtDGGMqUu8LhmO45kUmvUDoa2HSHis23v3txnOxsbKpUVDTjtZ7YzUPcfORrvN3ehWFMBs3llZNAQDHBkXCeU20dJjn9DOYB7jaOp6TqnWg2Q9UGPmqdLR6DNPW9UORjL67lsl3Wqz796Lj5KD2kSoNWWubhB7j4AICygZgGOPshdxB5Y9RpjBUmj0XelFatOyVwh28TnrgC6ququ+a4kPG/goyqeQQMVbZbKWjeDz/if3xpwJuCvNAR7HVJB/WRp5cJ7tddklQWwU878sB5Rd96ghB2Bu63KF8bM59fsBDxh7pTQzLdxiLDP+D+L65imUv+RjzgdCztmz5onuuz5TTNlhJREJg/v0G0XI8zIRBE8vwV24t69ej3tlvfHaH5GLxku2Rpd7zp0KawehoxkExcwUXwOXP1bTMuP3frBok5nuiHJhfuw+UdAgLEcDZGgcHyF87goOX2pA6moT9FQFryZ3hMSG31NpxPtV+jKJ/Mc84HeccohP3YEq30F8ODzhUpnzrcWyodXH/mjAPmHIlKNEmwPVM6/D5tI4a9EPpAGTexhkrGIGN18FW4D2Lkqm7HByGf6deovuWXWVl2hcm3cZLziJLJsh4crMoBA4WTuyHpvAU6+2huDsm+lIRfU19jk0gatA5TH3GFZdbZ3cnyxoaZ7cMQhAG9EJN0Kbi2cqPAtZ/Zk4xkX/v/nsP4zxoAedwiELt8D1OVfcBV06yUiVGvCCwgsmNyRSSMzEfc6hr67ubpvzyD8m/dHpF9IglHHbm3R5ujuMv2NaE9DqVD85nCmTYHaZwW7QvxxObW1Cz/P5cN6nEvBOe9H5g1Bd4fV5qbXKiLwKJgtahtmptw7OiEsWcP42Xm9ED4em4iQBAj2oKS3B7xywwcEm+pJzWfy7YdnLzqVVNAcr2JzNwHDRconzMh/xvAqqYq1jXGXY+aYuktk3TtqDphYtwNbKBu3oHVbzbk0/qFVimN3igm4pdYqR6tycYENQTvDbYRP2SGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BLCAz7EFRg8hM6ZVtDoxyi",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício do produto não sanado no prazo, substituição por outro da mesma espécie, abatimento do preço, restituição da quantia paga",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_013N4qtbECbzF12xmkGu7qeX",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "substituição do produto por outro de espécie, marca ou modelo diversos, mediante complementação ou restituição da diferença",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 26,
+   "cache_creation_input_tokens": 174,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 174,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "iterations": [
+    {
+     "input_tokens": 26,
+     "output_tokens": 381,
+     "cache_read_input_tokens": 2221,
+     "cache_creation_input_tokens": 174,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 174,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "type": "message"
+    }
+   ],
+   "output_tokens": 381,
+   "output_tokens_details": {
+    "thinking_tokens": 152
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

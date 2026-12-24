@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "sanções administrativas aplicáveis pela autoridade nacional advertência multa simples bloqueio eliminação de dados",
+ "ids": [
+  "lgpd-art-052-p01",
+  "lgpd-art-054-p01",
+  "lgpd-art-051-p01",
+  "cdc-art-056-p01",
+  "lgpd-art-053-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-005-p02",
+  "lgpd-art-052-p02",
+  "lgpd-art-031-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-065-p01",
+  "cdc-art-073-p01",
+  "cdc-art-072-p01",
+  "cdc-art-069-p01",
+  "lgpd-art-055c-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-059-p01",
+  "lgpd-art-046-p01",
+  "lgpd-art-014-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9411497712135315,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5771379470825195,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.561743974685669,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5519255995750427,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5233142375946045,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5089100003242493,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.49404066801071167,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4755942225456238,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.45093846321105957,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4291170835494995,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.42880773544311523,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4180159270763397,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4086005389690399,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.39841583371162415,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.379111647605896,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.37467458844184875,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3220984637737274,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.30444690585136414,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2843570411205292,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.25419172644615173,
+   "index": 19
+  }
+ ],
+ "tokens": 4303,
+ "segundos": 20.456,
+ "quando": "2026-12-16T00:07:31Z"
+}

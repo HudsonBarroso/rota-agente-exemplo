@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T23:22:28Z",
+ "segundos": 1.283,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHdA6YuMy4pf3pUHaYTa",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStgYKEAgkGAI4AUIIdGhpbmtpbmcSDMzMj0R+MQDB6muwqhoMTAzqqOgDDhkYVExpIjBRVwlXHuPTTCyadYplw5tNPsW7NUHRAjZnKGIX5OBtsIPpAQdI1uamI643VLTXlP4q0wW8MZveKnlXMAFKMVXd5BSDm5JdiIKCPHXLF0/ERfe8w+Ajvw5eqRm8NTAe1TPk3d/ckTSY78ZlXv1hk4sj8Z/z4cH1gl3LMrpDu5rXQu4/d/KiteENNIJF1n+0astuHDl3j0itjCiHf+G+I0wo76+v0Ca4kTFrvmaXzC3TX8T8HpZnZ41PPSVnBRH8uo/juHu9RbxSUZdFYomwbhgyf5TScVwmGDwaMHWvc2psurgWFwN0mZQaOUt9H5PfJ4uZ08O9QyFqdJFtCI6foRygRdYd2N4VMgCsGHJF22x9H7w0CB5ZTQ3lhYStpadPBDuPXMxzwr51W6ds1zMkv1hCIKuExrf1Y5hZcogOh7aCXgKrgzfqNlVpwfotIw4urctpZ3bQzGqXJU0gKFa4A7Fe0i6Ds+OogQ3nKS6XgC8R0nRInHveLt7gFyiZX2eR/5XeqpjG8FzBmFYyhO/ol99yDa5aeImUiWcWgwke24N0d/YqcbDcvscgb2zNvLe0elPiUlDQMEBkjVF/cI9VKZ9Dt9wnItgcuZKDQxiSMk0bdyZ4+6Y34XzoY8d/rv1hW8sn/EA/nTJhgMBzYzn5hsAIHozhCLd9zMPAPhlgLOVWv2Ai7inCRh1Oo3av18Zgx1BSYP/eiObxNJ+YWz8anHB029ZrkJZyAjq+JB+B5RWJ/XX4CV2DUgxrIfH/dBvhXeSXLFIjUX8y7G7g/ZNwjevfmts3qmVP5eDUTrd8nwKct09r1aWV7g8iR0nYS8SBCq+xhDpeNtaCJzgo6Yr3R30/IBmvx0Ltmeg2FJTXsgcD+5Kj5tvfIZTXvBIjujYVPtTEwOdDSJNyH4BEy1VALc5UKqXXUxzUGMnjr/0QsjdhSPivVtVkQz1yNd4GGrwmL7nAAZRIBpPJ/icdIQqipiMch6gLaqOHvEVxmT3PTY8CsTh/D5PSiVTmFNN/ltoJstDFQwN0MlgYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Fsvi7qzGPLLSC5KoKrqZ6G",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo para devolução de caução em aluguel de salão de festas do condomínio",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2597,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 155,
+   "output_tokens_details": {
+    "thinking_tokens": 55
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-22T16:19:30Z",
+ "segundos": 3.334,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CiH4uDqK1i4AYySuif7bM",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "Sim, o cliente ainda pode reclamar. O amassado na porta é um vício aparente, e a geladeira é produto durável. Nesse caso o direito de reclamar caduca em noventa dias [cdc-art-026-p01]. O prazo conta da entrega efetiva [cdc-art-026-p01]. A entrega foi em 2026-10-01, então o último dia é 2026-12-30. Hoje é 2026-12-12 e restam 18 dias.\n\nA reclamação feita de forma comprovada ao fornecedor impede a decadência até a resposta negativa, que deve ser transmitida de forma inequívoca [cdc-art-026-p01]. Por isso o cliente deve reclamar logo e guardar o comprovante.\n\nSe o vício não for sanado em até 30 dias, o cliente pode escolher entre trocar o produto, receber a restituição do valor pago ou pedir abatimento proporcional do preço [cdc-art-018-p01].\n\nA contagem de prazo é simplificada, então vale confirmar com o jurídico."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2442,
+   "cache_read_input_tokens": 2385,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2442,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 359,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

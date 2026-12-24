@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T18:26:24Z",
+ "segundos": 1.856,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHEaYTsT8HPYKDbQ9jXs",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSqgcKEAgkGAI4AUIIdGhpbmtpbmcSDECN4Emnj9GMCBuu3xoMMMYfdoeUOa95W1OKIjBnC+dcwYUF8lZ2YDrwyaPWjJI9A1K4O3h+9y9Ef/w+Q9oBGjaGkLWURHYptZ14lxcqxwa9T7JSDwcDwgRwOgPJF9B5OEhjckh+b2N+f1XRb7GQmHpGt+iCAZuPkmn/rjosqal2sms82Xpd+mL3N6RItuQRQ42kuuzX+3qh5LnkxK+ghXPpHzZhiLMZzCIzHK56CbO0sw98FVR7eB2EKyuL7VK3S/CQbIr+gVbrFEV9CIP793inMzFUksPHaF3QAHKltUhO3ZoebhPasYBz5OAyCWDXr9nRU7fZ5eCBbI+QzBTvrubMD/A0Mjv2NhSzj6qgXe+wgU/pSkjhx/r8uYzOR3KRJVHO+OrzWEt9yaPGRRqflUdRG44CwiKlqXGIJDKohUqvPhIjGD90l/c8Wqv7d79S4zfai80NpWNAbk9OUg3KnWFipvp8BmWBENMuf/pkAnBZqGxKoi02rJ+WNcLNc7yL513IygYRj2UCpg91Eh3yvufsHUmhxxtht9Ox9acStnAh4Ujos34b2VFF5AoUiXtg70yqGuJcke4KSlzYhWDJfoJTBoBkhS3mOBxVomfW+y7WDHdt4PWkju0sKFUdGVCuIX9utNxjCaprMTEtTOnzKNeFkDAJ1aNX3hhvDpO7iEphiNU8OfLG9uFT9zEU0O7khLJXJ6WQLk9tnH+x8I/Bd0Y5NxtbPm+MxQRC2nd76HWmeJ0WvI9g3AjO2G7x/vOoLoz0GTA4JlaV7aCc6qOslN0AX5eLPOvsyI8TrsV6aq/ygGIcKtJ5BQidEKCqBpZgtY0Y5/WS0ziuBmITxOn4R87AENHYJY8qV4JbsPZ5XSqF249qShY8cspUihZJZEcfwYuEEPLhNOBRk65m1YDvbz5fJWm66YwT2o1EJjOYZWEoyNWLGSBfSx0eAV9QJ9Ci+aANh8Cm7+PT3NunLRom7Km678ur5rFGcncPfkRo+WxSvjfx5fDqjiIN4vJjDCiS/URQ2I3lqrVW1ycSMbxOBwx+yZSh9JeyneX1TC4ElYRLVYVXjIarUOF9MZjDcMx8OEH3oxuyEUvOJDCEKy/AXMQ/GJWrPzcj93tT2DTSyBcuEuMLv09PMwCbKbMIn+qzvXSzyRFl6VABINaUGRSGpRDhxG7+fhgpDhByV6lchF4iR7gAu6gBOgdInhT50TYVagnpIJAr6xgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BMvAan7CpjW9iaUsQtSNfJ",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "orçamento validade prazo fornecedor obrigado ao valor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Tej9RprUphKMbNozkLnvfY",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-30",
+     "dias": 10,
+     "tipo": "validade_orcamento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 165,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 165,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "thinking_tokens": 99
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T23:16:13Z",
+ "segundos": 3.555,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxgb61tKQvjE5vD48mS3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjQgKEAgUGAI4AUIIdGhpbmtpbmcSDOsE3Wq7PBBCOIPcGhoMIDnOdPtcCBPoavdcIjC7JLenkubZIqv+VEkuLMutrspnjfgepyl1SWmxKnJZpOskzWJeSfh99U/7yVjUKIkqqgcZhAMhkd1JtTjfvh8jakpyeRg0mM0wUow1E8z7MzcoMus6Tg/E3Y+XigAmlbSGx5iEZ8acmFHTIbnv6VUiEUhumjyR1pz0L53xblRp+7lgKP87eqzbs775B08/0cik6awb5+GniGmwGcu3xY+Lv8E8Kjzy/ETxdc6dcOcWbBEajeCZV1wEZBeG5+S1ZDD1g041TsBWVgYBs9jxn2PvJNmoB/LITBiTXc8Un4IABOBZSuyxkm41T5Q0C8ZUxgGULGGgINcY6waXdDJITptm5sb+0kb52Ll02EiGCA5Ty8xa5QTe22Tufwh+y08CLw9dgKlDAdDJfzLRxPzBMbyAvuwXYgyyuf0X24uy6eeBbWNYFLAeR6Ywmeuu4H25ZpS6Xu3gd4BsWqOukX0l10ijXB3IzibNQJjBs2tS9uJFXwRdwH1o/bB2Q3/u2WEJZUfkh/dxJsD08/tDrvbnOnKscmqK8elgA27DDtDGNX52fGAs9F1BJRwAgLlhM4Rjm0AiRuBnvcx2U+VL/GnD3tzuksnBJtyCLH168oJ9SxOxeX07YdwefsheK09tdpa9FaU4MO2EaKdkGlU9DJhI4xokkrYHSeiaU+Qz16tadPKALKl4v1v7EW3JwUQaqNU7mCw8UItS4ULFTadEnZ4nIKkb/1M64B2H2RQxw89oNjnLOGD5U089Q7EAg+tSm7G3MhGO047qg6RbdTvuCAvMriBkX5zUeY4Tv+WiB4spEtsLTo1CrSuh6IBsZCCQQ5CGSnL2QF+5AHRD8HfcW6oJfusG2LcKUw27Zi1mJnxuaKG7BU4xIK5U9NU1wMoG7x32c9wX5Iv1A5nEtd5Gb3RdrMpBumVvx4e0s6YRY6aDeDxjyTYZL+lrDs3goO0nsa1bTKMUHznHRQpIbvcutROg/l3VR32GTS/zSSz3Ryupz43+1aMEu+DIxbhfVpGldVzzY25Fd+vPonEtzUbZwGk9Z3xyiPg1iYK1HOrJox7Cu7dldQUWA0631LJ6giSxCjwlXt9hDxW7hycxBw6kBX4awZw9K9O6UbrEnIMeeWGYrwNKBPKxiFHYBDWi5JOifxkusw9k7k7CbI4MiJe+1bazTW6fZra10hpV18VlOzb0E3KGHr1PBvUOBcVjoJaZeyBrgjTAXNjzF6sHHebaq3qXBWybQLFdysp9mlonsI0hZBag8PiaFjufrmnHyqrm6rwiIfaYPW+FOVZtDq1PMCDCw+IhA0wbVHtKXcCpl8ugghgB"
+   },
+   {
+    "type": "text",
+    "text": "Sim, em regra. A empresa (controladora) deve comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares [lgpd-art-048-p01]. A comunicação deve dizer, no mínimo, quais dados foram afetados, quem são os titulares envolvidos, os riscos do incidente, as medidas de proteção adotadas, os motivos de eventual demora e as medidas para reverter ou mitigar o prejuízo [lgpd-art-048-p01]. A lei não fixa um número de dias: diz apenas que a comunicação será feita em \"prazo razoável, conforme definido pela autoridade nacional\" [lgpd-art-048-p01]. Não consigo calcular esse prazo porque não foi informada a data de hoje nem a data em que o vazamento ocorreu ou foi descoberto. Se a empresa não tiver comunicado, você pode cobrar essa comunicação e registrar a reclamação junto à autoridade nacional, cujo nome e atribuições constam do próprio texto da lei. Os trechos consultados não tratam de indenização por vazamento, então essa parte não pode ser respondida com base neles."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4299,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 547,
+   "output_tokens_details": {
+    "thinking_tokens": 127
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

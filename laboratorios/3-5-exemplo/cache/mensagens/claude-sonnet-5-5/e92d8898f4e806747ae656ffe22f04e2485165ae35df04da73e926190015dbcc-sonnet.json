@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-22T16:18:08Z",
+ "segundos": 3.923,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CiH4oBG7gnDxF3BCt5UGC",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "**Desistência:** pelo art. 49, o cliente pode desistir em 7 dias, contados da assinatura do contrato ou do recebimento do produto ou serviço, quando a compra é feita fora do estabelecimento comercial [cdc-art-049-p01]. Contando a partir de 03/12/2026, o prazo terminou em 10/12/2026. Hoje é 12/12, então venceu há 2 dias. A contagem usa a data da compra, porque não sei a data de recebimento. Se ele recebeu o produto depois de 03/12, o prazo pode ainda estar aberto. Confirme essa data. Se o prazo ainda valer, os valores pagos devem ser devolvidos de imediato, com atualização monetária [cdc-art-049-p01]. Não encontrei nas leis consultadas outro fundamento para desistir depois desse prazo.\n\n**Vazamento do CPF:** a LGPD diz que o controlador deve comunicar à autoridade nacional e ao titular um incidente de segurança que possa causar risco ou dano relevante [lgpd-art-048-p01]. **Sim, escale.** Já registrei o escalonamento (protocolo ESC-0b99eb34) para o jurídico avaliar o incidente e a comunicação."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 223,
+   "cache_read_input_tokens": 6638,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 223,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 433,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

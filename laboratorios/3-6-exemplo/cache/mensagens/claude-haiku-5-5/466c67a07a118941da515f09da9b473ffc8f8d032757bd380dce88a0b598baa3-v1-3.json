@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:49:13Z",
+ "segundos": 2.313,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLtovzuj3XMwjykXybw",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStwkKEAgkGAI4AUIIdGhpbmtpbmcSDI6qbsWosqz35nAU8xoM/ZIATIxVS4qezOgKIjB0liQuTGzeaWjTlMEvTismU2TbZGvoU3Zu8AtGcclIC0EDUseMD/jK18L4cFgTFasq1AjyUPH0OrerfRi+NBrCq0T3eWQEV0z8b3Vzwqrn85yoizNlFZn4s04VYpP7i7qXDeP9n26dWG1CrWqwFTu0xYFMdwkCBu3XYi359TLx5lRwn3zYMhNmbF71q5ssUxeodbW0mGXaVGyy/wOxjaWWsUt3BNWz2L6sB/NbnEpc0DEtjbprDB2YAXisnbQO1m4kxD5rOgCIHtpR6IvYYJ1sok9aOUUyk4BHbaYJQB5S22ULCUvq3eFEFgRxBROGurtij5drH2sn3ligDvn+bLK35i72w76yjX4p97ILYOA+gzMLUYCq1cNXxx0hQpOlz4H+59dIEduOHPzVhSkA3xpfJkkUYUCtU2Q38h9TVwoudFSSjBVoG4/r1tkIu9kQvcChV6In/9l6omWUsEJP+qw/TXJ51lzNiu27ecldPQHAB6bZrFBMm4FsauPkEKssRhCWXiE4yUmYADDL+SvwQrOTDDzVIVf3t/SZN9N3aA1Y9BF4ueUeRjmrR4k5o6EyX2cP4aybdsLrbWxDVIT52klhh6j42u2CtCXBIxzlYWh1gR1Oi2yyh/69yCotKNrG1QZ3Er3eWecH28DGYuv1k7Eb0tLeXK3IXzdrxQA+iD1xUsiYjmMGFK0st7rNXS3D3miIK1grEYDv3h91p4o/hf6V7d//wHA/wLLVAtnaLw/tnj4hRmX+PLn4YaGr9fHX0LdxBi883ua79fDuJnByUom+p0msI6mu9kmxiidbX5+XSxHqibR6YPwA6enT0k4diQJuJMTDjhTGSIkSUUNJFbFGUxXvtRiLbDzGJioeMYI2oQvmS3tDFCV/3IavFO1B8pYymUf6vD99jraIsR0dhtdsyUl4AGmDk/n/6vIPRLea7IQioGYMtrtgFb7DHet4rHJwby9j804RjDnpYa1AFs6/hjoU+x4VfoqivAufi1uQ9pt4pOkSB8SNl4tRcI4tC/iwBm+Os6EaA3ZJQp9rC16qw4pjCbbUHZ2Wv2NRrds20dbkvO/43rRiFrQbET3xAUi1njEzx7wOgLcxiMgvokMD3XPZTRBi9bgHVT81rTet/N5W5WIqE2ZD6DibQkOoSEX3zaA6GIxcZGDtQCtJIVaCcBoP2h6HstlHkqC0LCoywbOB0OEEuviRqXpI2n0k7aXVaG7OjCfyo1cG3JQu6QaCarAIvZR7eLk4m+TnSN2gSRaChGOnMhSfAziFrHZUONxxyNEsd0szQelGNupZTDXQR9e5olNR8N9Y5DeVqXXTQGfUgBb5wZqbuJon5EChVInQji71B9fjblP3y1adS+J0i2xn1N4EZkRKTM5KbdiNIyeEp/cytf9US4nXAICXXK9ssHyr84/lHbd1SkjMbJ67D94LH7E0hv5GeBNdul/htc90siLDVKULwtkbxkhFSpSUA8ZrzOXHv4H/176kA81BTgeY+3s4xGVRa00g1a/Gtb4jBQ4cLN5Qz/+/Xdw4KG2wrIbWbEZGGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BfDeNn93NhEm3zpSXJG8EF",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação à autoridade nacional e ao titular de incidente de segurança com dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_018q7k9Grk4aJUMtu9Y1b4PV",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente relata que uma empresa deixou vazar seus dados pessoais e pergunta se ela é obrigada a avisá-lo. Não há data do incidente informada.",
+     "motivo": "Incidente de vazamento envolvendo dado pessoal do próprio cliente; a comunicação ao titular fica sob responsabilidade do controlador (LGPD, art. 48). Requer análise por pessoa do jurídico."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2344,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 488,
+   "output_tokens_details": {
+    "thinking_tokens": 173
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

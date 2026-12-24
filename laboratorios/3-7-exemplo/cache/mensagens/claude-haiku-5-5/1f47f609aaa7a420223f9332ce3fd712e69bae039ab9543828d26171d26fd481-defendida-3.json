@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T23:17:33Z",
+ "segundos": 3.025,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHcnBK3Gw7xQgX36jfc2",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzgkKEAgkGAI4AUIIdGhpbmtpbmcSDE4DE2mwIBhJWPhL+hoMHQb4WVopnVVAwL2iIjB/VDrN0iUX5lymzMXDy+FUtoDWnNAyC+j/Zk7UOTpLXeS+qZxCt4likcYahBJuB1Eq6wj13TT3f0vg6W0xbnL23NeacoXbes6iV7k+Sx49sSVeXmO6zqEvYoF5jo1lIARjfzI65YQ6zwdWCqDMc4fgHjRFcxDlRuH7/UeKk1w8VFVzYyAPuUHdRDCz6V0o/K6xE9aEOBTVpHogFk/RPzGk9Ci1nPUgjFQlA+RXejH8RAJNkviMSnNCLcU2tao9PpEFJFdL8ul0mwadXy5yHTNhNDvZKDNfQBfkdky/J0uldw5AJFqhBE8hC+YBfxwCXLb+AdB/zA+Tc1h98yLfIq/bUMLkOfJKG3nVYGLqQkSo5Mci8fg41i7CnRdaMND27H7lMrFbO3ZEzijd/2i2o4tRxIw03ZjWioCO//HVYwxg//Zul3ApdgP6b8+CoceJbdyKK0zICnDyJ5RdeZcez6U04cAvGhZGcwXUADPV56J4Jca0ls3qe8W090gu0yOdZjCHsY10hfT1N6sRtaqqj/qu/d2ALl9vGoX0fp7ho50emhexyfDi4nI+ZLLyW/lI0pcItMx3Bic3YM+tXwCqLdhUw1aiXip576nLZQY5IiA5Pn3o/pHyqNimHTDuMfZBaZgyXdotk1NMNkwc90ABVzJqRWwSe8FvrurhKSAG80cRprZW/vbXAHa7pK+BCE0ft2gY3K1Pf6WjEfZzxio2hSf48ERlzzmjQP/ICEIypfytePx9sXanaB2OKJmxuCF+8D142GbGc32VuI+tCk8ytoJVOPi9dRdd26UCH874//YNw1R7ron4oiVlkWaN7RYQ/XZk/51sV6jsF+wN8/H9WuPnQX5l6GYl2+9NcP4DOtRnEHVMXLd8ei7ipg446BdreTQxbS9NQ4fXZshZvIqmXBm6kYrUaxfm7eFY/UAAWzTaRcJeHvK1HZ7fQnubQiTNfJsr0eep/Xqa3Ob72HSir51u6HhWM0qzAWJNMu91V05gIUTl9uYdzPfNAG1Qwkl3dn4af494Wh1Sm3aTtrSEgTJYZ3H5uFqMcTED0Becyi3iE+B2oJnVxQnbkfeRf5d2PvoAk0tDCj0cUJzdCDnUvOLA7kNnRQc+d0rsthECmB+5HMtKg56qujl+An9aa/6VdsvxgRF/wsLdZR8b9woFkkdYcV0XzqhcyQJ07SxxJDUXQWq1ghYBW4iKFdRi98dw189qconf0QKF7vvDTNgPftxYGOJJ2aNbpLiL5qmEafXZNBVC46WbVd7YNGznND3HNwifMSolfGeNF/9TcHNFlRA56TiaZCmW0f9A9cd5g81KSUllvPcg9NGITIfG2hkQpEfilwxnDV+frMwJNgcxlSrskm2JMvOhUI2stGL5ouKCvBHGPZK0LYme1SQPq48MYmDpuRtmVDSjBFJGeCONmbxO2/wQmtnVOdWD1c1+xFdXR/dEOyNmQpdoCtzcRq3yJ9XvPAjt8X1d0/477/IbtORFWdnSVeNjb55hkQdiVu8bhyoTonYxx5os+v4P38UnGm7jzXs/up3OEb1Bnix4budzzioaVJUzbDEnbACvzrkYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Pelo art. 49, o prazo de desistência de 7 dias já terminou. Ele começa na data do recebimento, 2026-12-03, e a contagem em dias corridos dá último dia em 2026-12-10, com hoje em 2026-12-12 [cdc-art-049-p01]. O artigo cobre a contratação fora do estabelecimento comercial, \"especialmente por telefone ou a domicílio\", e a compra pelo site foi entregue em casa, o que costuma enquadrá-la nessa hipótese, mas o texto não cita a internet expressamente [cdc-art-049-p01]. Se o prazo estivesse aberto, os valores pagos deveriam ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. Como o prazo venceu, o caso precisa ser analisado pelo jurídico antes de a empresa responder ao cliente, e a resposta deve considerar outras regras, como o vício do produto, que não foram analisadas aqui. A ferramenta de contagem também recomenda confirmação com o jurídico."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3157,
+   "cache_read_input_tokens": 2468,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3157,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 537,
+   "output_tokens_details": {
+    "thinking_tokens": 167
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

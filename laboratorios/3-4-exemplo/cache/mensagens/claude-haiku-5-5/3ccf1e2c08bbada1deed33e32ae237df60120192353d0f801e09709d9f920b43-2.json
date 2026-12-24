@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T18:33:34Z",
+ "segundos": 4.555,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7n5a5jnZzqEyn4bn4Zp",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Como o defeito não foi sanado em trinta dias, o cliente pode escolher entre substituir o produto por outro da mesma espécie em perfeitas condições, receber de volta a quantia paga, monetariamente atualizada, ou obter abatimento proporcional do preço [cdc-art-018-p01]. Se a substituição por modelo igual não for possível, a lei permite trocar por outro de espécie, marca ou modelo diferente, mediante complementação ou restituição da diferença de preço, sem prejuízo da restituição e do abatimento [cdc-art-018-p02]. Assim, a loja não pode simplesmente negar a troca: ela deve oferecer um aparelho equivalente, ou o cliente pode optar pela devolução do valor ou pelo abatimento. Não é possível calcular prazos para este caso porque a data em que o cliente fez a reclamação ou a escolha não foi informada. Para verificar o prazo de trinta dias, é preciso saber a data em que o conserto foi solicitado."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2459,
+   "cache_read_input_tokens": 2395,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2459,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 755,
+   "output_tokens_details": {
+    "thinking_tokens": 407
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

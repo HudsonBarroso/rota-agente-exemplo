@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T22:54:07Z",
+ "segundos": 2.128,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHazesq1sr2moJaUP96E",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS5QgKEAgkGAI4AUIIdGhpbmtpbmcSDCdH5GgEO076C3VkehoMR7/u5Jn4dqr6GU0OIjCKuYfaO9PO4xUSMGoX8L8iwFSLXuizN91UacJaR0XQx5GkxRpJJ3rrD9oBzbn5jR0qgggPASD0Yz0KID69p2It5w2s3lVwg0zgmlcF06HNtBAZJqWEla8r/yHT22oyUQoLutJKWgrFZR8q3MFaWI30DE1nWAqALVj6ukBiG4Oz+h910OC37X7Uyz3/x0hsEDHPC7nhvsLVYzNaee4OhQT+Ar9JMO0ttSkXAeRPdsOAAGcoNgIIyhizUtatck6OXydgnedkXuUcxqbM/T7aenr/jju8KoRQkAiRTP545nNB+59IgG3NtZ9ntnbLNSc1toFVtLy8rb4UaT0nUKnmmWoyx1JFQJx9jYVZ4nuGMy1OtZh9p2q6SAtF5PJH/ksnZAzcEfHvyZ57Jn2Lf627Aj52nAnWl5N/qjHwZHFMKTw/8p+HgTj4sHjbZJpKhWg4RwS8A39xmGGtSZ5ZPMmrSGJhx+XPfdo/rGylHro2z6nNNPmXENEcVbbhSMyJ3kgzm1ntdmNAcdfkB/rVPjf6xL3IE/tzkzMS15lABxB8wDtjerorbYuV3NfBJ7oW/2gIKoJ/h+YTJ7IP7RFSxosfee98wkQVJ2HyBYaWhnV3CGIE0kgiWgh8VCkBgpxWzi3gxe5scT6PI8ydfTmpG0AngrJ/FOJrg4W2MHb30Y6O5fev8bmllWdy9YARAoOFGoTjyaJh7spSD0fPF9tKJb//avO2GJnfaRXlwgTBBP1RPluza375zjzFm8jauF2W0xxFG/z/qMqLyzzytfJbFMOis0D0sngVAg1Yi3hmta0Npfx+A7ukep7fRChL7/T6oK66HyKhM8KSWmPnByqju2NQBpYH/77elPZdCZ6ddY7bEX1Ww+AXuv5NcEWk2Q5a8Bzd1R35znoRFSrDAGIHAj2jid8cecgv8nR20s4xr+c/AE2b0+giPswtL/9aa1I5rz//TYQexfqKXa2ny1Jz17123z0yg81VhxYmpkUKhxjlbPPsRsl66+T9xsnCZkwGj1TDjQa36krqOFto4M4rL7J9gvsjEfy+U4nH5GBHonCZtEtfeoxJ2gzf6+26xM5CKurk0YF6xRAaFR7REGi36yApPiy+TybbKa4ExWCpcpdrLuxiGXC3RV5GmUsmhbyw4MBj+IvCpqmEmb2vHXBgpJ/ekkZtaMPl9d8rRWPrFoXmA/ldVQBSL5+ipQblnTYQqO85pI1aOmYc7Js5jtVkOgmm+V239U2u/a90TNGN1SO2FQIiY+U7waW3Hgmyu9zcvAWZHCntTmPIqQjuAGLYiHoeh0ZUfGMGHy87ooUUdprg8nDlDl5y5vOa5mgQ9TlRXPWdzjDoUc+IwBtrgnnpS1pXOZ+GRDD8yb2ROU2nEnp9B5a8IMbL0Enb4zhl7U2cDR9/xLE1Y8GX1DZt6uiyyQWwJ64VRfwEyoQYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01MeEypaXDxYogHkuJpzCccD",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "orçamento validade prazo fornecedor obrigado a manter o orçamento",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_016UR6G3jk6LQcs2dhVNc1wC",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-30",
+     "dias": 10,
+     "tipo": "validade_orcamento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2357,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 380,
+   "output_tokens_details": {
+    "thinking_tokens": 173
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

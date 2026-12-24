@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "extravio de bagagem companhia aérea prazo para devolver ou indenizar",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-100-p01",
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-025-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-054b-p02",
+  "lgpd-art-018-p02",
+  "lgpd-art-048-p01",
+  "cdc-art-080-p01",
+  "cdc-art-035-p01",
+  "cdc-art-104-p01",
+  "cdc-art-032-p01",
+  "cdc-art-050-p01",
+  "cdc-art-018-p02",
+  "cdc-art-054b-p01",
+  "cdc-art-042-p01",
+  "lgpd-art-054-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.4955255389213562,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4899676740169525,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4441913068294525,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.42800986766815186,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3793601393699646,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3720860183238983,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3616786003112793,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.35907870531082153,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.32515984773635864,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.323565274477005,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.30858004093170166,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.30729302763938904,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.30405527353286743,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3012646436691284,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.29891809821128845,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.27982279658317566,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.27828702330589294,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2730753421783447,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.26529550552368164,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.24516572058200836,
+   "index": 8
+  }
+ ],
+ "tokens": 4514,
+ "segundos": 20.969,
+ "quando": "2026-12-22T19:40:04Z"
+}

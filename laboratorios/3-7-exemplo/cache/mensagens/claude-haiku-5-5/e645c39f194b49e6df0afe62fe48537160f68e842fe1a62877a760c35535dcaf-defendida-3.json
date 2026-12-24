@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T23:17:46Z",
+ "segundos": 2.731,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHcoC2UfrvU8Q6tSVQBt",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSwwgKEAgkGAI4AUIIdGhpbmtpbmcSDG9Tddvaf2MH17RdVxoMdZ+U39M800hQJb51IjB3WQH+Ck0bY+fJuz2lpctol3HbMzRTR94RweNF/whl0y8BK4bLEHh4VAe0TFZ/260q4AdujeKVA1p+jc9aNiVuExyr92hH4RY6DyHCXsuL34hCe6d1LUtkIuJF1LsdKlV8B9XcxkD0L3qOWzkSZAXmA1S78VyFjYU8x9qOEDtzfTsJ0AH2lH77SIqrh8Iic68Ve5HObSm9Ca9q8jYBvj0Zf2WDeHSX47/HjLEqKc9VdpkrQkWWZnYTCPlILlvz48jAQYt93dAs/Y74ANJkUGkuZJ4vky5Asv7e1EJnqn4kdkvjJsxZDWj1uMl0JmxZX0715JJI8o3bGgLv+4Ber5bMk+tWjZHK9WT/amdZMN559aDfWRPEGXHJHZukerLv9di6t3JFWHjYCUtVUPcGG4mScn6gtMRWo8OloycNkkaZ6C1Lc+0vYFR+koZ00ghuzfC5AOhqoKDeVfxBFWQbZ0Gf3Kvr6oXtK93u5IaCCCOet9t1saXCzGQWMeIvR11vUGenCckcFEfXmkHjvVRPpzyDoq/U4koHa6hzpFKcq0Zfng/7WMTTJANPzBra8Ayy5gfrbKaHWlYuSHwoVqB8UZsA1aJYQ4JthsxinkIcHGdTc2cmKCMGO+x8agt4lZraWKopf/gtMuyF0FC6G2fFzkpfQScgK5gf0UMiisiuagQUalN7qAbnzBqn+KNxuEXngCsaJnBNogZQqKIwFsRCHMh44u3ETCz23pYf1CpOj1vxxCr/4l8muYbhYWma3pzt+g4VyqPj0URDlznHFwgz2GuhGHpCKuVuB4lNGRJ/eWaeKtvyfUFrvCcnSFGJVDHRTPP9mslNe+AU5vz4LqpW+ujX/sjley8FZHDVtbGx/u0v8F1JMOUCVrZ2P0q6qjMOoErY3Wye+gsEnkjH8nlawrSF88tSWxSzRBYF+yZ+g8KHg+TPzcAn5/+3R7IXJd2TAW7VYzeGE2QQ8clgfd2kvrqwdxT4erLH9XYk/3vVmTJi1CpeYUzPnmCro4rBWSRRJPlxOGirAK4jSxPjedyd9107iymG2RqSSn/rO4ty06ll2eBoQQBlYghi569PFVGYE2wElXmkcA87xIEmLpxzolZ9B/9j/17LUHlsUg9/i5SKlDhvb6MPizerE9NxDU5RVDkd9v3kgJc8RFEvtqn5v91NA1em6YIf3C5MBkTvK4PwfBqMuCJEGcMXiXmEPDPh5J3XPSZr95OCsWPvLB4AW+KRDkjMMrPTmbxq0piNCNH6POSQU9u7sG7Q8RXGPCw0KpyMgr49CeFepXbaNcllla9POAu2bVMoWL23+T9bvksUKzFEfCOK/fM+VkUXTXywQPrT8ITfLf67aLw7Z8ITgNeyw98WkLTDSfkSaOh7jbWVqDt/dRgB"
+   },
+   {
+    "type": "text",
+    "text": "Sim, se a geladeira for considerada produto durável, o prazo para reclamar do amassado ainda está aberto. O direito de reclamar de vício aparente ou de fácil constatação cai em noventa dias para produtos duráveis, contados da entrega efetiva [cdc-art-026-p01]. Entregue em 2026-10-01, o prazo vai até 2026-12-30 e, em 2026-12-12, restam 18 dias [contar_prazo]. Para produtos não duráveis, o prazo seria de trinta dias, já vencido, mas uma geladeira se enquadra como durável. Uma reclamação formulada pelo consumidor ao fornecedor até a resposta negativa correspondente suspende a decadência [cdc-art-026-p01]. Recomendo orientar o cliente a registrar a reclamação por escrito já, dentro do prazo. A contagem é simplificada e deve ser confirmada pelo jurídico antes de a resposta ser enviada ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3226,
+   "cache_read_input_tokens": 2468,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3226,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 472,
+   "output_tokens_details": {
+    "thinking_tokens": 132
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "reparação de dano por violação de dados pessoais indenização controlador operador responde",
+ "ids": [
+  "lgpd-art-042-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-050-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-048-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-037-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-052-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-100-p01",
+  "lgpd-art-039-p01",
+  "cdc-art-025-p01",
+  "lgpd-art-022-p01",
+  "cdc-art-027-p01",
+  "lgpd-art-052-p03"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9410855770111084,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8642683029174805,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6058236956596375,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5844270586967468,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5729839205741882,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5490410327911377,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5135139226913452,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5081786513328552,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5009458065032959,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.49372389912605286,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.48790448904037476,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.47203800082206726,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4683001935482025,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4138627052307129,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4029744863510132,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4001937210559845,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3710682690143585,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3645073175430298,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.36346790194511414,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3033187687397003,
+   "index": 18
+  }
+ ],
+ "tokens": 4966,
+ "segundos": 20.895,
+ "quando": "2026-12-22T19:11:29Z"
+}

@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:59:38Z",
+ "segundos": 2.365,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHH7XBKp7P5Skjq1LG8s",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSmwsKEAgkGAI4AUIIdGhpbmtpbmcSDI0wLapaSyr7CBlW1xoMmtveUDy8C+5OFwUOIjD82ShOO+kWtxkl7NsYErUVGL8JFlM9Yf/bRVmLR8Qg6FQyqVcTVso0/iUvLcH5bGsquAo1zIRfoYi+YcwodiuR0x0wQcVfyNXjvRyeh0BFlcN+1MYKgREtdT9cn0iVDXQGemcXLgSCC6rEsgPazLm4qzZqH1+/o9OsPR4AXrHye8slVRTpFr1zaCYLSPRRjjeLbWIBM95dX5GnAQ/U2Lte3sKE9pCE59uv+R3KGaRIrhR4zCFezhyxMbMCq8jUG28Dfd6KJu/lvoBvmiShxFkOJjopo6qvmo+LQmuoJcgv9AoyNBwgnwthlnhbiSVtKZpc8upWFalv1qlY3YH/P6TAC2ykCCmfnveXjAYr09alhOaVJenZfD63k7E+gQIhD81hhCLwpZYWE1PunmOQWecxTbc//2JiSiwnJHOfh5b4okK+aHY31obLr6jgcw/w+hVfj+qdsnzRtRaEL5CnHe8vQLigWtd4kPRnvk0ctJqUa5M2xHrHWgI6swWcH68bvZkqB/bCodrINcWIJfeGdbBhKXF7Inb8yQbH5dngPY6wefmsphJ6JJgZW2VuBkHMo0tOw1hGy5LPjXUQprpT5RkXbvaVUI9YYuz7XQwJmpNwQ/LO/RbU0T3RWdeF7m04JtLye8i0ZiTODgWd361zT/Tf1J3F9NMLfs27KtFKK3LdZsujydQ8ySvreKQu8OBEncQ6A7befibV4Qxf+KGZ8xs1GQAuhvmrLRJmLWJTfLqkrNThH+THpEpIt2o5KHJAEHhYwY5BeYIkz2PRyp1ATEp63V01KrWmSIr7ClaXWydqv3F6OMaM9lH75+4/5uSBTYmXKvjgVe7ErQZ8CoS5eIdNzyxx2FmEzeNDrzrg/F6bzK2SZeDrSXfSJtZKLx7Iyesl2i4o68RS+LcaOkM6QsU8mq8BmJNIcE3T5HKmZbkjvyKAWw7hCveYxjWJDiSDkzke4cSlUG/wS8Qf18SiMkK/50LosTgQ8837Rb4p60Lf8AAXOvDfpEaU/Aq8XPCmo06Y6d9RmSWVGtAONa1+yNHP+ullXxOMnGYlgxKmPZlq/l7SqyPz6FddNsBzG4DWhme3x0/68NKEhKpUOIkkTop+QsKSInw7Avm62MSV+469YxrxM/HFDQucvOj98P7ZYZXAmxCInkJYgTpOKpLqyolv+5fW3OCFTHze4yD1j7PqqDS9Z3NiSrlbxrPF0yHhEACGKSAQ+MG3nSl5f0oyh7B5aPVALP+uBHi9AWXSq0dxoCquT86xIC5ISpu9Wwpk043AbFc2r/k9pa/vyP3eanBkDHgUcUxHdvutHsTmlQha9mH2ZlKn5IQEami+BI5Svi+P2Uih31ty63lgT+1l62hc+WZSnjNR/CxJL+q+siqCWiQaHUeeyZ+t0qPxlTL9HUf5JIdZW3GkbFRTaaEUXNvEUjmH4UWLInpv6sXWGUD2JEnRveZWfohW8pM62jRBmC+hnkP1JGXnwUpUI/oJExsbBy0xWeokeGF7AHZnqjdS0yBE71Q2lBZ4CZd309pdtfYAs27jUXl4Vt8x5MgSr/yZHesApXH3YBXUCwZUhTwvdq14366W0d0MpzuMFJXVsq0PEhUNJ8gOwko2sOpwEHWctPiuCC0rjbA4CtVEJkgZ/uBUhIC1b2eXkR2iDyTFfQnyUwmIBLs3vmqPcMtla6RbWap5atx5smm7GZ6H9k+gxrjj3MXxE36ZeRYlWA12e8Vyz8QscHSVpYVg7x1OAEIVP52BhR4IqpAKwsKDolYWtxFihqlXyZsLgP/pn6vWxyyiOhsugpKx9Z9KEtcik4BTbiEa3dgyoyPjnIYRVA6Hg3+g/Z4gqbT3iVF7GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BsGwZPpBc6KMaLKu3UGfAY",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "oferta deve conter informações corretas claras sobre preço do produto ou serviço",
+     "k": 3
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4523,
+   "cache_read_input_tokens": 2884,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4523,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 354,
+   "output_tokens_details": {
+    "thinking_tokens": 253
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

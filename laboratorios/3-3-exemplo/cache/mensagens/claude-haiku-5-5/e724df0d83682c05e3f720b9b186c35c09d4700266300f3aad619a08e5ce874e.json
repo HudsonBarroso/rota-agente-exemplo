@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T18:04:41Z",
+ "segundos": 3.923,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzAe8ckaT3iNCVFxEBxY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQShQkKEAgUGAI4AUIIdGhpbmtpbmcSDA06e6oI3GwRbDq4UhoMispCFe3buyQxgPtFIjDlUXUNhcyCAaRToEBi9lcrKcqw2n8n5hO8AEYnfpxxPr/0bQq95PcYHroYYE10HzEqogiLHbvs0szg5bPzJkkdUmhRDvq7oyuAIpHIzt/Yp028ywAdCVXmCsJsRHNrWsOdDA1d+dAaCVSpwAnPYj4putYxSKHtuvPPQqysgWipvn51gS8GtHGK2aL06nFqa7nG200kyL9V6fBGUEBNUY8PqLnutQyv4A7mT0hjMlaWDZGsI1xtPJA+d96UlX/Nr8kAUQkaYBOSQizKbKa3McZS99Srn4ajojqTJB1zc3oYjuLoWyuG21gdrzIQSQkttMUoDWbPTLhcxvObFQX5Z8AXbdkBiC4moUC9pFgoH8CeE9jcordZG13AFFBycoETDKsO5QB2obia3/T2tSPjsm52LiqigvVeoIuBRnqGWme9HNd7wvLk8ifZNSgCLliXLcf7XjgWUDv9Lj4rU7yU8pdIEs73xzf535wz3Q07mjSXTm/v84tpd1BVxFzu5V/37NV4p4wKV/HGO3dcDZp1ZeURdUsTz0O5sietA2JqJSsbnNA2ARwGu3gDpvBHTROM3Rkg6IdBbMRYpojAX+toChB6POv2awJe7AagrMNYm6ZFJbebs9ggNeOct1LO+5QbJkRHfSbNbzfdNxo0fLGmRHGqIdr5dvVlCXjeb8Puty/luNgRzGHmgfsdL9rzAyo2V8VLhYQNZUOFtb8ZK6B4HwJqpBIwbwfbiQ+D/yc/JDDAh/2bbeB1wRk3/Q6aodCvy0eZWSexBDKG2/zT4OtlQjyv7vADDrDg0jTwrLZIV+0caXTtvMuWhftfE0+7b4j7feACnfLUqGv4Zef/SnTqx1lyexJBaIlIOFTBpC8/d/C8NL6gISydTVMzMImQDNJ5MHesOp5gQby5Bs862yDyHRta+G0qgUXbPsG0pgfEy5Ht/U3zRAwgcYVfZYbX5XuuYE7XDloseN89MIr3qbspGasTml7PmXMqx8Y2c2gWmFOOQxhMP0dwOEZ6IdNlu80AV4SFNcZU+Uzv2claref+m+XG5XX2ekJw09g3Z/CEwnJRNqIjvvCyqGztJxrK+ovpNwmEtzyWNaKybbXw9Z1VNJ+QbXgUM60eeK2K4JNrf/BkymysONWzPYF7P9c+n5GbuPwldkb9zXLx/cfXniOx9Rbcd5Db6jgQKWllnWDYXyy9byrEkrMI78Pee93pds+HUErtIzN/hddWvyedxlDUsSXYRP2fYo+N8eNDSh4PxYqglyvB69UARsDg1myxrd0O/pyoKWOcyHnAnNXqgMeydlAXfjbBAhb+uiqqSZOPsJT3ed3glQT9xMCxsPjVNd0BhXwLJsCLg8akG4TVTfZbAkYe8PpN0o2mU7klKnE/nFCDzp73ZDU05gndtujsFeuDS6zVDaP3UiQjx928THk7H4wKcNwrEpXRYhljT1fcPSqQ2fYyGalnAXby5fg5k8DwtwmjIb/v5RgB"
+   },
+   {
+    "type": "text",
+    "text": "Não. Segundo o CDC, a escolha entre as alternativas cabe ao consumidor, e não à loja: ele pode exigir \"alternativamente e à sua escolha\" a substituição do produto, a restituição da quantia paga ou o abatimento proporcional do preço [cdc-art-018-p01]. Por isso, uma oferta só de abatimento não obriga o cliente a aceitar, e ele pode optar por outra alternativa.\n\nAs opções só podem ser exigidas depois que o vício não for sanado no prazo máximo de trinta dias, salvo uso imediato nos casos em que a substituição das partes viciadas comprometa a qualidade do produto, diminua seu valor ou se trate de produto essencial [cdc-art-018-p01]. As partes podem convencionar prazo diferente, de no mínimo sete e no máximo cento e oitenta dias, e nos contratos de adesão essa cláusula precisa ser acordada em separado, com manifestação expressa do consumidor [cdc-art-018-p01].\n\nSe o caso envolver quantidade inferior à indicada na embalagem ou oferta, o consumidor também escolhe entre abatimento, complementação, substituição ou restituição [cdc-art-019-p01]. Para a data de início de qualquer prazo, informe a data da compra ou da reclamação, pois sem ela não é possível contá-lo."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2274,
+   "cache_read_input_tokens": 2001,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2274,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 630,
+   "output_tokens_details": {
+    "thinking_tokens": 160
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

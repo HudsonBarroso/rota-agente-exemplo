@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "perda ou extravio de bagagem transporte aéreo indenização dano material",
+ "ids": [
+  "cdc-art-100-p01",
+  "lgpd-art-042-p01",
+  "cdc-art-025-p01",
+  "cdc-art-103-p02",
+  "cdc-art-099-p01",
+  "cdc-art-101-p01",
+  "cdc-art-093-p01",
+  "cdc-art-095-p01",
+  "cdc-art-003-p01",
+  "cdc-art-091-p01",
+  "lgpd-art-055l-p01",
+  "cdc-art-007-p01",
+  "cdc-art-053-p01",
+  "cdc-art-013-p01",
+  "cdc-art-027-p01",
+  "cdc-art-098-p01",
+  "lgpd-art-046-p01",
+  "cdc-art-087-p01",
+  "lgpd-art-043-p01",
+  "cdc-art-088-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.42964446544647217,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4285966157913208,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4196966886520386,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4128335118293762,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.39012396335601807,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3858594000339508,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.38244783878326416,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.36917591094970703,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.362933486700058,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3611544966697693,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.35764938592910767,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3485863506793976,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.34822094440460205,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.33296477794647217,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.31601792573928833,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.29546651244163513,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.28813788294792175,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2775786817073822,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2534428536891937,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.24483239650726318,
+   "index": 10
+  }
+ ],
+ "tokens": 3412,
+ "segundos": 21.06,
+ "quando": "2026-12-22T19:26:46Z"
+}

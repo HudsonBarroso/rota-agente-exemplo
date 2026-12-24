@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "vício do produto prazo de trinta dias para sanar o vício substituição do produto restituição da quantia paga",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-026-p01",
+  "cdc-art-019-p01",
+  "cdc-art-020-p01",
+  "cdc-art-035-p01",
+  "cdc-art-018-p02",
+  "cdc-art-049-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-027-p01",
+  "cdc-art-041-p01",
+  "cdc-art-050-p01",
+  "cdc-art-104-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-032-p01",
+  "cdc-art-012-p01",
+  "cdc-art-023-p01",
+  "cdc-art-058-p01",
+  "cdc-art-100-p01",
+  "cdc-art-013-p01",
+  "cdc-art-077-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9401592016220093,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7206835150718689,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6943580508232117,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5825076699256897,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5746947526931763,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.510218620300293,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.49129220843315125,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4542853534221649,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.441823273897171,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4061281681060791,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.39757296442985535,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.386530339717865,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3857048451900482,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3638494610786438,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.36351945996284485,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.36029157042503357,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.32765164971351624,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.32416772842407227,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3189880847930908,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2479245960712433,
+   "index": 19
+  }
+ ],
+ "tokens": 4200,
+ "segundos": 20.975,
+ "quando": "2026-12-16T00:13:07Z"
+}

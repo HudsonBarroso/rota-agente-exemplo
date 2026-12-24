@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "A gestora quer saber, em tese: quando há um vazamento de dados de um só cliente, a empresa pode resolver por acordo direto com ele antes de qualquer sanção da ANPD? E que sanções seriam essas?",
+ "ids": [
+  "lgpd-art-052-p03",
+  "lgpd-art-052-p02",
+  "lgpd-art-054-p01",
+  "lgpd-art-055k-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-051-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-055j-p04",
+  "lgpd-art-044-p01",
+  "lgpd-art-052-p01",
+  "cdc-art-082-p01",
+  "lgpd-art-031-p01",
+  "cdc-art-073-p01",
+  "lgpd-art-048-p01",
+  "lgpd-art-042-p01",
+  "lgpd-art-058b-p01",
+  "lgpd-art-061-p01",
+  "cdc-art-067-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-053-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7447810173034668,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5795260071754456,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5166117548942566,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5073828101158142,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4683908224105835,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4583817422389984,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4509802460670471,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4261131286621094,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4235411286354065,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4089239239692688,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4083421230316162,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.39026373624801636,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3628230392932892,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3613513112068176,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.34669554233551025,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3272966146469116,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3241819441318512,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.269248902797699,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.252046674489975,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.24842213094234467,
+   "index": 17
+  }
+ ],
+ "tokens": 5538,
+ "segundos": 20.234,
+ "quando": "2026-12-12T22:41:41Z"
+}

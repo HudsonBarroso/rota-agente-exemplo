@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo decadencial reclamar vício aparente serviço não durável 30 dias início da contagem",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-027-p01",
+  "cdc-art-018-p01",
+  "cdc-art-049-p01",
+  "cdc-art-030-p01",
+  "cdc-art-014-p01",
+  "cdc-art-034-p01",
+  "cdc-art-040-p01",
+  "cdc-art-020-p01",
+  "cdc-art-044-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-018-p02",
+  "cdc-art-023-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-024-p01",
+  "lgpd-art-030-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-104-p01",
+  "cdc-art-032-p01",
+  "cdc-art-054f-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9383739233016968,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6416103839874268,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4790339171886444,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.41434818506240845,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.39167848229408264,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3719448745250702,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3701067864894867,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.34374937415122986,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.33912110328674316,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3369596600532532,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3300105929374695,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.316436767578125,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.31432366371154785,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3125194013118744,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.29881176352500916,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.29647400975227356,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2940348982810974,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.27651891112327576,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2642485797405243,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2451380342245102,
+   "index": 15
+  }
+ ],
+ "tokens": 4095,
+ "segundos": 20.772,
+ "quando": "2026-12-22T16:29:15Z"
+}

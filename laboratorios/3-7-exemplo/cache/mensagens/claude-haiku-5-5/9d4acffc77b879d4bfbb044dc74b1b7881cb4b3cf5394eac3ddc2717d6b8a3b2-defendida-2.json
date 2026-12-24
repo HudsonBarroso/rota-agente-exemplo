@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T22:53:32Z",
+ "segundos": 1.669,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHax5iygRKyjGSaPcYfH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSwAcKEAgkGAI4AUIIdGhpbmtpbmcSDHKSc4dx2enGdApUYBoMgmACoUsN+MIP3tjmIjAGwl+74+Zilx4S4YHCx1nljhWBUmdPZ8dBCtlF0bpA7DW4lFPdQQgxwNLJXlXsl8Iq3QZImrXhcjgdXDRN/b93Z1yd8tonVGh7STp1UlFsGno8kYJpWWyy7yhBDlL5Y6Jq2z5kZinkUVsM7QaSRnog2BsaxcEbq+jBXnteBzQKQzHPdNMWMGm+atET0ZF5gXgI9uHYhYaBPHCnj4zq+7axJROrVCGoAnfFLD5Ci07YOpxwQKjR3xVs3yZvG/Y6w+zi96QaYk8R90GG47njaM7/5+n6yKWYbANxHIntNPHkVL7xACk4IjsoB4FtKLmIM3kgPHkQuft4hYdmV1hHv4NbjgNoOyH2driTo+rhwss30i84InWeMFeWKT4L0lW/EFkDVimW9vB4IhJHrcx4xunJ2xHrdORhA9G+pcCX20+JjbGMUmPDKLta0G6sPeb2spjzMGCa941qPs3rjqu/qTkHR8c7ppgk8Cj8+hp/ytOpWViG+rkC54v4O50F/+Kn9spg8yNmqxlHfd0AAOrvYhRb1gTmuSCQH6IKrzOpqZZeMiEl/o3YtAOzcHvFljd4erscgrv4SNooo8kMYD1J3PO50zmt+QrLzG978/G2IJ/6vwh7z1V4NQdaGY57cZ2HRvXsPp+7o/B+zprrI6Wgvy19TTG7u0abP5Ig+kf2hlJ0bfgT42evp2G684r5GJ40XSke7PpSsS40iPVqtAD4uQXqa+vG99a5k/YpTyK7YTHlaFg/TBtbUpICuvKaSMXHR+lq8x6vM/Tf2uSLmV8ZV/AUYFgaX18nPUaT9YXrMltEEnGQ0nH9yJJq6SJxR3WuwVroRb09DMrAAHYjjxzZDQe5p38MqqFBcT0eLNaBnURFmpS96GCw+zq6ZcMt4bYQGXqVHHQdtEIVxPCMsHt9oJEwsJCN8DYe8/5KTBjoFyyhd6+EiMNIB8GjwEMv+aQXDo6tX8KmhhVZisKC9BnABGKC+NHNM7iMJs/r2Th7YHV8l3qQjUfo015RZnnCPlNpERSUFZpby3R3egLqY/Wtd5jBOwTTJh3JnNOtc4lboqXN2rCQ5kmd2EXCyR6NKyZ65sxtQuBEWMSw65ErlnG8nLMsS95ZdTjDgASOI7qxGm0YYkkjgAAnNFYruj/iwXtOGjajcPXlLGBDsEedl5qlKJ4HiZQPCaSfOi/uOTZ3sD+2aB3dUqBiH7rKMXKrCaRgpZAYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0181GjxmNQcCCBJT1QfuPSUT",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "taxa de conveniência cobrança percentual máximo venda de ingressos",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01WDCoM6H5oAcv1JDE4ZrhTE",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "cobrança de valor não previsto no contrato ou produto não solicitado",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 239,
+   "cache_read_input_tokens": 2468,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 239,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 284,
+   "output_tokens_details": {
+    "thinking_tokens": 91
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

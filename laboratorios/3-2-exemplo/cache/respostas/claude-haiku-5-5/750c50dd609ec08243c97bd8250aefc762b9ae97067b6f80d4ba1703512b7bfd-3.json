@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-040-p01\",\"cdc-art-039-p01\"],\"resposta\":\"Pelo Art. 40, §2º, o orçamento prévio, uma vez aprovado pelo consumidor, obriga as partes e só pode ser alterado mediante livre negociação. O Art. 39, VI, veda ao fornecedor executar serviços sem a prévia elaboração de orçamento e autorização expressa do consumidor, ressalvadas as decorrentes de práticas anteriores entre as partes. Pelo Art. 40, §3º, o consumidor não responde por ônus ou acréscimos decorrentes de serviços de terceiros não previstos no orçamento prévio. As fatias não tratam do direito de cobrar por um serviço já executado sem autorização, então não é possível afirmar com base nelas se a oficina pode cobrar; essa parte ficou sem resposta.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4508,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 317,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 2.242,
+ "tentativas": 1,
+ "quando": "2026-12-12T23:19:01Z"
+}

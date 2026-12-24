@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T16:32:10Z",
+ "segundos": 1.162,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiH5sPEv5e9jjgaoYnabX",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSlQYKEAgkGAI4AUIIdGhpbmtpbmcSDPgysJE9sZdUkFvMVRoMbskKDUDbNNygA8c8IjCT4Fdis3BjjL0m47A2JZKxtUFxos7PToOdGzGHMd2EgtmiNFEzgIgX1Iw4Bxe0TmQqsgX/Xd+Xjeot/yAy1NUbUSbi+p2Yu3gV0Gl07KFW6uWXUcnGzEPRD6GZcTrqQMIYxB2hC8Svse3BeE86aWkECxxFAaiew+/z/ot42D69g22uGBXdtmFp7sA/nrAcmhzDOZEJleEExq7hU/98/aqoNYxabYJ6Ylq4LUFyIxfSEbBj7LUaqT5WMokR54VMU//GeqZAYb1UqLKIjycZBGwZTyGz7XbEUFlbGqFXFh0xmeQRJGdM+tuH4Oa/w+JGuQ9lzwCqXpZwR+FZF335EQd+LhMZhV3ZGmvKGnTxWEgzh/r1C3Kicm7yoYy31MkJ7y9wn9yewqCun13BZQBQJEhvhsedGn0zAUVsE/NERaszXgQBh3OwWI8sDiZK14JvlqXF6rRNniVp7um9rv5j2eXhhLOQXv3ceJ52GZ8lvA4rQeC877TTphw1MepHlHVH4yO+Y1verfRXx/Jt9jt3/uGyfxudVD/jvr78++wiKKpKinevaZZApRls4Bu/Pdudi1x6Yk1cDGsF755TlV8Pz+SaTUhoSHvbDykbw1jItINtgihUT4oXg+k6J9TJ4JitliCj9LjHj67QF6F1cFBVstcIyTA+/sWmsLHwVCHBPPWAMFkF1gWWKGa41DGjzEBlEFgec9JlZNtIHy0oWZeCaE2XdfB659Rd/qggq1GHakqVDqZxBKzUhJifRYJIBW46FBIulcyHo0pkIJHG7Y5/btVkVaJNhtEEizYDgAV15Y6eQ85tUjwMGtHDhG1RJNQ0cTvy2y9J34CV3J9hjoc+Nuh9PWrmTOirfvzVCxpcDTTMxbKsxdL/ua6nefRFPB1vbtl0mmqN2ip9GeOFXZIZmFlBm832ekCIttPoPhD0x6quaAslb3Mnk6TUSCe7BYJZcbM2BGm30KDKLf4gJZfn/yu0/Zw+V7QYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_015t81yyF1XZyKcrf2CwrcLT",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "taxa de conveniência percentual máximo cobrança venda de ingressos",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 26,
+   "cache_creation_input_tokens": 150,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 150,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "iterations": [
+    {
+     "input_tokens": 26,
+     "output_tokens": 142,
+     "cache_read_input_tokens": 2221,
+     "cache_creation_input_tokens": 150,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 150,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "type": "message"
+    }
+   ],
+   "output_tokens": 142,
+   "output_tokens_details": {
+    "thinking_tokens": 43
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

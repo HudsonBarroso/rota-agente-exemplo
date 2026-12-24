@@ -1,0 +1,14 @@
+<fatias>
+{{fatias}}
+</fatias>
+
+<pergunta>
+{{pergunta}}
+</pergunta>
+
+<instrucoes>
+1. Primeiro, escolha as fatias que respondem à pergunta e ponha em "citacoes" o id de cada uma, exatamente como aparece no atributo id. Só valem ids das fatias acima.
+2. Depois, escreva em "resposta" a resposta em até cinco frases, em português, usando só o texto das fatias citadas.
+3. Se nenhuma fatia responde à pergunta, use "encontrou": false e "citacoes" vazia, e diga em "resposta" que não encontrou a resposta nas fatias enviadas.
+4. Se as fatias respondem só a uma parte da pergunta, responda essa parte, cite as fatias dela e diga qual parte ficou sem resposta.
+</instrucoes>

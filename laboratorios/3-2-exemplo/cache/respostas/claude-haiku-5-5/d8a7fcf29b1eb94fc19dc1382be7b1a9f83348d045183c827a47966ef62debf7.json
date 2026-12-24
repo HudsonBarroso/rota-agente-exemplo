@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-049-p01\"],\"resposta\":\"Em tese, sim. O art. 49 do CDC permite desistir do contrato no prazo de 7 dias a contar da assinatura ou do recebimento do produto, nas contratações feitas fora do estabelecimento comercial, especialmente por telefone ou a domicílio. A compra pelo site com entrega em casa parece se enquadrar, mas as fatias não citam expressamente compras pela internet, então a equipe deve confirmar essa interpretação. Como o cliente recebeu o produto em 2026-12-03, o prazo vai até 2026-12-10, e a desistência deve ser feita dentro dele. Se a desistência for exercida, os valores pagos devem ser devolvidos de imediato, monetariamente atualizados.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4646,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 677,
+  "output_tokens_details": {
+   "thinking_tokens": 392
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 4.193,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:22:05Z"
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Em 2026-12-01 o cliente pediu por escrito uma declaração completa de quais dados pessoais a loja guarda sobre ele e de onde vieram. Ele também quer ver o que consta sobre ele no cadastro de crédito. Quais os prazos?",
+ "ids": [
+  "cdc-art-043-p01",
+  "lgpd-art-019-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-023-p02",
+  "cdc-art-104a-p02",
+  "cdc-art-054d-p01",
+  "cdc-art-072-p01",
+  "lgpd-art-009-p02",
+  "lgpd-art-005-p02",
+  "lgpd-art-020-p01",
+  "cdc-art-073-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-023-p01",
+  "lgpd-art-055j-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-054b-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8259987831115723,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7268287539482117,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5775246620178223,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.49865567684173584,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4981822669506073,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4909825026988983,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.40666109323501587,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.40438488125801086,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3785645663738251,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.37270689010620117,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.37160274386405945,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.37132108211517334,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.35973867774009705,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3576186001300812,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.35684195160865784,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3464091420173645,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3372765779495239,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3343817889690399,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3093368709087372,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2970477342605591,
+   "index": 17
+  }
+ ],
+ "tokens": 6649,
+ "segundos": 20.494,
+ "quando": "2026-12-12T22:47:17Z"
+}

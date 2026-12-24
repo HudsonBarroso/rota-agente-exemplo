@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:49:10Z",
+ "segundos": 2.855,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLtbcLTyX6oA86dhu7R",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSwwYKEAgkGAI4AUIIdGhpbmtpbmcSDM87XljsXaof0IU68hoMAqpbwEy5Q/W+paSCIjA1tTCfTwsWVbh7kabCK8BJpLlIs87SNVWUUgy0+CJqZ+bQd5DTjDzEOdz6HxkadZoq4AWyrsySV3sqtEmCBy8WZS8ESwCN9lqDKjNkjrEF3A58swrwr5Qk5FPg/0cPrYGMQilgYV/vgkPabeayyaIqP77g02H9p8ctyU1J7dTkS6N8JBg9liu3D8Z+ubgxH0CSiuvFfR4LgZwiF5Lqd4Uq/VD5EbJM4BR50m7vnJGAviaKr3Ezf1mbCZzMAQkv/4XyxKxvxPkuZcRyjfrG6sOicOVVslyQwr5J+FowAne+p14jFnwdYxJKnMT6dC3XX3PQ3lvzoGkolTaGQd76ft4mViTeUs9cGc/Q2FOuC4GmlyPDa6qKXKRwPT57E/2k69qLe1zcI/e8QQxYEC6aPmhYz2ZJCsqWUAR3A80+XnRbjpnqd9QTR4qnan15WU99s0lFXKZYBzkIOuFJ8zikTXm+oDhJs/wvHlcp5m2wRJLS9OJiCIKeJoseADRjAxM0XUGZfg7fBUSQfv62wtKVRFkTQpjAZ15RgDSMbVYskdf3TLZwZSQBWDrWybS4kBxC/p+MMUHTnRw/zBGzRUgC5BbpC3WlH8Mt/2G+VD/fITYKxrYJHhmFdxqkyAbTGJqSwBOtcWOy+aGJ0l17URb6d8SMfngo5A9w07IBLiR0lEz1+iirNR/Ic2+MDvhLx1WcUPKV+VIurnyQgJaQoKi+Ux4t0zIjwekSOQH993Gb+K/4yIcAk9B9b/O7BF6vN4YPpI4UZlUP2YrxLzS6KAYXGW70ScOVR4oAR4LtEjLukqscUj/5aBxb/BsGEyJmHLvfC7GHCRnn8nbI8mJXT44BauZBKnwz87t9qHAvRHO3XIXZKxQWHmTcYSfKWRNEBEuwh9ECV8DIQF+Ynr0K7WQxmoJP18WrQeNtTt0Hhv/FKmqTBi0wTgHQDrl7uEBIKp3Ss1fuy7gvUhwoSAmf0n80wcHm53DXJVhX+qQIhplyVAsWDyLLXL/Jz/ySm6mIsy7rIgTUyACuDn4fW3de6Ao4seTN+2GlGAE="
+   },
+   {
+    "type": "text",
+    "text": "O art. 6º do CDC lista os direitos básicos do consumidor, entre eles: proteção da vida, saúde e segurança; informação adequada e clara sobre produtos e serviços; proteção contra publicidade enganosa e abusiva e contra cláusulas abusivas; modificação ou revisão de cláusulas que gerem prestações desproporcionais ou se tornem excessivamente onerosas; efetiva prevenção e reparação de danos patrimoniais e morais; e acesso aos órgãos judiciários e administrativos [cdc-art-006-p01]. Também constam a facilitação da defesa de seus direitos, inclusive com a inversão do ônus da prova em juízo, quando a alegação for verossímil ou o consumidor for hipossuficiente, e a adequada e eficaz prestação dos serviços públicos em geral [cdc-art-006-p02]. O mesmo artigo inclui a educação para o consumo adequado, a garantia de práticas de crédito responsável e a preservação do mínimo existencial na repactuação de dívidas [cdc-art-006-p01] [cdc-art-006-p02]. O inciso III exige que a informação seja acessível à pessoa com deficiência, nos termos do regulamento [cdc-art-006-p02]. A busca não trouxe o texto completo dos incisos IX (vetado) e XI a XIII em todos os detalhes além do que está acima, por isso, se o caso exigir análise de um inciso específico, convém conferir a lei inteira."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 5316,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 577,
+   "output_tokens_details": {
+    "thinking_tokens": 60
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

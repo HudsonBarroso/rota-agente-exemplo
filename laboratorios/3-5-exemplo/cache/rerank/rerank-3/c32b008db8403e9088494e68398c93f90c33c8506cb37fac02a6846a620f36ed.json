@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "taxa de conveniência venda de ingressos valor máximo percentual",
+ "ids": [
+  "cdc-art-039-p02",
+  "cdc-art-052-p01",
+  "cdc-art-079-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-054b-p02",
+  "lgpd-art-052-p03",
+  "cdc-art-042-p01",
+  "cdc-art-033-p01",
+  "cdc-art-057-p01",
+  "cdc-art-018-p01",
+  "cdc-art-041-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-051-p02",
+  "lgpd-art-055c-p01",
+  "cdc-art-077-p01",
+  "lgpd-art-055l-p01",
+  "cdc-art-039-p01",
+  "cdc-art-107-p01",
+  "cdc-art-007-p01",
+  "lgpd-art-054-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.3854251205921173,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3678748607635498,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3160700798034668,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3084912896156311,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.302378386259079,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2926886975765228,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2896861433982849,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.28203579783439636,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.27599161863327026,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.27295753359794617,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2714479863643646,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.25958746671676636,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.25224989652633667,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2521629333496094,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.2476758062839508,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.24734562635421753,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.24490861594676971,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.244844451546669,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.24368701875209808,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.24289460480213165,
+   "index": 13
+  }
+ ],
+ "tokens": 4681,
+ "segundos": 20.312,
+ "quando": "2026-12-22T16:24:21Z"
+}

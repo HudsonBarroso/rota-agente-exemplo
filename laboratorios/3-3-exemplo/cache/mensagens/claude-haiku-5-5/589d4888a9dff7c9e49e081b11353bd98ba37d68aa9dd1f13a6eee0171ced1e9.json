@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T18:10:59Z",
+ "segundos": 3.289,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzB81QCVguEfvoU1HxYX",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS/QkKEAgUGAI4AUIIdGhpbmtpbmcSDIQU0LyBxq3XOQcvaBoMQNc3TVeD0ypZuQbKIjDM4FcdqyTo2ZOwOznUwAHRKlIZFqaM2v6amtaD+OvoWenf6dPZACB5YD/keJXJ3XAqmgnDJU2fjHwg0MIrZqWXFx4W1bTQnm1cmil6D9MDzjB4K9YRDiQx9IuvPjvYAv1PDFvG40fI6ptC/7nUWJedNOKpwhbuETkuUqocrswQJneYVliEBb3nyt/6sdPC1xitKwucuKx63MG/U2/9jq2uFv2fMk69/45APMAUzCWQhHagJIKYUBi+1d1xFt7wvtZhYy/LevPZJGXUBCWa3JXwkH0UrqLTbXR4hzAffjJWEdhdIv/s/5vm/3peBPTqUAjI1H6XOQIJihqi65N7OFZKl8RnVQ9rpYHpPNs3HLl/MSiuWuLCa22QeJCdRZeS3b68x6bJY0l0Z80mkB85bLF4+WkaTUaxFSD+iIIC93d9NevumHFI1nYP1V2jx9d9AUPoYwDAiMO/73FxqWba3QpcpiGMqu5Jpmf3jgsBrdhxTrZynfNCe+rrLofbMivsjwj31CyJnA4NEgnKNKafJL8uJHQ1KUFkhrYQng69ckTc9N4mpiGijhd4nyVKX3CKtycIY8+ieqXlOb9rlgRT9Kv4PSqOAHukPL9w9m939PxOf/vlRjSi2AxOIIBnHaj9rrV9aSux/8Ybjkuc/jzTs+g6LAMqf6ifcD2+hjKPW+4r+IBJ59ruquenRrgq4jOFXQj2zNJM0BC8oxG6Jre5XHoqYOnawso3V+NZo7vHl05GrmzyH/WSmAgxN60uRx9E48iJHM2/BoMi4AC2+zZmbbloi3oQAw/ahhHX8oxOODFeImgEJOtPVqfEDJ4mBqv+YylLfIDPUhk7sB1sef4AeFxyb0Iz5V0Bu5CSWeYRdZNcUsbMfDHb/YqxhqbtqS369DyHfEy6RFt2/GWisUBbCadTkxU7FvCfUlvKURmadu3Iy/hCq0DE3ZZr67tEIz1VGXYUQayvZRnkPRgjJtyYsix1B5+FEwqFN8D3ajC1tUd0blBzftAAfidBbtPZF/WRVjW3I+MD/oe1UBdFz9h9k5CE4SqH0XpzR+KPPP4p4EkWvG0zfy2HYmz61AcJO3WLJ9npczVWiXWyG5AWiJ2dJKVTMnP2l5filkuwPyOtd+dOq0AzC901vMIXfQO4PKahr5SspFTwtc3J7vzgQGfb5YBTA27LZ3ZSDpcnOv+nNrq+FBRtv+Mz6KlBlvw+g7Wl6Z3R4ZSXysC+yh8aUtK0ZaiADch/V3p6WMUQKqxjOFkKDSsBYPgC2ib/bAo/pw3q1MeRrKNiTjVbhbf9+77Yz9OYefS/Vxt1rnUu2D2TUjcAacrIF3rRsIxj8N6NVNr3Y1V298PRvnw5f6OzsBiQqJLl1lZu0mNzTl+NqR6Td10v2NETPlKQfy2XyVBzHywHglfP4406FiEdNQaTW+XcBxa4dmCtWV1HHKvG5cp/pDLHbQxAi4UK2ZQSntVy4E2baTR3CbrdGRRRqFW3WIrIT/9BLJqKbKQRBOmOcPqSYKLb6Fjd46H22ndXDzW4nXCi13/inJqGMqW38DfYcdfvs1S5BIDJSBrutpSMLtFkZBQxNsQfd+zO9oyuDw/UA9O5u9YPleVtgb2fZvTn32UqMFXpkYBvutH1WfdnYrvu3xgB"
+   },
+   {
+    "type": "text",
+    "text": "Se o pedido tivesse sido feito em 2026-11-20, o prazo de 15 dias para a declaração clara e completa terminaria em 2026-12-05, e hoje (2026-12-12) já estaria vencido há 7 dias [contar_prazo]. A declaração deve indicar a origem dos dados, a inexistência de registro, os critérios utilizados e a finalidade do tratamento, observados os segredos comercial e industrial [lgpd-art-019-p01]. O prazo conta a partir da data do requerimento, e a contagem usada é em dias corridos, sem prorrogação para dia útil e sem considerar feriados, suspensões ou interrupções [contar_prazo]. O acesso ao cadastro de crédito continua sem prazo próprio no CDC, mas o consumidor tem direito de acessar as informações e suas fontes [cdc-art-043-p01]. Como o prazo já passou, a equipe deve verificar com o jurídico a situação do atraso e a resposta ao cliente antes de qualquer outra providência."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2533,
+   "cache_read_input_tokens": 2684,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2533,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 576,
+   "output_tokens_details": {
+    "thinking_tokens": 218
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

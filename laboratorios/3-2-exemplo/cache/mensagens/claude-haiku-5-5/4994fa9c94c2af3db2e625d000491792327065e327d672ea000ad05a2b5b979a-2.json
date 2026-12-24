@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-12T23:08:34Z",
+ "segundos": 2.96,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxg1Jo8UjsLBopTqVeNQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSngkKEAgUGAI4AUIIdGhpbmtpbmcSDNSkF3mVfGMcUP26axoMV0ck1PFrgo4Cz/I4IjB5aX1kFx7DzAhPEizlQO6sZXXoeNYuH09qKsu8Fiv+W1SHhQf9fHJhRBd4z2vcVmwquwhb1IKPDl7GvXL8T92oDvk9utW9Ao/9dDkQdY9CPIfeykdG4MIc5XMLKo1pEWE2rGCS5sCBPTA3nci3iXbPmGujihNoSlANuRKT96vipZIMiSGjlL9n87iNTLvNk+LjWqItytehFNw2rrah3pz0/L2s9mXVzuV7eEvVmbqhnh12mk7ycoR4zl64f6OmkAtbBkUi1DpAb+ZtLDvaGKrUsFe4pdsi6KKZ3PeUVbRQSYMAUoJyM0QEmDpdQ51Dhl/kQaq+ExsIqCAbf7t3NlUCjG+T9D46gYhzYJjIyUXALKzEEDCD6ry3jbPbcFFYpAO6ts6JpgEqBD4yIw1c4RVmS1uYn7jn1MTVv9JDSY57K+Kaj21rDsfQWc+YQmA7597S7DTb2Ga+i1/5sooAl/PRTfYbHaL3eYckFuiun6CqiUpjRcLGVZPXiE2y+NYatkeHgjS3kiZjaGn+3YqAhnoRbePho0qVpll8OYL6crhFzrcXbBLRkkocdvzO/zo6qtsqSWPGJ1NwyPcijWXg+s32Ssr+0NFlFzIkLCC3mIkt5TY/PQFEGMFLpgi2ZOCzVbuYHiJKjVEGbuEdr0HmPVw6xaN7cWBTJzm1exvbmbYE4pUyIIn/9Ok9x8Oa3pOFPBTJvLI+X2OtOI4NR9AmIYq0d2FpK4VNCT99wqIgRkkivIft08lYv8E4o69A3N27z5TNq6OB8DgKvLKUG/IXEcgv6g+AgMokJuj2tMOukQAWhFxmgCOZm4aMCyHGx9N+nPBFILSbBR0xAHsfpJKgVoIA5Z8N1ONuA46Ed/4LaJc0aaIsmPWdr0bosfm0CegTZi7rfz3m9yBoY4B1uSts4qih70A8tQBYKwIXHLmOBxYvDElxNCG4BZrnBh4Es9SDEoOQo7nlt6reYG7wTs3IVJ+FvVYFGYQ1kM4ewSGticfM5D6/nAh1Ec5k9x6kOTnpCznPp2+9I33FfwR4cE8N0VIgJJiUFZL6eAmzx/xcRiYD3dPP2C6FBrRGFWeOCJhJ7DhphmS4TExC8pgfiGUdry9bHaUKEvkitPP8JJMgGGszetp9V1uEib74EH9gqpO9yUXqEujJ+NjcQwHddB7T32iN5XNVNNnf/MVwU75SnA/3v/e0UveXxLb8+d4KxAxX12yA6HuqCWOjaR9pcl7jTeRoQGX9zkg5xCi4sksIslD7d1SSOWoI2dAKB38ICVIUYKbcCWsHyDQ5P0T3A1lkSRInnqxdsr3ur3IgIY+3Q7yAjYjMwFJFnEkTwln9BkHYPgQQ1u3A5yTtsRWdXa1yiOH4YHyQAN9FBpityrVrNZSZMjO6GO34teP2EzvWRXRszoewpAnvohsogtkIiS3kBBpanJgc/BL827bON8odYUvqmnSSL3GxMuoN2is94ACicxX099jZoAlmLKxML71sJDohyU7i7TkeRIibTZxUSXcYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01JEF25uaCjMmz2Ag2DRS3f2",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício do produto prazo de trinta dias para sanar o vício, substituição, restituição da quantia paga, abatimento",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01NQED4ppgsi6t9V5kYyNDNP",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-05",
+     "dias": 30,
+     "tipo": "sanar_vicio"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2032,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 433,
+   "output_tokens_details": {
+    "thinking_tokens": 212
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

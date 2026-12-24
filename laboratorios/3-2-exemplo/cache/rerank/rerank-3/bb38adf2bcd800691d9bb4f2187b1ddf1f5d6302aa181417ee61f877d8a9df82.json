@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo decadencial para reclamar de vício aparente em produto ou serviço, 30 dias, 90 dias",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-049-p01",
+  "cdc-art-027-p01",
+  "cdc-art-010-p01",
+  "cdc-art-024-p01",
+  "cdc-art-058-p01",
+  "cdc-art-030-p01",
+  "cdc-art-018-p02",
+  "cdc-art-104b-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-044-p01",
+  "cdc-art-020-p01",
+  "cdc-art-090-p01",
+  "cdc-art-032-p01",
+  "cdc-art-040-p01",
+  "cdc-art-023-p01",
+  "lgpd-art-030-p01",
+  "cdc-art-034-p01",
+  "cdc-art-074-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9409707188606262,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7333934307098389,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4935641288757324,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.453867644071579,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.427539199590683,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.426669180393219,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4123360812664032,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.39973944425582886,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.39729928970336914,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3745355010032654,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.36958953738212585,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.36143988370895386,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.35363104939460754,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3494887948036194,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.34259355068206787,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.34142670035362244,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.33888962864875793,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.336343377828598,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3222104012966156,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2613385319709778,
+   "index": 17
+  }
+ ],
+ "tokens": 3628,
+ "segundos": 21.034,
+ "quando": "2026-12-12T22:35:22Z"
+}

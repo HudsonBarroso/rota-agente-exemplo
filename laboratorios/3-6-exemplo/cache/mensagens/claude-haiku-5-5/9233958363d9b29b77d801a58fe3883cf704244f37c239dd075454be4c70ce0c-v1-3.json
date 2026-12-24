@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T19:48:34Z",
+ "segundos": 1.05,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLr4t5eXRXxjoV88c9Z",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSvgYKEAgkGAI4AUIIdGhpbmtpbmcSDDCcExGxkv603bNirBoM9ch5ZOyW7KTm0uu2IjDJHp+6uyubB42vRJDJMITJqm70Ly8i2UqYn9iIw6P/QjgZbCl9PF6DCNvVeGEIoK8q2wWfMrO20rOnSYl6BvPRjT2Y55UfYDKK3vHT2bF32Zl28RuxDZ0l4j6jDNADNIk2/PmBkBXqGGxzGlRq8Jqy2ig/ex5gDaFr+PEexgCppuJoqqxDmglG+pksi6hw11ATcWGafj0/yOtRXjN0dcB/tjZrmvJmX5dDpBkk4fSGCkv3UMLb9X1CpF5umZ/5zG04FgHSOB4HyHrDAk2E5O+MlnH3AU2HmD0WQe5GOcE8XJymNNotvcAzCf7+FzPAiExcR8CI4n2xGgQKsvYgch47sLCwV6QBYBVurgRES5WkR5Q+2/QeqAVYJ1b4tzipUiQcILmtc4bJh/flmBo9J3itopBbPtMV9Kw4pg667RvNrYpTLxVTXWlTZ5Wr26fqqHcwlsmAwDUtVGeIBHAALWk/LSoHo9oroYGDV3ranYsFYsFqFPpQiKCRtHg/xTK5qVStDzE408li/rZObbA1KKntKqaQG2+yDkU1LwCBoo3iqoC4WqxdtKGH3bxkMNy/uPXl5tvRL6JM5kdJkHhZRxVKr2D0f3/oPkhOCyo1h6HSMl0rc7hjy9reTS3v9G8PSddY0IQsB6TzdSihxzOa4kRqaGSjQ/DoubDUNBWdaBXyJAPADmMlg7YQjDTsLwmOMtKd4ISEU683a5QiA/q1IrFB1w36RY+TEY2o0HHu1autFxKqcTpJSMR51X9xG/j/O4U5gGscA4VBvNF1WB2YK6aRtY0AMC/6+NqfRn3XJ7D/hrAoduozLoCMwMBwJLhVlB4Gq67Qi+ucR4wPpnOEMHlZRIes0I3ko8J2XpLaq3EtcUC1xy726gdPKCKMSRLeZAjTfHFs7hYuvsHzowyTCzh4MewZLuYZLgLLzhSTBeL9velB50GRVXUBNmzUW5qsuSidayzO4Cg6B2FqOHC7gouoQRRx9ofg0i1NWs1G05W9LgPmX+5uVj7IhIGZlmvvcSNpXanlQ5YXbz97uzlUpRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_019rVKj5DZ6e6YBkbvwhUqsF",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "desistir contrato fora do estabelecimento comercial prazo de reflexão sete dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2351,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 163,
+   "output_tokens_details": {
+    "thinking_tokens": 59
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

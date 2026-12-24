@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo decadencial reclamar vício aparente serviço não durável 30 dias",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-049-p01",
+  "cdc-art-030-p01",
+  "cdc-art-014-p01",
+  "cdc-art-043-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-020-p01",
+  "cdc-art-040-p01",
+  "cdc-art-044-p01",
+  "cdc-art-018-p02",
+  "lgpd-art-030-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-104-p01",
+  "cdc-art-024-p01",
+  "cdc-art-023-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-032-p01",
+  "cdc-art-077-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9382996559143066,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7085862755775452,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.46932142972946167,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4481079578399658,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4191499948501587,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.39951011538505554,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.39463672041893005,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3705480396747589,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.36503365635871887,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3606244921684265,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3543095588684082,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3347795903682709,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.32572850584983826,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3237181305885315,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.31956955790519714,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.31857791543006897,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.312715619802475,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2978649437427521,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.25108686089515686,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.24459631741046906,
+   "index": 19
+  }
+ ],
+ "tokens": 4202,
+ "segundos": 20.481,
+ "quando": "2026-12-17T18:32:48Z"
+}

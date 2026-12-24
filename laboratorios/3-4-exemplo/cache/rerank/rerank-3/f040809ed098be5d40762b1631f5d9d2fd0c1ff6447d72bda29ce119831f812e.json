@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "substituição do produto por outro da mesma espécie quando não for possível a substituição por modelo idêntico",
+ "ids": [
+  "cdc-art-018-p02",
+  "cdc-art-018-p01",
+  "cdc-art-019-p01",
+  "cdc-art-035-p01",
+  "cdc-art-012-p01",
+  "cdc-art-013-p01",
+  "cdc-art-112-p01",
+  "cdc-art-021-p01",
+  "cdc-art-032-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-050-p01",
+  "lgpd-art-009-p02",
+  "cdc-art-020-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-070-p01",
+  "cdc-art-008-p01",
+  "cdc-art-024-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-007-p01",
+  "cdc-art-039-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8121187090873718,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.8073794841766357,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7450277209281921,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5111214518547058,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4115312099456787,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.388042151927948,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.38497886061668396,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3614331781864166,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.35898542404174805,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3424327075481415,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.32676923274993896,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3195851445198059,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.31788358092308044,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3088577389717102,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.30173832178115845,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2928491234779358,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.28733280301094055,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2752622067928314,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2645796239376068,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.24353189766407013,
+   "index": 6
+  }
+ ],
+ "tokens": 4388,
+ "segundos": 21.073,
+ "quando": "2026-12-17T18:46:22Z"
+}

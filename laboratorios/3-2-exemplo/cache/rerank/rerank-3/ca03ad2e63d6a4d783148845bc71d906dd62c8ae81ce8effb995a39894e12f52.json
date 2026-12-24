@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Um sistema automático recusou meu crédito. Posso pedir que a decisão seja revista?",
+ "ids": [
+  "lgpd-art-020-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-054d-p01",
+  "cdc-art-043-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-006-p02",
+  "cdc-art-042-p01",
+  "cdc-art-105-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-104c-p01",
+  "cdc-art-054g-p02",
+  "cdc-art-062-p01",
+  "cdc-art-099-p01",
+  "cdc-art-045-p01",
+  "cdc-art-051-p02",
+  "cdc-art-104a-p01",
+  "lgpd-art-062-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8709517121315002,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5661472082138062,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4910193383693695,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.45293304324150085,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4408925175666809,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.42447587847709656,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4073251783847809,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3996588885784149,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.39945074915885925,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.39025425910949707,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3818168342113495,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3744545578956604,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.37037092447280884,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.36259424686431885,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3599854111671448,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.35794129967689514,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.352245569229126,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3512839674949646,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.30435311794281006,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.25146210193634033,
+   "index": 19
+  }
+ ],
+ "tokens": 5062,
+ "segundos": 0.393,
+ "quando": "2026-12-11T15:41:46Z"
+}

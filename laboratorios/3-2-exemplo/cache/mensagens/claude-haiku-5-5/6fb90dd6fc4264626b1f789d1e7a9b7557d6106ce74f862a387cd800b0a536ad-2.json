@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T22:25:40Z",
+ "segundos": 6.185,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxcjKMpWnd67ExNv49EY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "**Desistência:** o art. 49 dá 7 dias para desistir de compra feita fora do estabelecimento comercial, contados da assinatura ou do recebimento do produto, e os valores pagos devem ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. A data da compra (03/12) não é o marco inicial; falta a data de recebimento do produto, então não é possível dizer se o prazo está aberto. Confirme essa data com a logística antes de responder ao cliente. Compras pela internet não estão listadas expressamente, mas o texto diz \"especialmente por telefone ou a domicílio\", então o enquadramento deve ser confirmado com o jurídico. [cdc-art-049-p01]\n\n**Vazamento de CPF:** se o incidente puder acarretar risco ou dano relevante aos titulares, o controlador deve comunicar à ANPD e ao titular, com descrição dos dados afetados, riscos e medidas de mitigação [lgpd-art-048-p01]. Essa avaliação de risco e a comunicação devem ser tratadas pelo encarregado de dados, que deve aceitar reclamações dos titulares e receber comunicações da autoridade [lgpd-art-041-p01].\n\n**Escalar:** encaminhe o caso ao encarregado de proteção de dados e ao jurídico, o primeiro para avaliar o vazamento e o segundo para confirmar o prazo de arrependimento. Não há prazo de contagem a informar ao cliente até que a data de recebimento seja confirmada. Os trechos consultados não definem o prazo exato de comunicação à ANPD, que cabe à autoridade regulamentar."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 6816,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1004,
+   "output_tokens_details": {
+    "thinking_tokens": 427
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

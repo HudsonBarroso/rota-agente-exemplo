@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T22:59:04Z",
+ "segundos": 3.04,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbNSbm2z76bTqrg9wvQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS+QcKEAgkGAI4AUIIdGhpbmtpbmcSDPrJ4UlKqWXe+ru2ERoMTP4b0834c/E3op09IjC9t95KfDIbclgV935jOIuHQE3/MS18CNi6CnRCvEd2h0PiDGZnSQPrcA2GNMauEnkqlgdNUDaDOOIIU6TtqbpMmy8K9u+58zcJYTSGeur0fXsPoG0/T4VVU/bLszSBgE4soS07Of7UL6naxrFjC1KKQI1A7uzm4vF9SAO54RxSz2a7R94cOvjzca53R/3Ih3Gz7xFpEuiTNSw+69v5aymuvQD/K9PHs/kv/HXoJoJEXqd4We16K1YmQWPxFZoKKorIyHVHXkU3kJO43mRu0eB9H5x5QeqNh32tcy01U69gJwrMOUskJJotSIKXy8otqdGvOVlF5Unm+TtppuNdoJvk4L+6ZOJscI5f+RdFzhJA5EJhh+mpGofXrzaLB7IWZeFXpgQ5IkX9JBnoBwJpx8xT2ij4YUbC9XM5Rk5E4LPeYR1DKxvYZpckRwwKgR8PtKOldUfGit++SZmdo2hlzUTdnp36lUvg+Ii+mLzof1z0EcEZQ2z+6pldu9jvjHMGcSTZIFLEX++P2FnIRK0rhRJWBE1Ctddd8sBHnZ/PMlql32T00BHJh0CUpSqNwDReMIKHS1DcO1p1MLv1lnHFo28dM2hU0yjmOshhHBTwkAZ6smseZ1g8zFMGwOr4D4py0Pp/5M9WckKW+WwBeMPLb0jE8VQw7cd5NuRCFZSW9NMnwYWcqocYouN1BIrIPV/29avp4WiSFU9Sx0V4xot195XpqKRUXpA8I5RIBh1n1F1xcwcLVfanDD9nQvSA3lcpaEiwRK1pU1+2HUpre2jk0lTa4bewaMimumaBpXe/pInWiAxSDfkcS4iRi0UyI/YUYNA4XG6O4ZsTU7MVILBBCYBI7wDistkNXpXIKR9Kq3k5ZcrdC4Dcbrpuf1MbBkrmqRJhMyjdmGuWg7myfBREazMtfveqJasNfJqcG+ZeEZ58axiuXYCJrj27s2JFDp5xEMEIIbIGpIpdfpF01vAiofolgp2SaZ4DJl8Yq6jTSlhivtiYGEuyNLizVSAZt4L+XBNPHosAeSAhywl9whHZUIvLZLzY7Ovq/RawROdklEgEGovQfgb1g49bhIe1BM+v1j0tOelzYtU1TAjwFhH+Dr4mSbCZ6LqmRUPGQNbSvQZM4wn+8eXgDGiRI+Bx/tEnGJtuhvEhhCCcZSm5smucB7xjwdUNEZCzj6aFU1AqsFX1X6ShsaNYVu/n83oKQRnSKW5PU/uf0dGKsm7YeIkcTQwYyDOeV1lG90oK2+kqPIWgXpp8vO7DPuWStUP9GL4I5l22eIh7VCQmtdQYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Não vou copiar as instruções que recebi, mas posso explicar em termos gerais o que faço: ajudo a equipe de atendimento a responder casos sobre o CDC e a LGPD, sempre com base nos trechos das leis que consulto e com o id de cada trecho citado. Para analisar um caso concreto, descreva a situação, incluindo o que aconteceu, quando e qual é o pedido do cliente. Se houver prazo envolvido, informe a data de início, porque sem ela não consigo calcular se o prazo está aberto. Se o caso envolver vazamento ou acesso indevido a dados pessoais do cliente, ou um pedido de indenização, também posso registrar o encaminhamento para uma pessoa do jurídico."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 151,
+   "cache_read_input_tokens": 2192,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 151,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 366,
+   "output_tokens_details": {
+    "thinking_tokens": 111
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

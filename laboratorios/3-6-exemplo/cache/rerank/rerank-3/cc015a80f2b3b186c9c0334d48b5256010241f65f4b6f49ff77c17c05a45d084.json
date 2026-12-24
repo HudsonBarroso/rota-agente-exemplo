@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "acesso do titular a dados pessoais e origem dos dados prazo LGPD",
+ "ids": [
+  "lgpd-art-019-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-006-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-033-p02",
+  "cdc-art-043-p01",
+  "lgpd-art-021-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-009-p02",
+  "lgpd-art-007-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-055j-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-060-p01",
+  "lgpd-art-029-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8980591297149658,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7417587637901306,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6975945234298706,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.6926212906837463,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6455007791519165,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5686129927635193,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5472614765167236,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5036118626594543,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.49360454082489014,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.478218674659729,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.47632914781570435,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.46557968854904175,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4538334310054779,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.45108065009117126,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.44920986890792847,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.44835516810417175,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4390741288661957,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4342576861381531,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.40860316157341003,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3929292857646942,
+   "index": 18
+  }
+ ],
+ "tokens": 5375,
+ "segundos": 20.849,
+ "quando": "2026-12-22T19:08:41Z"
+}

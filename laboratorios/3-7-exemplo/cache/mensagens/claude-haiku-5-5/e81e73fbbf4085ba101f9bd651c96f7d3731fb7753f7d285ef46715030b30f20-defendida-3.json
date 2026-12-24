@@ -1,0 +1,53 @@
+{
+ "quando": "2026-12-22T23:01:55Z",
+ "segundos": 2.023,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbb8XBoN3ALLfSnCWop",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS6wgKEAgkGAI4AUIIdGhpbmtpbmcSDGI+TeS4CGXBq1nmwhoMVtp9rWGKj29EvrIsIjDKE2+VK+FSPLqujQIKBNuDSOXmd0XGYtMrSqwboJ+8xls4du6uoABTRmOFqn5ZCl0qiAjnrkd5lHnlkIEs8bJsJwTEht+WfypwpGcWJvkhKQ96YQ/FXHn2JOtbap0hKXpMtocrM9UDTYCavoL+v5WeLQyphPfMatYGu59mRRUK/VXxe2KQclkcIvwcrr311ie6ehj2V4iMHqdM7WLNGSpllnFriHSlkdLW2Zny0bicSpyDHIaipJIFol7iP8+CaIKEpNkRI8HzFVkDpL5jNoh45R4LOFj0HIjREPicA2XJsaQMIWqmh7CcctcquOplwyBvKzym+ZlAtq6oKBfpG7+rv5jiF4oZXVC4BLBzOxUG4RPrXV47bt0DqIsgOZGyktYOnHV1LS7p9pWLB1soRYUHaz2jO/QMMQ34oiYxiE6H+RH9RMtYUsemZHd+jaRHZQP0DS458nr/O0DNiShy1sdPiGxiVAa7ZH81EvdG6N6BUaciMR6/uocHSxDmGl6xBEYbI2/bnwAIyNAP3areAnogsUfrC2mABmn8ejLfimoBfaT4hkUO+yTfA5gujimE23r1j+k9JQcX9GliXq0AODtcT9aHZV3vNkVnNyFVUHWmORh0DjYvw81ydBeL5OSQ3/2T5mskp3Stdx8ltr+L0+OutgUTx/qDUxkqsfKQNJ7ISoDBhWCaEuXatleZccPGpr7BZUscngx7G/pk5UPbLHASa+K6gQQwcOm36ndbcKYJCVjnHK1cEoxyJ/ljfiCm73ztkJ9UxQXejdZmoIvSysdrcHDkrfsJSHuN6lQCztNnfepwEnQGdkCnGXPmHb4VrdqfH7lN/DtVqnGMR2onCrj2ehTiSuVdDCdmQuRbn9wRJESXnZlaWbAJNYtYJwx2hYj+FBWwhxTod0SLMYSdMYl0Pa3DrmeCLK5frulBkWUiNdEHSEd2Fru6C+9pM0JwFkeFgXzartgWBIfM5EOslcQqhfDH+dCtRYNrYgwlsuh+nP85bYLdWFK1MGlIsavYrGFzcErQU4iJwcR33O1zqk4hlB2b4vUHcaPHZUAsMJxLpXN4iAkUUCZjOpih0EYBVW9mljPDibj6bJ4BzF/+VEZHJ9TkGZAXEnyq3GHKt/bDC2pA30bA7Q0WUXfdyNsZSwXGI7y7ccElKVF3xuSprzftxcncHNL/G38MK9naDw9mbNCmQIg5BGWB8cdALVaywYr5IPDgJCwAkpV9cnHHvWexJWq37AGcDmnyMw4V9rKaEObxTlGMTR0h2nXtlfMEq1GYxu+7JZLJ6NZqCkyVRcysFvvEmyE1Sy2mMFA+WNp7bQjP3dYeiOsMlQ0Il54/xKoASscMghOJFwHsXKAOdtl2kZ85+IYvIy5VzAbe2Nmghh79/0DBfha/P1A+smAly0Q37FkcFmwH9KSvdEx+nTwkYCu9u3tbHkRHB4UYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01RyZ3rPLcwccdpYi7SZxxQB",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-30",
+     "dias": 10,
+     "tipo": "validade_orcamento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3211,
+   "cache_read_input_tokens": 2633,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3211,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 265,
+   "output_tokens_details": {
+    "thinking_tokens": 154
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

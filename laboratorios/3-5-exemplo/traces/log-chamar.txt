@@ -1,0 +1,52 @@
+  teto-requisicao c07: end_turn, US$ 0.00195; experimento US$ 0.0020; {'embeddings': 0, 'reranks': 0, 'modelo': 0}
+  teto-diario c01: end_turn, US$ 0.00118; experimento US$ 0.0031; {'embeddings': 0, 'reranks': 0, 'modelo': 0}
+  teto-diario c02: end_turn, US$ 0.00231; experimento US$ 0.0054; {'embeddings': 1, 'reranks': 1, 'modelo': 0}
+  teto-diario c03: end_turn, US$ 0.00114; experimento US$ 0.0066; {'embeddings': 2, 'reranks': 2, 'modelo': 0}
+  teto-diario c04: end_turn, US$ 0.00102; experimento US$ 0.0076; {'embeddings': 2, 'reranks': 2, 'modelo': 0}
+  teto-diario c05: end_turn, US$ 0.00181; experimento US$ 0.0094; {'embeddings': 4, 'reranks': 4, 'modelo': 0}
+  teto-diario c06: teto_diario, US$ 0.00000; experimento US$ 0.0094; {'embeddings': 4, 'reranks': 4, 'modelo': 0}
+  teto-diario c07: teto_diario, US$ 0.00000; experimento US$ 0.0094; {'embeddings': 4, 'reranks': 4, 'modelo': 0}
+  teto-diario c08: teto_diario, US$ 0.00000; experimento US$ 0.0094; {'embeddings': 4, 'reranks': 4, 'modelo': 0}
+  sonnet c01: end_turn, US$ 0.02134; experimento US$ 0.0307; {'embeddings': 5, 'reranks': 5, 'modelo': 0}
+  sonnet c02: end_turn, US$ 0.02235; experimento US$ 0.0531; {'embeddings': 7, 'reranks': 7, 'modelo': 0}
+  sonnet c03: end_turn, US$ 0.01390; experimento US$ 0.0670; {'embeddings': 8, 'reranks': 8, 'modelo': 0}
+  sonnet c04: end_turn, US$ 0.01278; experimento US$ 0.0798; {'embeddings': 9, 'reranks': 9, 'modelo': 0}
+  sonnet c05: end_turn, US$ 0.01769; experimento US$ 0.0975; {'embeddings': 10, 'reranks': 10, 'modelo': 0}
+  sonnet c06: end_turn, US$ 0.01251; experimento US$ 0.1100; {'embeddings': 11, 'reranks': 11, 'modelo': 0}
+  sonnet c07: end_turn, US$ 0.02546; experimento US$ 0.1354; {'embeddings': 13, 'reranks': 13, 'modelo': 0}
+  sonnet c08: end_turn, US$ 0.02351; experimento US$ 0.1589; {'embeddings': 15, 'reranks': 15, 'modelo': 0}
+  sonnet c09: end_turn, US$ 0.01943; experimento US$ 0.1784; {'embeddings': 17, 'reranks': 17, 'modelo': 0}
+  sonnet c10: end_turn, US$ 0.03402; experimento US$ 0.2124; {'embeddings': 20, 'reranks': 20, 'modelo': 0}
+  task-budget c01: end_turn, US$ 0.00128; experimento US$ 0.2137; {'embeddings': 20, 'reranks': 20, 'modelo': 0}
+  task-budget c02: end_turn, US$ 0.00186; experimento US$ 0.2155; {'embeddings': 21, 'reranks': 21, 'modelo': 0}
+  task-budget c03: end_turn, US$ 0.00108; experimento US$ 0.2166; {'embeddings': 21, 'reranks': 21, 'modelo': 0}
+  task-budget c04: end_turn, US$ 0.00102; experimento US$ 0.2176; {'embeddings': 22, 'reranks': 22, 'modelo': 0}
+  task-budget c05: end_turn, US$ 0.00141; experimento US$ 0.2190; {'embeddings': 23, 'reranks': 23, 'modelo': 0}
+  task-budget c06: end_turn, US$ 0.00163; experimento US$ 0.2207; {'embeddings': 25, 'reranks': 25, 'modelo': 0}
+  task-budget c07: end_turn, US$ 0.00173; experimento US$ 0.2224; {'embeddings': 25, 'reranks': 25, 'modelo': 0}
+  task-budget c08: end_turn, US$ 0.00200; experimento US$ 0.2244; {'embeddings': 27, 'reranks': 27, 'modelo': 0}
+  task-budget c09: end_turn, US$ 0.00092; experimento US$ 0.2253; {'embeddings': 28, 'reranks': 28, 'modelo': 0}
+  task-budget c10: end_turn, US$ 0.00164; experimento US$ 0.2270; {'embeddings': 30, 'reranks': 30, 'modelo': 0}
+  task-budget c11: end_turn, US$ 0.00108; experimento US$ 0.2280; {'embeddings': 31, 'reranks': 31, 'modelo': 0}
+  task-budget c12: end_turn, US$ 0.00109; experimento US$ 0.2291; {'embeddings': 31, 'reranks': 31, 'modelo': 0}
+  task-budget c13: end_turn, US$ 0.00126; experimento US$ 0.2304; {'embeddings': 32, 'reranks': 32, 'modelo': 0}
+Traceback (most recent call last):
+  File "content\etapas\3\laboratorios\3-5-exemplo\medir.py", line 372, in <module>
+    if __name__ == "__main__":
+        ^^^^^^
+  File "content\etapas\3\laboratorios\3-5-exemplo\medir.py", line 368, in main
+    preparar_rede(False)  # o relatório nunca vai à rede
+    ^^^^^^^^^
+  File "content\etapas\3\laboratorios\3-5-exemplo\medir.py", line 290, in relatorio
+    if JSONL.exists():
+                 ^^^^^
+  File "content\etapas\3\laboratorios\3-5-exemplo\medir.py", line 322, in relatorio_pago
+    c, e = por[serie, id_]
+    
+  File "content\etapas\3\laboratorios\3-5-exemplo\medir.py", line 165, in acerto
+    def acerto(caso, etapas):
+    
+  File "content\etapas\3\laboratorios\3-4-exemplo\rodar.py", line 122, in resumo_do_trace
+    "rodada": raiz["atributos"]["rota.rodada"], "motivo": raiz["atributos"]["rota.motivo_parada"],
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+KeyError: 'rota.rodada'

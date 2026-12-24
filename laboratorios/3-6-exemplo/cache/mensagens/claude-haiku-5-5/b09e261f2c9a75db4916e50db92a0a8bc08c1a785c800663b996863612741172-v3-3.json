@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:10:13Z",
+ "segundos": 1.728,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHHvNDt7wNYcsogVRK8c",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSmAYKEAgkGAI4AUIIdGhpbmtpbmcSDAuT9g/FLie5Xh89cBoMa8OxfScBfdfVQiFEIjBDhamiVPZJAYfHg46mu+s5fcL6qMj1C7QEPKiGAQiajPvXzKiIcE+6ODCn7FviSYAqtQUT/SZrLqeWJsoJ2PDkF8H7Vx0hwB0sHjn6/IF/rDZ+2nhArT56vt3W10/XXBccNSBBrw1NBooh75HeTKeLDOBsxToNqDExs2ukL5TcvTlNHyEHPXind8LN6UNtBZPy3MbDkMpyLCpYcw1LHAkQyNY1gmu5759FTgLuh8dEnhCnstN/e8bS8bzKh0ztwpY+2ioAik9a4oCKQFu/Rf8tQX0ipts0WNviSJ29FBYYoXq29FAoExD98L83u3H/n2A9GV94wFxlLGajJgEWQe3sAOd7ap9KgJRs7xDVSrn6scNi4jBBbIYwbTuDuKKQW4JNXLDuAPyisBbFcdWKXeg5K7fJ1p/mBCgXX9L2kJx2eSpB1pNe4YetDnS4cdIDAJB1EqtOg2s7G4KtqX9KjZL5iwZY3ECFkV8PgTAk7M54OkdYJvEh5lgix0wGBx/c7ye3U1VGeAC8v9hQZxFQYGx/qfV6FugJFKDoM+rKrkc/JRqaoNmxCeORIbXcD/aVHp6BpJ4clSyU75Ypm3c543NdxQI8b8v3sSvYxogSXDv3oTes8PtOzj5XZuFbRFanWVlJTQcJTLW9NzPUYz+rrXVS80y0rR4+8BdI+bL6R5yNyOarOMYS5nY33j2hJ1aVgGXn3lh3T5AZpAIfX+xnhZxIPKk65rFpSUy2KAH9STfyb4J3Gv1cwh1T9UQSEss62bZX0jCcT/VoV5w4ciTObF7tif1fYwU8ErJMdGEm5qmWELynGiIlLZoC6MwEIGxkqQTdCsUcn3WEfQRnG1DRh5fOBHSptnPetCZ5Dm0W5tjyTugQB0OtmxiSncHXh47TQ8lhFuJOe3uVNSoz7FEV2kfZ9WQ1ZfUiRRsXOQFt6YIdygPgaZs7KKn64WUvjkVey1CO02cz8UjhN7FP5pr+Mlvi3CMio7Y9/XkYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01HShz2B3FxN4otzPSaG3Qbb",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "taxa de conveniência ingressos percentual máximo cobrança",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01L1DterQdP4xuSwv2E2DPyu",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "cobrança de valor não previsto no contrato ou serviço não solicitado",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 150,
+   "cache_read_input_tokens": 2734,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 150,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 234,
+   "output_tokens_details": {
+    "thinking_tokens": 43
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-040-p01\",\"cdc-art-039-p01\"],\"resposta\":\"O Art. 40, § 2º, do CDC diz que, uma vez aprovado pelo consumidor, o orçamento obriga os contraentes e só pode ser alterado mediante livre negociação das partes. O Art. 40, § 3º, diz que o consumidor não responde por ônus ou acréscimos decorrentes da contratação de serviços de terceiros não previstos no orçamento prévio. O Art. 39, VI, veda ao fornecedor executar serviços sem a prévia elaboração de orçamento e autorização expressa do consumidor, ressalvadas as decorrentes de práticas anteriores entre as partes. As fatias não dizem se a cobrança é devida em caso de serviço não aprovado nem tratam de outras consequências específicas; essa parte da pergunta não ficou respondida pelas fatias enviadas.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4508,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 331,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 2.258,
+ "tentativas": 1,
+ "quando": "2026-12-12T23:16:23Z"
+}

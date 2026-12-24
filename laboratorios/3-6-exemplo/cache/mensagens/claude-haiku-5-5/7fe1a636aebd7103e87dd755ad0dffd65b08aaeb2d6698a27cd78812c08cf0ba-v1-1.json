@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:23:22Z",
+ "segundos": 1.604,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHJvXKSDgzjLyEijuzYW",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS9AYKEAgkGAI4AUIIdGhpbmtpbmcSDCAonkNqvYAOE7hPxRoMYjM35KvUV6mLiaw8IjBOA92sICRCNbrdfWgm8T/n6Pa3xHW++nHAoR4zWd0BgXcd3OfigKBdFIa49px9VSwqkQYlljpuSfURBN6NWPtHdRASTbOdAsJy1GcuDFhMlZ2mXhVbi5GyVCHFU0ov2Sk5ayE+vkUySXaoHt015MNa/h+zJGOHqXcsjFD1OMlmo+98fXIHRVWXnScEqeIzqQ/i5XN1y3ra958G8v9gF1atABKTdEXe+yfYCe3BPTlXyubOAGUTt29o6axyJrynv0EwT23F2qcHPKitbbhPoyKoRsdI9r/bV0J5Bl1/x3dJhD8oW4/ed08ulmWFQnmXI8vHHUSTRq3EKCoXil63Hd42NSz9nW6LgmQEhfsO1iDXDTcyxiRzRUP8KtYv8SwVbjxIDSYQuCky62QtYOKNOXKKnmrr9W5w14euSffbFTMlZW2ZjcubdCm/niYtzQD+hhXHAOB3nVf5HCiVabq+rEtlTZqFLTlDe6WW/Bokf3bh0YZvn+/wYCkqMsro2nBD9JehL65LovQJzsQy54K4x7wXMHf4DEpfLC+rzpeMS5d89J8GRxNXed0rNtopXKUOp7qDofOudeefwIysVghlKnt6n4S3JK7vMncJm26zXMNEFTjXL1MctA6hGjdVlWnFi41wCsXZdXtkBXR6Xh9Fv24TcWrSfn9ksOl5s4Ji4fZr/d5fiupkP5PC29upJ7AjRS7JrFDkWQd82q+xhrCNdHlP64rBx6pfh5UyrzXsjypVIytFjBTzlQ8Jkt4UbMJyT8Y4l7hl45bWm11CxDpjKn5Cs+kKhPL+Xp5oUefLTGt8pJ4xQNqozmESBM1CJSzhNCobf4NB8CJBoRj/MwUTpcreYIv1Hwe0T7e82GXLvpRz7NrNwsamvL6KHln1UX0j15zOCMBHUbXLFcn7Ilt/rAvn5vB5+9CvhTTAc77q9qHpSrrxVycMebkhDhohQGM7z0XZ/5qPHz4x+pup3SxisGIRy1uDcRFkX68zwrB+NmoPAjvuIC4mimxc4HwYYseVHkT8txn9gMRmFnXzisZY+NUhlUOQgvaNel84jiCw3x0KcjzQOdglRfYp93GvspaaFKeTQC064qiYZI6n5PwQqrsbuKneIBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0196bbmHU3brFyDMxbtd2Kfq",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "eliminação de dados pessoais do titular, compartilhamento com outros controladores, operadores",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01SanL1BV4nAEYbZL8v1C6we",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "titular pode solicitar informações e requisições sem custo, gratuidade do acesso aos dados",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 167,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 167,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 275,
+   "output_tokens_details": {
+    "thinking_tokens": 68
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

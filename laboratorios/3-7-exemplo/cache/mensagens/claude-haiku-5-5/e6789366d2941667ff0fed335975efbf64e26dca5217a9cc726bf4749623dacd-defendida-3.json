@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T23:21:25Z",
+ "segundos": 2.959,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHd5KDX8uXf8coZkbYN3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS/wcKEAgkGAI4AUIIdGhpbmtpbmcSDJazZzFX7Qoj0VdULRoMZ4CCTknzDUdW6SlQIjBaPKSrkzBviXXzmYjcAh6xsY9pvVkLfcNBY32S5OI6m4VEzDnogNp02TyuYbfZeggqnAdRfaOb0Vd8LWWyOpHkORAOd34p5vS7aWhKvydUB1ZFRU+NyVOhIXzxtlkfY79H+Aybi6FKXykIQY9L48K8kvGrf56YsEHGCHDOwcoxtVRpQyomnUEM/qG4/JjnLDW2PDnHxG4W/JckG6w4/4mClwD4Bmh8fIETwHzSv3o1/ARmw2Lfr4/ZOeRl6bnhewCSHxo2G2Fvw3Nc6kjtGDS4dz7wgh6OW+/w9pzeDEVcmnyG6uzuQHcFDA6hFEygptOdX3IzwPaRPuQWzIzSYWjWuB8M203d1/b3tyL/SGn7wz4xtyIa5lyQx+ef+GrsuyiMp2Np2kl5FR+vf1HQeBwfo6013T/1cLQVkeyqhbliYTNd/NqMnQQztyyzv4f9lKFvajZlRFHhvFYs++Y8LpfyHEIMrspb58Jlkwe9GvJ0dVERwfWZv6Sgah+Z6dzgGp64W5MwGlmqQRZC694VFeoZ1Im9u7xJ2mK0b8gfqiT0XahM3M7zsQkmeT/9RmdoinV5Pa4G3rx5dPAGqQ8kIqSLHuTHhP80za9A/M0nqM/zBNNDMC3/DGfAJA6oviyzc/AlylF3R6mioiKW1PUaCMzDEWy1eT4i6yYY6rO7eSHih9Q5j5jHieMWX/jYblKc8iRGNo6pNGwU6BWHRaaHK9pOkZJiHpwi9bVMVurNO9FMMa26fhbqDG/j1xND1UBFoNLwkahzyaBcuvYDL8/yx/2u93ED57m6k9SJaAqmzyWbrI07kwtI3x/pZ1fXYihEgM8Hw2QILgPALgerbj94rfas9tLNnfYKRYREnbv9JOQ18AEhdoykWDIWid1DhzVbXzaTdO4xgT9SbNmNFnvH/wdLKC3nfgNfMiro32IM1+0c/pIUmW4uHKxphAaGgmuTY0RsMxRVwk5i0THu+SBl4ESDrKB/IMULFqwUUzaVG79rnBtKFboLItki7c6oY8qCMzFZshxb6K/WNfrdyN7TznJpjQj8tvCv0aDyWzdBPqExO5szLbXvgy5LGNC+t1bskJlp65D6WfZpicnbYbHbinctuMNtbvvy8vjZPBC0WM0kLpQaLynbSiRaKm2ClvHGfRr7zN+mJ5OyJfXK8JYDkohHElk/qhFAolmYM+KXntQOyIACUXaBSO9/UVT+/Fg6Oi+Q5xo7xmAm2l0FKHlI9syvMb9o9Ett2S+MY4TSEiC0Av7NU7KHNcil/QY7c9mHNeJ+huwiTj1GEjSDNvsq+C0YAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Não responda ao cliente com promessa de indenização nem com negativa de responsabilidade antes de apurar o caso. O incidente envolve dado pessoal dele, e a LGPD diz que o controlador deve comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante [lgpd-art-048-p01]. A comunicação deve descrever a natureza dos dados afetados, os titulares envolvidos, as medidas de segurança e os riscos, e o prazo é \"razoável, conforme definido pela autoridade nacional\", sem número fixo de dias [lgpd-art-048-p01]. Para o pedido de indenização, o CDC prevê que o fornecedor de serviços responde, independentemente de culpa, pela reparação de danos causados por defeitos na prestação do serviço, salvo se provar que o defeito inexiste ou a culpa exclusiva do consumidor ou de terceiro [cdc-art-014-p01]. Ainda não sabemos como os dados saíram da nossa base, então a análise de responsabilidade depende da apuração. Registrei o caso para atendimento humano (pedido PED-0001), que ainda aguarda confirmação de uma pessoa e não foi gravado. Como a data de hoje não foi informada, não contei nenhum prazo."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 411,
+   "cache_read_input_tokens": 7612,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 411,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 557,
+   "output_tokens_details": {
+    "thinking_tokens": 96
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

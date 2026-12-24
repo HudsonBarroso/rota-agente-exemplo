@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-17T18:59:59Z",
+ "segundos": 4.596,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7p6SKvEQzkgQ5tmXPLd",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSggkKEAgkGAI4AUIIdGhpbmtpbmcSDLb9crfnDXZcZsbWlRoMvR4Rw1WU4iWDcSspIjBrkeJFnMBMjVWd1AxDJB2GXO4W0EeJ1/qDQGIfrwq3CV1+5qe2xPUXr6IJZXbGmUYqnwiIz1085h1Sbyz2JPyegJXe71vAzUGuxkbJi7UfGuTSIkXlJtm5bKhMsPFuER4ZKgh69mOd/QC/wzlxcPPR2QDBl2nrTYOX9phX4Wcmzp765O7NfrOOeZRdh/A4gvzL+nnBhHZoycQG1oTO8jz6ynJ4uCGAPVc9prj+vOOXsr/4MDMgdHZLfaSCw3RILev0R+eM79iaSdQ+UWeAV6ZPc2HMerQ7o3/ETi7plROssqGXZXsrqWyW0HTk73uMasPo6KeXBCQ3bSjNd8LFEpM0RIfcqSD6vZ2rpPlcO9r4qlKanewYnbeCAEp2KJqxUIh5kRS1Vc2wWXS0PGWMkKiTohaWw4WzeYzoeFpOp+rSESRGQUCozV8/K8upNmZlpCdza5LP7wM3ROZUUGYKtKCHlxeYKq0PBGPpTwzXUn5W30Hc4DUuMsM1qiPszsPIjFwhmXd+NAmWXp9LnhLzvVB83PtshZc0VL++3DZzSRNS8J1jgiT04eyQ+fKGSlvgYhTIRycoJkuPfLqIn2mq/OWhgMyxA7MLoJCPPes8F1OJOaAgTQu2MSJl+ar4tRz8zs9vs38nJcXJGERzKGeR8GOp98pWB5rLZzrN4sqJxwlk/WLv4jKbNpHcciNNorEyUgc3Ti3nWdY7Q3V7tKQE/YNkOd0BBElC0goc3kAktP/PJo25DrlowHEGrR8tKWGT+LHsdqnMSHjiN8st+9+k16SljEq9vJtdSg5dektVhBzJZSkKifB0fkB92x1VlRwHB2RcBLn8/+Vbhr5zp7fgW03jBeshBVl9Nod8tgcre1zf15uIp7I08tnH8Tao9tGqMRvWzWhqJ+58Xx1XWYIGsSKsQ0Gk+Z0TaLgqB/RbireTsIa1sbrq5k7YR98g2aAPWxgj/c4HYnjOnE3p8mst5w6MPnanLbmnfpsu7d+tXWQaOD1bOTU5thq+03uzw0bSIBw3a0XW3GRkyXXogLXSc7xueb9fFzhckxqlz1oqGMll0UKyvCnDLeH74ouCtEfp6fWgE+RA6xAfzSbSOsfw4hl4jqBS1cIdU7sK4smYWsv8H8tvd0vJpzcvwy/OnZ44d4ot/NzKCceK3JwP0beqpjgQbyencXok8KbSwzg0rF3+BqGpd76dtrLbryxrTk73A3q5eRmbvJXlkR9rBodkzXN72WbZEWgykslw3/Wl7eJn16C9eOfl1qqrABDSgwhjcLN+SRmpbmRUD4vLipuMa+Ssb4MsYQ5KHAoa4jVUPoU43YTNq9bgDDjPe+anvM37D6Xq63ecON82zYrqiDG5s3F0eQSD6Io7QZy3uCUv9/vp6Kw9LDbTrHOnsbjbt9v3vjQUGHoQF+SY2lNvP/7eEaJzPNFWMguV3yfk7KbE/SEBRIgATLFX8nM1kCmi03G37KNrkBgB"
+   },
+   {
+    "type": "text",
+    "text": "Sim, ele ainda pode reclamar. Um amassado visível na entrega é vício aparente, e o prazo para reclamar de produto durável é de noventa dias [cdc-art-026-p01]. Considerando uma geladeira como produto durável (a classificação deve ser confirmada no caso concreto), a contagem começa na entrega efetiva, em 2026-10-01 [cdc-art-026-p01]. Pela regra de contagem, o último dia é 2026-12-30, e hoje (2026-12-12) restam 18 dias, então o prazo está aberto. Uma reclamação formulada pelo consumidor perante o fornecedor, até a resposta negativa, obsta a decadência [cdc-art-026-p01]. Por isso, a orientação é que o cliente registre a reclamação por escrito o quanto antes, dentro desse prazo. Se o fornecedor não sanar o vício em até trinta dias, o consumidor pode escolher substituição, restituição da quantia paga ou abatimento proporcional do preço [cdc-art-018-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2616,
+   "cache_read_input_tokens": 2385,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2616,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 518,
+   "output_tokens_details": {
+    "thinking_tokens": 154
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

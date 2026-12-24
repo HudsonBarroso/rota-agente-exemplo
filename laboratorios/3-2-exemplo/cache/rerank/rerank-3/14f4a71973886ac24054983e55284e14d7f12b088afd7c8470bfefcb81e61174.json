@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "serviço sem orçamento prévio do consumidor, fornecedor não pode executar sem autorização",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-039-p01",
+  "cdc-art-021-p01",
+  "cdc-art-014-p01",
+  "cdc-art-070-p01",
+  "cdc-art-046-p01",
+  "cdc-art-010-p01",
+  "cdc-art-052-p01",
+  "cdc-art-051-p01",
+  "cdc-art-039-p02",
+  "cdc-art-041-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-049-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-050-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-065-p01",
+  "cdc-art-030-p01",
+  "cdc-art-034-p01",
+  "cdc-art-082-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9092349410057068,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.8067771792411804,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5258311033248901,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5042007565498352,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4943995773792267,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.44302666187286377,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4320649206638336,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.42734238505363464,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.40119320154190063,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.394827276468277,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.38053515553474426,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3781143128871918,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.37452754378318787,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.36915627121925354,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.36572501063346863,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3573365807533264,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.34762921929359436,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3342987298965454,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3303554952144623,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2577252984046936,
+   "index": 19
+  }
+ ],
+ "tokens": 3905,
+ "segundos": 20.898,
+ "quando": "2026-12-12T23:19:35Z"
+}

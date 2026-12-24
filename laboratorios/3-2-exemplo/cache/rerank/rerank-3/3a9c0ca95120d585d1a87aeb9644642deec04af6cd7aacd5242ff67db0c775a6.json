@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Quem são os legitimados para a defesa coletiva dos interesses dos consumidores?",
+ "ids": [
+  "cdc-art-081-p01",
+  "cdc-art-082-p01",
+  "cdc-art-117-p01",
+  "cdc-art-091-p01",
+  "cdc-art-106-p01",
+  "cdc-art-105-p01",
+  "lgpd-art-022-p01",
+  "cdc-art-004-p01",
+  "cdc-art-017-p01",
+  "cdc-art-005-p01",
+  "cdc-art-080-p01",
+  "cdc-art-094-p01",
+  "cdc-art-083-p01",
+  "cdc-art-098-p01",
+  "cdc-art-106-p02",
+  "cdc-art-002-p01",
+  "cdc-art-113-p01",
+  "cdc-art-029-p01",
+  "cdc-art-001-p01",
+  "cdc-art-028-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8615118265151978,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7521843910217285,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7334746718406677,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.6488298177719116,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5900416374206543,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5733002424240112,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5582423210144043,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5486223697662354,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5386845469474792,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.5384683609008789,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5156139135360718,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5088174939155579,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5078226923942566,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.5077421069145203,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5012353658676147,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.48712024092674255,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4857807755470276,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.47172486782073975,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.43639200925827026,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4208560883998871,
+   "index": 12
+  }
+ ],
+ "tokens": 3284,
+ "segundos": 0.333,
+ "quando": "2026-12-11T15:38:24Z"
+}

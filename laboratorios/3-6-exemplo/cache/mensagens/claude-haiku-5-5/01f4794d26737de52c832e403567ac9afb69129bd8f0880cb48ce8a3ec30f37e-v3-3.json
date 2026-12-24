@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:06:02Z",
+ "segundos": 1.874,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHHbucEmt8rZava6KxHp",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSkQcKEAgkGAI4AUIIdGhpbmtpbmcSDGWao8AnH/A8vmxXWxoM1E1U+E49chb3C9MPIjBFq/TRb5ZY4i9K4snNmbEYFH6K6EDcL5vkc44ihXZlmPmS5OeU4ZQb+rwa874x6egqrgb/h5gBJU+B3c0G+lkK+kWdD6vDtEIb4tdq43y4E/kbRgKCHZb8UGQiFXCfW8GVc0rnBgAdN7VL6Qxp2WRHoee+eK41pIWCHW9h91e+9zVgxcLZny2MxwAC+RBzZ6MkSMHk7ZK4mOVFM1FpTALJVn3D4YeQ8Fl8Hg6DIZjZUAkc5TLqQxGWj1ZiDs+0QJDcGyzrnV1KCTePFSFRXOxnlLx3NxxY+ytO+/MqbfykLuNKnYiKAM5gD1Guy0rBWznKvULwLarX+YQg1pjYUgJGXmhzHGSpK8dOFdQcVUK1VLXhMnM2nOLUSjHkZ23YASEC6zpe5QB7FRAxWqSdaPz69a9SsaYtlbWYpdwG8+/dXc6DD0wlqWE/1EOzLvwvsnHNoN41J/KJK09tI1AJmrX9k+ghxMFMNBztgWrG60szl50pv59EvU8I0+lPnqLk/iw+wmDUNdULOYIs4AwaszE733Q6Y6vYZDdN/Xcf0xr5qo67e8YyJgRsfKMS11iosPdn3/HsaXRtpqP7W7PUM8xXSeS2R6vjWtBmakc493t5WKAiCx3j+bbaQxqK89NTArbri+kjM/H77vRo71DMBZkkugA3wdcVP242lP2OeHG3OnyGM0YMrPCIulVWj0eVg66laALSgcx8LBTYD+vWN2pZW0zjhCyGkPH/aowY/2FqNqZcWen604OlR7ojau9IbJTlnkZYLGS2cqrZi5nlJIVpAcPazPxtHwTc7jMxiwRJxfwcZmdnVUbKZrJPRkn8IbO1mTqobpaItzK8BUjXINnRAWGa0FnEevnOB0KCPcoHkcgaen5Vu4QborL0ENyOONRke6+hX0ftgc9Vn53lJl/o0vozVen7kbRgRfNKmlZAOLVosvyu8C5O9z2NDYGDoXGL6v+jcvjBFuJBBf1PVfZywIMPK3O0JbvX8Wr5D4q5d7Lv7dk2LdWF1CAsQ2JDmKjj92s7M//1Yjk3qt0XcCENmq8P1NyOwKIVsAMKVUVGHrzMxVuLSKQgbmjsSy0iGlSHrvJj0WHBYs8BNa9Eujs3o5eFsOrnLmC1KG/gwNqhtU8zO1znVvoAzxAyrRppGHNyGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01HLatPQpxiLPTufec7467RM",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício do produto não sanado no prazo de 30 dias substituição do produto por outro da mesma espécie restituição da quantia paga abatimento do preço",
+     "k": 6
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01GqMcGXdoauwxTs4Dgx4hza",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "substituição de produto por outro de espécie, marca ou modelo diversos mediante complementação ou restituição",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 174,
+   "cache_read_input_tokens": 2734,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 174,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 318,
+   "output_tokens_details": {
+    "thinking_tokens": 88
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

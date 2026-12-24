@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "compartilhamento de dados pessoais sem consentimento do titular",
+ "ids": [
+  "lgpd-art-007-p02",
+  "lgpd-art-027-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-007-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-008-p01",
+  "lgpd-art-021-p01",
+  "lgpd-art-033-p02",
+  "lgpd-art-005-p02",
+  "lgpd-art-005-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-019-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-005-p03",
+  "lgpd-art-014-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-057-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8557285070419312,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.8484024405479431,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.8093637228012085,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7789391279220581,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.760725736618042,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.6957435011863708,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.679481029510498,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6643739938735962,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6610615849494934,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.6569955945014954,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.6096935868263245,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5883641839027405,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5675306916236877,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5494839549064636,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.5477355122566223,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5401750802993774,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5388069748878479,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5264362096786499,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.5043706297874451,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4693402945995331,
+   "index": 19
+  }
+ ],
+ "tokens": 5472,
+ "segundos": 21.012,
+ "quando": "2026-12-12T22:57:05Z"
+}

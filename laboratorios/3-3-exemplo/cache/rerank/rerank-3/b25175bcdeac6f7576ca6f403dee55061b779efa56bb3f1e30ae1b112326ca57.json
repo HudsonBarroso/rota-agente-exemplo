@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "incidente de segurança vazamento de dados pessoais comunicação à autoridade nacional e ao titular",
+ "ids": [
+  "lgpd-art-048-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-046-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-032-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-004-p02",
+  "lgpd-art-019-p01",
+  "lgpd-art-033-p02",
+  "lgpd-art-018-p02",
+  "lgpd-art-029-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9403270483016968,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6870645880699158,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.608112096786499,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5609883666038513,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5587447881698608,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5581542253494263,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5216494202613831,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5201811194419861,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.503778338432312,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.49735191464424133,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4924747347831726,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4906691908836365,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4883091449737549,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4804946482181549,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.47887709736824036,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4565432071685791,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.43962177634239197,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4331532120704651,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.41253629326820374,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3889535069465637,
+   "index": 4
+  }
+ ],
+ "tokens": 4727,
+ "segundos": 20.862,
+ "quando": "2026-12-13T17:53:15Z"
+}

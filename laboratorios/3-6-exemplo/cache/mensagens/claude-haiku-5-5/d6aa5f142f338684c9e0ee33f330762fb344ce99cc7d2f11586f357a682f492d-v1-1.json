@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:23:20Z",
+ "segundos": 4.163,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHJvDYc5ccNGotN2Hktn",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Se a desistência foi feita dentro do prazo de 7 dias, a loja deve devolver os valores pagos de imediato e monetariamente atualizados, conforme o parágrafo único do art. 49 do CDC [cdc-art-049-p01]. Para confirmar que o prazo foi cumprido, é preciso a data da assinatura ou do recebimento do produto; não tenho essa data nem a data de hoje, então não consigo contar o prazo com a ferramenta. Quanto aos dados, o consentimento pode ser revogado a qualquer momento por manifestação expressa do titular, por procedimento gratuito e facilitado [lgpd-art-008-p01]. A revogação é um direito do titular, previsto no art. 18, IX, da LGPD [lgpd-art-018-p01]. Com a revogação, o término do tratamento ocorre, e a loja deve parar de usar os dados para ofertas [lgpd-art-015-p01]. O cliente também pode pedir a eliminação dos dados tratados com seu consentimento, salvo as exceções do art. 16 [lgpd-art-018-p01]. Este caso não traz incidente de segurança nem pedido de indenização, por isso não registrei escalonamento."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4980,
+   "cache_read_input_tokens": 2392,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4980,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 725,
+   "output_tokens_details": {
+    "thinking_tokens": 305
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

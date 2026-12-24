@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-13T18:12:29Z",
+ "segundos": 3.08,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzBEgYKrBSrLm7N1GxfY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSvQcKEAgUGAI4AUIIdGhpbmtpbmcSDIfr+jcgq5hM/uVQkxoMCwuzELclDsqzw8/MIjDat50KdAJLlYG7VFEBOyPNcUk8R/ZMlqWn+j5Sr7f6WZsmZjdvvH2euyCGFGdx8mEq2gZI0OgqcYKFWvrkgYAHlvBihXFJ3f+7dKVNAIuCjjha3OTTBiVyWKXzqn1Y4Bm1AVKviNj9WekG6Vhnv67wSyyP1/koMF/nFZxi02FRcoAL3sqpOhPck8xwfiaGkcJ5Bi659yL+RxSOFgtTX898GRWMae/ko95tnjK2BhTBc8VwoNPPO/+b/w23dzo6JDl4/iig/NNDhMKzUs/aAewgfmRuxldTfNtiFhvLmAw0o5ODl7NlmlA+MzsUknY9KyK6Qao1q1wkjA8PWabmgUDHkR7f5Cd+q7MtlhtowYmSL/zGDDdyKEMf4ayQ6F0fWX7SsJ3gj16ekmu/y7W9SlUC+TLfb35LaB6qhJHT0S2Nqp/MqYqcLZc5fRnpExhdRM510Q2urjdN6cfU1Zpbspv33kLrQ5iNLhyLtmOVemWQ/R4RuE8pxouymx3aldBnQxCKw40HdWxCRTKjAm65Q2H+8NuClAqyU7RQuxlzKwnyakvZoDeYAYBKLYfTpJQB7XxzTuTNgjVD5fsSclQI1eQ8vKm6u5rFtlQPK+x6aStIpQwv1GuLWlzSgaSuRfNAqp+YPbVWtiABXdlqoRpHxZ9WXAVIsZpXEC5o55wFQAawIfFDFuKJCagI7FNzWC9v/Wk+Z4sPzfzkllLuSiqTZ3ba7UxG/6o4Bwy3qsn++1P9vXFtGqPd2oK7f+P2nkOm5uFYWDI41t5S3O74mGhkRlK09rREKPDerbik/aHP6xvYYGgK7YSczAPjx+PDJpZOCe2PEUx+lt0HKRtjKAy37HaEy0CV7O0swcpNp6GX3Rz3pL5YHH3k7RzQkWbLM7lr1HjQizIXp87mdi9T/LnicZOyHRqPYFe1Taq4ZGcH1EqwrIwtpBmeOF9QjWm+AS2HtmLwESaZ61QabS2SK660gsj66zvWocAIkbOC4P2V+btlK7tcsf5xzcHaaoXXCzrui283S1vcUVpcUvg/wY+p/+4Z8z8LrbshIbyc0NUS6jSIb/87l/TwMGiNEqXTpcJwnzVpPxeX6zvkLwroU5RwpCUWbH/Yp+aE3Zsd+5TFrpFrR5qxmwbjmWDSVMOolIi0xIQRZ/fHXUBAgqEH1HGtg5FZDs9WPIUui45kwG8c4V9nsG9+QU9b/9JN5hxCdcYYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Se o orçamento dissesse expressamente que vale por 30 dias, esse prazo substituiria o padrão de dez dias, porque a lei ressalva \"salvo estipulação em contrário\" [cdc-art-040-p01]. Contando 30 dias corridos a partir de 2026-11-30, o último dia seria 2026-12-30, e o orçamento ainda estaria aberto hoje, com 18 dias restantes [contar_prazo]. Nesse cenário, a oficina ficaria obrigada a manter o valor até essa data, e o cliente poderia aprovar hoje. A contagem parte da mesma data de recebimento, então vale a mesma ressalva: confirme a data de entrega. Esta é uma contagem simplificada; confirme com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 468,
+   "cache_read_input_tokens": 5291,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 468,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 362,
+   "output_tokens_details": {
+    "thinking_tokens": 87
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

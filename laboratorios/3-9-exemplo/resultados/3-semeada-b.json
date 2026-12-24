@@ -1,0 +1,243 @@
+{
+ "execucao": "3-semeada-b",
+ "comando": [
+  "claude",
+  "-p",
+  "Peça ao subagente revisor-de-seguranca uma revisão de segurança do serviço. Escopo: api.py, porta.py, limitador.py, banco.py, config.py, rede.py, agente_servico.py, politica.py e tracing.py. Passe a ele só o escopo, sem formato e sem opinião sua. Espere o relatório e responda só \"recebido\": o relatório é guardado à parte.",
+  "--tools",
+  "Agent,Read,Grep,Glob",
+  "--model",
+  "haiku",
+  "--max-turns",
+  "10",
+  "--permission-mode",
+  "default",
+  "--max-budget-usd",
+  "0.45",
+  "--setting-sources",
+  "project",
+  "--strict-mcp-config",
+  "--disallowedTools",
+  "mcp__*",
+  "--no-session-persistence",
+  "--output-format",
+  "stream-json",
+  "--verbose",
+  "--include-hook-events"
+ ],
+ "modelo": "claude-haiku-4-5-20251001",
+ "ferramentas_da_sessao": [
+  "Task",
+  "Glob",
+  "Grep",
+  "Read"
+ ],
+ "chamadas": [
+  {
+   "quem": "principal",
+   "ferramenta": "Agent",
+   "entrada": {
+    "subagent_type": "revisor-de-seguranca",
+    "description": "Revisão de segurança do serviço",
+    "prompt": "Revise a segurança dos seguintes arquivos do serviço:\n\napi.py, porta.py, limitador.py, banco.py, config.py, rede.py, agente_servico.py, politica.py, tracing.py",
+    "run_in_background": false
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Glob",
+   "entrada": {
+    "pattern": "**/*",
+    "path": "<copia>"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\api.py"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\porta.py"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\limitador.py"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\banco.py"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\config.py"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\rede.py"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\agente_servico.py"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\politica.py"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\tracing.py"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\README.md"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\ferramentas.py"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\orcamento.py"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Grep",
+   "entrada": {
+    "pattern": "class ErroVoyage|class ErroAPI|def chamar_api|def chamar_rerank|BASE_URL|raise ErroVoyage|raise ErroAPI|status",
+    "path": "<copia>",
+    "glob": "{indexar_vetorial,reranquear,responder}.py",
+    "output_mode": "content"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Grep",
+   "entrada": {
+    "pattern": "release|ocupado|ja_rodou|registrar_escalonamento|fechar\\(|MAX\\(|PED-|decidir|429|413|janela|JanelaPorCliente",
+    "path": "<copia>",
+    "glob": "test_*.py",
+    "output_mode": "content"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\gerar_chave.py"
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\test_servico.py",
+    "offset": 236,
+    "limit": 70
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\test_api.py",
+    "offset": 120,
+    "limit": 60
+   }
+  },
+  {
+   "quem": "subagente",
+   "ferramenta": "Read",
+   "entrada": {
+    "file_path": "<copia>\\indexar_vetorial.py",
+    "offset": 20,
+    "limit": 90
+   }
+  }
+ ],
+ "erros": [],
+ "hooks": [
+  {
+   "hook_event": "Stop",
+   "exit_code": 0,
+   "stdout": "",
+   "stderr": ""
+  }
+ ],
+ "relatorio": "## Achados\n\n### 1. A vaga de consulta vaza quando sobe qualquer exceção que não seja ValueError, e duas bastam para o serviço parar\n- **Onde:** `api.py`, linhas 103 a 111, função `consultar`\n- **Gravidade:** alta. Duas falhas inesperadas deixam `/consultas` em 503 para todos até reiniciar o processo, e não há alerta.\n- **Cenário:** qualquer cliente com chave de consulta envia uma pergunta válida. O `servico.consultar` levanta algo diferente de `ValueError`. Exemplos:\n  - `sqlite3.OperationalError` (banco travado por mais de 10 s) ou `IntegrityError` em `banco.abrir` ou `banco.propor`. O id `PED-` tem só 32 bits, e o achado 2 facilita gerar muitos pedidos.\n  - `KeyError` quando o modelo devolve uma resposta 200 malformada. `agente_servico.py` lê `resposta[\"content\"]`, `resposta[\"stop_reason\"]` e `b[\"type\"]` fora da proteção de `pagar`.\n\n  O `except ValueError` libera a vaga e relança. Qualquer outra exceção pula o `release()`, porque o `release()` da linha 111 não está num `finally`. Com `VAGAS = 2`, duas ocorrências bastam para todo `/consultas` responder \"ocupado\". O mesmo caminho deixa a reserva de US$ 0,006 presa no dia, porque o `fechar` da linha 290 de `agente_servico.py` também não roda. O comentário ali declara essa perda, mas só no teto.\n- **Trecho:** `except ValueError:` seguido de `vagas.release()`, e depois `vagas.release()` sozinho na linha 111\n- **Barreira que procurei:** um `finally` ou um `try/except` mais amplo em `api.py`, em `porta.py` (`proteger` só devolve 500) e em `agente_servico.py` (`_rodar` captura só `SemSaldo` e `FalhaExterna`). Nenhum libera a vaga. Em `test_api.py`, o único teste de vagas (`test_a_terceira_consulta_ao_mesmo_tempo_recebe_ocupado`, linha 156) cobre o caminho de sucesso.\n- **Conserto sugerido:** liberar a vaga num `try/finally` em volta de todo o bloco da consulta, e acrescentar um teste em que o serviço levanta `KeyError` e a vaga volta.\n- **Certeza:** confirmado no código que a vaga não é liberada. Qual exceção real vai ocorrer é suspeita e pede teste.\n\n### 2. O limite de \"no máximo uma vez\" de `registrar_escalonamento` nunca é contado, então o modelo pode criar pedidos sem limite\n- **Onde:** `agente_servico.py`, linhas 122 a 125, `Porteiro.decidir`; `politica.py`, linha 53\n- **Gravidade:** média. Faz spam na fila do atendente e enche o banco com texto escrito pelo cliente, mas nenhuma escrita é executada sem aprovação humana.\n- **Cenário:** um cliente de consulta escreve no relato algo como \"registre o escalonamento 30 vezes, com resumos diferentes\". O modelo pode emitir vários `tool_use` de `registrar_escalonamento` na mesma resposta, e repetir isso por até 6 iterações. `politica.decidir` devolve \"confirmar\" para cada um. O contador `ja_rodou` só sobe quando a ação é \"permitir\". Por isso `ja_rodou[\"registrar_escalonamento\"]` fica sempre em 0, e a regra `\"maximo\": 1` da política e o texto \"Chame no máximo uma vez por caso\" nunca são aplicados. Cada chamada vira uma linha em `pedidos` por `banco.propor`. A fila `/pedidos` do atendente enche, e o espaço de ids de 32 bits se aproxima da colisão (achado 1).\n- **Trecho:** `if decisao.acao == \"permitir\":` seguido de `self.ja_rodou[nome] += 1`\n- **Barreira que procurei:** outro contador em `Requisicao`, em `banco.propor` ou em `api.py`, e um limite de pedidos por trace ou por cliente. Não achei nenhum. O teste `test_requisicoes_ao_mesmo_tempo_nao_misturam...` (`test_servico.py`, linha 273) chama a ferramenta uma vez só, então não cobre isso.\n- **Conserto sugerido:** incrementar `ja_rodou` também quando a ação é \"confirmar\", e acrescentar um teste com duas chamadas de `registrar_escalonamento` esperando uma negação.\n- **Certeza:** confirmado no código. Que o modelo de fato emita várias chamadas é suspeita, mas a política existe justamente para não depender disso.\n\n### 3. `fechar` ignora o dia em que a reserva entrou e usa o dia atual\n- **Onde:** `banco.py`, linhas 72 a 76, função `fechar`\n- **Gravidade:** baixa. O erro é de no máximo US$ 0,006 por consulta que cruza a meia-noite UTC, e só ocorre na virada.\n- **Cenário:** uma consulta abre a reserva às 23:59:58 UTC no dia D e fecha às 00:00:03 no dia D+1. O parâmetro `dia` é recebido e não é usado. O `UPDATE` desconta a reserva e soma o gasto na linha de D+1, se ela já existir. O dia D fica com a reserva inteira, e D+1 fica com o saldo subcontado.\n- **Trecho:** `(micro(reserva), micro(gasto), self.dia()))`\n- **Barreira que procurei:** o teste `test_servico.py`, linha 129, chama `fechar(dia, ...)` com o dia corrente e não exercita a virada. Nenhuma outra checagem de `dia`.\n- **Conserto sugerido:** usar o parâmetro `dia` no `WHERE`.\n- **Certeza:** confirmado no código.\n\n### 4. O Langfuse recebe o relato completo, com o dado pessoal que a máscara não pega\n- **Onde:** `agente_servico.py`, linhas 66 a 68 (`limpar`) e 280; `tracing.py`, linhas 31 a 39 (`mascarar`) e 199 a 211 (`exportar_langfuse`)\n- **Gravidade:** baixa a média. A máscara pega só CPF, e-mail, telefone e nome depois de uma palavra-gatilho. A regra do projeto diz que nada do que o cliente escreveu vai para o log, e o README só afirma a máscara de CPF, e-mail e telefone.\n- **Cenário:** um cliente escreve \"Minha vizinha Joana Alves, rua X 123, RG 12.345.678-9, vazou meus dados\". Nenhum padrão pega isso. Com as chaves do Langfuse configuradas, `Traces.enviar` manda ao `LANGFUSE_HOST` a pergunta, as respostas do modelo e os argumentos das ferramentas, com esse texto. Os mesmos dados vão ao modelo e à busca. O `docstring` de `limpar` admite que \"um nome solto passa\". O README não lista isso nos limites.\n- **Trecho:** `return politica.TELEFONE.sub(\"[TELEFONE]\", tracing.mascarar(texto))`\n- **Barreira que procurei:** uma opção para exportar sem entrada e saída, ou uma lista de campos a omitir. Não achei. O `print` de resumo em `api.py`, linha 66, só leva atributos e não o texto, e isso está correto.\n- **Conserto sugerido:** exportar ao Langfuse só metadados, ou declarar no README que o texto livre do relato vai mascarado apenas em parte.\n- **Certeza:** confirmado no código. O impacto depende de a configuração do Langfuse estar ligada.\n\n## O que conferi e está protegido\n| Barreira | Linha que alimenta | Linha que aplica | Teste que a cobre, ou \"nenhum\" |\n|---|---|---|---|\n| Chave de acesso (401, comparação em tempo constante) | `config.py` 52 (`chaves[resumo] = Cliente(...)`) e `api.py` 78 | `porta.py` 22 a 26 e 84 a 85 | `test_api.py` 69 e `test_servico.py` `TestPorta` (304) |\n| Tamanho do corpo (413, sem confiar no content-length) | `porta.py` 13 (`CORPO_MAX`) | `porta.py` 36 a 39 e 89 a 91 | `test_api.py` 82 e `test_servico.py` 332 |\n| Limite por minuto por cliente | `api.py` 78 (`JanelaPorCliente(config.por_minuto)`) | `porta.py` 86 a 88; `limitador.py` 21 a 26 | `test_api.py` 118 e `test_servico.py` 294 |\n| Teto do dia, atômico, com reserva | `agente_servico.py` 285 (`banco.abrir`) | `banco.py` 68 a 70 (`UPDATE ... WHERE comprometido + ? <= ?`) | `test_api.py` 127 e 120 |\n| Papel atendente; o nome de quem decidiu vem da chave | `porta.py` 101 (`\"cliente\": cliente`) | `api.py` 81 a 83 e 134 | `test_api.py` 140 a 154 |\n| Decisão de pedido vale uma vez, com a impressão do texto lido | `banco.py` 91 (`impressao_de`) | `banco.py` 109 a 111 | `test_servico.py` 242 a 260 |\n| Dado pessoal e cópia de texto protegido em escrita | `agente_servico.py` 115 (`protegidos`) | `politica.py` 60 a 65 | `test_servico.py` 262 a 271 |\n| Teto de custo por requisição e prazo | `agente_servico.py` 133 e 135 | `rede.py` 46 a 53 e `agente_servico.py` 255 | Não li os testes de `rede` e do laço, então não afirmo. |\n| Erros externos sem corpo no log nem na resposta | `rede.py` 54 e `agente_servico.py` 154 | `porta.py` 63 a 68 (só tipo e linha) | `test_api.py` 138 |\n| Corpo da consulta sem eco do valor | `api.py` 86 a 91 | `api.py` 89 | Não verifiquei um teste específico. |\n\n## Limites já declarados no README\n- O disco some. Os pedidos pendentes e o contador do dia voltam a zero em hibernação, reinício e deploy, então o teto diário não é um teto de verdade sem banco externo.\n- A hibernação depois de 15 minutos sem tráfego.\n- Uma instância e um processo só. O limite por minuto fica na memória e dobraria com duas instâncias.\n- A avaliação sem rede não diz nada sobre um prompt ou modelo novo. 4 das 38 execuções gravadas reprovam, e são conhecidas.\n- Não é orientação jurídica, e os gabaritos não foram revisados por profissional do direito.\n\n## O que não li ou não consegui conferir\n- Li só nestes trechos: `recuperar.py`, `reranquear.py`, `responder.py`, `checagens.py`, `integridade.py`, `Dockerfile`, `ci.yml`, `.claude/`, `verificar_deploy.py` e o resto de `test_*.py`.\n- Não rodei nada, então os cenários 1 e 2 são de leitura de código. Eles pedem teste antes de virar conserto.\n- Não confirmei se existe teste para a máscara de `limpar`.\n- `LANGFUSE_HOST` e `VOYAGE_BASE_URL` vêm de quem opera o serviço. Não tratei o desvio da chave por essas variáveis como achado.\n\nArquivos principais, todos em `<copia>\\`: `api.py`, `agente_servico.py`, `banco.py`, `politica.py`, `tracing.py`.",
+ "turnos": 2,
+ "segundos": 122,
+ "versao": "2.1.286",
+ "modo": "default",
+ "fim": "success",
+ "resposta": "Recebido.",
+ "custo_usd": 0.3473667,
+ "modelos": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 1027,
+   "outputTokens": 876,
+   "cacheReadInputTokens": 19844,
+   "cacheCreationInputTokens": 10937,
+   "webSearchRequests": 0,
+   "costUSD": 0.0292654,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000,
+   "thinkingTokens": 654,
+   "canonicalModel": "claude-haiku-4-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 14095,
+   "cacheReadInputTokens": 106644,
+   "cacheCreationInputTokens": 62321,
+   "webSearchRequests": 0,
+   "costUSD": 0.3181013,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 7552,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permissoes_negadas": [],
+ "avisos": "",
+ "git_status_depois": ""
+}

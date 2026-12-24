@@ -1,0 +1,53 @@
+{
+ "quando": "2026-12-13T18:10:22Z",
+ "segundos": 1.508,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzB5UEuG53ph1bpZJvb4",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzgUKEAgUGAI4AUIIdGhpbmtpbmcSDAMxmTqtxr/KVdBRQxoMmQJ1XqlVsFf4+0hKIjAAGyU0EI9zvx4y5VH2IuNZThnNYlfC1oZRA/lCWyfkR8vECDVUPJ+h2+s0PUXRCtEq6wSePPruNMVFdcGIQLeb7MSh94odEB7XdkNjcBlQNfqqGa8Wkqmz30fEOupk40B1c4fJNOrHEEpMR+MkvDwn90BW8lU19SxQqhPtjrLlT8AcWVOEyCr9sXSNJWafbrMmHxMVc3zvOf9mmbq6g49NPf07lRxd2FUWLQSMjFlR5xnWIFJEPcoxcgyxVuGNOaD+EfPxc0K/nU9LZNPiVqDbaLyV28Xzo7+bCkN+Hj0s2fsMjVBauGdAiO/V6GtZcfxTVxGGLhcfLnBQuYP3mbIzQHeq5OKSEaGSsGcTao/QMBElVZD7ZpgLADT918LnyfQWfsurrGiEcu1YOlXh2ziZydn2dWzwO75mbE80Ro2S3KNXzuIFtmxFvJBSFqMr7yWRr/n9ph/cHIbdSYSxj0nwayB4lIWnplQMYmshvm3G2/Rx3vWceBFcgL54pfQ9FCgnp9YiC/z6ffyhvu/tbuQ9XLkcy+lkvhh3Gr8iIIWUQo9n5sP7DUBs5pSZKnQDF3tj/4pLWpmLK0XgOhBNvegk07isIAJZCDXpjRzEkXrN7LMKOzmkAanrv8PCx2oUhj+4F8OQi4i3LIhDv2R+YqDScNXcirFM9KAIq5/WpZmFlG+rVRE61Px3GCTmal+5Ugzl8qzexgcRhDdxQgnzWmIxkgINyR/ej+ZBb4g/FqEIYgudT6RigDe8uov0fqEkOIb+zBTK2Jfm4Ocr2O/+tFsW4y2zBDIRbU2sus5lcDaonS9pfsSG0VunK3rgpRbDKkm8A+O6dAo+H2zAQTR6n+xFYHKBB1i368QkBI2soV0jMo9Q6TYiQJfa6QXKA2BjGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01W4ZfHNbHsVH6SQ9aSHftZW",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-20",
+     "dias": 15,
+     "tipo": "resposta_acesso_dados"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 1462,
+   "cache_read_input_tokens": 2064,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1462,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 137,
+   "output_tokens_details": {
+    "thinking_tokens": 23
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

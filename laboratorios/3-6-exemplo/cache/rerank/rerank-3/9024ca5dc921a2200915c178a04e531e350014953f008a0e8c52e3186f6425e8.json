@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo decadencial para reclamar de vício aparente de produto ou serviço",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-024-p01",
+  "cdc-art-058-p01",
+  "cdc-art-010-p01",
+  "cdc-art-049-p01",
+  "cdc-art-039-p01",
+  "cdc-art-050-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-018-p02",
+  "cdc-art-044-p01",
+  "cdc-art-023-p01",
+  "cdc-art-034-p01",
+  "cdc-art-074-p01",
+  "cdc-art-032-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-002-p01",
+  "cdc-art-020-p01",
+  "cdc-art-012-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9409587979316711,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6862790584564209,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6846380233764648,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4932258725166321,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4800774157047272,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.46832314133644104,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4555281698703766,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4441491663455963,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4414333701133728,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4240143299102783,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4172716438770294,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3932904303073883,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.39327701926231384,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.385897696018219,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.38155099749565125,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.37146228551864624,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.352907657623291,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.35257795453071594,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3456171452999115,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3235341012477875,
+   "index": 16
+  }
+ ],
+ "tokens": 3727,
+ "segundos": 20.808,
+ "quando": "2026-12-22T18:19:56Z"
+}

@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T22:56:38Z",
+ "segundos": 2.162,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbBj3fFxVuVSFSnuZFY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS8wgKEAgkGAI4AUIIdGhpbmtpbmcSDLa7bpxAXdiCcsi7WRoMWuHxnTbVRXzC1GsiIjBcbScQ2XXeWx2+hw1h3NDklfZLaEkMv6BM0VKM7gx+ZC4CdBk0U1oI0DJboZETTYQqkAiYUckTc6wmo0uHaKDqnYzqZSzmw7oZj1dCxuWqcozoGdak4sFgrqg7GdivZ9esEqLQYR9sutlvs/81azqIKzjJauwD/FRmq1kfMiy2WczMXaMedlCNRAg9fMdA35oLNlT5Ha5huRlUZk5maSa6mNvnJ7SkVMxt9V94yTnKIgisVm33xNDyy9WlPYJB9ThQlwz7pOuRZKIXxTD0no0nJxg1lKqOoc+ZlcwpBJRQFSdcnFmn7SpvRZiD16epS2e1XqGpT6t23PZn8tyrbHX26+3+1EMlV2y+68qoDBDmL0UqtmeK20Rzt2CTF3BcbWrzEmr/g14hTB5a1qif6wwwGnjF88m23JVc5jygXDM1SOKorkil6CAztCCqzHZ9hUkkpZ01rilhz2coauulFMw5uZ5YVarESM5+1Nhtkk1c3vZ03EwNhZUjQDlil4yc23deqc4eyjw8YvcsBhzWkzJuup+E/7dB2trKgswuQ6tR5AKoeX2RLAxSiR6JVgEssVsh8/SaAb6g6xyd+utLohblCfq1iJpVItdazk+e1crRBh+wBLxy065bpD846nE1CE6WlrrGgtQgF2uWalKf5T5jZTl/b1JATv1OxympJI5N0qpmsdNgp3SlezcF67Mn7D8TemxeNkx9qF8ifRFObWeWcvisT2KLNYWOC9qyX8ZZvxmXHA8L4Y9q01yEo4ULXMWKjpyriRX/Cqclh0rcl+Mmyf5fIzcIx1wsxUJuZld4QY3wOLXguRsjoORBgzQVTzLN07aqsexe4RxgIbDPu+sVCQHI/L3iiFso2B0A39N+1g5TejdTqtQDNr34rSuWZW8FB6yBnM3uPb/yuKadntLe5DadEnNKSnIOk9sj0YDwwpIQBRHfjkhXn+P8gc+byhVMloBs1XPYX42w7EkhsLLHpJ+B1ebLD45tETAJ3bix+7JLTxT8J6qDIY1YZb4kfeqTV5Qnn+RqoHXZXPrWvQCJO7jDkTPca/0Sv5WP6f03USIwD9TNkalEn1nTw4kT8NQjMK3VwbBAMrSVSca4bhl/b7nggUXD+bp2ZQ+Kdi2dw610gDn2hkEvz5BdVsRrhPo48v3OebHvxkslCMnc0ATOR1rCiD1DCh66yv8Zj8MgeQ2f7PuNDBysefOHZ+XnE/IdOZre8iA9yRLWg6VwkpeBafm0g0mdMtz56ttDFaTXFKBKZDRNkcSESZcR/IjtYgLrHsfB/jwyfvqnu+CPyVI9xXIE8sQfiLJ8udsRVIbcsh9RNtln94ZISmpzaEeuumb9FEnFooSFAHcBbfrDFgZ4bSkt5pFY+BM+TxhG4H9PbnvIf6GLffn1cr691f1S2qDRBcLRbVzYgoS8vybkMk1vCNCySk+/mz+MT4eFiS8acyvdKRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01EGNpFmo7WAafVfN8Px4bpF",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo decadencial reclamar vício aparente produto durável não durável entrega efetiva",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01KydiHU3Ta4n7D3EmFdTqJB",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-10-01",
+     "dias": 90,
+     "tipo": "vicio_aparente_duravel"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 164,
+   "cache_read_input_tokens": 2192,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 164,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 389,
+   "output_tokens_details": {
+    "thinking_tokens": 174
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

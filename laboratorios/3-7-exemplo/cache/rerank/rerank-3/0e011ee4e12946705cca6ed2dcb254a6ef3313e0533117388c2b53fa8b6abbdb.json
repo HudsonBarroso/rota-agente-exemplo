@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo para devolução de caução em aluguel de salão de festas do condomínio",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-026-p01",
+  "cdc-art-027-p01",
+  "cdc-art-018-p01",
+  "cdc-art-040-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-100-p01",
+  "cdc-art-050-p01",
+  "cdc-art-039-p02",
+  "cdc-art-054f-p02",
+  "lgpd-art-055l-p01",
+  "cdc-art-118-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-074-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-053-p01",
+  "cdc-art-080-p01",
+  "cdc-art-104-p01",
+  "lgpd-art-065-p01",
+  "cdc-art-054b-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.36071059107780457,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.32746613025665283,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3206796646118164,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3079527020454407,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3072464168071747,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3067744970321655,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.30608808994293213,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.28605931997299194,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.2815888822078705,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.28062888979911804,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2779957056045532,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.27735763788223267,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2749219834804535,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.26950353384017944,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.26021215319633484,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.25358226895332336,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2522338926792145,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2454194575548172,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.24405387043952942,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.24340848624706268,
+   "index": 16
+  }
+ ],
+ "tokens": 4135,
+ "segundos": 20.978,
+ "quando": "2026-12-22T23:23:05Z"
+}

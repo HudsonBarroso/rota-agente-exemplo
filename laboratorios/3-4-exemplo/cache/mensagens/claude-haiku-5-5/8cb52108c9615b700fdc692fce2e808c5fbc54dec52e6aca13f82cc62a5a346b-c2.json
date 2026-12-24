@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-17T19:05:14Z",
+ "segundos": 2.152,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci7pVkvkVxqksUSUV4Vx9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS9AgKEAgkGAI4AUIIdGhpbmtpbmcSDPUmFleSE/MK/hdn6hoMd2AhNJAbpNhIrItqIjALOY1nnO4JJMvarbA0gcsfwLj/jID8zmoNHl2u7Oyb/ZbA58wiQU6d7ppa44i47vAqkQgXAN+iccizDXibQvE1w9s7C8x5q2xR+/8skHr5ZVblF46bK82OHH+69QGMQXsSAfoO+uNjqzSfL/f8XP3PdHCd/AmjmyRf3nvPHzX04TT8Zo4p8MCmAd7+L3T9Hf2C/WIQuCsqyFYYXJl3e4mOqAM/kgNztHqi1bR3OLazd37kR6T+sO89gHjgqt9lxZu1dFqT73bsw0HW6QkRb0dJGvDw8xYKlUC8ss6WAyZTRILl/lwVZ0GzZNF/mcNX1MHrb5hPl+Vgsfi3J2olE4p6rD9TBejuqje86tJO0xHgFxngWmRs8bLRKMupPma8ZEbf9SNN0thizNhMBUPNtVBYv/ZhzhIELBE5MIzky8oIXCDgzqj1YuuDt/j53qdZgvKcFMyx63ESpICZN59CEE1LoZ3HemLzhDxYnmFukreDu0o7VutkOtaXRRUf7/RFl0IMog0d6+d/HRTaTNN0O6h6xuRvnvqaLWMEYyQQtjVk0s6VHjS3BZG1ggrYqDWlqzPyuRBbwS8FWKmLRdQIthx6At8EC6t6X0cvUp+4vOL9DjwIjeKa07YylOPESRWEXOXkgY5NbQ4vsoPN5AusDUDbxQCOD74GAluQCaZiHOPqlEpkK4tVFpLhj1gQ7NHZdHM1WuGbyofYY+5uIcBLV2eVEkBM+Qq3/Oa+aKVxtyDoYHpE76GlJTt0F7oBPG/dbq3d9TMG4EwyfOsOOxDgik3tzQZPX9pQv9UpufktJg1SiC3Rmcg76fyurIPvj8+FOaogk3wCGt8Kzt/FPN4PRGHdnxr5dZVU4h9mBjUsmMHyXFuIFuRGBl+KNNwUtbRWWzTX1sUJMLQn1zRSTGBahEWIVsvOEnXpEOkg9zaMXGxYshlkEPjhNdop7PIS06CSqXkyQL92eT+RD1EpfDMRgYLdNvUkcUD1AeiHyvIi4e82y6kbCYrd74d5GZy36CsDjdS1kq3e4x4GmX8kzLfBuqkCEzGgyKqddzVGYAbS5UWI1aB3gjAViHxd+aLpQC9te9WBA0p29nZpKnYg4BoiS8jKo8RRX8vunp7OSmT6mNxJjpeFhurjOy1VFwg04AFxhAbUGNi+GATzID5MaKnEbxzwdJnBS4HrVEQ6eymUu6uXJx2gfvhJycmM46UmlPCaBnKFmLG4sT27sB8FFrU7vgjfc8NCBRYLQoVlYagN4fgZ5VBL+hY+gX04I1OsC41CoCOh2zEqaVzGjrgqPPGbtf0r+bEbmjCjdH/cnz/4x5p/SXhGngeG5m+AbYWQqVj7HMoaFa7v844EeSx9Nhg0doFZ+iw5sb79kUSbDJqftdklPIwLmZRLV02LkuIxWyXknaaOcdtQFhwab92xupL3G7gM39rkZkhhiCbK6EDtPvVyKYxt4YEYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_019GAy4WuEivQiBYQwFyTtps",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento prazo de sete dias contado do recebimento do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 155,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 155,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 298,
+   "output_tokens_details": {
+    "thinking_tokens": 187
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "declaração clara e completa prazo de quinze dias acesso aos dados do titular",
+ "ids": [
+  "lgpd-art-019-p01",
+  "lgpd-art-009-p01",
+  "cdc-art-043-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-023-p02",
+  "lgpd-art-014-p02",
+  "lgpd-art-006-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-026-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-033-p02",
+  "cdc-art-049-p01",
+  "lgpd-art-017-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-060-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-018-p01",
+  "lgpd-art-009-p02",
+  "cdc-art-104-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9335806965827942,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6162508726119995,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6134624481201172,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5377274751663208,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5191386342048645,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4575168490409851,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4328646957874298,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4014540910720825,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3713162839412689,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.36720171570777893,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3659890592098236,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.36441680788993835,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.34899595379829407,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.344773530960083,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.31006306409835815,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.27547311782836914,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.27383852005004883,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.27053800225257874,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2694992423057556,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2440667748451233,
+   "index": 19
+  }
+ ],
+ "tokens": 5636,
+ "segundos": 20.848,
+ "quando": "2026-12-13T18:11:37Z"
+}

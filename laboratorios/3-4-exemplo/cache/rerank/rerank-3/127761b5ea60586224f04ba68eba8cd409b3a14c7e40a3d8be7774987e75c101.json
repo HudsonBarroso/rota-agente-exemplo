@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "devolução de caução pago em locação prazo",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-054b-p02",
+  "cdc-art-050-p01",
+  "cdc-art-027-p01",
+  "cdc-art-018-p01",
+  "cdc-art-040-p01",
+  "cdc-art-053-p01",
+  "cdc-art-042-p01",
+  "cdc-art-100-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-041-p01",
+  "cdc-art-080-p01",
+  "cdc-art-074-p01",
+  "cdc-art-104-p01",
+  "cdc-art-052-p01",
+  "cdc-art-035-p01",
+  "cdc-art-054b-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.4300045669078827,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.3861543834209442,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.36558276414871216,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3599109947681427,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3562571704387665,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3547112047672272,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3469657599925995,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3397822976112366,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3393598198890686,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3286502957344055,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3189481198787689,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3170410394668579,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.31404274702072144,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.31012290716171265,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3097812831401825,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3023824095726013,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.2821226119995117,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.27497410774230957,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.26262885332107544,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2523331046104431,
+   "index": 14
+  }
+ ],
+ "tokens": 3864,
+ "segundos": 20.958,
+ "quando": "2026-12-16T00:13:49Z"
+}

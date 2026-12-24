@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo para o fornecedor atender pedido do consumidor de acesso a informações de cadastro de proteção ao crédito",
+ "ids": [
+  "cdc-art-043-p01",
+  "cdc-art-054d-p01",
+  "cdc-art-072-p01",
+  "cdc-art-044-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-054c-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-073-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-054f-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-054g-p02",
+  "cdc-art-054b-p02",
+  "cdc-art-104c-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-006-p02",
+  "lgpd-art-023-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7144263386726379,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6516991853713989,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.494424045085907,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4809527099132538,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4653187394142151,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4435649514198303,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4292512834072113,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4205731749534607,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.40546131134033203,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.37895259261131287,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3729974329471588,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.37113773822784424,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3575744926929474,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.35460203886032104,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.34680840373039246,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.34598684310913086,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.33801817893981934,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3134801387786865,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.29441171884536743,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2773094177246094,
+   "index": 17
+  }
+ ],
+ "tokens": 5457,
+ "segundos": 20.427,
+ "quando": "2026-12-22T18:58:53Z"
+}

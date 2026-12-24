@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-026-p01\"],\"resposta\":\"Sim, se a geladeira for considerada produto durável, o cliente ainda pode reclamar do amassado visível. O art. 26, I e II, fixa 30 dias para produtos não duráveis e 90 dias para duráveis, para vícios aparentes ou de fácil constatação, e o § 1º diz que a contagem começa na entrega efetiva. Contando 90 dias a partir de 01/10/2026, o prazo terminaria por volta de 29/12/2026. As fatias não classificam geladeiras como duráveis ou não duráveis, então essa classificação precisa ser confirmada fora do material enviado. Pelo § 2º, I, a reclamação feita dentro do prazo obsta a decadência até a resposta negativa do fornecedor.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 3951,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 858,
+  "output_tokens_details": {
+   "thinking_tokens": 566
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 4.768,
+ "tentativas": 1,
+ "quando": "2026-12-12T22:30:32Z"
+}

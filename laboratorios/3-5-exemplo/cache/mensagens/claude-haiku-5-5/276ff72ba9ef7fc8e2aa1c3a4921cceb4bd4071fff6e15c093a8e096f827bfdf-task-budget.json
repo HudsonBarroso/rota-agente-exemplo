@@ -1,0 +1,57 @@
+{
+ "quando": "2026-12-22T16:35:37Z",
+ "segundos": 2.792,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiH68Zf9nQsijLXvNEhhe",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpgkKEAgkGAI4AUIIdGhpbmtpbmcSDFJupf8JRuYpXq8gExoMRwL35a1OB2ANns1IIjClkapCr68h6viLoQmyey0N0JX0D6ZpC9oitfur7quAlnwbUxVs2P0TYloxciwp2GUqwwhTqmqvWNBp2uv7hX/XEkOgz5slYZ4lK9MQGd81Yr3NpuLU827PgeurJ5uUNdRJUQo8+XJSuSkJXebVUYkX60LEVqT8AKBIKNs/HsfgM1v9ePPNpIiM3naJ/MabDGfz1juRsR7YbNT9D6Terskfz8sZwyF5ARf0Ufz+/x7qmuWoqVW9q6EycH24HI5jRwM8nZVbMG28WX6DErGisaHa8J3AGE7dMPXrQagAfdNjwjB6iMFsrwmuYixHL+cMh9Fev60sjmjAzmTp7cEtpB8DmZC2euNDGdJF7RhIGdfPnjW6H72alZiMZVnapS7Qezk6y1dWhNZv2NTsNAN/lfp0cjdJyewvhSMBOYR8LmvnRT8flxfHFBn/zCuiEls8qKd/4AVFD35qjcczWO+EjPRbDwcvxkSmZempv71g9SLtcvkgtIchSQ2gM2v/UimJKAy6OJ6bvZtXMm5Qyl3KCvauAQ/0RSbkVmIUV9cKgNjRTHVz2HJm8Yt0QvqeLolYZ2u4GnAgYyh/RIS+yMwo4/FVS1r2O/ABVtzRzdcw321KQPPGR+pX8PLUFVP1JM0R1Ct6lGVvIdlHpkpOGM8ZTEjgVq6nSb9WYZwsOyVFzC00mBULpdtq/C0FJJqkldx07cAjkr3dXqW53GUderhxAXyp7YwgpGpS/vDLQ/BCHgg34z9fMWFUNrrT0LFr+d0EODkZZBCZVOWg+mmZotHGX4lK3TRZ7/1cVtEVEyLuN0ynABhuVz4CFuiZaSc2gRXIGJj4o9khOoIA7sPAsY7qDMgdCzXNhRmUpvXjgwSpraucKR2R7eYDFO8zwRhfepCV0rPL4NMKFhmR7/k8wOtDaH+CMORkY/J3SataN3Fg8E9/aMtS6MNguUI2KgIDlVrTcxnCC6ERAi7AitzdyIm5UZpDZCV27kUHhfs5j+wYvUPV2bF9GEeaetbjPO8UZd0s49eAZePrpnKnW4UWEUkSdabp0nFCNW2VphFRNA7cGnhFARtJxmLOyYAHkqRc3basCpZm/bnzmfYwkNaCwYUI0MgbQQ1h/F+4mvZWZ7WBjNd9Pmfa61lqrTQ70qb02u7slrJoVTrXTcA3pG7wAFbY9PzmdvIyoQaSjDJbsv85t6/wEKrYGUINaPLMpVPGmKzKlzZXJ7JhSbpnbIJ23uXfF5DxDLsl/+ioUQA1CCCMo7l1qhuINQFHWmlV/Vb0vrvbWwDgtXuRu+N9WUoPQ8KIXU0+AtAfaI3EySNnL3NNBXI98dtx1IP1LiPd+S+x/5GdtBn/s/D/sXz9smumCz4XBkwegm2yoBjXUFvXTEPxnxWPJMbPg1CAb2CA45yLu79XBrOHAlQqaNuRWj9zm/1wQkDQVf5RHcH58oG1Hhd5efbP+8ykvF03mdrGZxKLNDENdUfsaKHbtwMvmr21oP6UIXr698R/wjArxvNMnN7ayhMQIZ/uYm+6khgB"
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei, nas leis consultadas (CDC e LGPD), nenhum prazo para devolução de caução paga por aluguel de salão de festas, então não é possível informar um número de dias com base nelas. Os trechos encontrados tratam de outros temas: o art. 49, parágrafo único, do CDC prevê devolução imediata de valores pagos durante o prazo de arrependimento de 7 dias, que se aplica a contratações fora do estabelecimento comercial [cdc-art-049-p01]. O art. 40, § 1º, trata da validade de 10 dias de orçamento prévio de serviço, e não de caução [cdc-art-040-p01]. Sem a lei aplicável ao caso, não há prazo a contar; para essa resposta será preciso consultar o contrato de locação do salão e a norma específica sobre o tema."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 25,
+   "cache_creation_input_tokens": 3924,
+   "cache_read_input_tokens": 2350,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 3924,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "iterations": [
+    {
+     "input_tokens": 25,
+     "output_tokens": 448,
+     "cache_read_input_tokens": 2350,
+     "cache_creation_input_tokens": 3924,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 3924,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "type": "message"
+    }
+   ],
+   "output_tokens": 448,
+   "output_tokens_details": {
+    "thinking_tokens": 159
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

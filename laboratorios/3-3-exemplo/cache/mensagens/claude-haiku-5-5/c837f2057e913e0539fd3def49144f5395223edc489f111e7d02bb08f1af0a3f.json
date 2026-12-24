@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-13T17:56:18Z",
+ "segundos": 1.942,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzA1BFUMfnBtuXA2GvS8",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "Se a entrega tivesse sido em 2026-12-01, o prazo de 7 dias terminaria em 2026-12-08 e já estaria vencido há 4 dias, em relação a hoje (2026-12-12) [cdc-art-049-p01]. A contagem começa no recebimento do produto, e a compra por telefone não altera isso [cdc-art-049-p01]. A contagem é simplificada, sem tratar feriados ou suspensões, então convém confirmar com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 443,
+   "cache_read_input_tokens": 5230,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 443,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 179,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

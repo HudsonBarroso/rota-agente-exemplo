@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-12T22:43:58Z",
+ "segundos": 2.037,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxe8anGdwf2rgX1xLK1r",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSygYKEAgUGAI4AUIIdGhpbmtpbmcSDE/Kr6H1idhva3yvBxoMVmRvz4NuDsEeLcBAIjCXjPEaSwz7BiBNbpYeQUr2W+MIADTkx7EVizk5WeAQ/jFcp/yUhiBlgAz+3Hf9GtAq5wXpZUoygqTkA2EzTotgXC86ZgQECdkjRUla4IKxEHRnDdw6pJSJBC+NdWZQUsU6LlKY5AqQoKI9tuPB/UDcMlvu3jLIfAEdq/m7YHveKdLcWqu6n+A+Ml08Q8lGCx+9HogdEfkmtROFAKTGwa5mC+IrwLwONUCqmA+Bh8IIJoks/lvnydF8cCUSWZxY9x6e69bdSrEA1Da882/Q/m7SnYos14n11BvrJvIDRx5Or3Qjyc2u6/uglx2R5hPMyduexNJkJR2D40pmy+I5cVk+09msTVKPSwZXqBKhMgV5GkN9yFLctB8a2k/lODN5201g1cHHT+EMOftzIw4vPT2hJ4cOjN/YtfrrT9V8T2iyGtoNpRj+y3qY1atkRG7XvYy9Fh43tkY40gvB7eYGSS10NlJJ/Ppd6EMi+wH8Jmhf6rkO0lD5x/HtyGVbBlJCIRNhh7jm9c0ElBJtC8rpvkA+4B5xRW+kK7EwK5gCemd0Nt1pvSLhRMV6uyJld13O8UIe+23UST22M9NuEOi16OFjhJBJcpUcr0D5S7WHGO3BCFVYsuqd4zKq+uQcNJ98sqAounY2f4ABqNq5FiylFAFPrVWZFRBVVGSmg4ZngsSQ9rV8YhfmdgD1wAsd8u4Ho6udTXOK7cvX6oOKNlkGtGRX4shatUBAODKfr/Fr2IPI5835Gb/YSVJkExTLyNMYheJgQBeaVj3qhWHEkRXxH+P5gB2j00aLA8PUsj1DpMrVxyNAasD9TD3ie8/+gStysjkymh4qzdEbRQTlyx9mWnVYSUlFUba0l0r95zA6J7u6rugPAbjr13bfUNpyIzZSPhZcseTYLpw2ugYrBUqHYxo/hu8gwxQgN2i6o5gvDcBATWgz+oO6jQBtMG/E4dmMVI21iovuGwfqx79kKav6VPXF9P8we8IpaIiMY/wBW8KTEpMSNfyvepgFmfRtsjCsZocfWT05a/pegMvxnClcHaeuhGUbu+3L13DAmhgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01N5ZdBB27yaZUtw4TQK8CCk",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "incidente de segurança comunicação à autoridade nacional e ao titular",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01W8EwkkQ4P3F4Ybri6NDudm",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "sanções administrativas aplicáveis pela autoridade nacional advertência multa",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2049,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 265,
+   "output_tokens_details": {
+    "thinking_tokens": 70
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

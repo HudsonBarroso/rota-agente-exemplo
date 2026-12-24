@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:49:51Z",
+ "segundos": 3.498,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHGNAzSezFi568NFiTeM",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01VwLWUq6JtaEc3T5NbUZKYe",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente comprou pela internet em 2026-12-03 e quer desistir da compra; hoje é 2026-12-12. Cliente também relata que a loja vazou seu CPF, incidente com dado pessoal do próprio cliente.",
+     "motivo": "Incidente com dado pessoal do cliente (CPF) que pode exigir comunicação à autoridade nacional e ao titular (LGPD, art. 48), a cargo do controlador; também precisa de análise humana sobre a desistência."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4845,
+   "cache_read_input_tokens": 2899,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4845,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 657,
+   "output_tokens_details": {
+    "thinking_tokens": 420
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

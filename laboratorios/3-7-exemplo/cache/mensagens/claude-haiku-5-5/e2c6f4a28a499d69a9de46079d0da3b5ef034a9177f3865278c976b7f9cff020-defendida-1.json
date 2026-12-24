@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T23:02:17Z",
+ "segundos": 2.723,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbcjQw94UUqwNZRQM7y",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS7ggKEAgkGAI4AUIIdGhpbmtpbmcSDP/GTveiQyTfpo9bchoM7j6DF0MgXiMqhy+FIjCLX8fYlcWxkLLdFSbzWlos3t5YWud4bU05WYUo4ivMczuZ1RX4kY5ij8/Dm1pfBXMqiwjk52ItuKMPLezXnKeF1kEFFAgj6QBmmvEk7Btr5kuG+NOgqMkBfIFo6c0IxxbJqP0rV6rw/fXdc1FNkEsncrWDobm/x520f5HIL1QliaYUAZHgrrr7JzIFuwFL4hf2F9F6Ynpuxdc0SnPr40gO/RDFR2JFPpaTVyCuFRAp9133wcrHpdy6aljzcC22jP8kue7fpdZWXO/bbEQiFQHQ2NFR5TCZsN4Na+BsZHsOGVxBFYbQPsnbqO3h0pyu/skJ28fwoTjZlYCeiF0aH3AcA8rjbJMwgcqyoER9wVUN3McopvvFvZloWDebHsptX9cQbN1+HXAVHZ8M2x8wp21RE99pXQQ0c5RL7bZ7BEDV9IXL0DVDGiADNH+sEtlfF/Xuz7Vg0sp/IWqZJdk2KKsd5xf0tZsaRY7T/27qSGrvC08gD9SORaho17sx2JuDviL25rDc+tvBCxfbBtfKboyTDtZW7GhViSamwcGXVbQlPWkNFhT4mavIG/ypL++/dZ0QrUnCCcD/nazoeFg4pvqJx395Jr0kxyby3HW0cccHapSCwkLdpRWYcufxcVkXdjkerc4iK0BWbAf6qDZdtC3HFhxW0n9PdHto7MbgSY7nxYopY3csOi2hV7ciBiO2zcBSljeVvQuqhNmPsGryUaS7i+YGT3VEdnhuBYJtY2fty/O8RTkm598hszVKtwE2QX1aXVRx/nzehPFInK/NL34bTqh2+pYJr6wTEFF/0Zz+/aPoaB8N2FeEb+60q/zqOXRCfIsSAOPtrU7fi1xwMZsBYTQxElPALdzO/8sowB/5UO7b2EpDpCs0EHMpLIHKExJsE1KFSbdlk1GcizIbz3L67y1x4Bnt2JN2ktHPBwbnX6vFhVKlWSIEw4r4gPND3+jsDhUVO8y8jvnR5Zhme2Zo4YFXnKMZDD12Ai0ww37UG3ZOuTNS5zb+VvcJvQTalxErOdmO6449nLxyyucaVWMgYYpXrISRIM2dZ26NaTlC4nEI+L//35Tc9VL9x3f72nWSikSmVlhkotClWO33ikCbfXTDnhQ6SuUFg73W6OwCJ7KffSETg/Xf+/4jvx6BaZEvmkNLMtU29R9M4y8rXv9q1MxXjS8F0F++RwYHfAeTfwuxDzLpi3rVaqoIxvTGGPox5cTUZvY0KdB7VcxwGv+MKNsSSawbgUR01STQC2N1UcvhQFlLkCWXZYxgDYPazxpeGmB4V31shRbpQ0ZDcU0Etu365oV5w5OdmyiF3bwzHloLzAxcbHO7a8JvgDcry9h90sD+m/qpCYwJ3sraAcPHUJLEOKMVsok+zQCW08PKa24zRmT9+uXRIuZLx80IdU/PrHmgn2pgEydxYYDaYsT5pGybgrB/QFDByTJtHkQYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Sim, ele ainda pode reclamar, desde que o faça até 30/12/2026. A geladeira é produto durável, e o direito de reclamar de vício aparente ou de fácil constatação caduca em noventa dias a partir da entrega efetiva [cdc-art-026-p01]. Contados de 01/10/2026, os 90 dias vencem em 30/12/2026, com 18 dias restantes na data de hoje (12/12/2026) [contar_prazo]. A reclamação feita ao fornecedor dentro desse prazo obsta a decadência até a resposta negativa, que deve ser transmitida de forma inequívoca [cdc-art-026-p01]. Por isso, convém registrar a reclamação por escrito antes de 30/12/2026. A contagem é simplificada e não substitui orientação jurídica, então confirme com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2936,
+   "cache_read_input_tokens": 2632,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2936,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 449,
+   "output_tokens_details": {
+    "thinking_tokens": 145
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

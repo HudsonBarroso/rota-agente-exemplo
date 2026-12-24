@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T22:49:30Z",
+ "segundos": 1.692,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHaeDxaP6bmt55uGZKgw",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSigcKEAgkGAI4AUIIdGhpbmtpbmcSDCoorz8nAEbWjaxorxoMWqSPgBpUfns2yYQWIjBGGKOHJmHLr3k+Gm2SABnas3MB/ksbSElqCGPuHqPhVitul4beb9WaFuyLc3pTuB0qpwaj7TzcLYiTaZE3s2eXHAXOCbaGMISxzpsgPjCemy6QDUSQSLCR/1PUm41VTd9qGIyFoS8CpGyyvuaYX7dGQJGSDNP69SyIaRgly3OS8V9IoipqONtL1ew7t2JZRsG1AM4I+mAG1UugnXAY2Ks/eapCFOGLaxKnbGyti8JzGmBAe2lxxOpO4ptcxaznCzNy4GJn0Hn0H7ODzCU1qVhR+Zfp1mt9XvVTZCJZYUkI1ShdFCuvnYj86aIPjfTrbVB69iWDZvoblt4d2xwgTINpvYvC81fOwaUUhQ3zg/h0cYLONH5hIKd+/7I/s9+kZU7j5V2DDyjDz6g8aX61GjcQmidNKSKxSbrUQ2Jp5emtQ0AzbNnrh68egufLRJJZE3X0C0MioWs46y1uK2LGKX0aOfZsjvaCvb267np9w9xFnXzNpZbuRCLlf31Ia6Nk3YVO64rQnvSXoXlinJ9UZQvj+H+hQ4HRI+XrXVEw16ty7m8zVvC2TUDsKk2+DwBWm8HP6UO7RvR///c02ppGGwK5ZO1Q3kFDINij2nx2cIAkroeRvinCElTVwAcRuXZhJKtnqxjRnvotTbO8Q4G3ja0dIM4VPMq7Rm3MIbZ5BXoG7OYrm4DBoXzZrz/xgj0cPRn8gttBcWQmFML6Q0z3IZP2U2Bhfesb24KDcCxlEVRDj+w95Fdlaa9fB3chALXn9dO1ANxWQtzjXAoyMKyMBXVWaC8UF/Gp3qyp1kTm6gEEHMgZGoDTDWV0lhsRDpYSeFeqLJBt5Vz5jqyH6p5c3rTxs8/F1EheMe+oSEL2QQM/Nh/Xri8dxPvKKz8mLqrTU57NNBAWhvjvq322Llvdc311KMrGnK7NKU5YoIcE4fNkELIADR4sYQmtpJ+rL1vcfO/4zJ6kXslYYz0ZhT+j4O1CPcv8RSlLMEcRgXHRG/QQBBbljGJw+fKhAyvI5lag7MRfJrv+MPoVQWnIqNzaoVE57pSBu8S74Xs4j6r4Dnn9sJuwT0zX4H0ZTsSI3ObFx0AGmPSkG2lCi3x2kNK8wCVmegKc1KiafstXKQPfbQ7TSbto+LzJMNzUr0IYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_013ESeaMZ3Nmoqf6VJyt1EH2",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento sete dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CCDRH4B3Xt5TBCk6jrW6Bk",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-03",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 173,
+   "cache_read_input_tokens": 2468,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 173,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 293,
+   "output_tokens_details": {
+    "thinking_tokens": 91
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:38:06Z",
+ "segundos": 8.653,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHL3Epp78ookr61FrEYJ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "**Desistência e devolução:** Se a compra foi fora do estabelecimento (por exemplo, por telefone ou em domicílio), o consumidor pode desistir em 7 dias contados da assinatura ou do recebimento, e os valores pagos devem ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. Não consigo confirmar se o prazo ainda está aberto, porque faltam a data da assinatura ou do recebimento e a data de hoje, que o sistema não informou; com elas, eu conto o prazo. **Revogação do consentimento:** O titular pode revogar o consentimento a qualquer momento, por manifestação expressa, em procedimento gratuito e facilitado [lgpd-art-008-p01], e pode pedir a eliminação dos dados tratados com esse consentimento [lgpd-art-018-p01]. Com a comunicação da revogação, o tratamento deve terminar [lgpd-art-015-p01], então o envio de ofertas precisa parar, a menos que a loja tenha outra base legal, o que não verifiquei nas leis consultadas. Oriente o cliente a registrar por escrito o pedido de devolução e a revogação, guardando os protocolos."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5027,
+   "cache_read_input_tokens": 2392,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5027,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1559,
+   "output_tokens_details": {
+    "thinking_tokens": 1136
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

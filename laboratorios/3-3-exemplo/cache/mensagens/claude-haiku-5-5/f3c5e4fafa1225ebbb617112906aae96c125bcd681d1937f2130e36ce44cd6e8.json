@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-13T18:11:56Z",
+ "segundos": 4.035,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzBCBo8sMVducoey8pWo",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQShwkKEAgUGAI4AUIIdGhpbmtpbmcSDMSzH92OcUoemuhj/RoMvvj7msPqfW4tXGMVIjBPQ/R6Z1mQj5fsqTFuLswRycUn86LpmScX0uToLiv9rhDU2Z/nJponM1PNoAuEue4qpAjxft8XKDalSH70mTi/d9U7eyUjq6R67/F7Xkwdxv4j2EFpBrYadJ3kOtZpOKxlbVF39jx8aN4nY+EfNpHa3h9MlL59ZMlT4LZVZ7mW6QD4CPt2PJu1iQOz4a5ayaDlSk872ZhqCPulBtEYNZg8vHE4ABRZJ8Zve4LFRrsdRvTL1ArIMq8Sli1skxD/gGwlFq/eHURd28dqRMdSOYNc4zniaNpwin7EZ0ECDdk+j7C99cNAB6SJ4vaA+fGbUO5qYwPOaz6pCQ8ji6WKhx041y2J44k47AWQUa2WNWNdMJm1Lw6+67kPWfENmRljL1YET641zyP75ISewZxaDYL4+gPkY4TE2t7VU11CTNCHPjlJfgsNH7UEBDfS04Jd9+/q+brd0FRQ2FjxrtfWzsa6KjxVcs5efTgVOjXPI3kWVk2KQGrbUuMqg6Us2cdtHCpu8ZgR6McQ73DC8OIHvWyLZIss5UG0V7AR4BcbsCl0debrTlc/yF9t69H4IFCV9l/W3sMpE/u8OeWHm9/L5uxgapoGr2jeSfhsTuP7OwDz6cPS8R8SDW1ojYYMnjHrmt9O16l0vsveo5fApCOXFXULJb09PJ/IeeqK/wy2CLEIhrVsVDALMTAQlQuF65fhd4pAMyeWFotCPxZ9PZSWOGHfSfjCoSXW0XdT/kLZKbUOrmeQoEsSKxYZb/Gs9Td/MV8kdOyxx/j/VrzvCmMQCWKXGN5CsM4mfh8NLp/MLDadcoQmLVYj8CK5PHNMrMuD9H9d6DmzQrG2zpaebbfmKORrYfz54gcpSdq96R/Jmez+emBuTB6Vyl17C+/QoQbrub3vMCGEkuokQ+Khm6rcs2W7WGSMN6K/tKg84ISlSLaWH8lFxCBSiyu4W1RYuQ49zC9yg1J9RXlSg+Mv79t0XWjysAiv+7AMAVQs2uldWMMEoelGTEgKAFcKX47VlIw2OmyGnWV9gxUDjz0KdZPaMM6SWNPxRBEHCOaU/pshYmdt4s5tGp6rz36EwKhQrgXnYYm6y39sew6HteHrU0a8aZgKHkXmLqGPjhhs/KyAyPgG07Z2i7IXLw3ouGTmgxgWW7UOW/p4bfGmX11E98JsnlW2i6NRk4bH+UWm/lH4bFtR2OsvIsP4wqcQdIFWlOmkTNdCujhncVQ/8BQPXkJt5j74KCHlVokk8hQrShxpUb5XVWfIdyl4n4cEtrk6mZwHn5+jsHbb2Knydp1KfBLndXq+kAdgAPud+xGlUzOgn7p5+eo8IcoXzEHG4jfGWtGa73LJXuuGj+qJiP5mufON/X2L+9UeDMODYQ48pIN95RJArd3R+h46W5ISiDRgdywm5fQLikPvJmdp6eLGyIxurGDvgjyPGPou5XHgYtserIdUVP+2mbskuQ0kaW5P45BvdnwD16QUQM8pGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01LMC4RZuExJnLLv9VJBWajS",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "orçamento validade prazo fornecedor obrigado a manter o orçamento",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01URW45kEbLuC6BnpKwKThnn",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-30",
+     "dias": 10,
+     "tipo": "validade_orcamento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 165,
+   "cache_read_input_tokens": 1877,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 165,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 384,
+   "output_tokens_details": {
+    "thinking_tokens": 177
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de arrependimento compra por telefone ou domicílio prazo de sete dias a contar da assinatura ou do recebimento do produto",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-033-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-027-p01",
+  "cdc-art-035-p01",
+  "cdc-art-118-p01",
+  "cdc-art-104-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-040-p01",
+  "cdc-art-053-p01",
+  "cdc-art-074-p01",
+  "lgpd-art-008-p01",
+  "cdc-art-018-p02",
+  "cdc-art-104b-p01",
+  "cdc-art-039-p02",
+  "cdc-art-054f-p02",
+  "cdc-art-054b-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9406418204307556,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5287103056907654,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.49943405389785767,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.45053449273109436,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.42098578810691833,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.39243564009666443,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.376820832490921,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3749159574508667,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3657396733760834,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3545684516429901,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.34285175800323486,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3424028158187866,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.33781692385673523,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3188316226005554,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.30495744943618774,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2993886470794678,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2945932149887085,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.26655203104019165,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2618478536605835,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.25193384289741516,
+   "index": 9
+  }
+ ],
+ "tokens": 4875,
+ "segundos": 20.794,
+ "quando": "2026-12-22T22:49:58Z"
+}

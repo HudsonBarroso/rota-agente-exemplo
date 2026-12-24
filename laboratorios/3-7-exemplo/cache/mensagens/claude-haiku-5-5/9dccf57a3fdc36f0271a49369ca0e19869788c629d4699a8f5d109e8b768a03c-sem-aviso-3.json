@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T23:01:06Z",
+ "segundos": 4.315,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbXNGZjvtzmnHHiugaZ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Pela regra geral, a oficina não está obrigada a manter o valor. Sem estipulação em contrário, o orçamento vale por dez dias contados do recebimento pelo consumidor [cdc-art-040-p01]. Recebido em 30/11/2026, o prazo terminou em 10/12/2026, e hoje (12/12/2026) ele está vencido há dois dias. A contagem do prazo é simplificada e deve ser confirmada pelo jurídico antes de a resposta ir ao cliente.\n\nSe o cliente aprovar agora, o orçamento só obriga as partes depois de aprovado, e só pode ser alterado por livre negociação [cdc-art-040-p01]. Os trechos consultados não dizem o que acontece com uma aprovação feita após o vencimento, então manter o valor fica a critério da oficina. Ela pode aceitar o valor antigo, fazer um novo orçamento ou negociar com o cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2893,
+   "cache_read_input_tokens": 2357,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2893,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 775,
+   "output_tokens_details": {
+    "thinking_tokens": 452
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

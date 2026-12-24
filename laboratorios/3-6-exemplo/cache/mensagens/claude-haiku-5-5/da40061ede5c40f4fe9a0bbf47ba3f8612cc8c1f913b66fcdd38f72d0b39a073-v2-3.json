@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T18:32:06Z",
+ "segundos": 2.075,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHF1owF7svS4m1DqfGf9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS2AgKEAgkGAI4AUIIdGhpbmtpbmcSDKd7s34tv8X25L+gJRoMRHNQLKAIW/F8U8VLIjD5VX8vqcofoTnVR9F4XYrmiDxd2EZ7zEOB7HXV2lZHHAd9FvSKJbPgLtiNGFBDVEwq9Qe3J6T88YG7Khzep8yUfl1DJaBvdSAB8XBfPD+cLHypS1ebwgVrJYoRtzcYQIdR4d5llHvb9ybOc2Cl28kByxoZC9E7GS/LDk3/6ClkrJCF06q2gf95j5FyY6eFi779Lf1GtMMrrfayMhA2WdMz4iTweiDMDDUWhIynMaVKUZvcJqAG6us6KMpsyMygCgXfUnGLWu52phb/uGeHQlbQE1wEOHwiiEojgSUGdYU/yeKNcw7TsrVCLvsiHmZESZSMr7sDTVY6cmt3DP4rtc4/+ctjo3YYO24MGzFmZveGHdTpLnOlkDce2E+WMnfkLqXEAJrp179AkqueX4lK+3ubYiA4xuYH0BeKeR/207GQPzEwt2oD6BrAD5wbsy6GlwsMAquzuxRmu5mGcpBwZOvP91t9D7E8gHv+ovEUuuGpVB1TGw4IRAaD0zhBprQG6JhEggfVd0DhFZ8pfA8JJlXgR7SK/rN8vzS+Ke8thncv7eLPuUteltf48q+j32TN8Trq8NEui9vVNpTGWQCqmtrmFmXuzMzNzDbPrjqxWAj6rzQJA9M9TU6/W3r158EJy0740ApBgy/EjuVtYv0rC1ka1EWQCwRQCU9gavNNQQGPACRcPzBq3c9NMylaL9tkVJRiwvqofiL2z7dqSRQunKT5kbfwTdlmsCHWjtmxeDMtG+q3sg2BThmaq3JJEK7oXzTon+dCnd6vSdwMqLL2122EHLqFZUlhPwnv0BUlC3ASRdEPKTMJDG46CczAyuRMnzUSLLeRj//6spEOh1QzCsizyhhYhJJBPcD3RaPE2lWdMqdMEA/zH9NJJ5Msxes6Y/FPkeCWQ7rI03f2omd8RPne6tuI2SefsxZM5heHcCuqjdjwGOXvWX3nnbm7JjggxKTOV5354J5u8KUWshKnTel2bXgjYRyRf7mFAtiBZDi7B5GbB8RGceKOkdk/qSgHGxpkXBfnqianY6ebyVE0lacITLOTI/4g65SUUFhOtM3wBFs8qimHCd+SpB1YnG2FHxMOPz2IBkV7VPlHKmCqx3RKSPsrz/lTYiESfyAnXqEKbkTrir0xxfp9rHElx7QF0nXfoZZFvQgvTUPQmo/NEMf4FVB3J18qY3fDiNQD90T6WXbpv734Lxy9GIxTqCk3YG3gX4a0SI5yrspXeA7vUwGZo/IV0Ia1hDk/QIVyR2KHZc/R8wWW4MLrS4k+cPuI0bPPkFk8GJ855o6EZMdf5W1rYoh5JfBT/d/j50LUqyldi+jBa1puB+C1A31Sf+3mSnSHrQ7j2vlB49ULz6WsgvgjxyW6SxRfRhWfLwHCO5ltna17OkVNbmxArnJXRPP2k0/UJXWyNdeM7RgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01U3rPGb4sAwY6Ym8Sqim5je",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "acesso do titular a dados pessoais confirmação da existência de tratamento origem dos dados prazo",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01S9SUB74uLaF3JyYYAFnmhP",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "consumidor acesso às informações existentes em cadastros e bancos de dados de consumo sobre si",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 187,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 187,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 391,
+   "output_tokens_details": {
+    "thinking_tokens": 180
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

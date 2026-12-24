@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:43:28Z",
+ "segundos": 2.64,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLTLtrVb6CFyHuWRM7u",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpwYKEAgkGAI4AUIIdGhpbmtpbmcSDK7XMX+GoNpGG5jk2xoM2y99jTNZv/OTRxbgIjCzTsrLUDwFhA0snesus21SRV7szILIEuwqW3faxs5oi2JAvag5ErcXXup9HcPDd5gqxAXI1zuTd9XajWxfEf1VB/a1P4nHBIp5lgP4Pb/lQiDyBmxwj7mpfu2HXfWUvFFSkYsfJrZEnLEyrBKm/D8E5IzgLl9MlFSognvTXnjBwusx5pNBosWhtOHGyxXOR4IZUwmHgz47STmNrEhatHbxsvffPVmpPD1nDJIJv4P2TjaHqxbyWb4yqLa2xGgpTNuKrcU5nDzktPyki2csVr4ubNNcfO2k/onrq2+pv4ThuSNnvqMuGOEBx5smlbU1mLt2FGj68mInWDdivLiSoYQYbBbkoHmTI8K6cAMPZAKshvDDC9RpqWysL2acjZGuQG3Iy/JUecSS3fvS7LDQapuxq94ypdCGfRB9+ztfYbeMvWN8A4/64StFWfBtvBqYvF9ELC6Se5n93irzVuOONodcMTwQtpXWUxg4HulZVdLQ0CZI4eSLLoBZ1QVZXx5YLEGb0O9xBr9hhkrK3rEEs4e+b30+MiGVTc7IbF0WDLnYXZutZcNhYhGACnSvTKubhP9YIVMejLO0fG7xq7At+40FCGToGKbUyDpsHgHq0KZ6Rtb8tmFz3GgkTMBekcm/LQm2XZsdOSJ/AKqz2ti2yz6DIR0EOOBFAxjN0PD0whEo3AU3n+ABu4/udV3K68rPDZ/fMU+OKkRGxEEpcAGIr6DZ1fpPW9iM8nPnwq67wo9gugOk23tFav5v0cuJO782c/WADOjln1iP4Oq858sKsFpKJwTCyWos8oUCheLwFT3972SXWFuBFa3qBkJ7ol0TRxlEWjC8poZVanYOjR7aURe51m+wPRz66Bay2sloVVxov2KwB85RQuB0Ej79EqIvrqXsqZR6oZGtcHTEeTVVs+LxtFEbX9N78k8zyP+w9EWYq8eGIxUTbJSbHg54iNPB6iOdIYu0NaxgAQfDUoznobamRFvnKTyDjiUYdTUSQ1q6D7tww9cs+uMYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Os direitos básicos do consumidor estão no art. 6º do CDC. Entre eles estão a proteção da vida, saúde e segurança (inciso I), a informação adequada e clara sobre produtos e serviços (inciso III) e a proteção contra publicidade enganosa e abusiva e contra cláusulas abusivas (inciso IV) [cdc-art-006-p01]. Também são direitos básicos a modificação ou revisão de cláusulas desproporcionais ou excessivamente onerosas (inciso V) e a efetiva prevenção e reparação de danos patrimoniais e morais (inciso VI) [cdc-art-006-p01]. Incluem-se ainda a facilitação da defesa de seus direitos, com a possibilidade de inversão do ônus da prova no processo civil quando a alegação for verossímil ou o consumidor for hipossuficiente (inciso VIII) [cdc-art-006-p02]. A lista completa tem ainda a educação para o consumo, o acesso aos órgãos judiciários e administrativos, e, mais recentemente, a prevenção do superendividamento e a adequada prestação de serviços públicos (incisos II, VII, X, XI e XII) [cdc-art-006-p01, cdc-art-006-p02]. O art. 4º, que trata da Política Nacional das Relações de Consumo, reconhece a vulnerabilidade do consumidor no mercado como princípio [cdc-art-004-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2986,
+   "cache_read_input_tokens": 2330,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2986,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 550,
+   "output_tokens_details": {
+    "thinking_tokens": 49
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

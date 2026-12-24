@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-13T18:11:01Z",
+ "segundos": 2.774,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzB8FS3jL8abQnLV7AFs",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjwsKEAgUGAI4AUIIdGhpbmtpbmcSDACVAF5ZrZ032oTWVhoMIaAKTJhJ7j0t43G3IjDIqhGI4obJFCGTdKq0jICq6oUnIZ2JHCcAWTaYvw5Gu632OOPM4OUkMU7KYwqVGAEqrApwDRgPcUbE8dj8J395N8zGgI0R3PS9RdbRlGSWW8AjiNM4O8BO8JRM+XGsWBCekkr+UuHHUC4I1Ek4UpjKQ30/AV7dC4U/YKrT9/+wjRPk4d+y8gNn9XnpTafmHNGG3RgYMSiSxwXPau7qOdFQdfWG0HXTV/ywiTRIHn3GDNz6KI2Ney7L7OnTJp6XGh3YUd2YqF2xPSigaEfThytp0b1FIQqkttlk3tF0siPhLGIhHk4i9q1/4QdcPDVlqJeSUYimZ30Y7P2Ud8DlnGOk3GcKGqC8k3x1ayipsLXkb1IykzZIW1zb7WGKrsxOts52uzwMKX4WjQNoFKN+fRScQz1NfhdHV+ScwjVfBaXBgdDQSSJPZlAXDNC8Xk3m6jF1COp64sA4Le/7xiybqshn4qeAt6bL3zGAYU129X88eB3UjeEv0IFAkS39F/Br6yYIESzLmVmUzPGa1uWeWyEkPonjnNrvVjDsvKGa+dJHxbQwRKSi4D99JCwuoRYD98wxOF50wnjcW/R7QU0fE4vr/Z9rs3WD1UamX0Oa88xIaN5VaLoJx0Y7u5ZMsjWXA+0gjr5dKPdZJgBGRN0Pu/LhF0Qe14M6dJ768fwG7nNff/wBb/XGLF6UN65iaDwGBnTbRQ2JS0GRsQZaRcYijF40CeJo++1njothh+fZmULWg4/kIbtCD+MNGYlT6anQPCZ4GJj8MOQ1codoNie2r7I3IDiK0gtVdbZPZaCZrjHkzSpx4c4oEaz4GfcJMr+ZWnwSEfhQWzPX6jmpJuKLqj0FLWPPM0sHiT6+pQAiQNWeGwoczRWYTcJ4H5nRNoQcifpW1CJnhSlG1ya7xWYUS2F513jSPOsqIvSM26jarAokG5jrtOWlF1EOx+l3wtGAndH2pOA88eG+9FsQr5vkuRRIdRzDH89fF0E7jqF9ag4OPuQqTp4DzPN7Xcsw9sG6T3gIFU1XhQsBvFIMp/QlmTBXuu/DSXj2OAsQIauWmahIEQfgwcWEr/wBc4gBBo7hXuwQnWiXbeD4pu3FrD31ic0cIi9ydS0FSn0G2OvZv3zb2RAqSN+wIiWfZR+DHZHvPJnsmXvVHLOKcPw9XImSm/s7cX70BZ9+/53UU4qF7Udtum1ENQxAhtGrhBz9D2rSXPUTJ6EgVMcXzb2EHjd4KMuIlmLxTcFLBQUOyRmMrB71v+JLYNW1E71K+AvdcKsc05MluIAuardY//vXTqvmytEFenEjUu/4CvUET9jJO+HPiB+x/LmaEEOe3rt4IoTTkT4sdniCp4F6HoUt1lZ07a2ZNxvu2zVp2iWHn43RYvZrbfpdQFufuR33dSI1wapsoub01UQhGtTCh62bSo1NgGay86TPNaqAvGD89Na5mytm0+K0W+MiGWJPEYh535836jT32dhWeKhtouFkhQbjMHqCYQScrTO+VrYXBR9mRGdOdrIOtiYWEtYs7SYCpQj+1DNrM0D6h8FHk04NwCwIn0mTzMsQNcEgz2MK0ZFIcsz7O+WDNtJ3RtBINNTPYK0zQJs9Iiq33OoBpeXrgd7LCjJ6dNwTojN2YEDUoEov70o3A5KhKOxPwDut4n5LZeZPIIF0XxyQck9B6mWDV0Sx0INuRHd5a/1j7k+k6cFvDocVcDd2LbEhjzHxwxW3DzovOZxzjTIOxUFlvlnmZSIzwVHDuejkCTiNqZYcl9KeSO9n0PJVrao6l98lurYwdxte115uyoBKUjFqEvXikyiDWkZVmFGQCO+rMPUkRLnUyAldGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01WEajDanc1GXTqrhA4s142Z",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "declaração clara e completa prazo de quinze dias acesso aos dados do titular",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 123,
+   "cache_read_input_tokens": 1877,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 123,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 404,
+   "output_tokens_details": {
+    "thinking_tokens": 303
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

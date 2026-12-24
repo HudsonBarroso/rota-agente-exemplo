@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-12T22:29:05Z",
+ "segundos": 1.98,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chxczo57buoMXt9hqbzwr",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS8gcKEAgUGAI4AUIIdGhpbmtpbmcSDDog+KOdUrnZ0NVa0BoMm1r6+Qn0tlQGyY8wIjAQ3X5uutSy2kg+r9wMuUingDf+QFnYn+FH6a2S2bS+XN76BFNHqQFOahJwX2xRa7UqjwdVMjveiLjJ0et4eX3s9EUebYkCOZiDWHdnrLWJlHoXfCoVJxW3pzXUWtRj+jAGGK4ZbmWlRJSp4JYCDsej2tcOikfOlJlncwkDutHzuxB5ftO6D6g+ux9y+MOLfzGy0lpH0Q3fIeTeHV9YV+TTpzgZ9uZIcZxw3gt2W5Y5GgGAtSFeXU4OG0I8ALJnobVep81SAsD2HdcMi6TAuqAdkwyluAqwkiHu61iP3tHR1N5h440me7qHagAKbZ7VcGPP3kA8UnhS9rTW2vmfC3JOXpo9nb5aWjcTpTJuklXlMSX7wM/MPwjbWkHG+YsPLG0Znmvw1Xvg/Q4acYafvj9sHFLQpTRsvfaYoC9Ldh1+alJIekX1zT0x9XV+LbLrlWxpr9XPktxWeN+ejY/GycjkxISR6rh5wXeJOeBSykyuwxE6G/GWS6zBD9u/ZptZTi1O9GFmgALhvhBcOwMAVAlDGHSbAFQMtIzKywR8TnK6Gdan5vAExN443p1Uw5HJfjs8uD9jtDrDzgHvjiMDGjF+eeuOgqWPSPShOt5VHnftMT/AIkvXL6HBVt5kTyFWnUVncVnQRL9P5xCcV0j2+LYO8R4MHE6/6bZeNQmjTpCkEqHharPjCYU8q6RM5sJmBJzS9V3rEVlOV5bY3ubY5SEmbJv88S8NTKYlScudpYPSwNmeOqhuMqCkILX5GrTe7OuVv+fNoyURjtmM5ojIqtPpnizux43/xV+U8q3NPoV1ea9trrKBJc2OzwtOSaJOFneEfZInq2xn4DMuZBhieXnTU3/LPmG+ceF3d542zb+e0Td3QvqVIZ0BK1HsSV9pD7+qct481wO+LMMZLHmLBQxsz6bJUgCgwx7rGT17FQ60KivmtUnLlpt5M35bj7ftGYTVgMApsPto0r65SZ/gY1fNucZSuMftj2H3Djh3EYzEe6VX5IjK1u4dj5ZrXrRt5rtSk7BEN8+y0dOM9Ti5MjW2RROc05caTFCn2m6Uhkngc/sxNl2U1hkV+edBWbsnFrVcvtLhfWwYRw/qbAX/iRSdg475apIqcQnbSndWP+ZejyDSlv9qHAQwObju9fdtYd22ITO+0//IqIll1pp9i1g/LbNk3TrKMIGwqOMvUFvOqz17bWMFWTf88Yel1DmhTZ7ro9DepUhLPKjKcFVtR0NIz5clgJQquNyhp5ATJ43PKxpF/uMmks1Rq+1SMcJCPbsCrRgB"
+   },
+   {
+    "type": "text",
+    "text": "Sim, o cliente está dentro do prazo. Na compra por telefone, o consumidor pode desistir em 7 dias contados do recebimento do produto, não do pedido [cdc-art-049-p01]. Como a entrega foi em 2026-12-08, o último dia é 2026-12-15 e, hoje (2026-12-12), restam 3 dias [cdc-art-049-p01]. Se ele desistir, os valores pagos devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. A contagem é simplificada e deve ser confirmada pelo jurídico antes de a resposta ser enviada ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4781,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "thinking_tokens": 117
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

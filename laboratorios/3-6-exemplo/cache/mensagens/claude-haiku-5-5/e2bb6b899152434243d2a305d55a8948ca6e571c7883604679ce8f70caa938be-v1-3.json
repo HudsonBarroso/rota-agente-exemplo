@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:39:33Z",
+ "segundos": 1.561,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLAAJthJhYNnyNUS69p",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS+QYKEAgkGAI4AUIIdGhpbmtpbmcSDF51c5xuqBHnIoBxEBoMf/RzZVtX1fUgxZpZIjB0fjMKQf9q5e0B5EqVz5OXgbgJ3nib/VvXDY67FFQ09rx4dUGBpSXJdahiJdHKJrAqlgbg/0k4I/dX36ZRBicJ7NtJ/SJ/6gInJ0iFa3Egf+zNGLqDCaGrQU7j7+WcCannrAEF4eV75LBPk5nA2Aygnl3uwSNZKzW0VVfIXQqCg5e2jAhyEGi5Z0uBdOzeg3b3kUqc3K0wFxGMQVgCYuOKoB0KEpo/cl6Vnvwk0AthchaZy4sNI3ABpG6++O5qe8e93L/Dh/e4Dgz5bRjujw3W9gHbuSVV+eHmtU5XXdLeWvIEcU3ey4UMfq/SjP3Yynqg1BeSUv6SN8ASx/uEN4lCxWCS/i8Y0+LEfvAJguT1WKIsgGpvS3QXUOWVJXemp12uH+NDY2V6Ak45Tg58M2OrhkkVhp+t8lKybHV8ND/q8fsNDEw5j1oam+xleXI1m6BkEHZpR0+ORlIbd+F31ZHtyA+P89HEZQZDWO0e/IAzIn0lGN5oJt+ePQASRr4CgT8rFUO/m+IAYmGEmUT6Fq1v4/AldbHQXnF6wQ6Rrle/QaWF2nFfwb2gy9Be3waD0ybqu/otJYQbK3qYcvzJDzqzQvlvVcVLiDgsZyaH9ZE2MmpAr3nz39BuGEkSTbi4vE6ZFcNiYCznbJLU7CztojpfEx9fhP4iw96HsupMLPFuxGbRSnOO/ww8p9KGPwuZ4WXaQqLHBC6QYTytdyKAHsuQNWMgj+GdDli8GbvU9FJfscjBcwp0QdusZzH3QyXZV10eJ7V9PZ95rpK0ZdQIlEADBqoYIaL4/yCjKnLTu0p01gXyk/t0kVDNxs7WjuM2SYYyM0I86K+HJ4XqTmjHpUwcaGPZiLwAAuw/OoLGM++AnmWW74Nq4N6WAjiAyklkiQ0/3RCtPBsmWA/sZY0H0ReS/wFLc3fXbbiBZjA8iDm//N0Qu5rNipGT30fEkWbrMmqMVweXMjFfjuzVG4DF/bX7KUg/bbvZYFT5nu3I44eCWqE4SeWdV8cgkoNNwBYN+Ja2qDiov55PQmF4K9wxsTovCVyFeSra2IqhymN9rHvSy78+1EswaD2Mv9DZVdxraGzaAnM2P4Y/lW/dHfnwEStWhACP2ncUVypyGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DfJaoNrbHgZ49JTjB15NtZ",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "extravio de bagagem companhia aérea prazo para devolver ou indenizar",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CzpCg3sifaBXDV11kJD9Cv",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo para reparar o dano ao consumidor pelo fornecedor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2359,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 272,
+   "output_tokens_details": {
+    "thinking_tokens": 77
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

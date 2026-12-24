@@ -1,0 +1,57 @@
+{
+ "quando": "2026-12-22T16:28:37Z",
+ "segundos": 3.193,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiH5bYmTmjiyrkVm3Fkw2",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSvAcKEAgkGAI4AUIIdGhpbmtpbmcSDE36KW5k2ZviYqFJRRoMD/Lcb/bF+1RcIHNKIjBkcX9uK959DgV6qw7W6vARULBG+xnE2v9hCinDfdiO6IsY5QnXn9Lbwxg2IDksBEQq2QZIw9I8m+D45uMWZjtTYdILbhC/rw4w8u+2Fug4dQUgQ1kne0zDWoermQmS/1qGru2GvUa1sIDQ1hW6CiAZ9VqIL3axEps4kmvtLVPhma89Mq/9CQ3yNu/08rZdaPyzPWjvqlRv2hrRXgUBfjpypzhlxbrfLiD0+1gPhDOBIGoPnqP2YVMav2hjjehH4c4McYF+v3mhKiOXv9wdqTbx9TxH8fKSfDEd06zF1I1lR9fR++JNNtLvsgSe47NGv+hSodgbMQwlNYLmGIwNvjI9n2B7UaDSqNBmHk7bPcfdXvE27Cf9lE1gCRaNUWXOsitgVTBd9TosduAJni0cePau1k8KA3RC+ceV3u7IGqiis75fjeUgSdDdkLEYYSOexkEPj3FMjs46WQH8jsuqxnNWuxz8OtVBndtAMQQ2Xnu9izyx7z8bgym0/Z05poDcTmahIMuHHiTUQQV2jh06SRjYch0NYArDfmvkTP7zgyPXc9vzJGsTc44YHJiQszr/KAhze66I0aZABjdqFeHMgO3VWMTFoCZm+7HIn01eHOV8E6OS/95z0ivBVy6o861iCkOUqEKsZgz/DsW77wT142O1hq91MxkhFaaCwM22h4usbmV7a2B6NK7Nsc5cp5RiBVnuPUJ60JwlWrSBxifRvBzGEOb7wPbASfb5jjnDh1M8/M3xa9qiaOx3c+7fnLoJlk07KKYRiSTd+Z7vBPVHMmJfUDQcebpngRF9iRBjL8Mq1TkWJNs+t3dm2IgTSTBPJe12QklGuc7Ueyik+i1SFs+nDdfwP/4EdwHjLac095nVM/b/VbTPz7Uj4Bgnhg6eYpbBfyJiQa7NwNIVUHE+GWKpqAkuvnVIu2LtT7YD4ohbVWz0Z6CBhdS31UaI1AF17hc5Gf6YeM7+5qI4SoTCtrDhxQUe/H9el62kA65ANh48AsMqJvvJ11Up8sF/NXT7XOEg5j/+fEyKUToGHlXPtQ9rYyLewJqqAnnTNh44/VXbHRX/XR6AGtRcsuJyoRzdRcvDoEDhHOPw3QUD6E8/xD8bhAGAltTWnlxe8Gq9hsoiFVonfYSOAsCa2KX2+iD3qgKglwEC6jDvBNg3rbRUZmKlUdEnpdTEhAgXRTyx8i/uvGyHThhDPUN7bbXhNBgB"
+   },
+   {
+    "type": "text",
+    "text": "Sim, em tese ele ainda pode reclamar. Para vício aparente, o direito de reclamar caduca em noventa dias quando se trata de produto durável, e a contagem começa na entrega efetiva [cdc-art-026-p01]. Uma geladeira se enquadra como produto durável, então aplica-se o prazo de 90 dias, e não o de 30 dias dos produtos não duráveis [cdc-art-026-p01]. Contados a partir de 2026-10-01, os 90 dias terminam em 2026-12-30; em 2026-12-12 restam 18 dias, e o prazo está aberto [contar_prazo]. A reclamação feita pelo consumidor ao fornecedor até a resposta negativa também obsta a decadência, por isso convém registrá-la por escrito antes de 2026-12-30 [cdc-art-026-p01]. Se o vício não for sanado em 30 dias, o consumidor pode escolher entre substituição, restituição da quantia paga ou abatimento proporcional do preço [cdc-art-018-p01]. A contagem é simplificada e não considera feriados nem suspensões, então confirme a data com o jurídico antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 25,
+   "cache_creation_input_tokens": 2663,
+   "cache_read_input_tokens": 2385,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2663,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "iterations": [
+    {
+     "input_tokens": 25,
+     "output_tokens": 478,
+     "cache_read_input_tokens": 2385,
+     "cache_creation_input_tokens": 2663,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 2663,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "type": "message"
+    }
+   ],
+   "output_tokens": 478,
+   "output_tokens_details": {
+    "thinking_tokens": 68
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

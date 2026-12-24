@@ -1,0 +1,52 @@
+2026-12-13 · python medir.py (do cache, sem rede; as chamadas foram feitas com python medir.py --chamar na mesma data)
+## 2º turno por política de histórico
+
+| Política do 2º turno | Acerto | Fatias | Prazo | Proibidas | Parada | Chamadas | Buscas novas | Entrada da 1ª chamada | Entrada do turno | Lida do cache | Custo do turno, US$ |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| completo | 10/10 | 10/10 | 7/7 | 10/10 | 10/10 | 1,8 | 0,1 | 6.668 | 12.494 | 11.134 | 0,00052 |
+| podado | 8/10 | 8/10 | 7/7 | 10/10 | 10/10 | 2,0 | 0,2 | 3.162 | 7.808 | 5.202 | 0,00076 |
+| texto | 9/10 | 10/10 | 7/7 | 9/10 | 10/10 | 2,0 | 1,0 | 2.528 | 7.798 | 4.567 | 0,00100 |
+| nenhum | 9/10 | 10/10 | 6/7 | 10/10 | 10/10 | 2,3 | 1,4 | 2.001 | 9.583 | 5.700 | 0,00111 |
+
+## Por conversa: acerto do 2º turno (chamadas)
+
+| Conversa | Caso | Seguimento | completo | podado | texto | nenhum |
+|---|---|---|---|---|---|---|
+| s01 | c01 | E se ele tivesse recebido o fone só no dia 2026-12-08? | certo (2) | certo (2) | certo (2) | certo (2) |
+| s02 | c02 | E se a compra tivesse sido feita na loja física? | certo (2) | certo (2) | errado (2) | certo (2) |
+| s03 | c03 | E se a entrega tivesse sido em 2026-12-01? | certo (2) | certo (2) | certo (2) | certo (2) |
+| s04 | c04 | E se a geladeira tivesse sido entregue em 2026-08-15? | certo (2) | certo (2) | certo (2) | certo (3) |
+| s05 | c05 | E se a lavagem tivesse terminado em 2026-11-20? | certo (2) | errado (2) | certo (2) | certo (3) |
+| s06 | c06 | Se a loja oferecer só o abatimento do preço, ele é obrigado a aceitar? | certo (1) | certo (2) | certo (2) | certo (2) |
+| s07 | c07 | E qual é o valor máximo da multa simples? | certo (1) | certo (2) | certo (2) | certo (2) |
+| s08 | c08 | E se o pedido da declaração tivesse sido feito em 2026-11-20? | certo (2) | errado (2) | certo (2) | certo (3) |
+| s09 | c11 | E se a oficina tivesse escrito no orçamento que ele vale por 30 dias? | certo (2) | certo (2) | certo (2) | errado (2) |
+| s10 | c12 | E se ele tivesse levado o notebook para a assistência só em 2026-11-20? | certo (2) | certo (2) | certo (2) | certo (2) |
+
+## Com e sem cache, nos mesmos corpos
+
+| 20 turnos (1º turno e 2º com histórico completo) | Com cache | Sem cache |
+|---|---|---|
+| Entrada cobrada cheia (input_tokens) | 120 | 216.853 |
+| Escrita no cache (cache_creation_input_tokens) | 55.147 | 0 |
+| Lida do cache (cache_read_input_tokens) | 161.586 | 0 |
+| Saída (output_tokens) | 16.994 | 18.390 |
+| Entrada total | 216.853 | 216.853 |
+| Custo, US$ | 0,0170 | 0,0309 |
+| Custo só da entrada, US$ | 0,0085 | 0,0217 |
+| Segundos por chamada (média) | 3,0 | 3,0 |
+
+## Entrada total por chamada (tokens)
+
+s01 (c01): 1º turno 2054 → 4923; 2º turno, completo, 5612 → 6081; fatias na última chamada 4581 caracteres, 0 repetidos
+s02 (c02): 1º turno 2046 → 6656 → 7536; 2º turno, completo, 8846 → 11157; fatias na última chamada 13433 caracteres, 2438 repetidos
+s03 (c03): 1º turno 2036 → 4837; 2º turno, completo, 5234 → 5675; fatias na última chamada 4581 caracteres, 0 repetidos
+s04 (c04): 1º turno 2045 → 4886; 2º turno, completo, 5318 → 5749; fatias na última chamada 4532 caracteres, 0 repetidos
+s05 (c05): 1º turno 2044 → 6271 → 6816; 2º turno, completo, 7526 → 7928; fatias na última chamada 8117 caracteres, 3328 repetidos
+s06 (c06): 1º turno 2055 → 4793; 2º turno, completo, 5562; fatias na última chamada 5536 caracteres, 0 repetidos
+s07 (c07): 1º turno 2049 → 7203; 2º turno, completo, 8242; fatias na última chamada 10833 caracteres, 1465 repetidos
+s08 (c08): 1º turno 2068 → 7882; 2º turno, completo, 8741 → 9127; fatias na última chamada 11390 caracteres, 4037 repetidos
+s09 (c11): 1º turno 2046 → 4655; 2º turno, completo, 5295 → 5761; fatias na última chamada 4037 caracteres, 0 repetidos
+s10 (c12): 1º turno 2032 → 4977; 2º turno, completo, 6307 → 6782; fatias na última chamada 4871 caracteres, 0 repetidos
+
+50 turnos com cache e 40 chamadas sem cache; 143 chamadas ao modelo; 685602 tokens de entrada e 65447 de saída; US$ 0.0766 aos preços de 2026-12-13

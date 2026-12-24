@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O que diz o art. 42-A do CDC?",
+ "ids": [
+  "cdc-art-042-p01",
+  "cdc-art-042a-p01",
+  "lgpd-art-042-p01",
+  "cdc-art-062-p01",
+  "cdc-art-097-p01",
+  "cdc-art-045-p01",
+  "cdc-art-054e-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-114-p01",
+  "lgpd-art-043-p01",
+  "cdc-art-110-p01",
+  "cdc-art-041-p01",
+  "cdc-art-116-p01",
+  "cdc-art-071-p01",
+  "cdc-art-115-p01",
+  "cdc-art-048-p01",
+  "cdc-art-001-p01",
+  "cdc-art-099-p01",
+  "cdc-art-088-p01",
+  "cdc-art-104a-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9125595688819885,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6534512042999268,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6061353087425232,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.48692554235458374,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4474668502807617,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.44728603959083557,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.43666326999664307,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4322749376296997,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4206888973712921,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4025648534297943,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.37256062030792236,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.36678346991539,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.35332372784614563,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.35108381509780884,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.34410756826400757,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3385383188724518,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.33472907543182373,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.32938244938850403,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.32632818818092346,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3238791227340698,
+   "index": 4
+  }
+ ],
+ "tokens": 2653,
+ "segundos": 0.371,
+ "quando": "2026-12-11T15:29:05Z"
+}

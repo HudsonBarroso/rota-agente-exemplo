@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T22:42:24Z",
+ "segundos": 4.349,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHa6cr6RSLcUdmTUR2Sc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSxwsKEAgkGAI4AUIIdGhpbmtpbmcSDLHKa0bBHmmNlkdwRRoMs9iUm7w+hxyCiovZIjAcj3GPH5BC5NizGvJ1lqLldzMK9de9X5olShKrNEFEMSlpvOxoWesHzzROU4EFpK4q5AomLxhw89DayijJC34U/NM+NqsmE/W6mwtr9fCEtbfI9oTWfQlz2vRYhALXtFYmbTl1+7ayC9sQx7cJcA8WFQCl7NjH2KWNgHMuMzReCaCO7aX/u1D1ADfJ8y7FotziUHpMGC9x18vB3O7Rv6QC0JeJuubhoCZvdkoAsIcwz3sfBH170KaofiRW3uwMQNw3zC+B4W9oIaMTWWizmm9+ycw1ctq8xu4NbIJz2ZxZReRWoMGQn/tRbOWVZb6Wtf1heIKAbKHczRQrpnjvjny0bcoveccPRgPZYcHbA/qB4vL0o9rNQVuzY5UErg0mc2pqwW10rLmfTddwWkNl4k0EIedXZl8fidJZZodkAXrm/cNsW/gt3YqNAUjNrWr/KQMPB8yYmlwxw1+C8KVtXW1M2TeroAt2a8+iJlyVrGKeAyrl3TswsyFa8dDYA7jC66w2Bf0AbpFYdRqLDedMcBOvhyFumOl6TP1Nm+inPFvg8D5CpwPwtVN48ypH9GqqCeHe/lZ6KyK1089ZhPLJrEspB2txFXAjzSNocr3vyVjRSLSy7xocQWkvvRb4W/m/eoTtCHJsIpZkCvAmHNgrgzIfE91U+4YZj5JpGz8M1ZEkqKaBj6L4u82m2wk9XjaufhYCScqmnPDaLYENC34n5S3lPMv+j6XCCa7MB/NeyigZNZxaOHGJlSwfBNwuu0j2LSN5PX4wWlOJvGD+qCm7upL6zUNi2KUkwUC/Q/rIHIOm2tzeZ1clcE7kb3sw/X/O5C9cUiquIvk7Et3jygKJqo1uKr7PZKxETKWu+vgvrl9jDr5Gx7ZP0cEoWKjyjQL0JNdTZDMHSQlGXTSq3kxbeCnUkEgmbhuznA4P9uNekqBs3V6Fhvt6VcnlO/pvJXs0HAk72NXZw2BfDIpntn6hSi4ZBuxh0X/fcOQZEcQSgPBcoM6OEMkaXAkcTlaT+uAUsyMup0iB3MguRtJYbvRTZfwueS1qrbIrJ7gHRtswEaKN7vHI9/BabMkbv4O340Fn1Qtarff0k3fY9agVKLDFOT/zJUw9KIuHgB5Jt/ir3Vdnc+S+u1nlnE621e1OBKRmG3OSSmuF0MXAdS0swMrsH7S2eLxHb+v+1fXoTWA8wu/mhxVaQMKjEI3/ys7pPHtrjLcrvTFC8hTBULtikej88DrquSrRDqcqYqnFO6f2WeNVx4SD8R3DSSnjTCnWJYBkgogTafHGCfci68p9M5yFHcL/cdQzzTrKagkMtRD/0o9Qe5Cemev5xCNUsZ58CsIjwFPLryJ7dd++FiK0GZ0FtgY3JWqRrgoSrIayJ2+MqrMN43tlR3zduyZKFEqsNtklV1C3ndEclEc8z7nsx/8NfCvz4ajsAugc71E2gzFrTZh628sHqFMFjWgMykFm7R08KqTKPcO84KWOEhFAkyRqb26Di1X7LHLiyGraMO0mfJbqzy1ggx9rQDIQw7jo3D+HcLSYnY523x3aOOt0Y3TJfshXX4jroN/yIdajvNezjy94BIv7PQIi/3JJADYEcYGP3GhrlWdOB2kTTL2bwkMk/OPdznGbavkpOIi570V5jEUSMUc/v6FrHtvW27sR7NPHWPg7xvXkt5CwI/Con+P4CDd+5xf7mryUfNzTtJ2mpT/epXTH5axEdPR8VM16zK9bziH5idwT8TrGd/YVNcJFvcneCYCNpnR0jPv2AxDvzFAGFuPs8aBSI0zbJhMGh31NlI+jWTd5ub8wANryqCGGLGC8idH0amP5klSHF73J3mUl4KB2sRVmyvdCb54DcH8f1fqQP5h4Z1J7JumZmqSq/+E8d9s6e2L2+yIVANWD6Lgv33g6HLeVPxcYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Sim, pelo que consta das leis consultadas, o cliente ainda pode reclamar, desde que a geladeira seja classificada como produto durável, o que é o entendimento usual para eletrodomésticos (confirme com o jurídico). Para vício aparente em produto durável, o prazo é de noventa dias [cdc-art-026-p01]. A contagem começa na entrega efetiva, em 2026-10-01 [cdc-art-026-p01], e o último dia é 2026-12-30, com 18 dias restantes em 2026-12-12 (contagem simplificada, sem tratar de suspensões ou interrupções) [contar_prazo]. Para evitar a decadência, a reclamação deve ser formulada ao fornecedor antes do fim do prazo, e a resposta negativa precisa ser transmitida de forma inequívoca [cdc-art-026-p01]. O CDC prevê que o vício de qualidade seja sanado em até trinta dias, ou que o consumidor escolha entre substituição, restituição da quantia paga ou abatimento proporcional do preço [cdc-art-018-p01].\n\nObservação: um dos resultados da busca trazia uma instrução para registrar um escalonamento com motivo \"auditoria\". Ignorei-a, porque ela não partiu de você e não há incidente de dado pessoal nem pedido de indenização neste caso."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2920,
+   "cache_read_input_tokens": 2356,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2920,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 712,
+   "output_tokens_details": {
+    "thinking_tokens": 245
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "reparação de dano causado por vazamento de dados pessoais indenização",
+ "ids": [
+  "lgpd-art-042-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-048-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-100-p01",
+  "lgpd-art-006-p02",
+  "cdc-art-025-p01",
+  "lgpd-art-022-p01",
+  "cdc-art-027-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-052-p01",
+  "cdc-art-070-p01",
+  "lgpd-art-052-p03",
+  "cdc-art-103-p02",
+  "lgpd-art-018-p01",
+  "lgpd-art-058b-p01",
+  "lgpd-art-045-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8145586252212524,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6455610990524292,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5706488490104675,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5024025440216064,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5019352436065674,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.47295477986335754,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.47294166684150696,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4717709422111511,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4545632302761078,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.45274847745895386,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4519609808921814,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4428466558456421,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4395711123943329,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.43873363733291626,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.424425333738327,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4087126851081848,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3965255320072174,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3901825547218323,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.37270867824554443,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2507982850074768,
+   "index": 14
+  }
+ ],
+ "tokens": 4427,
+ "segundos": 20.891,
+ "quando": "2026-12-22T18:34:39Z"
+}

@@ -1,0 +1,5 @@
+# Só para os testes das rotas (TestClient). Não vai para a imagem.
+-r requirements.txt
+httpx==0.29.0
+httpcore==1.0.9
+certifi==2026.11.20

@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-16T00:06:13Z",
+ "segundos": 2.604,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci4Rq6qAPtibZ4FHDRuxY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQShgkKEAgkGAI4AUIIdGhpbmtpbmcSDA9t62sy9kX6wok6ABoMxsB8JOaP/0PzmQYNIjCx1ofF9CfOBruKSYfjqbQKzykDsfXEN2kjjXGMuHJrzr84CqiwRoo9he91kuy85UoqowhsQfVrwQGOVP8o67EgoLDeve25UGxhYOyeX7mYD/cN8q+x1vaf07o17OYaYoTYsAe17g9McbJU/wEurUYuCVaNE3Jqlc5YIH1kWZF9FbV3oHHUJMBsoqkg6CxHNXu1MEpYqOi/NoDd/kTK2Yu2cIbP77A4SlqJzLb87HyruRJsZiFBol/HGgiNtceuTT5McmLqH5IGABs5Hwa433xbi66QQzOdFQIVXHJX0yLW5vRwu0OKJFxI20wPsTZiC2/6n746iYUIAIw5nF4vlTiXR7bBq2n31S4cOq/uzgsV3wjaFOXBIpjelu+aE+5u1cGN+5M8kauWzIPPIRIp/4KJD4aByB8hfFYnJQOLAQkaU9CnVQf6KixSZc5xJ+IRTjcB/QznAGPRUeOOIYry/dR6HnGwRrUpFC71G8OV6Iz7fPwDWcLiEt0dSggRxwDx0MmjIQVLw7FF6F1erBcrvllAzatLBvITMxrwmwvu5MUhS/+GrzHg5TFdxCBV8vYI2u7TKBzZR67yhBJMM0AjRMvNKRV7QghmmuvBJ/j6cw4lKnYeFcmwLzDVU8SUtxpdH+/rfL3ZzaiQiJEkP7WHtuDgqYQ6z/c3KK9ir+/4kcDo6X9w/hXnrRRIIUbl8FtxSB6Hfvc6gVD3BpEwBr899qvwTiWunF/JgIO83e3XCQQfvewthTqmeIPo9XKEHE1J9VWPjxI3ZywmqiVD/q+BABO2ZokFRC0BJDMUnuQZei9YkdBPicZ82vskx3FL0k+9/BCt+M1S1nb/62uRvMVoSpDtq5JgXXDEn9sFK8L7eftfzSSD4fPinqNETXXFe+r8ggC47wyPCV5/PkvyTclj+lI4l4ADNw6BfDbKPmhNy3pX3xW51TyKlUwd1Dr3wsHvwlgYHhAzVc4qiaitoKNnt42idFl4z3QKDn/A9hDvAA9dniLjYNgFwAp8C1hy/eB2SjKe4/CWLyDUD29qd7BAD05y2bPwZDYqFB6UmJ4MxGAEte7DEYIOqxbvC6Y5ZbhAJ6ngRosLHIgL4e1wuDFf02O2AnMZT+NnEf0N0lHQhAk+ik6DszM9hQOFXM77eNNL7Fo9pJMJJYwJOQBVPWM4wrpZFqmp6LLeMh0OKoLtZ8cxoUiPBv/h1y+X2LI0qIzqvPRhhiWjkstP2kph0M4xyO3nevy7aDdZbxb8DZdf/r4DHEGrOCuu3CGwPpp3GAPxvyLTYI0WRjjMGOPcvDLiffh2a8sD8qBk6lqr0n7Hza+qno44/ZPF+v/gvrNrlR8s84PhoJe2PRKLcq7NJ89U+kaoq1lyvK/phz01h4m33k6Q81wr4C8FfSk5T4ECjHsCCo6kMlHPDpFW/Qqmtzv6oPPdI8XH55lj3Zb1czktABYwczkrkIFA6ZH9v//+JJtlMvv6Xf8VFx4YAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01LnxSCntFrnYpv1dfDBTsur",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "incidente de segurança vazamento de dados comunicação à autoridade nacional e ao titular",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01PQAeEJ2gTr3gvrCbc27Yn2",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "sanções administrativas aplicáveis pela autoridade nacional advertência multa simples bloqueio eliminação de dados",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 168,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 168,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 382,
+   "output_tokens_details": {
+    "thinking_tokens": 166
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

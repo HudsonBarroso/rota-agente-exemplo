@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "eliminação de dados pessoais do titular, comunicação aos agentes com quem o controlador compartilhou dados",
+ "ids": [
+  "lgpd-art-018-p02",
+  "lgpd-art-018-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-007-p02",
+  "lgpd-art-036-p01",
+  "lgpd-art-048-p01",
+  "lgpd-art-008-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-007-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-010-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-052-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-026-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.854048490524292,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.823691189289093,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6171643733978271,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5863187313079834,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.5759680867195129,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5562158823013306,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5532073974609375,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5288348197937012,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5061132907867432,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5059757828712463,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4801674485206604,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4668615758419037,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.45180970430374146,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4413650929927826,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4293254613876343,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.419189989566803,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4176500141620636,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.40264782309532166,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3982527554035187,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.37674927711486816,
+   "index": 14
+  }
+ ],
+ "tokens": 6092,
+ "segundos": 20.939,
+ "quando": "2026-12-22T19:38:40Z"
+}

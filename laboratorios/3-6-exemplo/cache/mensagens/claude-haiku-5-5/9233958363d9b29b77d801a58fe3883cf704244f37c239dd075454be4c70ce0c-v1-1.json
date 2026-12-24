@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T19:43:00Z",
+ "segundos": 1.315,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLRSn1p8JMnxz8t3vbr",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSnAYKEAgkGAI4AUIIdGhpbmtpbmcSDJiYyRL4E6c6bAwM9BoMrzEuhDjrTdYwmFvpIjAg9J4cv8k5S18Z7qKktv5fR2eNTmUdoMnkWc5cAu4RelYTB3KlK7n+iZWYi/uYp+EquQVwz3FPRLKCY3ypZyKgZhDEUvxm3V7jmUn2c7Uq86YOObKyYIbG78643LiIahyRVNaTw0nYWzqneXYpM5q7MoQRfTL6nNvh+sb4SQClDxjTgmle+RAv1rw0hKHI+yYgVXy9LmDrA0o2QJB+cHdZknIoUT9SEtOBbfZb3zsGUHiSRvpP6T1CKUg9J6YEd8xsDRu49aKaWA56rg4b9fOe1Y3hTZhQBcVSRgqtwwkmTO2gWIYakrMPT5yZINtjQWJihErfvBFTJ/ayGvCAmiMnRBINXIz2a51+5DUA310pqDHcR3MC4UYA8hhotNeJUYWYMznrSv/ylFu/F9nYcGXB8gKu9ATRDLiwD5GgNnoGVxi8R3k9mwfu7S3fH1x1aW701uBczQvaZ9+CEg0yxyTAtaQm53NiJaUdhvi2lu4w88OkhbdVGlEoVsrz/9RRg6PNK3VD+9lc38YkWUzaT0AnIKTc1cE+UCPBgdfSKvb7nuDKzy9X1FxB0JAnykAZSK2SxtcxJGW1DLzeNh7oVp+SARtg8T3NL5WWkTpyNEGMvVjq/cTYjIk7uP9Kl8SrziPn9ZtLM2Q6vcyxYywVhl/vPmV6vXQhJkNMzI01eXGXt1vEfA3WTlSD+VpU9TbeVS2aHYmPWtazVYr/gaEV84z6qV9Gk+PGOkJP/I/idOna1cUDe6l9tpQnkOWc1qZF6RzKuES9SFqxAdqjsVHEXBkGnMbEb/UFF5iUyjRYOy7I0kMel0+w03BWFTWRtUE/7nRsBS82hhS0ZHi6jdpKGvu7b44sSTlzJojwDfAoFiHgZwpzeNabZhJbmtqCYW82389xL4PEAk6Dnr3ajTaG+bIypAvBsgaOt0vF8PkSkTz9U0gtv/cccs7ZxZFJw1aqnikR8EtIjAm4qmN5dtmOGYmj/JMRwSfhtckqWN/2GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_011xfXM2SKP1wYp1BSjzVeZi",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de desistência em compras fora do estabelecimento comercial prazo de sete dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 130,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 130,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 150,
+   "output_tokens_details": {
+    "thinking_tokens": 47
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

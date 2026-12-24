@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-22T19:24:45Z",
+ "segundos": 2.103,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHK2dcsZSGDx54qxhL5Q",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS5AgKEAgkGAI4AUIIdGhpbmtpbmcSDP/6ayYXAny3PIT0JRoMbxthLjRKqS3KeTh0IjBHYExV/qF91fk9uzWViYVOf0173+G83NW6plT0YYkDx6mLsUMtcOhQJ3IbB+tkzWQqgQinn0PPeLl/Yo0Zxf3udCfJ8By7ZvKOpi4X37gsII0d0qqijwo5D5BqdvMZR9FLZBGWWe/2PFqKA6p5bf6AlgS3+YtfX3trE5QEiWqf7+8J8DqKaBxklAufSiWilOJbDRpQhdL6utro3TIQYwKI1AAs6BFlLSz3DMtEu9M2zi7nAVdhMineG6qnVDG3Z/VbkJfjN/Ko8DiSqsIUxQLB8CfjfOZdEKsOX1Pze2ZHPSCNbcxJaYyGY+RF5MgSGEjFcUUzzmRUZWUFxtXqV1ql6iXIRc4EPtyuw9AhrfVTFWqOYWvqyJ75OxbUnNX4TAKTn0KaA90jniXF9G3prfnN+hrqaP+WoIROhvENHVHIFQODFFZdPe7YU3HsemPHi00Y3nDrJNa+S+uOKKrAVv8NaF8jAuzZ6/10NClvM1VOo/Q3gxm/75ZDb1gAnIjWvFF8JnKJH9pAvUBkeLRMv+nU7KYe9dVByXfEZo/Wu97w7LLTAjbeq/Sz/FbdOPQGmOB8w9XD6ZQs8eum44QnJZbmaixVKVXDUxO3p5CCRAzIiYHJYzJRlUQY7uKscJgMqttzvesOVdkVh5e9ZEZmR3iIIw04D4M4woklqzMdTyipICmWRpX2gxnkFlfE+wPDj+5eSQboPBeuTo0EEWWYbCEhsLs58MPr2+dc5tqyE5TGdIRxeuIVcI8OhX/y25i6FRqFBHcNA5iq8h2IL7POu7imn8xTIZFddiXwVWM+Bu2si2ixaEB4KDmmqU5Zkpzm0bIVhIimmcZjWr2DgSg0gg0l3noWdy5jttkUlEacj6URgmL3UCczJmPfrqs+hzRhSHO4+V13QcnAhnfJxsaQGv8bfYxiJ02EY6fdLYEVudfM6vksZ3aDh+pDEUQQ4xzDYyv6hz2+5B+AgsFSIMddPIohALSHA9zjknVBpwrrNGZ5OHs6cQax6vW+CE1hAxUgMctDF66E49okYLNxG2wpgsr7WcAl/Jn/UCuURNeuR04O5vqDhSeIc+NH0su0BRaw+9etylKaLFp8V4usKJVRCL2hcPVSc9s4bTZmMx1os1B/sB8frDfHjEHOvscK4aOeXVWrIZoXuU8jmtttmy85l2PU8QNJoeNRp9dWvMzAdfQxwgQ58qaRK9kgkc8R1N0LpWrBUVEZFco8UojoIY4FNSipBNVLoA2wLuNxFbhCk8+MMBF/59eeNlr5kVYXope8ZyzSaRzYYo2lARzFWSzsFuRUHEPC/LEeJuMiOs2Ufv4FHpRH/nTnYabQsYo2ucUpmW+RZR0cFThFBRtSTxVXL892Uq2EanTMkEooejpnjgCjAg4zD99UnjI+eQnJR4HlLJJHiCT6ycVQ2PNdq+0+OD48hJcFDhgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01ECjD4SWN4EXtfQhLa9zcXR",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo decadencial reclamar vício aparente produto durável 90 dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Qjm3sujqLKaeA7npHsSFQu",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-08-20",
+     "dias": 90,
+     "tipo": "vicio_aparente_duravel"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 152,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 152,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 388,
+   "output_tokens_details": {
+    "thinking_tokens": 178
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

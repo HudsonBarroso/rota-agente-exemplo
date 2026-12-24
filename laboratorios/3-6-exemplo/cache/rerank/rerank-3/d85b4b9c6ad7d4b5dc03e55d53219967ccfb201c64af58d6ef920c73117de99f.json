@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "revogação do consentimento do titular de dados eliminação de dados tratados com base no consentimento",
+ "ids": [
+  "lgpd-art-015-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-008-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-009-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-018-p02",
+  "lgpd-art-060-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-007-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-010-p01",
+  "lgpd-art-033-p02",
+  "lgpd-art-050-p02",
+  "cdc-art-069-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-019-p01",
+  "lgpd-art-057-p01",
+  "lgpd-art-005-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8584615588188171,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.81744384765625,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.7533161044120789,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6483729481697083,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.6168464422225952,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6118291020393372,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5380522608757019,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5087770819664001,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4877859354019165,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.48757874965667725,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4870334267616272,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.45620766282081604,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4152712821960449,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.41255784034729004,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.38814327120780945,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3772916793823242,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3687687814235687,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.34223073720932007,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.31405940651893616,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2503264248371124,
+   "index": 15
+  }
+ ],
+ "tokens": 5707,
+ "segundos": 20.932,
+ "quando": "2026-12-22T19:37:58Z"
+}

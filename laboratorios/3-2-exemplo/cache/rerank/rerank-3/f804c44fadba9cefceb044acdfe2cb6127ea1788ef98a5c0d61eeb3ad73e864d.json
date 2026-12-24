@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "responsabilidade do controlador por dano patrimonial, moral, individual ou coletivo decorrente de tratamento de dados pessoais",
+ "ids": [
+  "lgpd-art-042-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-022-p01",
+  "lgpd-art-050-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-006-p02",
+  "lgpd-art-010-p01",
+  "cdc-art-076-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-037-p01",
+  "cdc-art-091-p01",
+  "cdc-art-028-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9411106705665588,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7999473810195923,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6361633539199829,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6078686714172363,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5866859555244446,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5586026906967163,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5573319792747498,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5486051440238953,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.5139482617378235,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5091864466667175,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.475496381521225,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4693297743797302,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.46102479100227356,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4185110926628113,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4176691770553589,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4117293655872345,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4108758866786957,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.40475785732269287,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3961344063282013,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.33306023478507996,
+   "index": 12
+  }
+ ],
+ "tokens": 4678,
+ "segundos": 20.9,
+ "quando": "2026-12-12T22:59:54Z"
+}

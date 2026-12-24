@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T18:22:08Z",
+ "segundos": 1.916,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHEFfocUg4URZQJYZiKx",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS1wcKEAgkGAI4AUIIdGhpbmtpbmcSDCFb5mAW5l3MIMB3LBoMKOkXF270Z7zLmODkIjD8EVvnXTbMbcAZSZM0XwXyO15gmCFiExmsT+X7PHHPUdfZ7IhuhfqWvertiOM0l2Aq9AZn3t0Rqd5i2VSAPuflMAhLbqHEzopw8hNrngNyO9gcYTFCkhyeR718iQ7SN/4oNaTYV7jvdAT2FOqzGQ4CwobpkBbqxBeVMqZAn7L71XwORJOVHV/s9iZmbyaPG+5sqLGnoKh5ZSoG5Jnwj6BvVtsC7swWDy6JsvK4T7L5KoruX1gaEzoBuNdqkBaqYJ0gZ4CFIIE5zAnXP37HhT9MjA8kYGiktFCAxtU75us3Bl2JJfuI02QBT1AFq2Bvb9V7fqMM084WyS2U2VXGhcbttuZW6Vwf8OsX6HAqH7xX/8pL0T3suXoNJVcbLhrq3K7MXPSdi7iTPIrwRkwvet6x+BjYGpVxIjNAeOLpYw2POSQaC29dQz5Bw5va/lNMqtYX5owFMFXFcw8n6f96Rn9rOKAMOacwnUMkFXJkVyqgvPl4CJSSDmu2QZ1MUYhDvoLY8Ev3gfulRNxFq34iPLldDM6Xn1ppo8V+JMAognwbOipgYyIJiWQykwxlYin1EyTmlvsp6NM4NunLoQ0TeayGZqpGt7GuJaX/ZIpf/Xmx4E+Wqyh613Q+fcuLHQQj2WN94b5JawAq3DMYFx5KtDCQKJTkmjvWJ9zuMK/zGsDPoKQpx6KSoJeKfnTCliqLIkb1MgQU2QzoFecyIhBbvucZPsa7ie/lhaMNb7tWy3VLANG5/GPv5JlOuSg5ReKUQXbrk1f/hK2s7fDeyBp/BjlPh4cStKBBPyuNR12PO09N91NdvogxQlx+/7+TlzAg8sArrUZxurxaPTQ0+rMBUSE9k0o2OB72IRtIxBXwxXvbBhiUKR6mylKB1pMs8ZT1MLClvo+slTlKpJspWfNOIzNmbthqcuWskJWw800AQG/zMv8dcUDZHPeFS2SvAt1X2DQoYiLYP72nu8IBaU6LmOxkVc7zrU6EMsPoPbLuiM6Krnsm/vUHrc+eq9Oi6P7B7VZY0ALf5P9VAQmUPpMaf7xV9osYHCV+p9o6CWe2E3Cqa3nv64Qww37Ds4OfiZWj38UVtqsx3ukv3QKm5PVmm2dP9jCwZ7CsJMXwXKFh3bMuPVdVF4i9hqKo1YjLQNuubKc3dSkS2yi3KC4m+F78A4mjRc7gqD1rLp1HXvoVvuWlOZQi8MPP4299zjo7UNQWxMsDjqKRCH4OJvYmcTYe7J8VbYH10IHbLhgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01QAaRT6hPczqRbxtGW1EQ3W",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação à autoridade nacional e ao titular de incidente de segurança com dados pessoais",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01ABE6nE9G8W7bs5U8Eb9snq",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "sanções administrativas aplicáveis pela autoridade nacional a agentes de tratamento",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 168,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 168,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 321,
+   "output_tokens_details": {
+    "thinking_tokens": 114
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

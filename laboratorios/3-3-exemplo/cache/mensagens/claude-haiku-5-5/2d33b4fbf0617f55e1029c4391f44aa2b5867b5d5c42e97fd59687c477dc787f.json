@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-13T17:56:22Z",
+ "segundos": 2.169,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzA1VTr6CMxXRxVZp4df",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "Se a entrega tivesse sido em 2026-12-01, o prazo de 7 dias terminaria em 2026-12-08 e já estaria vencido há 4 dias, em relação a hoje (2026-12-12) [cdc-art-049-p01]. Nesse caso, o cliente não teria mais o direito de desistir com base no art. 49, que conta o prazo a partir do recebimento do produto na compra por telefone [cdc-art-049-p01]. A contagem foi feita em dias corridos, sem considerar feriados ou suspensões, e deve ser confirmada com o jurídico antes de responder ao cliente. Quando o prazo está aberto, o valor pago deve ser devolvido de imediato e monetariamente atualizado, conforme o parágrafo único do mesmo artigo [cdc-art-049-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 910,
+   "cache_read_input_tokens": 2973,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 910,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 284,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

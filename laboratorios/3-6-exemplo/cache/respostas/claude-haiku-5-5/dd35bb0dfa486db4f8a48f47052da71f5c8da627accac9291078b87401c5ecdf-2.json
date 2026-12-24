@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"lgpd-art-018-p02\",\"lgpd-art-018-p01\"],\"resposta\":\"O titular pode exigir a eliminação de dados tratados com o seu consentimento (art. 18, VI, LGPD) e a informação das entidades com as quais houve uso compartilhado (art. 18, VII). Quando a providência não puder ser adotada de imediato, o controlador deve responder indicando as razões de fato ou de direito ou comunicando que não é o agente de tratamento (art. 18, § 4º). Sobre o parceiro, o controlador deve informar de maneira imediata a eliminação aos agentes com os quais fez uso compartilhado, para que repitam o procedimento, salvo se a comunicação for comprovadamente impossível ou implicar esforço desproporcional (art. 18, § 6º). Sobre custos, o requerimento deve ser atendido sem custos para o titular, nos prazos e termos do regulamento (art. 18, § 5º). As fatias não trazem a exceção de conservação do art. 16 com detalhe suficiente para afirmar se a eliminação é obrigatória neste caso concreto, e não contêm o texto completo do art. 18, VI; por isso a resposta deve ser conferida na lei.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 5354,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 437,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 2.678,
+ "tentativas": 1,
+ "quando": "2026-12-22T19:20:41Z"
+}

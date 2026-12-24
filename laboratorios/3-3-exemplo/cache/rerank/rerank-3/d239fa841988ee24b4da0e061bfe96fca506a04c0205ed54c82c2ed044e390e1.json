@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "multa simples limite faturamento sanções administrativas",
+ "ids": [
+  "lgpd-art-053-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-052-p01",
+  "cdc-art-057-p01",
+  "cdc-art-056-p01",
+  "lgpd-art-052-p02",
+  "cdc-art-077-p01",
+  "lgpd-art-054-p01",
+  "lgpd-art-051-p01",
+  "cdc-art-041-p01",
+  "cdc-art-069-p01",
+  "cdc-art-063-p01",
+  "cdc-art-067-p01",
+  "lgpd-art-014-p02",
+  "cdc-art-059-p01",
+  "cdc-art-073-p01",
+  "lgpd-art-055c-p01",
+  "cdc-art-066-p01",
+  "cdc-art-079-p01",
+  "cdc-art-058-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8193573355674744,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5968530774116516,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5948110818862915,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5647233128547668,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5173847079277039,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4296529293060303,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.42557665705680847,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4181075990200043,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.413164347410202,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.35383492708206177,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3462408781051636,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.34307411313056946,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3339511454105377,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.33085042238235474,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3216535449028015,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3168758451938629,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.31668615341186523,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.31166595220565796,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.24589642882347107,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.24295580387115479,
+   "index": 13
+  }
+ ],
+ "tokens": 3689,
+ "segundos": 20.649,
+ "quando": "2026-12-13T18:08:49Z"
+}

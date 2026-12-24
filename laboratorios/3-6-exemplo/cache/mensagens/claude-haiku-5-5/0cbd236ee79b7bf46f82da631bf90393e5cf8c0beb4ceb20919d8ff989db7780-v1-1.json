@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:24:43Z",
+ "segundos": 3.01,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHK2QpvsEUb69yXjX6nA",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSgAoKEAgkGAI4AUIIdGhpbmtpbmcSDI0dKYG6u7JkZfeR+BoMVHyMma3Zft8VipKaIjDoipmEMkX6xk7XsiT25vkvqocHsu2g4KbLx9FssAiUzRbHXO+DdzZbQ6YtjVL+0DUqnQmXaVOvytarNtrB/2iljJ8Xipun80rMOK90ziX+Yb8mOKG7+8tZk2P4rxS4LPxm17WAwewmfNnPvKwSaWLvE0HoR0LjqcmatwjZsE0KooaiDAyv7U6W+XiZxEgsZK1YmfaC1dcQ5XuqUQ0/eiXrkUBZ1SGQSaeZyimgaDua/SbidUiHg4Ft3G3hMGMxV1zU+kpZ+5IsDL6oGfWoILHRrtlLXdWASUUnk7R7uX6St8QDS0uJZnF6aQPCDx74ahsvXmo7+T67byb4B8wwgrJ+/5K25rJ2F/vv+oGJbhAf2AYNA2DgjqlT5Yu1mCxdifUNfMuDAiBZ5REy2wE5R4Te0DoYZikkR456Pe/wB91TmfUzXGOtvWF5UGJrzRQlEJ8AELVn9z3aVQZqheep8lcvUM6QwIITpRRR8kMuipLXpFnzAmNr++fiZIwORa/69dxxIl79T7URIS7wr7FvjHRfRbnT8lBRLaX4d/IMgGYUMaBhqT8HK6YCTcLJUeo/f+yfOcx761gKUcCANYvfG8yGNDWnfEBdY+adFZ5nYCN4oR5VB+uIFCnU9Ys3k1K7YzDIV04pny/Siwmzv+hhijid6cGltvpoWlvsfnSZl9f6UD2fihuB2MWLtpBlcMdzWF1eHCNE8y6OQx3e6oaLstexqX7Iq+J3dZ4+jrW7xJTCa6a1BxjqNAnXFot0NoQJI1dezHCkOjyxsyW56iPO9bJjcoBQpuB5We5C3JLKyhl7/qxgyO4dxBpVVtKFZ6ee5+d5aYlFA/KBwXgycmbCvcQMxFu7gxVwCxBl7RWHP4OIVDMiqUeGmh2t5BrWdmTOdfZT/CitVsbKDQ/ieWIK9vQfHfXF37htsRQ7ro42sjh5K3D9AVXYmMUc9WSJjswZ9hoG/Sk4uOK7FAkmnZWGNsu0zp+c0KRVYrjze9zs6b5pW0otOO3FL+exgjvYU478y0frI4ctu9M0IoVAl2MLs+1xpTQjp6THREtGm3kcTX9dQZzTLyML9WcV4+rcMknZByCc2w/Db6eE+l5E6o7vDVGEmlxElmwSt1BmSeOj0gEFn/m+rExzW3htnYgKbJWMONNs5pc3qphpVBav1isX2jJjDj+7mAl+KkFKIqK1a6zL6rM0huzkbYFpryrKjHK5NSWZECHTM5AMd6tt6xkLIeKf7X1QwbeWQF9tjaDGufGpFrXbBnCZ1XNuAdeyo0QshQv6oQrgfngQFofqfCKZKtsumTD4llyPa7GCZthuZX/TEv9E8kSpUcdicKO9+acbmPGklw8fIbjdXYKgisNE7VThMN7nWMmM08WE9Y50+bTfH0qBuSpAmtYGbhhAbRW+cizzSKrXfgycU13DoNgkRQW2aFSEF2irPUGfZmOGtrlH1zhw0BkeCJNpt6bZZbBfah2Y9SjuZWDxxi0aOYw2jCsIA2tTbt8EQsCzeo0P6nomQLSKbG+rbPtI1c1T+4IwSj0BEjUYejf6bom/6or6afDiw4S1b427zl15rofsrIJtMLJriep1a1jBRjsbPnSlJd68fGHkHwEkqjAqAD+VX3Ep43kS7u/3Ll9w4jruDJ2W+xgB"
+   },
+   {
+    "type": "text",
+    "text": "A empresa deve informar imediatamente o parceiro sobre a eliminação, para que ele repita o mesmo procedimento, salvo se essa comunicação for comprovadamente impossível ou implicar esforço desproporcional [lgpd-art-018-p02]. A eliminação é devida para dados tratados com o consentimento do titular, ressalvadas as hipóteses do art. 16, como conservação para cumprimento de obrigação legal ou regulatória [lgpd-art-018-p01] [lgpd-art-016-p01]. O pedido do titular deve ser feito por requerimento expresso dirigido ao agente de tratamento [lgpd-art-018-p02]. Quanto ao custo, o requerimento deve ser atendido sem custos para o titular, nos prazos e termos previstos em regulamento [lgpd-art-018-p02]. Se a empresa não puder adotar a providência de imediato, deve responder ao titular indicando as razões de fato ou de direito que impedem isso [lgpd-art-018-p02]. Não calculei nenhum prazo, pois a data do pedido não foi informada; para verificar o prazo de resposta de acesso, é preciso informar essa data."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5649,
+   "cache_read_input_tokens": 2388,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5649,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 599,
+   "output_tokens_details": {
+    "thinking_tokens": 191
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

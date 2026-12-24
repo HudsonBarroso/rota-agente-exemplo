@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "cobrança de valor não previsto no contrato vantagem excessiva",
+ "ids": [
+  "cdc-art-042-p01",
+  "cdc-art-051-p02",
+  "cdc-art-039-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-051-p01",
+  "cdc-art-053-p01",
+  "cdc-art-040-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-057-p01",
+  "cdc-art-039-p02",
+  "cdc-art-054f-p01",
+  "cdc-art-052-p01",
+  "cdc-art-041-p01",
+  "cdc-art-049-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-079-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-051-p03",
+  "cdc-art-018-p01",
+  "cdc-art-087-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6656829118728638,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6482886672019958,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5712062120437622,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5283441543579102,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4954347014427185,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.470191091299057,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.46795451641082764,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.46776115894317627,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.46198752522468567,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4505874812602997,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4504811763763428,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3956429958343506,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.38892224431037903,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.35435423254966736,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3531262278556824,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.35273483395576477,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3440764546394348,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3356776237487793,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.30293190479278564,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2879117727279663,
+   "index": 15
+  }
+ ],
+ "tokens": 4912,
+ "segundos": 20.976,
+ "quando": "2026-12-22T23:00:20Z"
+}

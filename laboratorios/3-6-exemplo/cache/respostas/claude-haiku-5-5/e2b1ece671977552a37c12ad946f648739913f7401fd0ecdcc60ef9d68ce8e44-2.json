@@ -1,0 +1,26 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "prompt": "responder.v1",
+ "max_tokens": 2048,
+ "stop_reason": "end_turn",
+ "texto": "{\"citacoes\":[\"cdc-art-049-p01\"],\"resposta\":\"O Art. 49 do CDC permite desistir do contrato em até 7 dias contados da assinatura ou do recebimento do produto, quando a contratação ocorre fora do estabelecimento comercial, especialmente por telefone ou a domicílio. Pelas datas informadas, o recebimento foi em 09/12/2026, e o prazo de 7 dias contados dessa data vai até 16/12/2026. Se o consumidor desistir, o parágrafo único determina a devolução imediata, monetariamente atualizada, dos valores pagos a qualquer título durante o prazo de reflexão, o que, pelo texto, inclui o frete pago. As fatias não tratam expressamente do frete, e não dizem se a compra pelo aplicativo se enquadra na hipótese 'fora do estabelecimento comercial' sem consulta adicional.\",\"encontrou\":true}",
+ "usage": {
+  "input_tokens": 4863,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 872,
+  "output_tokens_details": {
+   "thinking_tokens": 550
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "segundos": 4.902,
+ "tentativas": 1,
+ "quando": "2026-12-22T19:20:36Z"
+}

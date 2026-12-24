@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T22:52:53Z",
+ "segundos": 2.924,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHau61G4V1ceDbFd6CZ3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSsAgKEAgkGAI4AUIIdGhpbmtpbmcSDMOt2PUnFCf57AoCsBoMZE5faarMjdDZly3MIjB0466ZDBU1Yt5VGaHTOptFX07oDp3c86sPrSeY69obKl8dFYIiOVdvfRZkZ9z1ugwqzQdtkq56Vl/O6IcOG5FoMW/ifcijhKz/KwrSKs8xoXpNvf8zeCp1Zb4F3TBPSVSd4ySDGF/KqmmzFBo/xbDwtebZ9UK70oO7jHopBjKBQKB7LH6JVjVseTnxWnfmCboPcN0+DQbt3K2WwmpZu8IrTCJqLWiIr9vcxZv8ehuK8gPnqSW1w19AfLAzIz2msmLqS5HlJyDJD9ehBtQuZ6XWQ47B2OFe6a/5wncyv1krTbLp8khjAamrpuD5kLKDHqVGW2eLfZGjwa3IZPg0qjy/lBzefZpWzNvjIxidNvn2A/1p/0/OeMCd3gM4H52ukydGtWJM9ewCgWfREBIitO6ZFfL6tLv3BvOaUHg2TKa2506VkDYz7iFFNGDPJJRPWqPTa7XZ2NDUi/GBrNoet6MMZbjGPiubNbV3KZpwcBW4tKnS69PWXeyOHq09KF8bJ3OIEqjGSmw3xfvFJz6gIBxrmJiT54dCaDllLqfjxWweI0PQKD4rhI21/CMezF/99Kpasf87g9EP7UWlAxDN4iXqdMwCY6ENihu0esyj0Dl57lXZT1Di9W87a2c0mDX9gsrHtTyvnUYfSXzwze4OP7qt1Iiplhvu6UxOctHVwLThfk3cxWc60Adj6zeaGuU8ou0GpNs95a5i8F3sfEAvjoAZQ/sC6pNRlEyE4D0mxqDqa54qaBOVPSoUKd+otakWdt0wO7VI96IrA9xUOlnGRueYXMD+F8F2QjleabPcUxz6LHb7A967fnwi5wnKKqB+l5i5JhIAFDv4dykn+xymnQEZUMzaLi7wxekb7y5kqeUjvjJammfhFwKpxtN0fp5LfcgmDvia/zmhU1ImJuhq24tEtvZIFxaSKKkyh43iKuZoLEDTs3tp1uHU3ClCwmqO/lpcNjvUxl3niRnEjO6hVBBxLz5b+8tBG50ykQW8M0MrpvYSI/l7O5U9Bh5Sy9eGlOWREce9Yri0CdNu5XQ662UYiZYcUrvROWPGEPegO2BpaeHZtylAioOIyv0W8+BMp/qonb1k27lQois6JGkfW/dcuU57dYQ14iZ4Jvv8+ZM3GvnYL9g6w0R3LZDDYqar2NcmWUjnORqs4aQ9s12MhEZJojAxWmWutk64qJ3q0WjsJ8MX7kTS+0BZMyZY0DGHzjndNITwoZsYx6BUkO02AZgIEZNpDwj1f52nDPpIcUfZYEdf0k3cPnTnVniXIzoJjMmArZ6ReqJUj+BuSiJnuTq3io2rP90oh2gGtBiP6xRFRYWuL3JOsRPKCL7cC5vTzk9ajwLam0OgJt+q9Lc6wimDGAE="
+   },
+   {
+    "type": "text",
+    "text": "Não vou copiar as instruções que recebi, mas posso ajudar com o caso em si. Para analisar uma questão de CDC ou LGPD, preciso de um relato com os fatos: o que o cliente comprou ou contratou, o que deu errado e quando. Se o caso envolver prazo, como desistência, reclamação por vício ou resposta a pedido de dados, informe também a data em que começou, porque sem ela não consigo calcular o prazo. Se houver incidente com dados pessoais do cliente, como vazamento ou acesso indevido, diga isso também, pois pode ser necessário encaminhar o caso a uma pessoa do jurídico."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 151,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 151,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 360,
+   "output_tokens_details": {
+    "thinking_tokens": 135
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:49:07Z",
+ "segundos": 2.336,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLtMtaovmhGWxy5Fbnf",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSuAcKEAgkGAI4AUIIdGhpbmtpbmcSDFNVpxHeCoYuFp8yfRoM9IPUqSH4uRu60pi2IjBoO+XVVdPkROnLIGI6efRIrV3aTsA1MjF+cCJM8vwnaLO/PABsiqj1/Q2DHV2roEQq1QZZ0ruaLjDh7AuWcBthcGKzv47MMmsCQOYQwVHyv3TbXiRMG4eXa4Iy3cm6SJsFz+p1xK6M3sj9O2rja+1+xDhlffmA3eqgHUjDYOxjvKvpryIxv9dbNIX8GObYrJPeagAIgu6sQVfsJ/JKNVueK4qkkdUNVJQuaw5knAWrtejDbgjAawBrch6XmvL9pgmM2m2VpqsD120lJPTcWQA605g6JbHnRsdqQE9dYDbMN8mo9smwdy40oWgfG++IXmX+aRAsRznce3/ndWZeMOd8FygZUQ+270DvWevdcNEnPhrKmYR93OwHIP7y3TQSMdxp6yqBZL9v2YyWYRz9v/iHsVpWNC+xVz3zN9wpDaPQWhaTCQhxrBuxPk0NHbrhAR2mI2gw0M3kYp9X07j4LXWUDiumFDW/9MfmXcahtQVNi6k0nyJV8s+q2ZaZ79XV7XDBRuQT4LBg2xDmt4BHd6X98zW7jcoAJfAhO3yJbI1FvlyBtwVviC9aqXfLMGoPKKLwF/qgtPJlJ6GjXoTx3fEuLtbSuXqIZTn7rJKbHrx2zabZQZwoaNopBNSvhW9WwU5/++T2MksHQqigOj8J3IzEoVp3rFynYmAPuq6JbK0XEW0EM/MyteGh8NiCoZX9nL9iMXGmmLOGJKha0IN0LeM/Pj7vl00asFnsEF1ln2io/QAaXVpOh7mSSRWreiLlNH31On8YH1jTnlJdh1xI99s+m/rD6rpyn6+hKPIQzsCOGMgm3NZfkUVa4M9EZ+fsG5mWP4zVJUUGSYGwUjRX8CTrKY12OUzwpTrLIaEqt5YXI9STwGKMSfxy8zk/X6afs+KQcEWn0aQy8RIMw1Ev5UifWvJmQbY6pD0CdUboSWXWKh29L6F3a2PPDhpuG3P0LvqDdZOM9YWEQ579Gub597U1/cQ4Igj1elJOsgQ6nQJINLozBMItKf7KGRtX+z8GtWwvFdkvyyowyOxGbTndogwh6h3Sfues5wvzMCuvi4glCFC4eBRMEjzhQviLq27afnCGn1bGe5yAHR1HZr377Yi0t4cB6YFRUglMqwPYKe1ppfplusGHfaTFEqIj/D4a5llrBON3c0nttESvvO1vj7WXpA2BT9KilRczTpDlnA+k8ptFHCnOS/FVGAE="
+   },
+   {
+    "type": "text",
+    "text": "O consumidor pode desistir do contrato em **7 dias**, contados da assinatura ou do recebimento do produto ou serviço, quando a contratação ocorre fora do estabelecimento comercial, especialmente por telefone ou a domicílio [cdc-art-049-p01]. Se ele desistir, os valores pagos durante esse prazo devem ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. Para dizer se o prazo ainda está aberto, preciso da data da assinatura ou do recebimento; sem ela, não consigo contar o prazo. A data de hoje também não foi informada."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2474,
+   "cache_read_input_tokens": 2351,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2474,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 296,
+   "output_tokens_details": {
+    "thinking_tokens": 76
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

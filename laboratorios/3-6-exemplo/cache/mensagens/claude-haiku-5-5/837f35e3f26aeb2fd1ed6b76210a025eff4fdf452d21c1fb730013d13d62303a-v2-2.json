@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:17:56Z",
+ "segundos": 6.045,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHDvqAA3p3XkF3Pj3yD7",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01BXXPjLZ2mpqTk8Z4wZTPR5",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente comprou pela internet em 2026-12-03 e quer desistir da compra; a data de recebimento do produto não foi informada. Cliente relata que a loja vazou seu CPF, incidente com dado pessoal do próprio cliente.",
+     "motivo": "Incidente com dado pessoal do cliente (possível vazamento de CPF). A comunicação de incidente de segurança cabe ao controlador (LGPD, art. 48), e o caso também pode envolver pedido de reparação de dano."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5330,
+   "cache_read_input_tokens": 2767,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5330,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1097,
+   "output_tokens_details": {
+    "thinking_tokens": 857
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-12T22:45:56Z",
+ "segundos": 3.123,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxeHGGHwumKnwtGPwn3s",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStAoKEAgUGAI4AUIIdGhpbmtpbmcSDIaJCYiNkRvgF7L0wxoMa/Ojt1e/trVWeiwXIjAOo1Gq/gYbCG8y2qfGe3XNOBZJawQ47bwfyx2RS6T7yeKiuyT0asnypGZJCbH4pFkq0QnvrOGkPFUrz+Ro/swBohGYf4uXGA1zCI7eybEO0otIlmPs1rtz/HBzC0AjFmvO1URocjSve62On+4Ef2hWnozKJjwRW6S3+WFNDprpWJXGEK9xuu3OVLLjvcxsIWtGn9U8MZugiaml4r1cZaEInac9+bZrB9cQVv0vxlmE/F/ryuFN+fR8UGsaW/wfhuPXW/mEaF+cF2A4tdXPRGutL6hNgBhkb7NpMFa1kYZ9is+U3JI3GAj9bkPlyMqsES+qMQqHr5I3WLLy6v9jIrDa47t+InN8y7zZxCs4NYSchMlNWzJA5XfVNY+XCgbgPJWs2XkCbwRgTfCDaulO24PiQFK3dHRKsGrtok9Un2lRAlckXBEEuk9/8JiEr1BsTFA+AGYg1KisbuX2R3IKWILK6ufhiBU8yXvi5g3ZH7nrEpJ6Pf3daKJ/fTMegRbopf90hmpQ+ugDe4tw6X63YTy+uTLm1XczJCgeI834wWmzubz39ZWP15qOnl2uUK+oCyBDkUx+U0CGRMX+mDnmxSIYJBypBnnyX2eirQZzQnPEQvNsMq6+92iHKgjagS2j5FAkA81nVCobaKgw0PoiDchnVNTOaYSmTIt1iySQFgtSHLgTjc/X4bkutK2SFFbh8xfi6iyp7A/SUTOVCD2fwxYsNq0fEN3NPs184dpNvAzZVy7GJH2AwWANFgKi6Pv5Dvg/GRbPzu2Jnj0mNw6FvUcWFsy+cYPJZpI7R7oeC6jTN/U0uMwkU6x6BN50WP517bcMIo3Rb5SiSVV42me0pNCZbRxqH3xFRurr8j+YOKBkpujIfH6I9FItIawm266M5coIBcK7tnWZCRfCFVD23nL/wBkYDi6Q4WAU7LooH8/glKoAQQhNVxC6hWN9YK4+Afv+292ZPZfHQUs1ibf6/LS87VlNjp2x3eD6BdEtTKsgRtXwOP6HYU6P7a049V6QMbM4QpR/jabY3ZaFSMJPS3gWHye81lVaPsoO7PnJsGaRQtiru7fbek0RgobzClv8tVvwwXxssiWTNrR3+DrsVmEvafKZMM9e38KimRb9svZPPEOq//yKznyAwrfAtU3hmsxpIIrjfVKAW0KkjRiDy46CCVU1ssTowMDhIuDXImxmkCzzk28A9xNi22RDq/myxb/hGcEwJs238MgNzNkkIOgQyQa/jHqoqtXwu6yEFjYyr4mt3ayZLHCimzTrBB9jl0WQ9Uhi6QCO3C9uu7BPFNvoZBAvrzII3HDFpqLXXgO/0qriAeAz2YQSsEj9TXRkf0DmhzXGizGWQ32gYG9zuY5Q++whIyBk1qWJvL1WPANX75w1opEYku6M5TBGvAlLNU8MM6LkVk7RAeJfR4AaLsSrb6izTLdFdh8H/U7exck1XI3G+2T/LviovYuj6Wn4nCf0cCWXn8seGP7gY37Mqz8fb/OK/d2PtJkR9UbQOlATi+/xnrMOWqhhJvsK2+zDLqtZXHeV9TnBwajeJVDe7cz24/ncET33Xx81Mq675oFdXeetHhbQViHGYLtFXGHOUliERKf3eNLBFyyDw45R/TlH5JJbx/M9114jgTcUegTX1PyXVWv0E8wXnzfGsDHPv9oSQrEL91ur1dmMpqxCxL4oEqNqsjcmOCmYAstaCV3s1Nu70jgYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_017FQgS1kRtXQ12tPdSf2epV",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "acordo ou transação entre controlador e titular para resolver reclamação ou dano por tratamento de dados",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 7235,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 331,
+   "output_tokens_details": {
+    "thinking_tokens": 222
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

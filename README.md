@@ -12,6 +12,10 @@ Um agente que lê o relato de um cliente, busca nos artigos da LGPD e do Código
 - **Acima do teto do dia, 503**, sem chamar o modelo. Cada consulta reserva US$ 0,006 antes de começar, e uma resposta de que não se consegue ler o custo conta pelo pior caso.
 - **Escrita não acontece sozinha.** O agente propõe um pedido; quem tem chave de atendente aprova ou recusa.
 
+## Laboratórios das aulas
+
+A pasta `laboratorios/` traz os exemplos das aulas da Etapa 3, com as respostas gravadas. O que roda sem chave, o que custa dinheiro e os limites estão em `laboratorios/README.md`. O contêiner do serviço não leva essa pasta.
+
 ## Rodar na sua máquina
 
 Python 3.13.
@@ -112,6 +116,6 @@ Uma das 10 consultas voltou com 502 (`falha_externa`). Com menos de 20 medidas, 
 
 ## Licença e textos de lei
 
-Código sob a licença MIT (`LICENSE`). As fatias de lei vêm do texto compilado do Planalto; veja `ORIGEM-DOS-TEXTOS.md`.
+Código sob a licença MIT (`LICENSE`). As fatias de lei vêm do texto compilado do Planalto; veja `ORIGEM-DOS-TEXTOS.md`. A lista `stopwords.txt` deriva da lista do projeto Snowball, sob a licença BSD de três cláusulas, em `laboratorios/LICENCA-SNOWBALL.txt`.
 
 Segunda versão: commit usado para testar o deploy automático e a reversão.

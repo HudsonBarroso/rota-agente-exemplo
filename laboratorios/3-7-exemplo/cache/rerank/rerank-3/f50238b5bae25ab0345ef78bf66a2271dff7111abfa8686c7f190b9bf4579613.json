@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "venda casada cobrança de serviço não solicitado pelo consumidor",
+ "ids": [
+  "cdc-art-054c-p01",
+  "cdc-art-042-p01",
+  "cdc-art-039-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-042a-p01",
+  "cdc-art-039-p02",
+  "cdc-art-033-p01",
+  "cdc-art-051-p01",
+  "cdc-art-040-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-071-p01",
+  "cdc-art-107-p01",
+  "cdc-art-041-p01",
+  "cdc-art-002-p01",
+  "cdc-art-014-p01",
+  "cdc-art-052-p01",
+  "cdc-art-043-p01",
+  "cdc-art-051-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6710001230239868,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4762175977230072,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.46345603466033936,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.46204060316085815,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4546871483325958,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4539181590080261,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4295785427093506,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4242019057273865,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.423380970954895,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.41835907101631165,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.41458860039711,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.40452975034713745,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.39530277252197266,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.37524890899658203,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3680366575717926,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3669181764125824,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.35631024837493896,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.34821632504463196,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.34088829159736633,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3362516164779663,
+   "index": 8
+  }
+ ],
+ "tokens": 4770,
+ "segundos": 20.436,
+ "quando": "2026-12-22T23:15:00Z"
+}

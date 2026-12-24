@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-16T00:15:58Z",
+ "segundos": 2.653,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci4SaA4ajhWXts75hNNzh",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSmggKEAgkGAI4AUIIdGhpbmtpbmcSDFBfluFjoMZoDhROfxoMhvc+aLgkuEVFOwoUIjAcNtSMLyItTaP7mpi+JTVtBBhN+v+cmBPBkMfZNwKRsq+ebjS3JlkZ35Jo477YYKsqtwdoF3OZCdduNOULFvUEgcoH5fX1hOEc0bmSkL3pQOw6eVE4vh5u77BvYK2kp3uc4ArMPDzWyG527G9ThqIl65GJZ8m3AE+ATHrmleQ8Cv7L3K59t2Qa7BwLLjLGQQ0OjFU+1Vz8otaCmhawO5Z9YNSNjeS4cCvSzxyPEx0MHTLKJQJD/sRkTRBGfJSaE3v7e57UbxOcThEqGxm8FimGkx37OhpeXGEF1xOpBKkP5uZ9/OSk9bMAu/hyQ6H6Q4OKHejWla5b2uKPScrjWwNA0/Pf5z6Cl6XV5/xmMw2dZWY4xVvUThzAGthAOF0HOHpFbHHDp567giQNQM4P2cqcbHMWVno2cpgxhl/lkIrE92hBfQjhfmRniGA5BHuXJ4CeiuuqCHO/kOhKySUpteW2Ez80N1IOIdSiqXeZNGTsfJKhtD58mmWTAtqdL2VnmKDIL4dY6FkVysy2CUJ1GIUK6oWC3Tdd/YjoO2m3a6aDk3ig9qP+AzYG/2yTX9EUVJfI+XJG7mmdB1aQ+31s2ZBTnQ1Kfs6ug3EOvuqNUqPMIakyi82qiJGJobeJXHgddRaPuEKEcgKSu4nj86ZOY8LrL5+mAsF+bM4TWDxodtwaKnYOnO+DjJqRcDE56LyUa0hWE3ormphcLuSfBkquuJ02MoTUqfclpEm9O1ftuWyLLAHLfqkDocOr3FYu70zk+eM3MybFFcuwJNim0RqbMIoDv2YR6YYAzqniRSxVNvI9OzoDiemzPDe/nAkZq56nRPo2J1UIE7zEz9K9/jDxp+PVaAK9Q/ws70jp6KyKAa+b/xd561fIfH/rCBmf1rUvGewh8xI/XIAyGEl/CAAAiQ6tXxZVL8zhFiB2BTWhcHXPPa6B9oDsQ7amda5vTYuTSxgAi6k8l+leFR7xAsBoZZAx7Nv5fBsDRCgZVW3UkJwPmqAwO9G6VzSAxisK14ylg+WTCnOe/NOxHHTvo+6+jFEdaUHKBSB0wy5JSyGHJzb0nrdx8jX9NomAhQpJ2B3EexnS7NZZ0FDLzgWVp05Epi2v7jXrmdOZ5K8K7Oo9etWQaCPH67dt0yhknPZQ2SRuZjqrDTf8UDKhdrDaJR9/1q2IPl/DNqFnAsxSjVq363Wumw+nhRmJejPupHA4OJ+LDD4+3RSL7FgJsBv6xxGyqZf39YRhLL7vQRuNC1X+ZKl4J7fxssoUFRuD9vDzoEW14bikQxg1HcGAjHQl+WeDMtvlN+GS9ZrgeSrzfxhh3bituB2fKtaWeAqnV/cYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Sim, o cliente ainda pode reclamar. Como o amassado era visível na entrega, trata-se de vício aparente, e o prazo para reclamar de produto durável (caso da geladeira) é de noventa dias, contados da entrega efetiva [cdc-art-026-p01]. A contagem simplificada aponta 2026-12-30 como último dia, com 18 dias restantes em 2026-12-12 [cdc-art-026-p01]. Uma reclamação comprovadamente feita ao fornecedor antes dessa data impede a decadência até a resposta negativa, que deve ser transmitida de forma inequívoca [cdc-art-026-p01]. Para a orientação ao cliente, recomenda-se que a reclamação seja registrada por escrito antes de 30/12, e a equipe jurídica deve confirmar a contagem antes de responder, pois a ferramenta a apresenta como simplificada."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2815,
+   "cache_read_input_tokens": 2385,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2815,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 430,
+   "output_tokens_details": {
+    "thinking_tokens": 117
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

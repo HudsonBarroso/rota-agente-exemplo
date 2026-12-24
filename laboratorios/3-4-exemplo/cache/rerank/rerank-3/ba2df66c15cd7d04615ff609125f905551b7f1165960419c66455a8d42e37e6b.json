@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "acordo entre controlador e titular afasta ou substitui sanção da autoridade",
+ "ids": [
+  "lgpd-art-052-p03",
+  "lgpd-art-054-p01",
+  "lgpd-art-052-p02",
+  "lgpd-art-036-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-055e-p01",
+  "cdc-art-112-p01",
+  "lgpd-art-033-p01",
+  "cdc-art-113-p01",
+  "lgpd-art-035-p02",
+  "lgpd-art-055h-p01",
+  "lgpd-art-055f-p01",
+  "lgpd-art-051-p01",
+  "cdc-art-059-p01",
+  "lgpd-art-010-p01",
+  "lgpd-art-007-p01",
+  "lgpd-art-055i-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-039-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.677918016910553,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.45704180002212524,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.42473259568214417,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4114978611469269,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.40474772453308105,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4016489088535309,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3987812399864197,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.39528706669807434,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.37103143334388733,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3655964732170105,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.34384486079216003,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.33462825417518616,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.32097387313842773,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.31951653957366943,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.31363680958747864,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3041194975376129,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.274915874004364,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.2709408700466156,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2450292557477951,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.24333903193473816,
+   "index": 11
+  }
+ ],
+ "tokens": 4401,
+ "segundos": 21.049,
+ "quando": "2026-12-17T18:48:28Z"
+}

@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-13T17:54:00Z",
+ "segundos": 3.416,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chz9pvZ9faC9rWYrZCBcX",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "Se a compra tivesse sido feita na loja física, o direito de desistência de 7 dias do art. 49 não se aplicaria, porque ele vale só para contratações feitas fora do estabelecimento comercial, especialmente por telefone ou a domicílio [cdc-art-049-p01]. Nesse caso, o cliente não teria a desistência imotivada com devolução de valores pelo art. 49; a análise passaria para o vício do produto, com prazos de reclamação de 30 ou 90 dias contados da entrega efetiva, conforme o produto seja não durável ou durável [cdc-art-018-p01]. Se o produto apresentar vício, o fornecedor tem 30 dias para saná-lo, e, não sendo sanado, o cliente pode escolher substituição, restituição do valor ou abatimento do preço [cdc-art-018-p01]. Isso não cobre o vazamento de CPF, que segue o tratamento da LGPD descrito antes. Se o cliente quiser desistir sem vício, a resposta depende de política da loja ou de outra norma que não encontrei nas leis consultadas, então confirme com o jurídico antes de negar o pedido."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2313,
+   "cache_read_input_tokens": 8842,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2313,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 401,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

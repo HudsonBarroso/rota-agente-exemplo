@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-13T18:12:32Z",
+ "segundos": 2.685,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChzBEvELf38ZVJaW5JGQ2",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS5AcKEAgUGAI4AUIIdGhpbmtpbmcSDMeFBpKmHqP/bPWkOBoMHwQsSsD+m0KaBxpkIjApR19x5SlRGWW/wJeC7MKszMp+2zwfnxTx9gbiBfFP8qGmCjfuFK81SAeoiDNySDwqgQeA00UIL4pOUVzvIMBueQzejW6sftRvxMXFqY4YTxE3qIuHqtd5N/vPleHxIIRfTJ4HENks8PfCvOOQucCQqi2HKgpElxirI6tj8D2R0zyHDGTFzroQW0tCMSvMfHbemntBK+caM4kisuNswCR5xG+3+MmWvTp/TMMjYH34ItdKe/EVxddDWof2qNffLsA+gwweQOmd8o55hfwjoMi8HBfRJ2uh7VlNh152CNnsuOrYglSjoXPVYzSESEfc+/YbC7H4OdELgIfNASqQAINi0/QB9nQe/U4r0iE2V4btlseu4yo70I0/r6Dkjwq8Nn39CbmXqRWc3a7OUsl4n+exPWk2j5hj9os0gAW4pDBjb/PDC8qlx33yOuJEUf/abjl5eMYeC4XJyz5W/4YtNB8eHRr4v+jfXqM6+8wOQPwmkf6bEmDsx8Nb1BHm67pkeD2vwwQvajug3djlvaYqyf4a+DgeJJCM3ACcsnVwYQUnutmJUBRH5OIkmx9SByQzy1XAKp+eAuh2DCuTUgFe4s2esY5EF4m0PeWd56PPnzw7szuYod8L5FKQW29iTuoEhYmJLnrjBXnlq+ZmY6zuwKiNUnGgy+e62UNyeMoTVaKwp5lJeCqQZmQ7Xkkv6D4srcdhxwOY4v+7xk8EHyo3kSDfRlLIJsat2L9nW9cx6Qw4qrzuLodbPiUdTTz9zGihXaI8KWahGM4FgCkRnhXlvohTc6ZZlLobaLy09mDmU5FAWcuA3xn6FKrNTw/bVbp0R6YQZfoGNLnLQ0yz9WW0qKpD5576iSIdmzPBL7Yp3AuZqE5EaY4SGKhLLiWzfPo2u/Ry3r12F2NTwYccgw+tKholPbxKaaurr3z69QBGc1s8sE4m5ZbQCZqFDR99xXOc1YfqmPomuGuWtzViS0xLSXw/LFH216R3zjKC6kaFXZncCZfyUyTfU9oeTJpjdWLKv6MWxtdKsOe7kBo9641ymBSfCGx0C6yU4O6YBFDnaFTT3kJhdMBUpJL4IvGYJFmIYmvw1yWFq4LsSUSHayXcjRdMVEdq2M54rgjyvQlydAgW1HttoUzu9RsUG0/URxkqfkQC+IxSK+3M688jrRXGL4XqEI9D/+euN/S/Ds9OhJnTsizZQ9Y+MkZ50VZo3NsYMRfJ0cMs8G5hF2SqacsdPxQX1ZE6JNJCIc+k8duxounhYVDjcbMYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_018LMmewuKFs7Cwq6hJeCkQu",
+    "name": "ler_fatia",
+    "input": {
+     "id": "cdc-art-040-p01"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_012JHASRh4i7ygwYrimjWcBY",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-30",
+     "dias": 30,
+     "tipo": "outro"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 1039,
+   "cache_read_input_tokens": 2042,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1039,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 274,
+   "output_tokens_details": {
+    "thinking_tokens": 112
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

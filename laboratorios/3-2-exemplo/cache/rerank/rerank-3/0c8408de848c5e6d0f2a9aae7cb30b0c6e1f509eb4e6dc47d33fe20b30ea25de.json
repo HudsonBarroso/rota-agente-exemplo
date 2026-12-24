@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo para reclamar de vício aparente de produto durável e não durável",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-050-p01",
+  "cdc-art-012-p01",
+  "cdc-art-058-p01",
+  "cdc-art-024-p01",
+  "cdc-art-018-p02",
+  "cdc-art-049-p01",
+  "cdc-art-044-p01",
+  "cdc-art-100-p01",
+  "cdc-art-032-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-074-p01",
+  "cdc-art-023-p01",
+  "cdc-art-056-p01",
+  "cdc-art-064-p01",
+  "cdc-art-034-p01",
+  "cdc-art-070-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9210001230239868,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8137955665588379,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5276790857315063,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4365999102592468,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4330793619155884,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4203329384326935,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4068279564380646,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.38580501079559326,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3842006027698517,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.378985732793808,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3553018867969513,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.34448540210723877,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.341482937335968,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3385787904262543,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3208913505077362,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.31818687915802,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.31728702783584595,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.30990758538246155,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.29063403606414795,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2832282781600952,
+   "index": 13
+  }
+ ],
+ "tokens": 3445,
+ "segundos": 21.024,
+ "quando": "2026-12-12T22:31:10Z"
+}

@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-22T19:35:15Z",
+ "segundos": 1.735,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHKq5uCf1a7q59ZXrSFJ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSiwcKEAgkGAI4AUIIdGhpbmtpbmcSDJd5pn+PTqqctYWAYxoMYFAl18zy+LKW98b2IjAAsv68DdssYTfx/RuCv7/jK5z/jdz0nwU1/6uLhEXIJk9lcRoEB8jvZa4xtaRfa0sqqAYCsfqgHn+MNEOdjoe2AVoOmH9kalW4HdlcHhrWR+FTDw9UfKwveI0o3ZrnZRamJxtObG/NONGaddvEWMar/wGgACvZdcvH9HCdG2koTwPJld7rzFm9ol6PAf/lYuyHMyNZDJxligZ+BfTEacGVuriiYax4Ixs49XYwzupZ6kMY9IYZwwYrDeMHdxdWHMOoD/oloD1iqMwaEUzG3jz//SAGaQub27Fdli8QDuSfBqjEJZg44RraetiIplLJBMkdEy8eDMITB4+H3Q0X+bM9USSXFtUAlZCHI7MagxMBVupP3I3Qreo/iJKXkMDNyeax6iIMv1EpuERRvB36yWTf3BAu15HH5bNOg9RT9osa9sfBKIo5VxID3yf3NfEG9EOi7mqPzVpxrKUgEmEFvLIo+ND/H2E0tB52XK0rbm4wcv3CIYA3MRnSqaSmHJgbl/Qa9wUg1SZF5y4f4YGvLpJsH5nU40IKoCuYdkQREzv8P24lnhE9fQRX370RlkpEegGW6ovM6TIuqltkB+kx3umua66eSBTkR76l3PaWhUBTBJVmCa8waJuo3tVtzQMxdieOEDEb1gow3rfTZyt35FLtE4WPq7OqOLnNrwj6GmipMNCTow9jqcF0xWPqpJbnueojoKKbBXwd8uLt59xQvaanhr4Y4nmnUEPjS/Yf8IqnwLYzepIkb1prYgBikK2DK97corWmeb4+yuZqKuXt+d0pt2cz9CGg4J8q9eJlplINRS3a1ZHWehf7UqwKpZnG0iH9ntCietmbb9CzMoN9lQVxdHmF7g7yzH7ZkI4JbwUyghb/NbLGK6oO+4DfL1KiLF0KldxY5EfmP7ZgdKVH//m6CvkMT6xBb8zOZr8+WLcTOoFEN4BOCWKDEd3qWmgFqT9+JFmlTy8PS45sqwbJhyNVcuuwTNZshmT469hn5B0PRbHyVHjO8BgXyMAAdHhnQNYyPu05axGTfVygc3IKYzJG9n+8wCU9J6hJslK70H1x+rBEr9ZtpibAWATXfjiQRxnUwTTaHNmalVMgVqRj0Ee06NdGgd4zEHWf5ZWihBwgc3wPf8US0yQmo/mIGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01LoZAc3W9ZZx6bfcvS6NR44",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "cadastro de inadimplentes correção de informação inexata prazo de cinco anos",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01WmdR4jqAVPuJVypSvDdnBp",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "consumidor acesso às informações existentes em cadastros e dados pessoais, direito de exigir correção imediata",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 147,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 147,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 306,
+   "output_tokens_details": {
+    "thinking_tokens": 97
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

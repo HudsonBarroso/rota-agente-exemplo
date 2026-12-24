@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "sanções administrativas aplicáveis pela autoridade nacional a infrações à LGPD",
+ "ids": [
+  "lgpd-art-052-p01",
+  "lgpd-art-051-p01",
+  "lgpd-art-054-p01",
+  "lgpd-art-052-p02",
+  "lgpd-art-053-p01",
+  "cdc-art-056-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-031-p01",
+  "lgpd-art-030-p01",
+  "cdc-art-065-p01",
+  "lgpd-art-055k-p01",
+  "cdc-art-079-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-055c-p01",
+  "cdc-art-059-p01",
+  "lgpd-art-046-p01",
+  "cdc-art-073-p01",
+  "lgpd-art-035-p01",
+  "cdc-art-058-p01",
+  "lgpd-art-004-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9284225702285767,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8149116039276123,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.7886702418327332,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.7802732586860657,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.714387834072113,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.7109051942825317,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6887648105621338,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.6718246340751648,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.6480318903923035,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5936768054962158,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5622852444648743,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5358879566192627,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5320318341255188,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4701351225376129,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.42059358954429626,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.416648805141449,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4137466847896576,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.40967556834220886,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3849518895149231,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3582882583141327,
+   "index": 11
+  }
+ ],
+ "tokens": 4437,
+ "segundos": 21.1,
+ "quando": "2026-12-17T18:47:46Z"
+}

@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:15:48Z",
+ "segundos": 3.439,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHDmZ2JQ57Y7kR58pi3h",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Rd1uQfBpA4XpkEGntvokxF",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente recebeu e-mail de outra empresa citando dados da compra feita na nossa empresa, o que indica possível incidente envolvendo dados pessoais dele. O cliente diz que vai pedir indenização. Data de hoje não informada.",
+     "motivo": "Incidente com dado pessoal do próprio cliente, em que a LGPD art. 48 trata da comunicação pelo controlador, e pedido de reparação de dano (indenização), que exige análise jurídica."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5079,
+   "cache_read_input_tokens": 2750,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5079,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 602,
+   "output_tokens_details": {
+    "thinking_tokens": 370
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

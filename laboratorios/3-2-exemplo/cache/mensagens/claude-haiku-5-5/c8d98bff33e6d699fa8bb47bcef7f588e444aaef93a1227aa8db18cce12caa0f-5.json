@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-12T16:59:25Z",
+ "segundos": 2.687,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChxBrfXYsTi1XJRQxRzEJ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS5wcKEAgUGAI4AUIIdGhpbmtpbmcSDIVEZs2JjKA8EhZ7RhoMlxUIo31bmTj1zIKgIjA2HOZZTcC3KnblQo1JbqbRFLgnAUtQped7EuUBov5D3HP5QlxzE4eSi+NoVCRrK8AqhAc+t9d7cLi6iVyGI6GdB4ehC4Pjm285p0ymOQBnOki3yhk+93M+2LU6CIrfUqMn1FnUryJKn7Pm6YZ8O4qe4PZPcNrnXPXE8eR0ArF4C8I8yg94iAhZBcBnDk2Q6eMqAUB8gkWD6Jwoi3qCuZPeKDWUHIDwu/SngOwHKmb6sFUZNRA7RyuqSUeFSU3QYiLPi32sQ3MicE/HkoOm5sh1oVHuMpFnMBT+YLS/cy779k7b4IxBmDOLTBdP7cUCpQ+pDooE00TMqsOk89/tw2p5UDNJHIvjmwJ8T1tFV17kZxpvhDu5iTmafJQU7VOwNh7cAQfhKt4FJdr14a8zaqaY/7By7T1ETlmHaPniKODb11RaRkO0fbEl+wSqmtFrfF7nSrfyDXvSSG9SmeEtffI9LtvBw21GrFxWJsQfhMXyGo93P6CV1tFouWq2tG33n+Zlnx8/LXw0J8B5rxAPa7rfmf4QMn+tBcAFEI+yGuF0kF6cItBb7EUd83bnzJip6CQ2Gl9lbFvjLdoh6BUz7tx6e5R6LJi16xgfwYjz2OPq9PqXJGYD777XE/8qPX5S59P1zz1dOyi9C0Zh/GZnMrHx/1QeXnbkbZpFPoXGSl0PaV56xtG+yiErt80itK4hTk+ulj7Ldf5g1azcLU/PDo0uan8yJFbJ9nS7SC27w1H1PmxKVajNPzmWZRtZH4Ny6/fzXYzoF7+iwhM8jQrzu7fvHVwLstAem3fu9XsUYfcf4/bxJLSBrDL+3Xhd7RvdL1wtuZvU1rORc87BJ33al8TbZQ1dyvJCkiaKHBkmGBhvggEDNc1onyKZJNSlIvdLIWmAxwmx1oz5dqhlMYf1dUpqPzFkO/3uPQZ6ey+/ORAyAc0CNR02Z7NaaDDuNzwRcfxF10A1zYVjPaNfzVuP6wCdZcCUDb8DZouaejseFw/SrVjxwxzpJN8UlRKMuBvWcnkzifxC1ACFK7bcUA3+bS8IsQf+WizwYtudzYwHd1N4qdrYLbnYsTh+kj+5bzGa3LRAGP5JghkOryMge1pQgTVKigMuOu0mvN3V0pBncoupgoPouFYzM4pyTe6ElUJp2P+cuB+7UTardbmAaprLXD5gtJ2CSm+yBN15lhc+PfMqkhrMDqNJSl4cjhx6Viye8ZqO8shXIhLPk3DqQf6z2gqWf9LTiWcK+CdJvuAQtbfqA/XmOMdiKMsYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01HLBBmBRzabexdb72SRrAnu",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento prazo de sete dias contado da assinatura ou recebimento do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_018Cs3J1mRFmnsT1ZfJs1bfR",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "incidente de segurança vazamento de dados pessoais comunicação à ANPD e ao titular",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2046,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 359,
+   "output_tokens_details": {
+    "thinking_tokens": 140
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "cobrança de valor não previsto no contrato, venda casada, serviço não solicitado",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-042-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-051-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-053-p01",
+  "cdc-art-052-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-035-p01",
+  "cdc-art-039-p02",
+  "cdc-art-039-p01",
+  "cdc-art-049-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-051-p02",
+  "cdc-art-041-p01",
+  "cdc-art-065-p01",
+  "cdc-art-079-p01",
+  "cdc-art-018-p01",
+  "cdc-art-020-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.601894736289978,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5085806846618652,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4727391004562378,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4699469804763794,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.46976232528686523,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.44572457671165466,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.44449955224990845,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.43606191873550415,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4299299418926239,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4183391332626343,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.41322043538093567,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.40897703170776367,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3980141282081604,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3965260982513428,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.375690221786499,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.36295390129089355,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3621717095375061,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3336688280105591,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.25177034735679626,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2511114478111267,
+   "index": 17
+  }
+ ],
+ "tokens": 4782,
+ "segundos": 21.06,
+ "quando": "2026-12-22T23:07:36Z"
+}

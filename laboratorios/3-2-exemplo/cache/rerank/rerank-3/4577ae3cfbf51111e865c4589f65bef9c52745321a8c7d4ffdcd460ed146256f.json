@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Como é fixada a pena em dias-multa nos crimes contra as relações de consumo?",
+ "ids": [
+  "cdc-art-077-p01",
+  "cdc-art-061-p01",
+  "cdc-art-074-p01",
+  "cdc-art-066-p01",
+  "cdc-art-073-p01",
+  "cdc-art-072-p01",
+  "cdc-art-070-p01",
+  "cdc-art-071-p01",
+  "cdc-art-068-p01",
+  "cdc-art-080-p01",
+  "cdc-art-004-p01",
+  "cdc-art-057-p01",
+  "cdc-art-063-p01",
+  "cdc-art-069-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-039-p02",
+  "cdc-art-067-p01",
+  "cdc-art-056-p01",
+  "cdc-art-048-p01",
+  "lgpd-art-052-p03"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7367655038833618,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5961233973503113,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.500978410243988,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.49569880962371826,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.48489707708358765,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4786514639854431,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4534291625022888,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4532690644264221,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.44840535521507263,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.44763651490211487,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4459245204925537,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4439946711063385,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.43420618772506714,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4097138047218323,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.40377968549728394,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4007938802242279,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.38993826508522034,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3548111915588379,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.33724382519721985,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3323994576931,
+   "index": 18
+  }
+ ],
+ "tokens": 3064,
+ "segundos": 0.44,
+ "quando": "2026-12-11T15:30:26Z"
+}

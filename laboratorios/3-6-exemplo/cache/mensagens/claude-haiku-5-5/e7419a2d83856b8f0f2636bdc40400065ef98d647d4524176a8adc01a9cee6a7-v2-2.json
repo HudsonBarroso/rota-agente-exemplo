@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T18:27:44Z",
+ "segundos": 1.723,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHEgWgdrNo2a55d2oWQE",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSsQYKEAgkGAI4AUIIdGhpbmtpbmcSDKyNGsE6utMkK0/U4xoMjfAItixkt61mr/ErIjD+2qbRrXh5kujjaSdnIK4U4qyAIPkSBBf/zwXVV0nGEFMgDMC5XpqT1DlqM3nilSYqzgVnjF1FlF18mav78tO2e7OJrgXIkQvRAwzVxNZNW37xoj2JWxTbJIs6PenaJ3IvbO+qE1OF1eRvqNb6Dmu54m4dKmZ2HrsTB95hxwjqBkLFUtyoz5inFvJ8uYe24litPUhU4aVuQU7LhyoKd3t6BdGW1N2g55TQklbIaMMLNxaZqXj3IZYxRnkJWZNwjmN1m8bUdmw2Hdfi4moyoT9sksRLyrESYm1q9R0YmSIrgVKctWawIvvx03KHc4nSy8nes+So5iUuB4XAW3BcGmNHgU0Ye7uNTyvYW90qom34ldObb9tsUc51AYqTrCYV3tsDYrPog9V3l81wCyaRzFktmOZQgG7HEakxYIVAEa9oIpr5Bn4wsuHDryD4dM+EgPkOXx2AtUvfsaCU8drCkXsOlOrSuP5nX2qIYcJBgMtfEuZCgxBXlxkVeVSWVDnvRNZJq2hIcvfruKwEB+POhtFzU6Ivu+OoFgRYPT0SB70lwcmh8lLbytHjATV3RPDko5vjrZGwqwqvWPcjGiZ2YruiL9jjon+ctYQR7YAhMwDG5HqF6Jl5Mvwbz0LJx+jGD5t3lm35sF1m2FFtt2DbkEaoToqKYjILFTYgBOu+mVrI3E5F4iU9A4LDtcK3yo/uA2jI3dyI6PUkNH0ruhdTntIPeUJWM7Ozb9+AruxebzMH8snUgrj4v35nltPWIhQU7n68A0v7s2t4qAnYNbZo7sFeMTJjFBlxuhmJVjUD/NYN71kLxn/dWIWK2HQlwBrWNyBWjXO1TlD3Bm4rMlHVNkjdYVbIhlDYoOkahnSj6CG+hSpeHyz8TM+xSoGdcrQ4eGFuJ6geSPdrTieJ1b9f5+tRdCRKNksy/1mEZx3H8WrEU8mZmlGc2bz/rU+pN2VXPxOaIHT37QqG0UNaWPnt3yV1B9KjUiZ3AtzuSppQq68CG8K0H5ynoni/xSWaxkB7V+/DGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01MjjdZBAEdqa4Zt5JEN2Xt8",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "devolução de caução prazo para devolver valor pago",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 129,
+   "cache_read_input_tokens": 2602,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 129,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 145,
+   "output_tokens_details": {
+    "thinking_tokens": 54
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

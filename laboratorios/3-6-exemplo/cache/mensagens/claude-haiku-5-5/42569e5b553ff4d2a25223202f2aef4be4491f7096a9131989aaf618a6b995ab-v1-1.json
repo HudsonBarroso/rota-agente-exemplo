@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:45:05Z",
+ "segundos": 2.277,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHLaYDgdtpR1D4FRN2w2",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQShgoKEAgkGAI4AUIIdGhpbmtpbmcSDGYx9l+Vdsxnfw0/bhoMD7jRtqw9dZquK7e+IjBb3x1IEIGlIxNp3jLF5L7DvkdospB3zatbqFuGy+SyZhQk1Dfa8mB+CoAd6yf71tMqowlRuwiLs+BFlcqhvdFjDjwnnoZbFaCmRUvh0r/W0cRIhK4QI6VH3lZmmz+6q+22QbL4afz1We2L6M5IPV+xMkVO1VBtGBoo31yEXZRX/q7fei5lYmPykdZCDuU+Wrz6e/ByHd8Px9lUCDfHAPUgAYZWcmSHV7ZcR0ucrbfWQjJSyjvWZPPmnkwo4dCrYXNG3fm2QIHfEfNKLaZAmMBjGWkTL6JNGcz7y1mOO7bmnTP8Vn2UsuSINFjJiyERO7B6CZZR8Ti6rTYtjFBsB/JR8QhmYsFR4uYBoNOz1rXfoOPW4DJ3mH9ilMX0wzyXmN1nEp8dPl+LBCWmpXyyBB/cu9wH63fBRhXCqw9pQa7W0lgijbvVietOsY4tsSJaBEG3j7rxlnh93UOr+z2D1n8Eb57XUTH6qfQY9Lilj7nUKzzxJJu23LQHSTtrQizhUgpYKDVfuirHq3lGY1OtVw4FA2Q2lDNMBpYblOBrzqFvCr8Dhzgu8A3K2VSyQR5tYMZYeV46XEFBwelB/ZsnsF/k6tF2tQyv/5N8y87TAUFrBbeB1L7OcnGXbQXfHXqiHYiRzCqJNJoB1U1rWeGYiysXGnXMCA/NaobFY27hDWzmSQJ8rse46SukMqlFCvThay29ZIm/TGRSq5RcHCa8wdDEkvUnp91FiIPR+SZWlSyg/i7BuDFgk6BVu9eZz5SCUMAFfyx+h1l/9FSO97oFHEnbfpcetJuTxh8W1a5CNb9qUi+evpFCkxj40F8arge4as/UAMNz72xuqKkcG0m49ySD4WrqomWj7AfDb8z3y8Kff72qefMv5CVH1hx3ME1NPzW3ryjhLtH1wuVqVex5CSjQOgILeBSph63RjGKAsvGa3WPvao50+LV2j+6HtGY4ZHxTF34r0gZmD1XaYX7tS8eb0+kcjiRpzDYt5PUddRFPM9CWJogLERnwxvhdDSO/uMM92MVJrUEiQweSYu4TtDzOYfP3uybVIWRF50IEKo4UVqUcTjjvaaxUSwHOGU39XyMu8v2NUkXRWXqXfy1klb0LnMP+dyFBiXrcNk62kEg0g7kFtLSRj0fy6kZ2UAPb2XBHHjT/tg8HxdRhSf+PAqZBkyEdAmOoTiBJ34TrTsAsF92nTrRhhobyLooHHX65hOVw6vUja0KOc5rR+xRSkjmJurggQaYyIQ1nUyfWgzJTMij9xej9Ld5jZ0Ir0YNwXnSUewUXu+mF36K9b1cTWHANL8Wmz/XSeCuT+qLwitqF+fb3j/S0yg87g/bftLKTg0tn7NDlF2jEQnk7gLOrWs9wO9rOI+XOp3PI0pc6MB1XS0doUfqhcq56IyaE/wHdK40LjPUgaIaqy1IBLsxyh3Ayl/lHDh5WoJDzT+/2GMqh+wpBGAYrMnKWAOhl4LDqWl1/swqS8cLV1JupJAjlZq3/Zu1lDcR9LYUS91WOKGna3pXjlBdHhTKetu8vaBZSIycWmLazuvxZilouHtaaaasoIz448Zgo9UnPWsG1FpQ6VbiVOfqEEziFCPGzwCgDX0ebXuKIrL6kGoeSP+QiJTlm3rU1hfj8ykADoXcf5gbgwLELE5fGShgB"
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei nas leis consultadas (CDC e LGPD) nenhuma regra sobre imposto de importação ou sobre o limite de 50 dólares para compras internacionais. O CDC define o importador como fornecedor, mas isso não trata de tributação [cdc-art-003-p01]. Por isso, não é possível responder a essa pergunta com base nesses textos. A dúvida precisa ser levada a uma fonte tributária, fora do escopo desta ferramenta."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1496,
+   "cache_read_input_tokens": 2342,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1496,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 353,
+   "output_tokens_details": {
+    "thinking_tokens": 187
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "Meu nome está negativado com uma informação errada. O que eu posso exigir?",
+ "ids": [
+  "cdc-art-042a-p01",
+  "cdc-art-073-p01",
+  "cdc-art-020-p01",
+  "lgpd-art-031-p01",
+  "cdc-art-038-p01",
+  "cdc-art-043-p01",
+  "lgpd-art-033-p02",
+  "cdc-art-091-p01",
+  "lgpd-art-020-p01",
+  "cdc-art-033-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-041-p01",
+  "cdc-art-042-p01",
+  "cdc-art-035-p01",
+  "lgpd-art-021-p01",
+  "cdc-art-039-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-072-p01",
+  "lgpd-art-005-p01",
+  "cdc-art-018-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7995481491088867,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.7145681977272034,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.6056880354881287,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.591688334941864,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.5465314984321594,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5402977466583252,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.49635928869247437,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.48761269450187683,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4800131916999817,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4505012333393097,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4423243999481201,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4321216344833374,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4151822030544281,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4095814526081085,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3916109800338745,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3866395056247711,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.37879082560539246,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.37497207522392273,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3200550973415375,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.30166488885879517,
+   "index": 9
+  }
+ ],
+ "tokens": 3971,
+ "segundos": 0.395,
+ "quando": "2026-12-11T15:39:45Z"
+}

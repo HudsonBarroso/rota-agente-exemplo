@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de desistência compra fora do estabelecimento internet sete dias",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-018-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-026-p01",
+  "cdc-art-112-p01",
+  "cdc-art-035-p01",
+  "cdc-art-053-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-039-p02",
+  "cdc-art-039-p01",
+  "lgpd-art-061-p01",
+  "cdc-art-077-p01",
+  "cdc-art-056-p01",
+  "cdc-art-107-p01",
+  "cdc-art-051-p01",
+  "cdc-art-118-p01",
+  "cdc-art-072-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-045-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8779297471046448,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4561117887496948,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.42919474840164185,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4195449650287628,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3917994201183319,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.37545546889305115,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.36124223470687866,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.34650474786758423,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3358592391014099,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.33199989795684814,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.31797415018081665,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.30624517798423767,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.30184808373451233,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.29041361808776855,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.27194109559059143,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.26552465558052063,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.2522357702255249,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.24566325545310974,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.24501408636569977,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.24339404702186584,
+   "index": 12
+  }
+ ],
+ "tokens": 4526,
+ "segundos": 20.974,
+ "quando": "2026-12-17T18:42:10Z"
+}

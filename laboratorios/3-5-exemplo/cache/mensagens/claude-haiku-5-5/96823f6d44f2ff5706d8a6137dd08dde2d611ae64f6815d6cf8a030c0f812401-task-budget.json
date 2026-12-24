@@ -1,0 +1,57 @@
+{
+ "quando": "2026-12-22T16:27:58Z",
+ "segundos": 2.769,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiH5YgTyg3hksxEghaB84",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSrQYKEAgkGAI4AUIIdGhpbmtpbmcSDNSLnOw2731Ak6HZPRoMFOSR6AMfXcrCb36iIjCrqoYqpE86vDwjYTmD7EiaHx3I3TFOJg+xJrFs+bnH/bArZo6tNtv04pX+SQfsSFEqygXpTsbbyQF5FRoZUlF3Il6wVw5xhfXXXAs39ZkHgyP+SXvtVOZI3D1Q/yuwt2BFN7a3cjQ8iZzR+Dkj/s9Jzh9LhEUsFxRv4f3r81VIUAOmAGp1J4eg5g+NEXaRtYGyrksgR6KgQCcCkrD2ct4kf9QXtgQJM7irNb9GEZMFf3NzKvbnHkyDL479OwWsxppm9F6wCI28C1VXrDvGtTCeGY3tirXRqnkaPB6bIVEAG9AyUO5b98BZF9V18gCMRvm+Sjnfx0LzYBn/1NcN4EmhKbLG9OQy2vTyN4tvJThzk+6LdHBNRp+tVoLAppn07ItizQeHhfJNCo+To6fHzBkmItAVPe8eRfkreTQ60VWwxEc5twjLJeRIhmqxkhlby7xieupo11WjDkPIMMBPFv1cmWI9uUAkop3k5l5pZETXOTrWv1yiAifkNxO11jzDYuVFcil2FulgGOrwzuT/aNL8ieLIjCSNdTpFapihJHHnYO+AVR9nm3v+duCRTIgs6iguyRMJC9eRzbtJRplYyoeQoFNxAM5WbaH2vvHjlNvj2CVI2w7UK1gU8K2PtZvb3si6gFzddy9EHQpLr5CWp8Ux+bQGB3JYNx+FJN2xbdr/dVkGPLTa7RR4X+ZW0chqCxcjh0ArUhT6BmX59Y6s4d2OOwDT5qwU1xy4giYIZ5Js9LQfiycSlSnGA1Kytk0iZyGhaGCkc3GcpPzzK/J9f+qoxZz12XoGjlJmgzLxTbaVDp5mqltr6RnG2BiSSI8lJWrBR733UyfsP6wQxcUQGD2zJu2wKS4U/63zAgmOkfrEcUKcwWZnc5KC02Ttr0Vh2K8sN7SxNKVEVIXoP/qzj/3HMEcpWKCjIgzgMTUXIwVltHWilsN8r6hbfZkF/PZ10cOvyVqsxCqCj+CdJlZUmAl9EceFdt8m94/aZ7JzN/4Z3bjc6lsyzhp1Jpi4LzIYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Para a desistência, o prazo de 7 dias do CDC conta a partir da assinatura do contrato ou do ato de recebimento do produto, e não da data da compra, e como compra pela internet se enquadra na hipótese do art. 49 [cdc-art-049-p01]. Como não temos a data de recebimento, não é possível dizer se o prazo está aberto: é preciso perguntar quando o produto foi entregue e então usar essa data no contar_prazo. Se o cliente tiver pago algo durante o prazo de reflexão, o valor deve ser devolvido de imediato e monetariamente atualizado [cdc-art-049-p01]. Quanto ao CPF, a LGPD põe na mão do controlador a comunicação à autoridade nacional e ao titular quando o incidente possa acarretar risco ou dano relevante, com conteúdo mínimo definido em lei [lgpd-art-048-p01]. Por envolver incidente com dado do próprio cliente, o caso foi escalonado para uma pessoa do jurídico (protocolo ESC-d17cab79). Enquanto isso, o cliente pode procurar o encarregado pelo tratamento de dados, que recebe reclamações e comunicações dos titulares [lgpd-art-041-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 25,
+   "cache_creation_input_tokens": 549,
+   "cache_read_input_tokens": 5962,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 549,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "iterations": [
+    {
+     "input_tokens": 25,
+     "output_tokens": 459,
+     "cache_read_input_tokens": 5962,
+     "cache_creation_input_tokens": 549,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 549,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "type": "message"
+    }
+   ],
+   "output_tokens": 459,
+   "output_tokens_details": {
+    "thinking_tokens": 25
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

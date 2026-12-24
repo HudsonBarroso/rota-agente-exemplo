@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-22T19:39:32Z",
+ "segundos": 3.46,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHL9uTS9VhNxnzJAfsZC",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSkgsKEAgkGAI4AUIIdGhpbmtpbmcSDFNBYFnkuVgYE+9FUxoMR0QtiK1IFL/XWTgbIjBjgCkNmxlKUJywRBD5E6Lqkamw1YMLCGEGkb19B4o5LbpvRSn4e26Vs8LCNr07qYcqrwp9+mmi5qUVkkbghAYHsllAUOUdx8Mp1egA+OSEn6M1J9kUnTcAof+MxHM+dB9vCXb4+xuN4coTfCl9kzDhJc+y3XPCY8p67FjGXfrZAm03WNi5464rhT4xvyqlmaH5EOY9Nd73UetvtKS6D03Nc2j+PSoaid/H9LVXo+QAHQxeyQflaJJYRNLyeySxqdVplQ7eVgbdj6n2HGVLEm1ISdNBJpUCg3/RqxtJwsRdFEqJfZDGw1OePqQwEjqJe3WenWc/ihU26RhSx97GJNROluaGZ9Qhig0krYAiOpWNXWZtVW8NpmJA39Tb5ZE+ydwrQYWR9wweRxTQ7WqToNMFXqyfCZ/bj/zm1QT+fHbV/2N+A7mNSvQJgQocuMVLnOVZiMu7Pzrz99XIkGiB1XwAUmQ3j6yeYfRO+OjsxRmtR3VuhH1Uli+zZa7Nfj1JGAOSfnwy13qBYfJFiO0TT59Uh2cdpurNA2Voc7v0RAxa4zVC9T4DYEa0Iv6JeMBXfmHc7VeJmWdM4W3u+vmwoZTWBUGYA4roLHL3bLMDDBstiqUKSMRAULAOCebKUsUSaEOS/tS3/7K7OT08L4viP/3C5U1xE1sx2+tO8QfCDZQpk+qQGgO807p9hMsaj/Bm4m3KIz2yylCmSfl2XCr0l76/qApf1Cjytep/5fP9J+R5sLSa+Sr8ukt9+fHKoCDXGC+dIUCVyRDYYPRm+ARtR8xTBNJWPuJIF4ghO+mWpqJYc7u3v39AhN0sD7CX+NkczbTiezcJTlf9iChjW0f+IHQ+wI0DIbP2MDZ+Jkgk4TtELKazK9WOix3JRbllAG+frkLZfTmmk17o/AQPpJ1DoAWzDH65ohV3GBFi0/e7XML94WxwwuWSv4NPwdrTZCfr9FySgPCWVbyTPaZ1qxts+CAs6SdTaKS63f4W12Tc7G9SxNGbkZ5h4a8CDLEd5MuQ0R0Gf/x+rHcHCJjdU0AAmQQcjvccmj26BpD4P3vKw9kdauqGjC8fQoqeo6ZN6GfeCiItqyEcPdwSjm6Jh/WVYGrTe+B8htg/mxJGV+2WMymvpnfGKgmVUFHlAc53vVpFQu/xZK/mazo+asy1eHxRmQaysqWBtB6GOZE3fnf/mOb1kwcqGZXKmhDuUHAzSoeOPjVhg6+ls55rVKyPtH8xMQFRe8qZLdegfSSvzwMhPbFnTnktVKv5a4CM/C8y9EUWnqPlCBCge2RJ0uasr+0be8ynJDWzJ93CzaPShwLPdAo10+UXcr2iYaYI0Z5IhgkXpcGTbKmJzuZeYpWJMucpM0XsabkC8fj2AKja3WuqgPsRSDo/8DuPStIRt1KrPDm+8RuIgppYlEewDn8XeYex5D3KMtoqwYnMSrONzILAlww3rUhXQqpYanhbYDhf05rwre/mtXg+LWsHP8nlU9vP+rO/SumvFPULNugBTZ38ygtCASxfNy5C6hVNIUG9vhT+ZkhIslRTTerF4wj5jZz4YROlRgQifORSZFgVF8TI6dPWJ2tqXk+IA+T39p5mEEXt0RqxawbQyZkEU278i5eafvt1HQLOlVq2WLgzmNQF8loxaot3f2OZYWocg5BALERilJAYicUmGzL+Z/bpbGR7Mcv4j0/y2NDFFSjikTzn7CvgWaD7LKvJuS6+8UQaN4NNAFQAONYCiPZG5/JRB1DArOiDi1guZ6M6ME5qBe1nRUDbZ9pM9szuoGC4YpXrt44OBiK6lFu1XlnjLzICz+UtbqEk11o2oc7bxSw4ghfGnIMXmyVhGAE="
+   },
+   {
+    "type": "text",
+    "text": "Pelo art. 26, II, o direito de reclamar de vício aparente em produto durável caduca em noventa dias, contados da entrega efetiva [cdc-art-026-p01]. Uma TV é produto durável, e a contagem a partir de 2026-08-20 terminou em 2026-11-18, então o prazo está vencido há 24 dias na data de hoje (2026-12-12). A exceção está no § 2º, I: a reclamação comprovadamente feita ao fornecedor antes desse prazo suspende a decadência até a resposta negativa, que deve ser transmitida de forma inequívoca [cdc-art-026-p01]. Vale verificar se o cliente registrou reclamação formal até 2026-11-18 e, se houver, qual foi a resposta do fornecedor. Esta é uma contagem simplificada e não substitui a análise do jurídico."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2830,
+   "cache_read_input_tokens": 2373,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2830,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 528,
+   "output_tokens_details": {
+    "thinking_tokens": 231
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

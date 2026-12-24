@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-22T22:58:48Z",
+ "segundos": 2.091,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiHbMN4t39zTNSXCfkfoH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS5ggKEAgkGAI4AUIIdGhpbmtpbmcSDFRok5RSfpcDTpnRYhoMZnvwQkLZLOHG0kc6IjCp2X/NtH5ss2PZ3RUpZOOrEjOqn9sZaKZ59prVh+0Z8TuGrzH4Kw65x6/jDyoeCtkqgwiwcYr7b25J8JeUAoqdM2G4bgJyAMnehSx031leN5VWUQfvXwhlhbwA2cvmLPUHIHezLbGM6d/mVWZaa4Id8ZX6nFqmcnoKHmILcM6hDFRnTJYrUGPbFobf4G3Q5Cx8uAKH6Fvrya44lXc9FJs1yaX8gUE0Wz5CAKLlBtYHoerhyp+fbBXIZQMPSCpJCmWTANTLYhQq5PvNoR4h7Do9BBw7bOyn2oUdy7c7zJ5cblw80nu2TpHplEgibLZPTHj3VICmzYftIkIgbv421SM4hv/I5hK6Nfg0U0oHjpb0FqCTykxZKLVmJAa5VqziWMw85ufh5kPbwoNbpjLtigeQxU7zz4muukeKhTvg+Ec6LxjI1ir8ZaQSMAyVcHG6IqMpjTUe86XN4GtT8wKpG10VL9kTkQhv87/7L4ityDxXTD2gzTw3nEP/aDf7Kk0YMZxn4ORW36AabsUncrfBKId3+Tq1v1o7vniU/24IlJ4pgSpNqy7LYYSv3XhPYfugwIWv4RDuXRH6miLVTKIwrbNGLWmJs7suHx4hNDZ4vpsu1S2yVUw+cz8sx8EFzfqJ+XBevDqUWk8GbGTh8P+aB+ZBtQDuVQRQzWLqnKP9J65wTU/vW0t9VgW0UUneOuaZWrbMCPzZskQa5rTYF5NxlgPLZ4tR1LRUB+Jku5UdEHEoRtGbztNNcZV3LLy5Akja/hMcbF5/Erz03geIOrUJNq7L56lcgKasZHB/Dyq1XkR1FpNc2SkvDx+TkBAuvwFhQM4POPd/eIFDk3Wm5jkK1YIaIgIR+sQybH0QoQkZPnL6giq/56i5Tlhzx4glOfz7l5JuEmEzynQEsWbqKmDbh+kECEMfKUvS2XdZijqnhp1mYQ3fywcKEsYpuKvBvCLZ7wlnDsjuU5UkiTQ+Lwe1ibFgtfS6yN90mIEZIAsJoLraMYeQNWgXx8eDFh/dz3qjpV0CSUlNFBD6Ul3oZeAVpbaOiA5stwc7OK9RQqiss4rxwCEhLAcRToiLalUuFYJkEj1mdrz66SBEwcPZ05JrTFaAxlzhEEv4pZPEwXT4uY+9I9kLBKNd9S2qEsqUYcfSJ58Gr25s8WKEHlqp7BUPnF/q6H4h80xqw1QrwmneQ9J/xka+M79TdBea+Wj5StyDgNoUsFSJzzhcfb1Xy5BebCjcMfoRJ1WIFkQWEFxrH0bU7eD/gSc2mtV8xmIp8ypaBoxCaiYkFz+MQm6z2I0yv/YPd6RZTE4CJdKRzZDnTk2B5zm+eAniNpIJ2rNy4M8OtJxteMYLIZvHcblFxKHU0ACqyTtVwgQKvwwS1X68Vghl1KmhCrnWxmjz3SXoO2jl7pa12wopaxc0vuQ5IgGFNokDk0UZp5bDGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DQ1qzgEXHT3Unk6eEPj1EY",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente comprou pela internet em 2026-12-03 e quer desistir da compra; afirma que a loja vazou o CPF dela (incidente com dado pessoal do próprio cliente). Data de recebimento do produto não informada.",
+     "motivo": "Relato de incidente de segurança com dado pessoal do titular (LGPD, art. 48), que exige avaliação do controlador sobre comunicação à ANPD e ao titular; também há pedido de desistência a conferir."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 541,
+   "cache_read_input_tokens": 7635,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 541,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 357,
+   "output_tokens_details": {
+    "thinking_tokens": 126
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

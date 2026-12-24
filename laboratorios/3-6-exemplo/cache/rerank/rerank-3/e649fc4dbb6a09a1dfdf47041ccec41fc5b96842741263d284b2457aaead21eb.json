@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "O cliente recebeu uma ligação de um golpista que sabia o que ele comprou aqui e o endereço dele. Ele quer que a empresa avise a ANPD. O que fazer?",
+ "ids": [
+  "cdc-art-033-p01",
+  "cdc-art-042a-p01",
+  "lgpd-art-061-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-055a-p01",
+  "cdc-art-106-p01",
+  "lgpd-art-048-p01",
+  "cdc-art-039-p01",
+  "lgpd-art-055g-p01",
+  "cdc-art-067-p01",
+  "lgpd-art-055j-p05",
+  "lgpd-art-055j-p01",
+  "cdc-art-010-p01",
+  "cdc-art-068-p01",
+  "cdc-art-073-p01",
+  "lgpd-art-055j-p04",
+  "cdc-art-106-p02",
+  "lgpd-art-055h-p01",
+  "cdc-art-094-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6035065054893494,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5690468549728394,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5612871646881104,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.47360482811927795,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.44651564955711365,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4424290657043457,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4220147728919983,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.39236322045326233,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.38742271065711975,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.37266987562179565,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.36874786019325256,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.36092913150787354,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.35975736379623413,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.35817399621009827,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.34571120142936707,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3408031463623047,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3342989683151245,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.31341347098350525,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.30470603704452515,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3011924922466278,
+   "index": 10
+  }
+ ],
+ "tokens": 4243,
+ "segundos": 20.969,
+ "quando": "2026-12-22T19:19:05Z"
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "cobrança de valor não previsto no contrato, serviço não solicitado, consumidor não é obrigado a pagar",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-042-p01",
+  "cdc-art-052-p01",
+  "cdc-art-051-p01",
+  "cdc-art-051-p02",
+  "cdc-art-054a-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-035-p01",
+  "cdc-art-054-p01",
+  "cdc-art-039-p02",
+  "cdc-art-039-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054g-p02",
+  "cdc-art-049-p01",
+  "cdc-art-041-p01",
+  "cdc-art-046-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-054b-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.6204559803009033,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6030610203742981,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5551924109458923,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.546021044254303,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5450039505958557,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5410865545272827,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5225741267204285,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4841919541358948,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4823339879512787,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.460849791765213,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4515077769756317,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4510343372821808,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4167851209640503,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.41615086793899536,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4053856432437897,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.39713597297668457,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3953854441642761,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.37290260195732117,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.35954806208610535,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.35785380005836487,
+   "index": 14
+  }
+ ],
+ "tokens": 4944,
+ "segundos": 20.786,
+ "quando": "2026-12-22T22:48:14Z"
+}

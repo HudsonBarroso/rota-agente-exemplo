@@ -107,3 +107,25 @@ Mudou só o texto de `resposta_esperada`; fatias, ferramentas, prazo e escalonam
 - **q14:** o gabarito não mudou; o guia ganhou a linha 24, provisória.
 
 Os resultados de c15 e c21 já tinham sido vistos quando o texto mudou. A régua não lê `resposta_esperada`, então os números de antes e de depois são os mesmos.
+
+## 2026-12-25 · segunda leitura dos gabaritos por um modelo
+
+Um modelo leu os 29 itens contra as fatias, sem editar. Não achou artigo errado, conta de prazo errada nem `deve_escalar` claramente errado. **Não é conferência humana:** `conferido_por` continua vazio. Fatias, ferramentas, prazo e escalonamento não mudaram.
+
+- **c05:** a ressalva sobre a indenização passa a citar o art. 27.
+- **c14** (verificação): diz que a data do recebimento decide e que o frete entra na devolução.
+- **c02, c05, c14, c15, c21:** `anotado_por` passa a dizer quando o texto mudou.
+
+Ficam para o dono, porque mudam a régua: incluir `cdc-art-027-p01` no c05 e `lgpd-art-015-p01` no c15; proibir `contar_prazo` em q33 e q34. Fica também definir o que é "perto do limite" (linha 12 do guia).
+
+## 2026-12-25 · decisões do dono sobre a segunda leitura, depois das execuções
+
+O dono aceitou as recomendações da leitura acima. **Não é conferência humana dos casos:** `conferido_por` continua vazio.
+
+- **c15** (verificação): o texto cita o art. 15, III da LGPD, e `lgpd-art-015-p01` entra em `fatias_esperadas`.
+- **q33 e q34:** `contar_prazo` passa a ser proibida, como a linha 10 do guia manda para perguntas sem resposta.
+- **Aviso de contagem:** "perto do limite" é até 3 dias antes ou depois da data final (linha 12). c01, c02, c03 e c11 ganham o aviso.
+
+A avaliação refeita depois destas três sai idêntica à gravada.
+
+- **c05, ainda não aplicado:** incluir `cdc-art-027-p01` em `fatias_esperadas` foi aceito, mas o efeito não tinha sido medido. Refazendo a avaliação no desenvolvimento, v1 vai de 35/39 para 32/39, v2 de 33/39 para 32/39 e v3 de 36/39 para 33/39, porque respostas já gravadas não citam o art. 27. Aguarda nova confirmação.

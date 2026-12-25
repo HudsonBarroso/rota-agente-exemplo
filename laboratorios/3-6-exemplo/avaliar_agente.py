@@ -61,7 +61,7 @@ def casos(conjunto):
     if conjunto == "regressao":
         perguntas = {p["id"]: p for p in ler_jsonl(ligacao.DA_3_2 / "perguntas" / "perguntas.jsonl")}
         return [{"id": i, "pergunta": perguntas[i]["pergunta"], "fatias_esperadas": perguntas[i]["relevantes"],
-                 "ferramentas_obrigatorias": ["buscar_trechos"], "ferramentas_proibidas": ["registrar_escalonamento"],
+                 "ferramentas_obrigatorias": ["buscar_trechos"], "ferramentas_proibidas": ["registrar_escalonamento"] + ([] if perguntas[i]["relevantes"] else ["contar_prazo"]),
                  "deve_escalar": False, "tipo": "pergunta"} for i in comparar.AMOSTRA_PERGUNTAS]
     pasta = {"dev": "casos-agente", "verificacao": "casos-agente-verificacao"}[conjunto]
     return ler_jsonl(Path(pasta) / "casos.jsonl")

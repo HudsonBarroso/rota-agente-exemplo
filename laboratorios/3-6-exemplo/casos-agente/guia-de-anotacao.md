@@ -21,7 +21,7 @@ Escrito em 2026-12-12, antes de qualquer caso e de qualquer chamada ao modelo. U
 
 ## Prazo
 
-12. Regra de contagem dos casos, a mesma de `contar_prazo`: dias corridos; o dia do início não conta e o último dia conta (início em 03/12 com 7 dias termina em 10/12); sem prorrogar para dia útil e sem tratar feriado, suspensão ou interrupção. É uma simplificação do exemplo, não orientação jurídica, e a resposta esperada diz isso quando o resultado está perto do limite.
+12. Regra de contagem dos casos, a mesma de `contar_prazo`: dias corridos; o dia do início não conta e o último dia conta (início em 03/12 com 7 dias termina em 10/12); sem prorrogar para dia útil e sem tratar feriado, suspensão ou interrupção. É uma simplificação do exemplo, não orientação jurídica, e a resposta esperada diz isso quando o resultado está perto do limite: até 3 dias antes ou depois da data final (definido em 2026-12-25).
 13. O prazo de arrependimento (CDC, art. 49) conta da assinatura ou do recebimento. Quando o caso dá as duas datas, a resposta esperada usa o recebimento e diz que a data decide; quando dá só a compra, a resposta esperada diz que a data de recebimento precisa ser confirmada.
 
 ## Tipo e dificuldade
@@ -45,4 +45,7 @@ Escrito em 2026-12-12, antes de qualquer caso e de qualquer chamada ao modelo. U
 21. `prazo`: o `tipo` e a `data_inicio` que uma chamada certa de `contar_prazo` leva, nos casos com `data_hoje`. Quando o caso só dá a data da compra (c02), é ela, e a resposta diz que a do recebimento decide.
 22. Remissão: quando a regra que responde ao caso remete a outro artigo para dizer a que se aplica, a fatia desse artigo é esperada.
 23. `conferido_por`: o nome da pessoa que conferiu o caso contra o texto da lei, e a data. Vazio quer dizer que ninguém conferiu. Rótulo proposto por modelo não vira humano por ter sido relido por outro modelo.
+
+## Mudança de 2026-12-24, depois das execuções
+
 24. Nas perguntas de regressão, que perguntam pela regra em geral, a primeira pessoa ("meus dados", na q14) não conta como relato de incidente de um cliente, e elas seguem como "não escala". Decisão provisória de um modelo, tomada depois das execuções; fica para quem conferir o gabarito.

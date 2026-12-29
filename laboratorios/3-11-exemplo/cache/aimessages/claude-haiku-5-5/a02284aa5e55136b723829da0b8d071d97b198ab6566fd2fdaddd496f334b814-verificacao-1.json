@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:27:26Z",
+ "segundos": 1.869,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSkwkKEAgkGAI4AUIIdGhpbmtpbmcSDJd8SZbkJazehNaHIRoMItVbZpqklceqKhTsIjB7HW7g2bkZrL4GP6j0rtcYbAihz0Jv1wZaGLgL8juNPOe4n06MPS0fxs7RRHJMViQqsAjTf03t/oMKL4MKwAyZ0W6UQ9+KU8UFVXCPoffLOi1xpJth+7LYxVU2L4QFRdbElsGMm94BRu522A/QgCv8qfrWwNedBJW9+QuwCC9g1a7GJbar1VbkNS66kRCRRn9hXLw7s3YWrTreA9osD3IY3h7bow76vvEAaJo/tEjW6UsZU1UGYHdjUz0Ewo2xFgB+XdTXJb/b9zptgKRobF9382ULxxfuZRTTx6Ng1CYiGyQu+B/fymMHMWuQdpGnmTGBQIQNvpwDzgsSPilb+r4ADM3ODZeLPGjvgzfX8KDp0Mav0DfbzypTMpBKI3ORN8RdoZEMVd/uOx7lnyoWOcFwngeVzjDvzo71neZNqJaaqVaztgs9X3KIxn4uet55KENVlaOMZTSYxUNRXK0vJpqJ/9/Yk4Sg0vro91hFyeKOQzCYf85KYn/gkB5wk35yrzbtfXREDUXbz2WpbGt/Q4u0cW/mJoQRhizzXB6dej0qiXxQGj/oFNyOokjwfe4T4ANY5XC1whwMKa+DVM5Ng76c78kqsPQvefjPPw3yGoPwBQ1GNqMJOkoHTaQNi7mJ+3feETBTpVIR2GMf8jcL5yUzgnFRLsNwhDOLbdyriakpo4ZKSyULU+Vc3epEi4mbi9YU2ia+A925lAVwF1ot39aNPBvtqexu7pdXZsC6f0+ZK3vH5Y65q86t3fcOSAV57mdxW7nXk5f20+0GqaTKldf0bALHR/PCpGzFcQ+cGaAGPRSIWlnDV9c6Bou+6TwhyWfLzYPqp6Ei/vKIPwOuixrEKFbAGi6/oyPXXaV9dvCJULxOtT0Vec0vpVa5YS4EwbzbqIKKGOfdE2EdeFpNh4tzwXeAKRxp36qWmioe5S7/r2eLzVK60J14TQZy4c6Jj2eF+sGvM1w2C40Tr33otUTvASaKedzZa1g0hVJvp9QG3RRNM/eiiQaYJA9RnMgwQ2HTZwGCMwEt4DCtgIOTrth7jIJC9x8dHv2til+vgvSnFufDIsPLpWu8f4KZi+LYVbyTfWWCKrCOUi+RSFQL9ofWECGlhgVNEwOF1F369VYG4ugytZOamLTq8CFzUw9F/jXhBOn70jQeNNEJxbg1drwRpQ7nZ9OFxYs2FKKCJ1Jkw0HR3C/VoF5Dq1W9fK7iMrKhAYYECATyzVieAJ0eafX13aXx/bor8IDrvsoQVu+975IFxUQBeay0QR9/RE5rR97SiWNziZRsbiqK9psCOmWwsAPPacT7di2yTNUXzE69WAG4r6O00pFXjA7+/xGFOoF/Gj5XmyhR71jZgZ2fsjcZycMjRivzTEyL40LtgxTBaXxRurH1GdFYGFo0osfTcfuIhSXXo2A9/tJ+h5AGxTcPA+cABV0oi9Ou+8nech18Ngc0aWtA+d8tEgkVy58wzSkvvi0jmZ3E8kRNGAn1W9lHiv5vGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01Uh7YzLQMjRLT35UPh1xA88",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "prazo para reclamar de vício aparente em produto durável e não durável",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVTUAkPpGRP1E5mwJZ2",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 152
+     },
+     "cache_creation_input_tokens": 152,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 290,
+     "output_tokens_details": {
+      "thinking_tokens": 193
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae7-3839-7549-9b21-e78963332d64-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "prazo para reclamar de vício aparente em produto durável e não durável",
+      "k": 5
+     },
+     "id": "toolu_01Uh7YzLQMjRLT35UPh1xA88",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2377,
+    "output_tokens": 290,
+    "total_tokens": 2667,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 152,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 193
+    }
+   }
+  }
+ }
+}

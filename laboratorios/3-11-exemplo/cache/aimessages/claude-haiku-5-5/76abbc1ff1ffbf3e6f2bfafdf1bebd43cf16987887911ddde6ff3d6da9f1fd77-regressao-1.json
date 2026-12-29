@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:43:43Z",
+ "segundos": 1.196,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSlQYKEAgkGAI4AUIIdGhpbmtpbmcSDLGJRFM//AXVuF5JshoMZbyQjysHoS254W2zIjDhBighrYKyfcsU989aDaJGBIAx+UbLMaoa/j9yC6IM6kceoKtoSDj+PqfXqj3Jd+kqsgV6JwXRLpJRZFUGXoMD/cY2OzzqZp2RXDnSGQHwNWx/y4vsi5wK9WW177NXpFxYU0va70/GE9FIoSyj79pWEzFbsEwotqqmx4hn2F9/g2+ImSwb/IOegeinhqtKIMtc8pX9xLd4A/sIPxq9TjF/ozIrz/n0x2xZ2+ajVUiOataZtruE4VdagsF+4CZOxQzYbq3dfuLRrKvlD7uTo/3XF9ybSQGAGK7mfupvcaHCjNhUNj+AOAAShTlGZ+vHfyMKqlgjuc6uqd2fsQ2x1EV91FGzuWWC1CCPzGVCh42I/Gwla/gQ7PRz15zheCHMkILKAa2oHbRKJJYSc3OtOqGUnoAHhdV1NHhu9m5ytc4HArhDscOr6MQ2KW/SfUb+uJhgugGzpyjn5vY1nUQvNcx9iYQGoloh9xkop4JyoqwMWYYwkmYZbdhlrT51RDAs9isEVtnHj39Djc5TQkIHbyRAsc5FVowSe949deo0SZ236ad0MwTiYZnX6XBoZPqp/D5nglLSMquf/0h7tK9bM55MX/iHuuI/HfV5Ox9zwIT2GzZHX2Xd6Ap/3rxUjC93Uqjomj/mmOaowsUPE1ImQfgzf4qjPTDwvHtD/LXVHbe1ED6Ytjv3MkPy4ioEkdjgpT5r333AziJmLVoD3H/uSR5toTBzRIfgheeGHzsugn38YduqurJf/2Rp4PlYif3u7cUeZbpzFbNh3nU7hI9x0kmajW6bqTxfQtCtx89hQpoBt4upWK0ivvbSLp1zRK+k+iFbc6XHLDbSGtfwWtPvQTXySznCWIVVQhBOPGvuuxqM124jQquQSQE+0VSd+PuP7urS5e3vJZHipTrc8GoAskKoP4a/fE3s8ebo+R95VUU85ntkk1lT4ekJk1cCE11vYg/yCLYC+dkcL1XND6BWZCSOK8Hn+SEYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01Fai92w7T3cJgJRDPpKebUP",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento comercial sete dias",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWhUfX1kYPfcpahJvUo",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 117
+     },
+     "cache_creation_input_tokens": 117,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 144,
+     "output_tokens_details": {
+      "thinking_tokens": 44
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf6-2030-75a8-9f53-4c4b6de75644-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento comercial sete dias",
+      "k": 5
+     },
+     "id": "toolu_01Fai92w7T3cJgJRDPpKebUP",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2342,
+    "output_tokens": 144,
+    "total_tokens": 2486,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 117,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 44
+    }
+   }
+  }
+ }
+}

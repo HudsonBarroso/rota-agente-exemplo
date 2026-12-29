@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "cadastro de consumidores inadimplentes prazo de cinco anos para negativação e direito de correção de dados incorretos",
+ "ids": [
+  "cdc-art-043-p01",
+  "cdc-art-073-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-104b-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-104a-p01",
+  "cdc-art-042-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-052-p01",
+  "cdc-art-027-p01",
+  "cdc-art-104c-p01",
+  "lgpd-art-055d-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-072-p01",
+  "cdc-art-054d-p01",
+  "cdc-art-064-p01",
+  "cdc-art-038-p01",
+  "cdc-art-044-p01",
+  "cdc-art-054a-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8465387225151062,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5517765283584595,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4794122576713562,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4764067828655243,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.44693225622177124,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4467043876647949,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.434992253780365,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3874647915363312,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.38669419288635254,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3729049563407898,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.37147513031959534,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3661441504955292,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3604578375816345,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3520950973033905,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.35052555799484253,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3409850299358368,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.33106380701065063,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2905817925930023,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.26001372933387756,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2494402527809143,
+   "index": 16
+  }
+ ],
+ "tokens": 5391,
+ "segundos": 20.456,
+ "quando": "2026-12-28T04:30:09Z"
+}

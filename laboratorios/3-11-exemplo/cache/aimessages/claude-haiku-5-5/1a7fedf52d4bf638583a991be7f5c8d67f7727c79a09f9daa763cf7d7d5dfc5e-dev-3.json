@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:17:41Z",
+ "segundos": 1.851,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS1QcKEAgkGAI4AUIIdGhpbmtpbmcSDGYMGjItz+2XySc9LhoMug0yXEurGWE1n3UcIjCEL5mUik/SA+PfBt832CgOT4VRN0LVjl+mYbfPaX7lDDu9f36Gwb2QBhKeI1ZIjKEq8gYgWG/kNuCb7Az3Xt68pBV0OQE57zyzt+1Q8W2DMHh3ddnaDBWCWa4yno1mOiE9DlbHtK8RPxmdUurCoYSC4wXSqGi5t86pzZ2KbBOak2DSpmeD7Kwic2BDzTQCdpaazAmdzVNg/efLk8X8mAyPX3RPZcIOSPc+HNtmXeabzV5szt161+mZBPWRGNeag2vghngaif6X5moj3pc98EZOjyDbokGWLSHJQppX+VFZ2SYH7dMwGO8V4e51QhOoYjWgD/c5ybLWBgsXdmUzdvf1jfEep1BJM53jn6SxlT/dXqCsblDzI8CdLRMtJRjr8dGADe1qcvQoJziNfoved8g205DMf6y1IdSDujkX4GMkbmYR8zE/uvEN/CJJpGdGzmNTggpp5bYiyp7HCDTogfC5VcKVGjMz48MY/+ERDJnTxrrUm2/p3L23jHG9zIfk2JlCxd+RrISNKw3gvKs2Au4jt/tmoDQISGEqlt6b22fgvcWxbF4jaHX/yYtiE6kTFwXqY2gqHOoXrXXtv+9JOw08v1e4f65WGCo3lHRoS/1UDoW6z30BvdqTQHn/CCj7i7hA4PjBD14Ms6r5oi8xY5Xqbo/6xc9KoLY2iQGAKVK7B2C3n9KLup2XaQbRvVTOH2PHht5oNyDE8tz3kP6OoBEZyyUQPHYeUNJPlj0RwjwVXQBAoatRuQeMRDOJDaMeMiBtsqkuz8x2q/B9m0+emLXI+3ffwIbxCuWwfi8Qkpp4QQVaUMXFvxGcTscJaMta3NuRhmbx0N4UN/eWL294yoMJe5Ts5xw6NkYLW949osPPTvR0O5TMfQyh0Ub3p716q+iwU57g60U1cxgvIAL3NcqC6KxFjm4kSIXLs5gwzx5n2H6lSJu9YYQr9++esactc2A94Igcxd3GS2KCMXqxjQXSXLjFoIBTbKuVGlkS6+o0sncbPknP2S5eznQ4RhBjb6Vmds/8pkNnIVnRZkQKv3HB9+FUZKJHFZVjITOhK5Ap9u6UHvLZxdD1MPXNi1pQsaNgNbZcbqJ7id14SGMQ6n5gE4ynuVwoZw9vbTHGPCoaTSi+ezQ8+hpPyRQeSAhgvS9AGNTzaECO4pA88x9Y4Jd9Uzk/RKqXb2m7tuuoi/+onpsqeyL3pjkwNYcHIXvazGWAiUJcDmkYBG5aavqFmBb1KDUhomAYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_011T1MT6LcNFBBFKDbeoikBy",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "comunicação à ANPD e ao titular de incidente de segurança com dados pessoais",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01WQWtoVx58FoyDRcxXTUiqw",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "sanções administrativas aplicáveis pela autoridade nacional a infrações à LGPD",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTUiHKSBxw2CXDGGpHQn",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2389,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 317,
+     "output_tokens_details": {
+      "thinking_tokens": 113
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bade-475a-73f4-b9dd-10748e45d7c1-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "comunicação à ANPD e ao titular de incidente de segurança com dados pessoais",
+      "k": 5
+     },
+     "id": "toolu_011T1MT6LcNFBBFKDbeoikBy",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "sanções administrativas aplicáveis pela autoridade nacional a infrações à LGPD",
+      "k": 5
+     },
+     "id": "toolu_01WQWtoVx58FoyDRcxXTUiqw",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2393,
+    "output_tokens": 317,
+    "total_tokens": 2710,
+    "input_token_details": {
+     "cache_read": 2389,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 113
+    }
+   }
+  }
+ }
+}

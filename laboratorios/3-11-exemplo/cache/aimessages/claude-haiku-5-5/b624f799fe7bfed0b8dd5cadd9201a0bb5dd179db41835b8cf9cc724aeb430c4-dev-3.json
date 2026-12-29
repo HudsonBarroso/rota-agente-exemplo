@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:12:32Z",
+ "segundos": 1.936,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS9QgKEAgkGAI4AUIIdGhpbmtpbmcSDAtJf0dBkrTEu1MB3BoMrbQYSCs+V1PZNJueIjDD4hFtuucNipUAcKQZOlQIuungK/gTAcb3l5blZG1y70NP8cULuKUCHH0xrSCkR6MqkggzuroWunavY95ITJrWnGq5oZTL2fEF66Jg/Wb2J4ys12ynyQKNNQkkDOcI6tSeSIoY4KJnTAPqNMLET93f7kINev7jLmeXuqNYZaOc+e0yPfW5KyHYac676/Ck1oLmwxdY626jNS3TIYpswv/6v7VrpM89rv4m0kY3+X91x4ty9+gGTNpetFxgfXYXwuWwG2kt6MzPoqUiTn9Jm3na4euoc6smZRsSUQeyK883AEQEAjZA8IL+P/SswvhhO8+T7I7rOHGL+6y9iUUvdSRSHMLl1d667BZHnhXJo5hoX7oio+wCU2JdTC0Ef1BpGk5q0m1xmMjPhuys+Onk6Cjrkoowq7cIpN1rcZ1NQpQJnOLm9o8IScZFKFkYEAhRi5YwhAmsMvadmR6XKkqM+R4TO8KbUAmQXpX5V4HS3U8rWxcdO2gqefR71Ehp33J/8EEo0IBPoo1fB/i5EFng1x39TbLCHT0of0zOk4p1ZltCkcKaCTFwDeNT8CCrS8NSeVx6fBsPGwCXoMtYuYN/9BNBcw4IpvZHMfkqEtvkiWV0rbPluYPlZV+sJ5kI6/hWa3LhuMIbs3gTAgGm7dhUhVaJgHSJU294VWNLlkweIuYM7sIdt7+EJfjpPlHKXU05WQBIdrPXTo1NNPHbPvLc9tAKLG3OU6uJzjcnJgNbM6lUFQLKmQDnp60EEkYiiB0sQqYG5Aixg0U5TkLdTBv/DnfCwIYdTfvbTD/TMYp7AwmVDs3DbW0VEoovDy9tKmMqOo1XOFJQLre3jeeu0rrp0zM+c6piU1ykB8jUSRBgfmWEwxmr5l0vDPFTI//asezHhhjIYhH1khKONKpLBcq52GIH5jdntA013fh6BAjn2HvImmS/GKui+CEP1yTdarl6XQ3Yu7Jr3rFD3+rK7G1A+OJpXcWgtaoCy5BZE48V74SBQaZgv6TIfrX4GUx0IDwuzKIMfu6F9dhW1Nhsf3lNiQ3LzYJZv0bw+L5Q1ivXf6/WJ4tX1BcHQozJ0Sk/eMMjxKcb50iQrJKwHTuH0LcRHsxYalz88uflCqsTLU6CK3TTgkDHQPrZdqxAl0VsKkEaQAgqBMwAvWCxJeIGFcSOykIWHcSlQMRVmXycd1/mDa8m4KVdy4T5vawmrEBRsNNDPnveC6L6kAv3lftv7oioQBGdUq/2Fc6QowY41ssA5INzsqrsuXFfdXmAvxrjKHGXLwFuuBRTcoDiozGWIpWw0lL2i/6V+iZiWcinE5OMSwPZiQfjApswO/98B3klDpJcGe6qMQZ+8gZw56OOWtT43dvnFJHnapsd3qKPqs5XBOuC1WcwqnKDHUayuXouH9EtnPqdBG2xFb1kwCfeu350Q29KjlPLDHHeOrZwL8Otz4KugV8DfnN/GAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01W8WzKdtjygNVNfR9Ar1Dyr",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direito de desistência compra fora do estabelecimento sete dias arrependimento",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTUKZVtJPpvs4XLNoe1w",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2394,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 279,
+     "output_tokens_details": {
+      "thinking_tokens": 179
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bad9-9389-7402-87d8-ddb6d8f1f2a9-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direito de desistência compra fora do estabelecimento sete dias arrependimento",
+      "k": 5
+     },
+     "id": "toolu_01W8WzKdtjygNVNfR9Ar1Dyr",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2398,
+    "output_tokens": 279,
+    "total_tokens": 2677,
+    "input_token_details": {
+     "cache_read": 2394,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 179
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "quando": "2026-12-28T03:46:51Z",
+ "segundos": 3.271,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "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",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01R4PgYQPuJtoYj5FtF6bSxa",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-11-01",
+      "dias": 30,
+      "tipo": "vicio_aparente_nao_duravel"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01YZVTDfRgex3YBBZYHnumjX",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-11-01",
+      "dias": 90,
+      "tipo": "vicio_aparente_duravel"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTSMrXdwif1Wcu2sRgFZ",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2817
+     },
+     "cache_creation_input_tokens": 2817,
+     "cache_read_input_tokens": 2384,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 564,
+     "output_tokens_details": {
+      "thinking_tokens": 335
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bac2-09b7-74e2-904b-c4e88c889d7b-0",
+   "tool_calls": [
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-11-01",
+      "dias": 30,
+      "tipo": "vicio_aparente_nao_duravel"
+     },
+     "id": "toolu_01R4PgYQPuJtoYj5FtF6bSxa",
+     "type": "tool_call"
+    },
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-11-01",
+      "dias": 90,
+      "tipo": "vicio_aparente_duravel"
+     },
+     "id": "toolu_01YZVTDfRgex3YBBZYHnumjX",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 5203,
+    "output_tokens": 564,
+    "total_tokens": 5767,
+    "input_token_details": {
+     "cache_read": 2384,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2817,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 335
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T03:52:29Z",
+ "segundos": 1.652,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSjAYKEAgkGAI4AUIIdGhpbmtpbmcSDG4bdNykT1snAdmmThoMhbjbZj0tMUYxa9ETIjDBP3SucBtIcpD8sibphAF3ixUfqfnwnW9zVOumFlF70ujFp+6SkVAWnKBbBmTWMo8qqQVne8gaHnqB2xCPcyDm09zmIUEJkMs+8rkZW7rOptiunpIXhjPICmJeLCRvvm1QVIHfetPVfMulUrVDnlOFgOjq1R07sbuUArznU/70nJVsBUWIlQ08KjT5ziO4jBDHPvMFcUyu44Lzcz3cP+TJ6NO/BF5UrDY5NgSNrbmSr2Eh14L40KZNTo5HTbsYGDPgju1ikX5MF8F4GtwLh+8HRvvjLpkaAqhJr1Bu92xnJEQTwqQYHdw3W/XXZSQ/ZJbYPbcGaYOtT4KcZkdIiBiZWvs439R/U7Lckk9XsbwToGAQwZIrMyuF0Y9xL7cf4/p6mr0yIf8qsjpR4Nxp7eDCruFsz7MHQApLo7KbxeOnei1t+GhSDqpNyQPb7r4SMcRLdbb/2bFd+C61q7afXLyutV2PmH5ajyxnZkmOhhcuUWKDOHMUB/z7j9WQI/b4JtVWZ0es7pjmZYzziPYMiRsG1G1oC0sFZuJTpQ0alySGXOoY6hwHfXhnEQmzBSUpo9g6c1Pb8gq95SrkrYhZWId95GVagh7vCvxmfixsCQFErMhdc3ChMxjhH2R0AXP8KEuUQ6slOg3FVkAmY7MuY5UnidLF5I9uU0VC9Bd+T1VsU7nhZIzgbmSxzy4Vd2gNgGI8/Q+zotOKhT7qrriLWWXGGxcqn8VMGrZdSatE3U9KdTJRQlnRYthgat2W7Te7vtVta+WYcevQ1hahr/RPp7rXXTYLJKiujEmTyQQZUksTzj75uv54cUBmYlm93luBnEV3d+k27ThDOEaaPdZErJ9gtyiluhj00iPMveVpnZ3gP1qRWDl9EhLCEVenVBkMlsHbShD/FZGeprVvnERA1HtdHv1SCIqbD087pkCSNENMcDfku8DA+iaM0sW0I/1CVibfVcJVpTNsPntdb/sYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01H6jdPJLLbLuNa9RMteDzXe",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "taxa de conveniência percentual máximo cobrança ingressos",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_014a88KWHE5H1WWM7A8bccyx",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "cobrança indevida de valor não contratado pelo consumidor",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTSns83tfK9kuL9Pbs5R",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2371,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 229,
+     "output_tokens_details": {
+      "thinking_tokens": 42
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bac7-3749-73f3-9516-0640ed16108c-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "taxa de conveniência percentual máximo cobrança ingressos",
+      "k": 5
+     },
+     "id": "toolu_01H6jdPJLLbLuNa9RMteDzXe",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "cobrança indevida de valor não contratado pelo consumidor",
+      "k": 5
+     },
+     "id": "toolu_014a88KWHE5H1WWM7A8bccyx",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2375,
+    "output_tokens": 229,
+    "total_tokens": 2604,
+    "input_token_details": {
+     "cache_read": 2371,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 42
+    }
+   }
+  }
+ }
+}

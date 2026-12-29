@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-28T04:20:28Z",
+ "segundos": 3.048,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTUvYQ8GLRz9C6fDSUgB",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSlgoKEAgkGAI4AUIIdGhpbmtpbmcSDADRnXSWB01oVtIfhxoMjdLp4Kdm/8+rUViaIjAGsS7UPOlaNsSiHk3SC+LFKPI6KRsryWW4XUIOZVv0re5weGy+XX+gBsRdUnvrIgUqswn3t1l9I3pZmJ8y74vvpHHUlPSTVc+/i/4nbjWXbRx90vallq4ldqcPhawv3fKqJZ7GRBYy98X+eLb4DY6VZmpXo1GBLGF+hDT4FcoMVTWHEc13KoX2auMdIe4U31mBYwo/uDMwO6q5hnKybbVgwnRYWQoLdxTghtWcWJ3n8/xb099pNYFpo8xLM1Lqz4SWyzdGsic/0993rFm7YQX/ZQCMxPW8EFgijQWm5SAXs5UmRScrABPytBWfk2gJDE1X/rmnomOqU2F3g+3WQaiYzg3UpXL8fcllhKl/PLVe2BKIt89IdYQjg4AGrIlXHcQWlGCzxXgqfE4qumqtIhrU9XUn9nqvVWCCjv5QDKGOEQCDTrK0sVqFw6m0o1da2tPOgAA/sfQr2EkQ9CCl/2MWfil7akKrHkOQcNPoDooAJ1ysTv24QQTJ92XxZzqGnQUWc5ubPDw75H+3r/syZ1epW7uV4lH91/t/SlcO91dIKjoXl4m7quiNeT3CrR1CTLwiUBO2iFkLVQtbiC0fkYGs8cT3p89AIyaFhk9Qdvquso/RFBCLmzSGyKtqMDI3lfAo62DNwYFiprlbpazW4+h7RqY5ixZsffY4nIQguXfEAdjEog3CvwslpZu6rDlOS3LVjJGXY0nLn6A+eyeRwsv5Jo6tTca6eyPRfokG9GHIztUtNLIUkezUh2Sq7ZFFF8SwsMgGy+c60pvRaog0JcGV0Tydupa0aAvgIfG2qD+DLmcrsaK+THocaQv6WHXB7Z9ALw6BHcaI3Ump/BfSi0CW/r3cCPLFgmYBuLdk5yZ95fs21R71G4xLrEI4CYqmCJMotiHDD18GLbGqjthLCYP7mT99cVD/oPQL304zZ3kvbsOIjzgihjPrOVImZag4RE0Tyc5FW+3b5bmTpEoVIvgiPCD14z2cIEAy77wKqyP1CeYI/NRpqT6JGVO0v/7gMQA0xyXhuI8uQoysXyigQpDqg9jpqf6BgQZzcmawIDWa/dCPuTDaJAbXG//k6ssbzlyqSUxmSFg4eKfUk5LNV/S69ujvm5iQ3I7zh+b+3kdIfsEwFFHqPTT7s0yuMEUKS5ph9DQZtOSyx8EMaQQKgIkWe4z0jtIBRlJsotlwlzhb84IfEBEAGsd+kWr/+ygv46g2jgt+zdNJNRq9gx3oOfbOGkWbjsjbCqzjsn8CHQUadWmJNBGi/x5ZvAarv0mI5mCd4FvU8zHRk/GJewvxas4vgsBlqN8Cl+eQDTYA5l4XWCBwL/m2GZ9nmtGpIOE+xebhZ/KAbDK6BYivSfr9ECy4yBoRUYP7AXyt6rUSgZM4Kwi6VmKduQKAtrUI9RihL5z+pDPkW2NYYpOA9jKs3QIiJpf0Kh8nYBl86K5fPx9DDPnRo9oNzoLDTaFKrBf4pj1Rl6JMlSwhpLmCnm+PA5nhD5R7c52c6BrqhG1LL/KpWCs+EunHaU/b7AeW8q+vLM3zhy++XiQNOjNXXmkhDr+yJNp7KuCT4qEoQD6/Kx9EiZgqVCxKVLi6LO7kl5luXUX7BXUpwYi1Gw/sMlzbcKzAgO/H2+ZofMlUbMQZA0rNSLsYEGZQYiT5a3f/FDuJP+Oq2MdgsZgYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei, nas leis consultadas (CDC e LGPD), nenhum percentual máximo para taxa de conveniência em venda de ingressos, então não é possível informar um teto em percentual com base nelas. O CDC veda ao fornecedor \"exigir do consumidor vantagem manifestamente excessiva\" [cdc-art-039-p01] e condicionar o fornecimento de um serviço ao de outro serviço, sem justa causa [cdc-art-039-p01]. Também são nulas as cláusulas que \"estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada\" [cdc-art-051-p01]. Assim, a análise do caso concreto depende de avaliar se a taxa é excessiva e se a cobrança foi imposta como condição da compra. Se a equipe precisar de um limite numérico, será preciso consultar outra norma, que está fora do escopo desta consulta."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4569,
+   "cache_read_input_tokens": 2371,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4569,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 534,
+   "output_tokens_details": {
+    "thinking_tokens": 203
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

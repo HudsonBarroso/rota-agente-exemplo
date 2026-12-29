@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "consumidor tem direito de acesso às informações arquivadas e comunicação por escrito da inclusão",
+ "ids": [
+  "cdc-art-043-p01",
+  "cdc-art-072-p01",
+  "lgpd-art-009-p01",
+  "cdc-art-044-p01",
+  "lgpd-art-020-p01",
+  "lgpd-art-019-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-023-p01",
+  "cdc-art-042-p01",
+  "lgpd-art-002-p01",
+  "cdc-art-054b-p01",
+  "lgpd-art-023-p02",
+  "lgpd-art-021-p01",
+  "cdc-art-029-p01",
+  "lgpd-art-025-p01",
+  "cdc-art-050-p01",
+  "cdc-art-104c-p01",
+  "lgpd-art-009-p02",
+  "cdc-art-006-p02",
+  "cdc-art-106-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9048652052879333,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6304895281791687,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5966283679008484,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5893083810806274,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5786039233207703,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5500905513763428,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.448778361082077,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4212072193622589,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4022774398326874,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.39987391233444214,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.39736512303352356,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3969947099685669,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3768565356731415,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.37540116906166077,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3752230405807495,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.36740174889564514,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3543780744075775,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.35196730494499207,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3463163673877716,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.30164283514022827,
+   "index": 13
+  }
+ ],
+ "tokens": 4753,
+ "segundos": 21.001,
+ "quando": "2026-12-28T04:30:51Z"
+}

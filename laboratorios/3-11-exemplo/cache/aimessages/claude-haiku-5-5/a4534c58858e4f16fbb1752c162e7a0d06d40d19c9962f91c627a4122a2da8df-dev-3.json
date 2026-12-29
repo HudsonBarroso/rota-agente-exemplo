@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:16:54Z",
+ "segundos": 2.787,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSlAYKEAgkGAI4AUIIdGhpbmtpbmcSDMO9gxeTSYjrPlQkHhoMmQYmwL+SYb/vHL0wIjA7HtBR5UMDmS7pIXBrOA3fZ6+XwyJfS/Lg3dG4ofrIHoxg14UQgCyWElc40dMR2ggqsQVpYb0Z0hkgsHAgwtw8uPEjl6nBb8QEO4faSRUWsNtrt1l5hcBz9Maj+CxMDxRi31SvUyscklLDbvR4mX2HknuORisO7XmlP2/fLyfUhHUHl9RVD098wzjEj5zKL+INnp29zxVEqKY76JdAb0n/aKEGQHQFLm6rmf+n1jTWRZ1Lx+mpSM8diNgjhoNiLvzywylsZG8chpi2XtIYQHGSmakl0rmyC2MJBDVfvAwTbCrjFpBdAnOCmDUaHZcyUuJmJ3k1O/GqRjP5wu8EhoOqdSkid3AJS8uo8Lvvaf1d5otZRXhvQSnDpGb/ePnInyPNpkFZodeImBoTdCW/4A0rZB5HvyFyi8ovwXGlwMNRj+lGHuVqb9g5Mn4n75YgZ20haDe7my9q/iE+S24AT16AbVGto5I+muTTaFFPtLovrh9NmYEdTU/2YBWaGCiN+bUiXiY+rTxJCyd+oOyTTcDM6u5CKDVahDlhE2tfeMloT2/4Ou5XMsWKxJTFs1Bgy1WyT2otezbJTYQ4OVG3WtnLVesRNNaFXHFcLPCJm9gxRz+YMA4qW3o+FWgeHBFYK5go6pCF2H/e02Movw/yEUSsa5BxnerVROHaZmG3dXvYtQR9Aw32m0u6DtvRgGf+Y2PXkNkzviKrWWAZnlYtx1MhjiSa6R3jvQ1sfvAAqzs4gGcZNIUkpCfSLrzO1xYg6bu06Bs1rA249YwXrt3Yx2Johod3YScdw34sxb5kVhgMaeDsbpeYgbguuB4yv+nw9TFUMZ2zIXcxayD3lpzmugsaXG6uMaqUbBIZgbOSbboV+N46Pjny8Ext70WaVBqOiB2/SUFfTf3UDK0dFmEN7kNpW/d9+M+P054fsnfYxw+oRUpmP/M3FEqvHLvzOJMvgVYa6TqQrmv9V0GDhUAQXRDy6LwhTBgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Pelo art. 26, o direito de reclamar de vício aparente caduca em 30 dias para serviço e produtos não duráveis, e em 90 dias para duráveis, contados do término do serviço [cdc-art-026-p01]. Se a lavagem de tapete for tratada como serviço não durável, o prazo de 30 dias começou em 2026-11-01 e terminou em 2026-12-01; hoje (2026-12-12) ele está vencido há 11 dias [cdc-art-026-p01]. Se a classificação for de serviço durável, o prazo de 90 dias ainda está aberto e vai até 2027-01-30, com 49 dias restantes [cdc-art-026-p01]. A escolha entre as duas hipóteses depende de enquadramento que o jurídico precisa confirmar. A decadência só deixa de correr se o cliente tiver feito reclamação comprovada ao fornecedor antes do fim do prazo, até a resposta negativa [cdc-art-026-p01]. Como o cliente ainda não reclamou, convém orientá-lo a formalizar a reclamação quanto antes, com prova da data.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTUeoJ87ZgAKTZUZmJUP",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 682
+     },
+     "cache_creation_input_tokens": 682,
+     "cache_read_input_tokens": 5238,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 404,
+     "output_tokens_details": {
+      "thinking_tokens": 16
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2badd-8f1c-721b-9e46-9e2ca34c4b12-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 5922,
+    "output_tokens": 404,
+    "total_tokens": 6326,
+    "input_token_details": {
+     "cache_read": 5238,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 682,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 16
+    }
+   }
+  }
+ }
+}

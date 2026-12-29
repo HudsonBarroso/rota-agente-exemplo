@@ -1,0 +1,115 @@
+{
+ "quando": "2026-12-28T04:24:53Z",
+ "segundos": 2.977,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSkQkKEAgkGAI4AUIIdGhpbmtpbmcSDGafTRrsHwMUSekeXhoMzW4yX+KTdQFvm5iiIjByC4ltW4B+8/8ffnSXXeVmSIedZ7csWhkIsyddrJFgrt1Ligz1eZtzGUQiqM76SM8qrgi4WTPGxV9y9zFFnVE82XExq3oQiwNWyoJxYL4Jgvy0h3lMXsbhcVEzlH9mBLvvKA0IT8H0cPLGPxSDIEhqaeRPdF3/30ZC2Pxydp+K4JhB1tVtEHRLW+uHinPdSxqGzO2bJK8zu2gY77HY4oB8daZddRvVJ2H9QM2xZslBLRbw6nMHEH3xzVUQeNmGd9OxGl66Dl1EoVwn8IhTZN4FcrRFzcMg8u8iWmfOKlY9qgqENuVfVU+EtkWNR3v2DCApg1OOfy2inEU0tI6HnLyyNSoaxE8ttot5tKu5jTXqYcmRvBX9bmd5uu6PHNRToe6I+kdBcP+bxMuY2MG5SIkbH/IVtU7Vs3EG9TOcs0cP6cPRE4QB3pYb0hF+Q1DeZ80DaTCIlKXxkKxo0hffngL2vWAb+Up9b8WoVnYxf1SgI/1Jmwo9JiHYLFzyDusddHGNhfBW0cyF/vQJfa9QZLkUErQWhsgyVd8Zm5qGEDw+K2n4gODeh/2SCQQOjINR39d/wE8CKoIRuZP7vRYmpAGxc/G8EvwsxHoCnzeTWc27ab+wXWHakTcQFio8qZWki/pMVZgEdl6DQ69O5+s2RWnDsbWounDQO8qep352UpIfS1rjlay00at1PndNBdoLoGdqAMOfYnS1px66YREK1Edke9ylKsSv1WfcXhSbpccig4JLx6ewD2P9nry3EpjhPzb1ldZ79IDBnIsuGfHs0Ebl32V5pFuJoVNO4zqpfGxTQ0qwfKhRY5MhMLBLEyDH3PkB4l1znpUYND42SunFG3GNPCJix1P+hAswom+iLlozGePkPHBTOEbvcLYH3SjLSepR5irtMl4ZTdWFjVsi8Ly6VwPhTsBCNawGhcaDvZ73iW5O+1u+dCROaisGVoMKgH9S3lEx72E4v0Fd16dYJJUkwlAd5d6X/jw8efM5dU/QG8H55/gfJm4ILG8u9oJ/x5u5G9MN3PWaNd52Hg+oakobjf8KqQzp5r61eyjcvuqcEubjnuCiJMHz+KdCKCPC+uR3bnPaepBNLHfm1+PgCUccBXkciL5+JRdmJv7cmeHVX/WZvw7pcP9yjz/N+O+KeafTp7Hru+IffuAelT0wmS8rvlzuLUX2G/IIqjTXbaV1sou6cO6/VlOuJlJ9942e4nYcXKEu7ag8FAuu/ovcv2VnjWSDBL+D4uyNsph7WabO9lx7sw5hPfMTUwu8s4MM2A6/f4wHg2BRer7oAs0oCsGEuJWV5oSPemL4GvfwkHN/9OQ60idQ1df+pHB94JwlBqfUyxJJOZP2SehWkXrIfXtN/38Ko/M/FBsT9KzFYPfXWufx6rPFMOSdFbaLqbwfCKd7qej13eQ/UrKdGPGTovNFcJy/JFici+4A2rKgPHL5Wk7sUO+yqgG/8bBqAJD7DbvBoNCTM+CKqR0E+F/swis6QRgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01UkNp6maaC7WT8U9Bu2YS9R",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direito de desistência compra fora do estabelecimento prazo de sete dias recebimento do produto",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01FCHS6YEK9r4PEsx3bGKt8W",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-12-09",
+      "dias": 7,
+      "tipo": "arrependimento"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVG9H8h7TvLy8rwVJb6",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 155
+     },
+     "cache_creation_input_tokens": 155,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 402,
+     "output_tokens_details": {
+      "thinking_tokens": 191
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae4-ddab-733b-afe4-1dac5c335375-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direito de desistência compra fora do estabelecimento prazo de sete dias recebimento do produto",
+      "k": 5
+     },
+     "id": "toolu_01UkNp6maaC7WT8U9Bu2YS9R",
+     "type": "tool_call"
+    },
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-12-09",
+      "dias": 7,
+      "tipo": "arrependimento"
+     },
+     "id": "toolu_01FCHS6YEK9r4PEsx3bGKt8W",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2380,
+    "output_tokens": 402,
+    "total_tokens": 2782,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 155,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 191
+    }
+   }
+  }
+ }
+}

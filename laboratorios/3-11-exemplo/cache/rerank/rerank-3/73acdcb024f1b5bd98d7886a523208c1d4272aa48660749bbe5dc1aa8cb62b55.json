@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "serviço sem solicitação prévia consumidor não é obrigado a pagar",
+ "ids": [
+  "cdc-art-039-p01",
+  "cdc-art-040-p01",
+  "cdc-art-052-p01",
+  "cdc-art-014-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-043-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-049-p01",
+  "cdc-art-035-p01",
+  "cdc-art-039-p02",
+  "cdc-art-046-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-054g-p02",
+  "cdc-art-054a-p01",
+  "cdc-art-002-p01",
+  "cdc-art-042-p01",
+  "cdc-art-041-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-107-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7462778687477112,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6854884028434753,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.607029378414154,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5795406103134155,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.48412957787513733,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.45321401953697205,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.44705870747566223,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.44449904561042786,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.43898797035217285,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4243359863758087,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4103797972202301,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4037848711013794,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.39595022797584534,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.38681578636169434,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.38277432322502136,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.37372124195098877,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.35294029116630554,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3456682860851288,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.344943106174469,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3368680477142334,
+   "index": 11
+  }
+ ],
+ "tokens": 4519,
+ "segundos": 21.368,
+ "quando": "2026-12-28T04:45:42Z"
+}

@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:47:20Z",
+ "segundos": 1.507,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSzgYKEAgkGAI4AUIIdGhpbmtpbmcSDKFD7n0iefBfyr0dshoMDv1C1yrCaJ9rLYwcIjAk7CjDFwAMDn07D6aP8G1LEOLnlcnUX2Wci19OGsnJYIB6AobqMK7My/JOjBeKLuAq6wXpXcYDyhb+0HXslmjx4vft2+VxmKiIo7akMNB2rqK/AqimnQpKJ9EHD2/UtzuX/9UxhDzcCsg0MSTZh/5pJK/+yKBkIVyf5lBquzgGsQCmHj9BJQ/XARU8XVrQQIMPoUz/QqL8m5R6rfX5yb1qR7B1sjqVclN4wWkQSSBhr0A+iT2DYUuy+V3Xo2rBsP5XSzslWT8/d6s8pkxvC3NpwZHNQDPgp9IhkxPT2JEiK9dukfBRQCQIXSpEPl0n1lkY3uzT+8u3RYUBzxEUU3mQzz1Z4orGXGZy9St/6Z71YMoVd57vEub+kyOKrqSPnB6SGBQnjnYEkZEpoQZKpNwspQxk9hMnZ4hN/Npgql3PJc9o11nydTowteCtt9IrvCh0gB/Zk1ytALVkYlgL2sF2XxRFcI+bXaMCqoG11Hyv7P4AohOGWDs+mUKgHQa7S43fvEbjdnVJu1HbR9MF81sHn5+wBMVAA04DLtMEF83UhT8mftUnW2lGLjy4oypZm2s3mnJLaQPNkRFD+YJSwULi4Dn+heQUikvpy1zjBsl7f/9oQrAvCDqu3N8qQiq+PxHxjyvfqJF8nwrLvral6LIlnd0K5sRKJ68kxKFWDx3W5jYVIKHRZNl5rMhasbygt1j0bzqviMe607JAxQycKh+kLBasXV6ETTd9jT2l5HCJZmgtRx9PhkEU++qvTL4X1v7iCv0fiIOqLd4K8NMc2uCWHChFSxMlnqKYkrR/bu1saD8AIKZHl+jUpvzE5FaugYQUG51xS5wonTojAR7XnQfj4CSDxNPv5S4oxnbXRx34iIa/jJUCo7iRx/jxMI1eQ4LrAXH+gi/fzfzATlxkLCWTbnt19aU7c1RBQ1OlS8x9rD/4pEeRbL0gZvtklwDsbB3HS/hjuA7gtWFdHmYRqrzxJR+/TFswwKyAp68PPY/zwq2jHPSOHAmYcVkJu7qKx4IaGUeyCy+vs6+UDMFgAPdjkX0H327Z9LSBsJbME2YYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01VgAmCGmR1ARQ2uby5wk3fa",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "serviço sem orçamento prévio prestador não pode cobrar sem autorização do consumidor",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01Y3XunoofDUgcPjLiEnCrUE",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "orçamento prévio discriminando valor da mão de obra e peças",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWyVSr1eipxRg6W1rVu",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2345,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 268,
+     "output_tokens_details": {
+      "thinking_tokens": 70
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf9-70a8-74ec-a4ed-a301aeb20bd3-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "serviço sem orçamento prévio prestador não pode cobrar sem autorização do consumidor",
+      "k": 5
+     },
+     "id": "toolu_01VgAmCGmR1ARQ2uby5wk3fa",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "orçamento prévio discriminando valor da mão de obra e peças",
+      "k": 5
+     },
+     "id": "toolu_01Y3XunoofDUgcPjLiEnCrUE",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2349,
+    "output_tokens": 268,
+    "total_tokens": 2617,
+    "input_token_details": {
+     "cache_read": 2345,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 70
+    }
+   }
+  }
+ }
+}

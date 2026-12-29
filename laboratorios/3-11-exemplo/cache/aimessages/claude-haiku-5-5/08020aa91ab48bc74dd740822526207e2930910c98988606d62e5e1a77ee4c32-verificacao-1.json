@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:25:17Z",
+ "segundos": 1.795,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSsggKEAgkGAI4AUIIdGhpbmtpbmcSDH1rd9yLHMd+4q56LRoMZbNKkvsaXpMiur1LIjCFXjNYPrC7OqcwOqdykOUeVWfyYKZPKUKrHNz577XjamJFfJtBO5wNa3Yvdaa21E0qzwdQF6rwwOB10NgJeHy8ex/7044tAh1Uwwj5iFXhzf23Xdkl0uGwRzeLBr2IXcDmRiLGvAa9na2cMvjOl9GkgNvSqA1AK6hBVhknpin1oHqYogT+fpUM4WqVAbAh4jeKNnVLxQwNWJLuzSDSRmftscMT2UXC2UzHPEs/2psf2wKKzOYnmKANTgHRvM5dewxO3LHp0bOTlu0f5mvLhIk9uv7EyQMU/q+Q5IN7KO7XYCLGtm7e2hL8pYRIOBRiCiJoEQVbxS3CVxrujjRQH9VA7jBmND7PddanIv9wR31XO06qKfTnLs01YoVqZt86OxCa8L0FUBIwLQPUdpj8wfbgTvmFLQ13ElWan/sHbEaw2ymQM3UqrZpAufLBTg1vXr2j/M0qcAL6AnxIoaCk/d325TbJDijIK0OL7Wba0Yg6q0U8P8NAUsqRzVHzF15DWhlmjovqnANiRj5h3yzR8/W3gY1Q1Tpc/lSUaAK/QcZ4AXdtJtLUtaVFxxiI6vujxNVebWZ7N6mKcODWrLWvfwfGHmJs8x5VBXopM5mFJGDRc5sNLwwXBoqXeBFXTtWafxK1Zyri433Bp7pkDp2xlCTV4pwCdWhTiNRDG33YaLRt+vGbsMQn1HULrqgN8UR49oeQSJfejMKIsh4jorZEY29t+3Trc/wpb/XB0HNn377+zErMIL1UO4XbCAkdfR0PZw6aG/7afzYblKPpHPZ8kkVs3qLwkL/PWsPCEzMz/oT80C5YBjm98zmNKxneqnqhxr/1YK52NP6HS680ELnVZr34L16ZLiLkMMPwn17wMixX3JZFiI0mLYsjQv7pgbTekp6ff/6FngizTiHIzACs4TMHpEKtFWmGWXmJSSTDWN0twtf2MsOwEavjUXCCU9agj6Ur/bN+GjAzg/tTfiP5M2Su4gZIL/NJHpfXeCf3SkEiE3EhsSbSh4n6VJGHm+L5ohmVARn+qLMp5G1Q3q9f3zVjWdaCcHI4+ekb1PXW+BrckB0fwhYwlNyr1ccOk+l90UN8ZBXiAFwpk4Gqk67mCBz8yF6sbrsnFCwR6JLRrsiWm/cvfsCExpiYVfnUXVAh1FzSM7eM6wJhSbEZtRJ2L1GgySV+QCsB/Q5g6r4uYNpRo27gDmx1s0ZT+68KHj+mso1Ua8r2e0Akmpvj51BmisEUl9BrY19ZWqV1NAWgpAYvWE87aR1WCcH4Dopqxl3zMRWrJsTOfqZGBH/QGlYwoip+ca/s3g7rDJvvE6pRXU5V7/zpEXeOTmfxnJpE5nANQQEzAOBplVGn4lt36eBIvbIwt2cYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01RmcQtbuLqDBjRMWnaHg4wn",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "desistência compra pela internet devolução dos valores pagos frete despesas",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVHvy2JCvahsayT6KdT",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2833
+     },
+     "cache_creation_input_tokens": 2833,
+     "cache_read_input_tokens": 2376,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 202,
+     "output_tokens_details": {
+      "thinking_tokens": 104
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae5-3e7c-70ff-aa78-4a1ad97f1bb6-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "desistência compra pela internet devolução dos valores pagos frete despesas",
+      "k": 5
+     },
+     "id": "toolu_01RmcQtbuLqDBjRMWnaHg4wn",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 5211,
+    "output_tokens": 202,
+    "total_tokens": 5413,
+    "input_token_details": {
+     "cache_read": 2376,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2833,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 104
+    }
+   }
+  }
+ }
+}

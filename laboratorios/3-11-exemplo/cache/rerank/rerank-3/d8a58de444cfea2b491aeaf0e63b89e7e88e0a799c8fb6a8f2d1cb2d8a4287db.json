@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "sanções administrativas aplicadas pela ANPD a agentes de tratamento",
+ "ids": [
+  "cdc-art-056-p01",
+  "lgpd-art-053-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-052-p01",
+  "lgpd-art-052-p02",
+  "lgpd-art-055j-p04",
+  "lgpd-art-051-p01",
+  "lgpd-art-055k-p01",
+  "cdc-art-058-p01",
+  "lgpd-art-055j-p01",
+  "cdc-art-059-p01",
+  "lgpd-art-054-p01",
+  "lgpd-art-055c-p01",
+  "lgpd-art-046-p01",
+  "lgpd-art-006-p01",
+  "cdc-art-057-p01",
+  "lgpd-art-047-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-043-p01",
+  "cdc-art-064-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9134712219238281,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6826949715614319,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6580219864845276,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5949482321739197,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5783283114433289,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5694450736045837,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5523245930671692,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5210322737693787,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5068579912185669,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.48994043469429016,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.48887699842453003,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4613804519176483,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4456385374069214,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.42959025502204895,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.42822709679603577,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.42190486192703247,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4010370671749115,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.399718701839447,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3945060670375824,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.39172840118408203,
+   "index": 19
+  }
+ ],
+ "tokens": 4710,
+ "segundos": 21.144,
+ "quando": "2026-12-28T04:03:17Z"
+}

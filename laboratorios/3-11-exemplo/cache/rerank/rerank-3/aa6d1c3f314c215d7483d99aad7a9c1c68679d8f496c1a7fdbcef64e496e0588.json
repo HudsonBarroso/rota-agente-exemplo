@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo decadencial vício aparente serviços não duráveis reclamar 30 dias 90 dias",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-049-p01",
+  "cdc-art-027-p01",
+  "cdc-art-030-p01",
+  "cdc-art-043-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-020-p01",
+  "cdc-art-018-p02",
+  "cdc-art-090-p01",
+  "cdc-art-040-p01",
+  "cdc-art-044-p01",
+  "cdc-art-024-p01",
+  "lgpd-art-030-p01",
+  "cdc-art-023-p01",
+  "cdc-art-104-p01",
+  "cdc-art-032-p01",
+  "cdc-art-077-p01",
+  "cdc-art-039-p02",
+  "cdc-art-054g-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9407486915588379,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7014455199241638,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4489299952983856,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4286239445209503,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3869110941886902,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3795677721500397,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3649352192878723,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3581189811229706,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.34876489639282227,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3233375549316406,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3159583508968353,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3140625059604645,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3131600320339203,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.31136831641197205,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3086622953414917,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.30451902747154236,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.29836732149124146,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2935229241847992,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.24579356610774994,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2456049621105194,
+   "index": 17
+  }
+ ],
+ "tokens": 3990,
+ "segundos": 21.323,
+ "quando": "2026-12-28T03:46:06Z"
+}

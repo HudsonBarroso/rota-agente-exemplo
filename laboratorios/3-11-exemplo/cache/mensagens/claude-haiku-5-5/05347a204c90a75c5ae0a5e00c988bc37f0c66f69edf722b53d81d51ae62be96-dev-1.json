@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-28T03:45:35Z",
+ "segundos": 2.249,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTSGHcqM7BogxQGopqBJ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS1wgKEAgkGAI4AUIIdGhpbmtpbmcSDCVKat/Fhh5XNK8t/BoMKs6BCTUwXYmlcnkTIjCFoNHXTjKttezo2/0eQiI4fWYbcEPsq4pwFbgxnahRJpHZNtSPvmmReV27GNKZJNoq9AeH+JZNKSwlQ3sHMfSMqt4mg1IVp/oVko7SpVFOVwenJyWTnz11GYGlsLgqeQRc/MK8RS+1yvXVDD/eMkmJZwJVRZtA4px7YDlueywB6SDqbJGYQXqWXmgl3j/EteUld1BkKF18rlFg3Jnm1IJG4NSrDvNBArQX17DPjWNBwfm6KmW+EApG2r7WwWijYsBFynGvBtPtqK+e96dPtum8VyhfWR9/I+8Z7VBq0hJW+K3rHIj1PgbmvaMZ8NJ98WOODeaw7GoNasKOLN42qwD25RV/cpZotBTncPkWqte8LGyCBKhI1ROsC6IX+k/+xMqjhJnj1Jj/izVdlbJIG0NiJQUFr6hpmucMR8B5MumIu5HVC4Dt7iD8H2PTNidS103mc8r/+tVzPkf1+Jjahp/X2PJdJ1GD9W0TJl6bseVb+XZwweP/czlX5f1/h7H+g1Y9Qu957hiyWFSrkqmWy0hzzhiNWFUiWScPbypsUJs5euu+YPaE/tlDjAk7eDix5hHp1R5s6GQanaVqGsqsmXwKP6vgoPN3ZvhCoRo/aK7Bo0VOAE/HyjbYXc4TPNqUrdDk+L68pDo+8u3+WROc+OKCTlBFpsGf9eG0I3uG4AQcXAoKvgzxrAHyEh1rDpabKDeJrDAtkwZj/0gUxE/TenM49xOFaqX1Zje+o/LMA/BfuxZso2wHEr5JqRGCyRHEaGex0eRg8VANsbrZ8hiCHHx9mgxZ+eCZCbwPZqV6WI3rNaD0eGYhjuX9QQaC2vzvgAkV5hxyONIZgA34i5r9WHqPrPDVR2jn0mg53zz8u7l4cZfsijZ1TsF8sKN2UO+1561QMCp8gclwmTjCygVqok/FJDKnqQZI2EXXj4ybLPOkY/KizfjHNr/8jb1KZDv6XXmukLngo0oCwtOJmPbHRZehBKYDIiNq/7xkqxRX8ouUYOFtblcV8f4XhPMUWtElqvZkO60f+ve8+W1pbVV1Ah8mLL/hkozY0boYHhf4/wWf4sBMK3lgnPCDfu1J0a/Uu9txryyNAJeMKXm7hxOpsjZngA+vsUQN+EUCgIo0vT07lVUPyjohfeo48z+zAoKB053ZLBVZIITaXWLUiCWnEVoHrySxLfuiXPpnRjzSK16+9LduIXjGd5JyfwEQ7kcLLdKrmyn5UJNBC0vC9enkKZZtZu1sHlgLXp3x/ep/N6uMWS3A+2hDKv/DPIPz68/ETmHTXz+hI61PcYinp10evxhA0+knVLr3/XwMUbpJEu5t/EbJiHGnUVfGZyElA5G/bVtpeoGWId/lQb7R5lXRBEuZJ1wZ9uIJSf5GZ5YupbPCZ3ueUqfACJqHXzNytTGPr2WhSVLIZsfGGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CXU86hT5v5j7VqscJWgqjh",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "prazo decadencial vício aparente serviços não duráveis reclamar 30 dias 90 dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 163,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 163,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 272,
+   "output_tokens_details": {
+    "thinking_tokens": 164
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:40:47Z",
+ "segundos": 2.16,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSoAkKEAgkGAI4AUIIdGhpbmtpbmcSDNL7gjhSJZ617+z62hoMZZcVUtXQ4T5H4r7nIjC58g16EU7QAy9dmVNuZerOGQh01XRbhGK9jPL5B7c9QWHmuV358kelu8Ze+EHqF9IqvQj+a/B+zegu/pn/MqEZ9g04UC8luWOrcqvZK+bqKoeHPdbgK6mJU9XbhI19hobyTAYN7a4sNt6IeUqFBjMgar5Z6VLgaCpxfEmWExOEjFOPjZz47AX6jsnTLVWD4rFITt9gG+KdwZJkkAq5nuV4xslxVG7zxhfyh/qsVu1X6TVJWfuowvdPdO091mrA7Jokhx3uacwaFyA3larkec43Rd0a2+ZRW4P/kzcyp/b/O0RoEYYV+A9epPzvEOpEvJnrQYIc2wTfdsj+gbC3wPwzI/8y2XkAz+CEz55whRcpKDSJJkXZm7ed+UyTIJHj87e0fN+S9M5HTatu12uTJp8KDliqd9IDKXxEqTgbT9l/ezUEU6oGSS8x3AfOn5lztd1TusTjJGnIqPFTtaut8TzTaZLGjzqmrLT5GgJu1f7DAQ9eUAy35Xb1plgN8hdf1HElIqwt4swFV+Z2Tirnwj+Sl6MBhJIBDiZu89l/1ZnZVdwklgfTc5Fo63UvD+zgPsAC/1nhYM7q6OF5dwj/6ObcCzQb0kGGe4cLWN1PluW1C2SpGgFV4GCIrhaiVbnjknxNB3TMGD8zFh63vNtyTs5ewweKmKRLdLW1H4ahQ0ymH18rOyKA5HLuryDL2H1o9WnlXNwbgTL93lsALPa7E/l7wImDYRyJoRVnJSFh1Cac5nhwxtm8S3DEHx5JfXTjdP+zyn18IXt/989WHhhhTaYfsck6NkNAru5h2XwgnoZ6k62L98surKOPnAAVdfFJEDMPeg1FVjRiUHUEcAQEnsD9wd9piwLOq1RSQIwMC4Wbuf7hzvioScLRvVboChjHhBUqd2mfcrsT+BpJCOVlSJm2yckBPrhLVSeMiwSX2fIjFu+2LVMx4I9yvse69qzWwES/CECHdZWRUD/cGVSlfkDDKb0687fnRi54CsaeKl6LHXAJ3rMSWY4nWBtUrmRSYc1gpkPCynChQRZXtgxB64YdEK+zdLJOWgkFiXele1dI/ppcWjsieOKiWDz3Wh/8BhQ53qiEmfbSfXEg/JAkgYNMUvzL+VVIYnmyruJJmPtktwqMP4YkikUzSFr+aw5RZzix/aGBbvT8bYE5D2q5lFFofh5PkIS9Bn4p0qOzUTJjixuJqUI9NrC9M82YdUlxdpPYBhstj8LmCzF8Nw7XpRYL/GiNyVRzbU7VGw90Y+Li9/QtAmXEhnGs28Zu1h8lmo8pwOVrwYbWhC773NVadzl72GQeE8irD+MCP9GeLVkcTWExTAlhSNoSNOhxhTNef/OWkqsRnzjnLqG/KCG6gPMo2qvsoFu5BwjwD6AFbpQQAt6FjPNrRbYZLwERkK//cJxweSdR6Q2Q+Nui52BvYVXvJOMMRC3UxFk4S74Z+m9RksEpvsZ5d6x8fwsqJvORu12zrMMZQ78PjqLK9xxMf4ZMu3PneLOQxbKa3iBsAaOWjRgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01HJskgAQMeVudrkHaJ9RF1j",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "resumo": "Cliente recebeu ligação de golpista que sabia o que ele comprou na empresa e seu endereço. Cliente pede que a empresa comunique a ANPD. Não se sabe ainda se o vazamento veio da empresa.",
+      "motivo": "Incidente envolvendo dados pessoais do próprio cliente, em que a comunicação à ANPD e ao titular cabe ao controlador (LGPD, art. 48). Precisa de análise jurídica e técnica para apurar a origem do vazamento e decidir sobre a comunicação."
+     },
+     "name": "registrar_escalonamento",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWUTMmptbPACTyFtE8u",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2366
+     },
+     "cache_creation_input_tokens": 2366,
+     "cache_read_input_tokens": 2377,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 391,
+     "output_tokens_details": {
+      "thinking_tokens": 136
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf3-6df9-71e0-bf2c-250e6efac890-0",
+   "tool_calls": [
+    {
+     "name": "registrar_escalonamento",
+     "args": {
+      "resumo": "Cliente recebeu ligação de golpista que sabia o que ele comprou na empresa e seu endereço. Cliente pede que a empresa comunique a ANPD. Não se sabe ainda se o vazamento veio da empresa.",
+      "motivo": "Incidente envolvendo dados pessoais do próprio cliente, em que a comunicação à ANPD e ao titular cabe ao controlador (LGPD, art. 48). Precisa de análise jurídica e técnica para apurar a origem do vazamento e decidir sobre a comunicação."
+     },
+     "id": "toolu_01HJskgAQMeVudrkHaJ9RF1j",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 4745,
+    "output_tokens": 391,
+    "total_tokens": 5136,
+    "input_token_details": {
+     "cache_read": 2377,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2366,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 136
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "quando": "2026-12-28T04:43:53Z",
+ "segundos": 1.456,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": "Não encontrei resposta para essa pergunta nas leis consultadas (CDC e LGPD). Não há nelas nenhuma regra sobre imposto de importação ou sobre o limite de US$ 50 para compras internacionais. O CDC só define o importador como fornecedor (art. 3º) [cdc-art-003-p01], o que não trata de tributos. Para essa dúvida, a orientação precisa vir de fonte tributária, como a legislação aduaneira e da Receita Federal, que não foi consultada aqui.",
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWiDBdCFkPUpo1JALEf",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 1490
+     },
+     "cache_creation_input_tokens": 1490,
+     "cache_read_input_tokens": 2342,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 181,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf6-46f8-7461-91ca-7cec0f27af31-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 3834,
+    "output_tokens": 181,
+    "total_tokens": 4015,
+    "input_token_details": {
+     "cache_read": 2342,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 1490,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 0
+    }
+   }
+  }
+ }
+}

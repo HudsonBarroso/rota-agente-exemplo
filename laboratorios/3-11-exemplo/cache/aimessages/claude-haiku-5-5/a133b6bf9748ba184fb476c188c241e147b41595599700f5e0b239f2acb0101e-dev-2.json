@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T03:58:29Z",
+ "segundos": 2.867,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS+AkKEAgkGAI4AUIIdGhpbmtpbmcSDFU5E6zAJkHVtyctBxoMHDE37GXiR60ikKG3IjBWzrr9+ierZYDRm08JF41tnKajprOME6bbH+pWrmZYqH+2FT2kAInZh9xBqicFW+YqlQlM2ddgbTvXVD9wRkAF/Lc2p7QWVDZJEFMPrlHOQwF5Fz/Yu4Y4wRkGL19OQdQYuTGnR3y1CaS8VqTJgKTVBwxm672haAfWUkje8QkWFeNubVgGOfOmllJgWsAev+u/ulrHI/AdWT5nL21637wFHfLymfr6FbbvjB0dhoGxL1RhL9+D19ZGyerCm5KkPcgBjF2be64FLLQAgldn4JxMWr/aFOBdfSoMfq+wSI0iSiRCuG8EJsmTTAwlUypvEMiL9FLlB8phd7c9OzYVnLC9Tph01aYB3MTM5JnvCpvUTDn2OUGPtW8Ge2f3g6v6xAj2KIPiBTrJb6d95DSYMOK97CWRf5K+NO7A79V435z5628ctnfsGEhie/CdQJhEHo1jlrFjWavI3YwW6TtaJZ+8gDuNXEi9I7PksLH0CsL5u37UOUedVBm+f+6s468/WwIaA0ByShBPo29H+z29+QDrw/IHZnh1MK2RWWPQg4ALrFOTw7+kHbjKmoV3ybsdVtS4Id5bDDJfmxwxX7KjBFzsKZy/NW5gl2SaYipy3EDqr1J0h333vdXkDAHbPyA9SUkjOfkbbhOSD6FXTJD6iw2VeC9OmjMs4c5dyzo82r0JNZF/x//4ptZSZLsCF9acHnyYsu8Spwj4v+1RxwSptvTvuHpjF7NJWSZQLp/roA7/kMVoO9K544O6xIJwnImAo5D+l8/jMbzQ5rK39+K8DkPSHNeRBlCa0+5iyBZm5dH9+c8VhJZMGDodfMUeeLCFYflW2mHB9ktWqNFHqTBGmMKPr/fAtPGwEpqh4jFtmCpq4eeqW61XMfaBjabTL+m09R7Bk4TSkKCDqjZteVwK7pFwXsxYKwkMfOEyqqaGGpl9L2g6RaamlbEGvv9j/5wH4kws2/SOuDOrloV4/8LMeodqemKBrfuoL0wbUh7zeOXzS3VmeSzxmI0yahCR+o626s8JSUiYCqCFU1/xZwz3AHnNf1I2UIFR45loXv8/86VjVdjVAV5tWSaHat8EJeKe9Vvf03uBUeCGKriiLNhjPPQtlDP+WxEs7Qoq7f3Ih/xYcsIhka1IKdu3PH7KlpX4WS5T3el7u6NJ7WcrD5qMMPK3BqYFwnrmR0xujxu4eZIP+ysxOErElaDHfGJfi6lbYfxaiPhcWRTI5WJCdUwQ1oV9FuR08ILf6egWwv+VpT0L7TeOl0ETHF3GThUOyGnpvymeSUeY22w0OGtSNjIku+tdJeYDIH2mlWRgq4DjoUmt/dHsvakLi2gV8c2Q+SEvc6vEgJNgvGVmNlUpcKogCPWuNzEnX+iF+M3RFmjgGzy1ARJ+C3rqmm1GP8mcb45MurhAWLhUDBWTOgS0uiSlFDNBO4SPRcf9nHqGJjDMMHNlPrFQ42erII5cuYfPItbjUx1/oBQOoBGM8xBgRHVQN9MV5i63BK4c+2uZAtpOBxHbc4NGFyEBHPFNvtvV8FmdgpoJeEgms3AQS+Bo7r7D9nD7bVrrOhJ6VU+KAinFoJpTQHXGziMcxrd2iL1JouqOjKE0eJKuQX5XP6BXhVRUMs2Z41Vy38P3Q8AYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01GrsUHE5ReL5N7aYTS7ZtLt",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "prazo decadencial reclamar vício aparente serviço não duráveis duráveis 30 dias 90 dias",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01PDRhaq67hLRnGnfykfsJsP",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "início do prazo de decadência vício aparente tempo da entrega do produto ou término da execução do serviço",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTTFKBS5bG9TQPPBLeg7",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 163
+     },
+     "cache_creation_input_tokens": 163,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 449,
+     "output_tokens_details": {
+      "thinking_tokens": 233
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bacc-b106-7396-8b46-b3b6defeb7a2-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "prazo decadencial reclamar vício aparente serviço não duráveis duráveis 30 dias 90 dias",
+      "k": 5
+     },
+     "id": "toolu_01GrsUHE5ReL5N7aYTS7ZtLt",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "início do prazo de decadência vício aparente tempo da entrega do produto ou término da execução do serviço",
+      "k": 5
+     },
+     "id": "toolu_01PDRhaq67hLRnGnfykfsJsP",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2388,
+    "output_tokens": 449,
+    "total_tokens": 2837,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 163,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 233
+    }
+   }
+  }
+ }
+}

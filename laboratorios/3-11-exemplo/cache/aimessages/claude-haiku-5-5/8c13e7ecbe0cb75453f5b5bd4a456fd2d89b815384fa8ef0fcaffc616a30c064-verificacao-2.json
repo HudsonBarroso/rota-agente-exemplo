@@ -1,0 +1,93 @@
+{
+ "quando": "2026-12-28T04:31:36Z",
+ "segundos": 2.643,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSrAsKEAgkGAI4AUIIdGhpbmtpbmcSDIBZH7PtZEL7Hn0g5hoMw8txyISa0wPRJRHQIjCJ0WmGOdP2JggfPCQuxRiGiujIe9Q4Mmv8NgYZCxKnH6pdmH+PlLK3JFewJSDUwQ0qyQppHqyMh4/NQJcJrE/tYvprR32ps/CIKx3CM4vzIBkeR8mVvzDS+IHEIj2lamh6Tg6tw/8Ru7c+jqU49xYAsUFu3a7ZjHgfhxWGZPwlgLV5dAARl+oAjp3n1lM2HXuddHnA5VpUwhTem5bxRcmZZKjfcoZCs5kIT08I9ONf/WII3FYf0S070ux6+Tolfx8wLHPmNgJTq1z+e2pzg2Nen8GmWfUftqZ88lDnGLnb9j+VcCXIWv4M36BGNMHeL8gkPtVo87WPL6RwJmZ6jf5F4BfVGT3O8h7bIpIdeOt9vNASYD56t0DrVoF21ssWqaHZZEcN5CRTGUjkn3kL6ffdLF+UBN5cNz1C5VSYJA5n4A+dT/fydzuicBioyFsaV/KaO0s51KoiCdYWUh2z5t+2yf79SCmNj7sE+VKB5KUuDKULfrIMoTcNqa8yqmnqOZpjcTer4IRVg3oMCCHvPcG2HJNmKdnUJDw1taYsstgO2LPBFJbjqUsG3KUv25DXQyd8Mp7pnqYzUDgmKSdoEXxNtmhIKMWa1YpPGAKMZe7SqhYtBCxAWm3GCDxU5f6yqMBWCbD/aMzTbLCqhkj1B44KSJVw2avzCuo7h4EuYvGKS9+L07fgkga9pLFQv0ihEIgtkkeGqKvX3jY1CqzZwQWS/2DNJpBeTYh37phtWwSaR/IJo17VcN0OHuLUvKfmy0kjvmzMHzA6foRh1aeOQIqJrFH/xwXp4a15dxCth6uBSzjrdirs03LHz48xP9LYD3wMynY1yEHmbCnEuoiIIUu4YIjikkvf11V6z8SxwB6psChw56Vd+yI5qD1mkT8FlvLhbQM85Y/OjZlfqBZ1l81O7Wwt0Saw8iabKO2GJao5nF6axthw/3sunV+pK7BUAemrcnZDSvc4s35Hc4PHlB4VLkeEqv9LXwbk2Vvyj2XaF4XeUUyMHTtcyuz2QWxKGEtzZSLiH7gxT7shgihU9XW+GQbbStBX9y2fx5La2Ypj3oNXiPBRf3Q7sORIzTMf2czjUk6ZLG5hNWjtsakFOVnTSTOYUCfM6H5KixA92Gww8Di0gXF0wJ7+SY4pv/eynns4ZyoSE4aWUhL1aRZs6UcSOn6iKV0RgbmV08A0bVOC9PCyauchqTsbhWSfExRRAEc2lQ899MU1xkyulamDY4V5P7H6IE2k1UMyr9siXbot3+umJ0W46W0lYhKl7p87tcj9gZ0aMnmCl3/k0hsNKt90fcQ1UoQNSUahb7M6O458z0RFGu/JmLaSYPcZaGV0BINOa8jcXXmA/mYyFr4mr2Ej3llcb0DRZ0ptZSIjEi77wx4Gtv5Rd0/qyD5Iirp8jEqFLFuuC0UXdaMjhi1BiRwY0tLRVOFlCoR13voNphtyeokAdoqBqlkGxuM3cmrs1zru8aydM2CpFCbNB0+eqLZrbEsqIrIWlNE1DaCOotb3XWUA7lENtL3hY8Ai2sJzh7YU4MArZT0sPsxABZMEyM3l7MuY9MgpwxzKk+hUhJZi4Vut6Y+frNx4F+tVPEzeEVlzxvFd5c0BWf3/ykH+kHmotGh04HCtqXt9XMDHws3azRr2oZtyRf4XMCIrsSggx/Oqvi2ROS5WvHB7hSJTka92oAQa2YJP9dvoxZsvyFU133Po3HH5icoggJ89TB0NQXYQsSnA1u3Dmn5mySWhLOD6q4twV9rl5jSzDbLlwu209vVK/3LUmtN4cwfFECcCWeVvDgo/yPs6E/IJykZUXgzC1wfOF5xQgxOJu9WM1tBDDBtB3Z5tC8bhMgYtAnR0EsiRcOBpkLcDaWOFQysYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_012n2mpcXU5MWtVCg3EYrzpG",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-12-09",
+      "dias": 7,
+      "tipo": "arrependimento"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVmoEUDCj9c8r7WCTrp",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 4181
+     },
+     "cache_creation_input_tokens": 4181,
+     "cache_read_input_tokens": 2376,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 345,
+     "output_tokens_details": {
+      "thinking_tokens": 236
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baeb-032c-706a-aab6-aa49df7e1bf4-0",
+   "tool_calls": [
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-12-09",
+      "dias": 7,
+      "tipo": "arrependimento"
+     },
+     "id": "toolu_012n2mpcXU5MWtVCg3EYrzpG",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 6559,
+    "output_tokens": 345,
+    "total_tokens": 6904,
+    "input_token_details": {
+     "cache_read": 2376,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 4181,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 236
+    }
+   }
+  }
+ }
+}

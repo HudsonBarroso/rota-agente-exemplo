@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de desistência compras fora do estabelecimento comercial prazo de sete dias",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-018-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-035-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-039-p02",
+  "cdc-art-112-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-039-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-104-p01",
+  "cdc-art-107-p01",
+  "lgpd-art-020-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-051-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-018-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9161354303359985,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4717603623867035,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4226294457912445,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3831638991832733,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3774173855781555,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3753642141819,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3617458939552307,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.35736164450645447,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.35679855942726135,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.35022127628326416,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.34283822774887085,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.31070780754089355,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3091244399547577,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.29126420617103577,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.2856317162513733,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.28465431928634644,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2745667099952698,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.26323702931404114,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2580610513687134,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.25223109126091003,
+   "index": 13
+  }
+ ],
+ "tokens": 5593,
+ "segundos": 21.018,
+ "quando": "2026-12-28T04:47:05Z"
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "consumidor tem acesso às informações existentes em cadastros e banco de dados de proteção ao crédito",
+ "ids": [
+  "cdc-art-043-p01",
+  "cdc-art-072-p01",
+  "cdc-art-054d-p01",
+  "cdc-art-044-p01",
+  "lgpd-art-020-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-004-p02",
+  "cdc-art-054c-p01",
+  "cdc-art-104c-p01",
+  "lgpd-art-021-p01",
+  "cdc-art-006-p02",
+  "cdc-art-054b-p01",
+  "cdc-art-073-p01",
+  "cdc-art-054a-p01",
+  "lgpd-art-002-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-019-p01",
+  "lgpd-art-025-p01",
+  "lgpd-art-045-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9279133677482605,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8154265880584717,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6784979701042175,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6471644639968872,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.6414611339569092,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6410331130027771,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.567513644695282,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4821498990058899,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4800923764705658,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4716396927833557,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4415504038333893,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.43861597776412964,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.41955551505088806,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.41091814637184143,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4093174338340759,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4088742434978485,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.38646742701530457,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3790627121925354,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.365568608045578,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3431161046028137,
+   "index": 14
+  }
+ ],
+ "tokens": 4781,
+ "segundos": 20.339,
+ "quando": "2026-12-28T03:51:00Z"
+}

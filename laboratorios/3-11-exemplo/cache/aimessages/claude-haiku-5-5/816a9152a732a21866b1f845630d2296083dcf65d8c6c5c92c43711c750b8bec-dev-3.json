@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:14:47Z",
+ "segundos": 2.209,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSjggKEAgkGAI4AUIIdGhpbmtpbmcSDCwoDQJl62lNTzR5jRoMwguLRwmr9gwsxbCfIjAlNso8iL+qEtvzqmhAFlpyQf7s+GIMR7BCNcQJ6UCFkgZsl315C/3r7XfIsO4cXAMqqwcTwCHhl14YA/YiwfmaBUE9O9TKi8QECE543ap/wUj1b3SgLPdLAVJZQrC1TO4GQpeO/1PXdBQUM1Vi6tgecDG10yWjlb80DAAlx6LzOA546xZzGWzlSs4BRe4m+SXdMZcGZNu+OR5f9UkFNX8XCU/Idn67TCTLF6TBe1U2H3bj2pxDT3uK9fmcJH2VGrdzAxnTbEHmwRduS3hblcH/x2jn9/FMmQ3nHILtpOkfQQ/sR/kxkGJ8GXfe7bVz8zr1+KZ++vHJ86bw2/lhTGKXIooiHJAXIKgx++rjM1xYKuEh3tLHCT87BlLsA1OnhevM3wrYlv4QTPeEymixfn8BQLw9E+8bb1QsuLfagJur5wk4vPRPQqAHAbbWHBUsggHXXkAzRIvzd4A+X4KVuJU3d6joP1ccpRK7XBvuT3IMWWxMPkeWn4de8tCjyyM6c957n2dZd3eSKiPDFCikFzheUFIw9SdxOK5Oqq0UKr3XmVWsDlcwu1He0JQFVAqBPT/oVanrE6eNpozcFO7MEw/dbh1/Zohp3FMNCVSeaxIHGiz4e5TrPuZRm8ihCGDu3QBMkCl+WNk82RBv8TDxDrEZrsAEEnN6junmj8jiOWJzytGoakYh0MAkb0D3wOK0avDRHRSQeNSj3tIop9U2Wgu8/R+5wWe6iVBIhG1RnP1ScrHvcQ8BCM7YXOmxp9Ogthcrgkeak8pmVuFx2FtKMMyxGs7aNVTs4yQE8DKddFYaOKEE1NwGb1ap08OJT3+fpnXY1uTzseOWN+BiinxAhvCykMjkYwoEs/CuJqjqOz1+C3xypKgEH220dpV/b/tO5pglW3a9n6r4wjHSBH+qG5SVydBB0kOQw47hyluYY/FbwdfiTs8L1pFrvR7c/mqVnsOKpXvLEz9urH0gJ80Ovo07O3WCLKvwa+7TeXQLeT2Wv46KNh7BdOv3zND5pPs0OblinJcw9sk5mRTHFJ2AXFw1vh3/7s+RLQX6m4wDLXJpk/CJ0onnzfih1mwRlyJEbYBa2oN0EtOKiLDKh9quD9qEah8fUnqGOKZ2ykaqBhGUWfiwum9+KLLCfJy4SScGNnFlOcAwTLLobSu35juWD/hukDGS6cYblQ+frpYy+nFpDjiFZXG4VaC51xXrZGOYREMEc0BAmPfFvXkNvYrWjxdLLH3y54FJEQBpp4P5eV60Mhb23SRe4j0NwFC2REouBLlVUwek8tGAXXEZag2LfRVpG2zW0IR/ZvosBKaBskUYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01FgnHcgAKEU4YSyP8uZSpBV",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direito de arrependimento compras fora do estabelecimento prazo de sete dias a contar da assinatura ou do recebimento do produto",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01ENFhxeTe4CGBL8Rqgc3ukb",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "compra por telefone desistência prazo",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTUVTMKXYDM8dDHQpHne",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2376,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 336,
+     "output_tokens_details": {
+      "thinking_tokens": 135
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2badb-9fb9-7219-a627-a1d3e2e8fd21-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direito de arrependimento compras fora do estabelecimento prazo de sete dias a contar da assinatura ou do recebimento do produto",
+      "k": 5
+     },
+     "id": "toolu_01FgnHcgAKEU4YSyP8uZSpBV",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "compra por telefone desistência prazo",
+      "k": 5
+     },
+     "id": "toolu_01ENFhxeTe4CGBL8Rqgc3ukb",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2380,
+    "output_tokens": 336,
+    "total_tokens": 2716,
+    "input_token_details": {
+     "cache_read": 2376,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 135
+    }
+   }
+  }
+ }
+}

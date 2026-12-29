@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:23:50Z",
+ "segundos": 1.263,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSrAYKEAgkGAI4AUIIdGhpbmtpbmcSDC8V2SSGgqWFKxfrKhoMmBSxynS6Ksop8J6dIjBaTYo7sLjAQpyrLk67FEIf3Fvk85+7kF7H62oWmo9GMxzJHPO4DMjGZIWspnAod1UqyQVrjMaXOO1YvPg81NlKQ3HAgMQ53lUT7MzHoGL7sKk8hHT1lARSqO/yqafCKJfh4J1Mc5TkhYib3b2TkOoNyw7x+day5XNJMmhc3CGd2Xfy59psBTVdS2Z+oLkcSTP3FieOCl+ckN9see5oWg0IyZsZNGqfjeULzpckgTpdXdsxHdUNeQL2zNraWuAdvlcicEjV1u0nPWG7ojDTTJWgx8ddtNIBJUh6el9qQha6GsSxhpYTvuJi+1AhkPaCGlmTIs6xREcG1S7u8/pKhH9eMgCL1RJta7xarR461w9yv+LFNvR60N/j8B9vVJQBa012LDLyUuZb5F8UcaNeLqkPmPcXTeYAqXmZx7uvzVYqni1is9x9SKaSL2+W2qYON0Ufx2v6pev4YgI2d2g3i2SSkoKFXAEAzQia5Iya/OWLyMx8B4Wchap2uorp7zCiBefRERuuyFI470kWpVfy5qT78xgE5Q7Ls0NapyNFhNlEn+mJ2fnbm21/f1nS+2rtOvvk43eoSaMKLcZDpZtls6ue6mmCBUV3f7SHkmrc7jFmrB+WQUQ2z5YOGpLZmzob82M2LIb+3LxmT1Eh+47bt+aZbOR1A+oKOWXlq0/BinJW/HNkEfU3cGHQfW4DoevzI22MlK7eqQMMXKXWhh38HcDRp4/2e/iKX+vt4DabfdCMTWfl3HyXU0WfrvYu/dUF+ft35C9yPO8/2MEu8ymTJQPT4nhHq3a/M9kZCj/CkDUcL/Vn80S1wJLsqDG8B6WwGndkptgnI7rU3UcHlFFp633fQtOVZ7WNvosbsRkKB7NLDfUkZ85wAU8/qx1aPsK1mLwP035ZyYmqbOksIEUThIxahWVx/8FyBqYSh83ySL8rhf+z+icTj6PHpH8hDRDBMSWaWas0tedZF5r9z022dRBvKD4nq/WzZBlqkOSIvr68bJsTdaQqOQIhYPMiEBgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_018V2sEYQpnRtS6ETrzzn6kc",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "devolução de caução pagamento locação prazo para devolver",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVBbM9myetEUT41jQLd",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2350,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 143,
+     "output_tokens_details": {
+      "thinking_tokens": 50
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae3-eeb7-768d-863f-6a9971bd864d-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "devolução de caução pagamento locação prazo para devolver",
+      "k": 5
+     },
+     "id": "toolu_018V2sEYQpnRtS6ETrzzn6kc",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2354,
+    "output_tokens": 143,
+    "total_tokens": 2497,
+    "input_token_details": {
+     "cache_read": 2350,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 50
+    }
+   }
+  }
+ }
+}

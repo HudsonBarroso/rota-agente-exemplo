@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "devolução de caução prazo para restituir valor pago",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-049-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-040-p01",
+  "cdc-art-042-p01",
+  "cdc-art-027-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-100-p01",
+  "cdc-art-020-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-053-p01",
+  "cdc-art-079-p01",
+  "cdc-art-041-p01",
+  "cdc-art-054a-p01",
+  "lgpd-art-053-p01",
+  "lgpd-art-052-p03",
+  "cdc-art-035-p01",
+  "cdc-art-104a-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.5239291191101074,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5152903199195862,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.477043092250824,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.43320322036743164,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3988952040672302,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3987472355365753,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3966796398162842,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.38022592663764954,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3778972029685974,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.37241441011428833,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3709058165550232,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.36984720826148987,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.36275601387023926,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3519206643104553,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.34819522500038147,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.33280542492866516,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.2900503873825073,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2700643837451935,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.258248507976532,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2520523965358734,
+   "index": 17
+  }
+ ],
+ "tokens": 4491,
+ "segundos": 21.02,
+ "quando": "2026-12-28T04:11:00Z"
+}

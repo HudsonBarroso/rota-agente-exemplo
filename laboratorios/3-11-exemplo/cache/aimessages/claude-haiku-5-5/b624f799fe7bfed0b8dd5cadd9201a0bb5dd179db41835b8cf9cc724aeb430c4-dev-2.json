@@ -1,0 +1,115 @@
+{
+ "quando": "2026-12-28T03:56:08Z",
+ "segundos": 2.048,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSlwgKEAgkGAI4AUIIdGhpbmtpbmcSDEuLU+lt5V+sbOxkvRoMNroKG5PGAXMMpy+5IjB5i0hoAKF+sJaHN2K9A9TSg12GDCxKC3rogyHtn3u5GM54nGJVvZn8O3fRfeaG0/0qtAc1kas/IDFjujyKD1KqXWcvi+E3/0d0xKiO9BreFC7bFMwMEI9shKG0/F5P3p2CWYzQe3Bb/s7yQ0VVDuO4uA1WC3u/uO/OvNC/zXxKLemUPlH0UIV5TPKk3heDVuaALEbgrUD4DrZ+WnglDAXGV6H6A1KN5Hxsld9F9T1oYmLcekkgv2gkSv16wmimb/7sWdzM7FUGfKqVNUTDH+0ec12QnDDD0JLJ+Ojz7CDtgExo12aOUi+hMJhrB8i6NVdoXiWH/jIOAW8KxDum84Gprd8Kf+39gxsWfX5IVHmpcZJPeJCu7AUySzlO0mCqpuhDTrsWRCt3LDUZUZUoeonlHI9KGB3S1/w4rfT/BJaaEoliTy1Ez6kpds/qS91scCjCQdBGndqlsduY7LxuS/mNACgz66yM+yVWiyu1a2bksxAtAlfYwciThgmfti+ZyUnhzeOF3GDAPoj8+dC469JUs2T8JyQK4liNqfdkNzVkz+trrj9/obddGGlVxZp1UQSgx8Ka5EY9fD3SQCeqbAfgydf6/b+Tsx9Nm+Mv8GtpYnaEAVsgdJ9ckOUnfeojdNNJ04HrQTLysNYd/HqwiSFe2DBkFF6UCb6kujIyTvorZCzDnralRr5h5UdrkNxFCACo2MXAovTLkzM+HdIuQHB0IqncOoynyFuNuFn9x9UB+Z1RlOUTnjeFLrHdBnAfIzeQjfF0EenL8mFCGedmHbDMwUy5n2Y0P+9e8maggiI2gMGYh4FqqwUyMmVl1WMdPcBnaBV8VIsh6SUOxp1tbyiumEfv9mjGbT6lcDfDKRzlrj79sClZJhDuq7Qr8h+ICs0KITYvm7fG/6oxcYFk3KK8+Hsisj8jOjLy5hvHp5KNgz58+Yuig+nTQX/Bk+M7Tmpi9U90ticezv8H5MC8Oy9FTUgEHBtQjXJFrmeoo78nW5LfHsu5ycDc2KO208flXpc8Qzd/a5iSi7DlyzsCnU9wb1bVEgry2LHACrDKdnUuBru0doZFYrOdiH0dGRxWP7AbntQl0AAKbNFXHmxoKka6Tks1ILWMnRUZEtrOZqvPT+zhbDGJ+Q2fI+NOwqZK6w4rfNtzUfX3HbIkCpo4ovS3cRrotBUHUznFEtO6mfBpI6+8HMZFy7mDkYBAPYXjSN7YqeWrNeaHinfqOicWUCFR2ONIsbfG6D8g3sxviOvtJED8RFdZiHyaj/mLZqlwjmYea6v4tNz0eRWlm3noWXk/vkqnCx2fGuDiCYUEoY3+LG9cZtm4zToYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01Q1WXTk2twnwsxcf5RWxK1M",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento internet 7 dias reembolso",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01J7h21HCJmYEqdHjikrDGbC",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-12-03",
+      "dias": 7,
+      "tipo": "arrependimento"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTT4zay3qu8Tg9xBrAnZ",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 173
+     },
+     "cache_creation_input_tokens": 173,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 360,
+     "output_tokens_details": {
+      "thinking_tokens": 151
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baca-8e1e-7508-8785-a214500a9223-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento internet 7 dias reembolso",
+      "k": 5
+     },
+     "id": "toolu_01Q1WXTk2twnwsxcf5RWxK1M",
+     "type": "tool_call"
+    },
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-12-03",
+      "dias": 7,
+      "tipo": "arrependimento"
+     },
+     "id": "toolu_01J7h21HCJmYEqdHjikrDGbC",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2398,
+    "output_tokens": 360,
+    "total_tokens": 2758,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 173,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 151
+    }
+   }
+  }
+ }
+}

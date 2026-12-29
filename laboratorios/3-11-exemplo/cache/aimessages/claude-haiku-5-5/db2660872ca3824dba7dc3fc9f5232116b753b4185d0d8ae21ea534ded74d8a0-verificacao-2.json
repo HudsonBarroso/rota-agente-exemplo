@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:33:07Z",
+ "segundos": 1.946,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSnAcKEAgkGAI4AUIIdGhpbmtpbmcSDMbn+9KZNEc0p+AKWBoMOGTFHMs1anT70qS/IjDtDoi364Px3XvMo1WfcvP4uq4epa6bnQuHFW7WVB0ciBN8DmzvV0TIxGV/8YTIUaEquQZcrXmX9vD82/1YjS+GJmpLd4FIzwjSn9BUgXilXFtQ4TS3TsfiHkmS5RM1sVlFWUh5Mryh+RiK9b+21h8IJ8mqj6nznNGT9mDb45L4ysiCd6xEMHeZLOfHqPmALhIq50FT+asrEjlmeUSmgFHZ2JKf8L7ySOnR8FvE8BKX87jAQzCDwqKFYL95IMAv6c+i3ZXTvsfTbiVPfWtEzmVifhvcHNxHQqfjpvDRvjt36de/V1eKPEK34k9IyjvFwLpvS8irx+Z9MAANLGMdITiMAsaMtc0179ubQvxKHLaxQHTwjeDjcEqQ4+co2EQvHlz3WWOqCByMF54E9UbJmRu1k41jkAvqy3C1QccVbkf52Dtq9mFhAHQtdTyW3SSiBqt57l81LzWFyuLVhpDyq3ZmtedLNUO7FXuO1VQMD5rd2gxFGP9JD3yhylh6NGZCBTkDqQpU5F5o0TeACqItBRbEAiNkjRTgjyTGHdbG1KU3O5Q+hV/pd70eCRqPTjH3m0BgtK0q3CN14QMS/6np4l2qgZVBa8kvt1C160J/I+tR1Ccv0VBTVNXwdXhesHA0RLt6LrlvlD/s7UxPAbpLMoJsurpb4/b9qyM8M1aUqbkpAZBn6oe7KRb9wo1n0evwY6Shm8S9WEPv/JLnOeBy7m7uPI8uMT3aqwujcP4VzMJEKcODdWAEplSbILLmyAq4pj3SbsiL/xibEDrRHYfDWg2n17U9WCMork/EvsMJs9uSRZJCFQsu3AnhjZuW8QsEu3am+eTEmKhh4sa0+pS6QcWaLKvbyKl/YIvJFCO2KjnA8+Lu4xP5AO/uSE7hcxEMuqeDjN0tU3pGJKacks4n+9GYsaYUmIRivdGcvTIqi5F+2ynH0iJICDvgdAd3X+zx40j7+Y/E2uKhiGKpFRgZrynWxHn5BYB3t8eT2tEH6O2LN9BHaIyVyzGAf5F4/Zt81pQ4TMEznRRF0usDGW7eF9tkKmSt0m3G6PGpOsw5qiKHHaHEIOAgnl/VzBatXZsaQiROL1Zomf00mhRbCyiSpckM/VBNqth9VHsA9E77cTzobEGmWStG45lqZ1izOvf2+oDbeiZJIPdAvTApi+YYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_017zJwDJbUt1sNnn1ip1VFMq",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "titular pede eliminação de dados pessoais tratados com consentimento; compartilhamento com outros agentes de tratamento",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01Q984sfp1tJXtnRvTVeFee5",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direitos do titular confirmação, acesso, correção, eliminação, informação sobre compartilhamento; gratuidade do requerimento",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVtYxRbakuw4TDaeV8S",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 167
+     },
+     "cache_creation_input_tokens": 167,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 337,
+     "output_tokens_details": {
+      "thinking_tokens": 107
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baec-6965-76f3-9f0e-d9aee81daa82-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "titular pede eliminação de dados pessoais tratados com consentimento; compartilhamento com outros agentes de tratamento",
+      "k": 5
+     },
+     "id": "toolu_017zJwDJbUt1sNnn1ip1VFMq",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direitos do titular confirmação, acesso, correção, eliminação, informação sobre compartilhamento; gratuidade do requerimento",
+      "k": 5
+     },
+     "id": "toolu_01Q984sfp1tJXtnRvTVeFee5",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2392,
+    "output_tokens": 337,
+    "total_tokens": 2729,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 167,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 107
+    }
+   }
+  }
+ }
+}

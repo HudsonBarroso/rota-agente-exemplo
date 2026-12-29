@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:46:33Z",
+ "segundos": 3.015,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSjgoKEAgkGAI4AUIIdGhpbmtpbmcSDNcrp0RIB1RWIAaOShoMIgKAYBk+vEebCqKQIjCRtfLBRTNt09Hvao7YWdi0n/26GzqSadL5lVx4tBxQyGJY2UCAu4OfGfT1kMljc+wqqwk/gvget9vyBGn+vGa0xRHlaiu2OrbWAqLJkE4O14FEh55tBzwcFENg24wJI7EUCDcrLcM2N0w5d8xI7rF+uoGVbsTueMSTIbLPOSEhtoJSi+k8/OkuMmEcnpQTx06uWddvOJeGljDfdixG2kx8m3iACbnOuN/82ByNYu5vg5VC2q17Gnf2uBKgNuvC0wtlXuuUTpiQJWBtvysX0h1d1yW7Cet6EYUQxZ88APr1h4VTItwQBV/gZmUTBrNj8Urj6ten0RKoZre8pPQ1t1rd+q/f4bg5kd478q+SA7RZpHEee7gHJ/nwlHf3TY/l3aUMC1gsAaJ4HV6sx7AQM30pBoM0jbJ+HndzgdjhF4emslP4+vPekr3z0/mVR0mpukD5+JUq/LNOc3mkNEvxrT8z5ZY6gPp9IGaTt0qdffjFzGtp3jHCjqYAbrMZn1TN1/WXwZ1iaayForgne7Eao0H8wDhz4eHD4Lf2nQ72NpKA7rNCoxRa8cZjrTS+Fjy81e5AYKxiMwAlkRBFqTYQbGHxr20d+w8RT6KyqCQNl+oYRQCa9Ca+8QLko7k8C3U98OIqaxJqAHw9tNajD423rKRSwhFMVqgAvmac8D3yMFlf4ZJJicp03qCua9rq9Gsp5B2nsv3KwurmfPV7zuDDgnED0p+7QcWz6VUlVZmX2l04uFIz6nfZLXtv6xBvj1k+MpuDInTN3X7vtOR5GS5jkXPePvB/ZDGaxqXylYmRZy2qCMz6afb76gUFs1PsUlX5VcZQaPtq4VVvGk3+Roaxj7IbCfeSbcrzmp/JBwrFiQL3wZuzYoPpTR0e6nRiOHovPqOl5Hru7n026/KI7vHb3GPgyxbZasV+WxK7oaHrjvE+3FQuOwYVUQQYNynnTDcB3wr8rsbT+moboPmKpj3B2Uhau23EzaRVco2l6Wk9TOwIu4eYdzACYmw2fLvCcF9x2EyRsFHi52gHFRFQSArmEAywioSt/wUK6fbOs/jWzNoBc1wCECCJ8SmsJgu/bO88lHrjDJHf5kc1J5veAlUQTnVUwR2LjxNDF4HCj+Eajz0SJ8615FSl5FN3JI+zVIiQrhYUfub+eTbDXSHkV2L8aG0vb7AxIJyaSAykGRFOzn+1hsl+JxSU55u8gjXoQZNOVQ9+BLki/Fl0RgD7h7SfNCtsX8Ggo+jyHcnyfSNIA7NiXwglS7rzg27BmJcrRFjVM/6JoTJf0ZGlMP6kBkM5he8aXjkpBhQNICV9NJVU1k1LA+4a4olf0Fk+1hKOVjCZ+y+nyn9I+bQ92v7S0Y5tUE+7MO4zLAt9msoOR72wB3UakJCUhF9p0gbl0ym/tvH7igjxk7NOiTkwrDDTMcLexHq8dWg/zykBnhhGUQXGqCdLX00BweyKWUaSixT8d1PqoN8UQyGUCYfSjHpx++heqgridhj1PXm0PUc0TTQz1QWHJAxcF9X5vP4ceD1pYdk3b+j0CpZzIlT+D4aRdKbQwv+9/WSioBWsVY7o0XanNqnJEnL2SAT130mwMj49nRJsMO8Hp1qgSKtnWCwF8CyXJgeB4uHKFaoy88c52lG4fzlLcq7OMmhNIfcLgw1dXo8SGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Em regra, não. O art. 49 se aplica às contratações feitas fora do estabelecimento comercial, \"especialmente por telefone ou a domicílio\", e dá ao consumidor 7 dias para desistir, contados da assinatura ou do recebimento do produto ou serviço [cdc-art-049-p01]. Uma compra feita pessoalmente na loja física não se enquadra nessa hipótese. Se a compra foi fora da loja, como por telefone, pela internet ou em domicílio, o prazo de 7 dias pode valer, e os valores pagos devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. Nas leis consultadas, não encontrei outra regra de arrependimento para compras feitas dentro da loja física. Para conferir essa situação, é preciso saber em que data o produto foi recebido ou o contrato assinado, o que permite calcular o prazo com a ferramenta de contagem.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWuv5p4Bm8fAPTBxL3J",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2239
+     },
+     "cache_creation_input_tokens": 2239,
+     "cache_read_input_tokens": 2338,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 504,
+     "output_tokens_details": {
+      "thinking_tokens": 178
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf8-b330-7594-aeee-0b8004e93161-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 4579,
+    "output_tokens": 504,
+    "total_tokens": 5083,
+    "input_token_details": {
+     "cache_read": 2338,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2239,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 178
+    }
+   }
+  }
+ }
+}

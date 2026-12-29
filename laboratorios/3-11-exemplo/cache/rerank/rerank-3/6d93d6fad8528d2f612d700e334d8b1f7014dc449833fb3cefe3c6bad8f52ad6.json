@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direitos do titular confirmação, acesso, correção, eliminação, informação sobre compartilhamento; gratuidade do requerimento",
+ "ids": [
+  "lgpd-art-018-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-019-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-008-p01",
+  "lgpd-art-023-p02",
+  "cdc-art-043-p01",
+  "lgpd-art-009-p02",
+  "lgpd-art-007-p02",
+  "lgpd-art-060-p01",
+  "lgpd-art-033-p02",
+  "lgpd-art-021-p01",
+  "lgpd-art-006-p01",
+  "cdc-art-006-p01",
+  "cdc-art-038-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-017-p01",
+  "lgpd-art-020-p01",
+  "lgpd-art-023-p01",
+  "lgpd-art-022-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8761951923370361,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8123086094856262,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6913391351699829,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6347841620445251,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5719021558761597,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5245875120162964,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5058782696723938,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.48903563618659973,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4884412884712219,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4654519557952881,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.45321089029312134,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.440371572971344,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.43775472044944763,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4277688264846802,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.40155839920043945,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3561958968639374,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.35572296380996704,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3460720181465149,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.34311428666114807,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3066525459289551,
+   "index": 14
+  }
+ ],
+ "tokens": 5468,
+ "segundos": 21.378,
+ "quando": "2026-12-28T04:34:21Z"
+}

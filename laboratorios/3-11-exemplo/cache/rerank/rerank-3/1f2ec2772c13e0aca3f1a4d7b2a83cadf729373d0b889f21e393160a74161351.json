@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "responsabilidade e indenização do controlador ou operador por dano patrimonial, moral, individual ou coletivo em violação à legislação de dados pessoais",
+ "ids": [
+  "lgpd-art-042-p01",
+  "lgpd-art-044-p01",
+  "lgpd-art-043-p01",
+  "lgpd-art-045-p01",
+  "lgpd-art-022-p01",
+  "lgpd-art-041-p01",
+  "lgpd-art-031-p01",
+  "lgpd-art-050-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-052-p01",
+  "lgpd-art-037-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-006-p02",
+  "cdc-art-076-p01",
+  "cdc-art-100-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-091-p01",
+  "lgpd-art-039-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9408323764801025,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.789199709892273,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5588088631629944,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5476280450820923,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5305144786834717,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5225300788879395,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5166692733764648,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5160864591598511,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.46777087450027466,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4305150508880615,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.42928388714790344,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.42354756593704224,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4142218828201294,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.410282164812088,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3972718417644501,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3950327932834625,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.391532838344574,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.38875824213027954,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.36396703124046326,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.29722264409065247,
+   "index": 15
+  }
+ ],
+ "tokens": 4338,
+ "segundos": 21.372,
+ "quando": "2026-12-28T04:22:23Z"
+}

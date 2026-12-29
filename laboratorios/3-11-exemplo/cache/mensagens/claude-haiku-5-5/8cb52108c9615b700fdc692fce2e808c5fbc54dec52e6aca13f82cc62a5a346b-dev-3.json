@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-28T04:14:39Z",
+ "segundos": 2.036,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTUUuYtVqumnCxvjWaPK",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS/QgKEAgkGAI4AUIIdGhpbmtpbmcSDEW9y5RcYI7w52iX7hoMEb29jy6K7zFjWFWrIjCvcQlxoQgilJfNBQXR9+75kYnt7gsEa3qDxkeZXax50kVOyWc9P3XUx6Tv9EAVntkqmggVGtZr/uP5n4cE1wtSSiRX5iUvkStuaZq0OE7zt/jY+RY/vx0iHYO2Rs4AN1ZJRWG3SHyaA6rD2Ne3wHp5iYVUgfxvHW6ySR96Gjv7BOflC1xUQ8FuGme/xLK+LcawrLr88ErfUzZHOs2Obw47vv4UF5aA/X73j4BVSsgqt0LWiNC6Pvwmdtjtfpxc/dvlTpt2if7yAu2YfmBiP1awLnVlCHExktpYQyZ0wRDvIHrsZOWC7y/5Io1jMoOnw/FluATLkc06XV21b4hdkz9r9NMw6P8u8CQsrodtMtFwrhT0QetrEtAfgPROFsTV9J0lBWfXOMjz/C1Z3vJYWGAD0uReI5rYJneTf4Eg9iQurPzK4uziAIRBJ6RuP6/mJ+mdjvtFvLxLnJY+MhCnV7U3HZgwy6/gB0WXccrZbfhGx8/uPwg3oZcpMC6wWpCaN2nbHEWRPhoUwY0eCLQL32WIF013ZrugZNRpRrzzckTVcSHAHvODA6Ub2ohaElP5d9wT4HX0XBo2n6REsVX9w9fzLl9pSAO136GT08Dr47/jPD1jqyuxnjg0m6Y919BNEPaAg3ZbUBBCVuJ8ml7EqvsJ3Bqz6K/IZLSlQWYZGJW2EKEpHBjbBM7kKzvfb9xpS9Oj41SfpWLJyGY1YOJ9uu+u5TYzn7AAGxj/uEYRJEvn7Q8LoBye4XuKBjykdPQqQzPNJ0xEWaqluUrSsbkcRRdGl+Da2SM2QhI5QYCT7JQnVdthtxGL/6yneIBz2ulh38oKOeTbS6UH019hpRVsM4DGU/cB+mFo1UsNAbg1lcgHHZkHNq3LjOr6GfHWyEIKLS9AFLj181uqfmXfcpBp/YyGbMMqjm7OM7Gu+chiz5e1XA93lYc3jYZqNowo6BfwT1/heT9YJJd4VJLgDcVl2yuQDTiYEsSouWpcXT0NazaohftBxt1xCosQzBYgDs25jlDdGxhJYXuqaUzHGTI5OLuZmBk83XPgww31UH8Vg9OiAtv/C5IXxs76o6mriTMD6rk/RagA+X/VRnF9TVfAiHBm4V078oIpE8t2JkTPn9tsINxASM5t8E0zAmPvdbwhYTUEK1TneKz5BpUYIgnTiomJHCrHrD5GbkUC7y9V5d+heGwccKeF9FR8whuNMnlJhIWh3XinbUqSP5ctZbbM8M/zHWoxJHb+K2XeKyEkt+pSNsJ/BVgIAQI2yQVtomP03Vg3PUjUT003ShmgN6w7hjN57YSbCp1cUPyYA3kGkLDN3IMuDc8ZMBKPigtRqQouPvTlL8igPZYL9m1vCA0mHI0ytcIzxwE3HSj0g7QPatX633lJ6Xpl/QghaY98S7w31GrgyT2+KGczBLilCf3OFQTlZcsEgL6Bqu+hTVXGtvKqquQGxNR+7gRjk3UEe1wYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_015ewZaSzk3q2ENRkFkf3r42",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento sete dias contados da assinatura ou do recebimento do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 155,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 155,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 299,
+   "output_tokens_details": {
+    "thinking_tokens": 185
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

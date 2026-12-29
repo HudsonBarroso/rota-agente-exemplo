@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-28T04:12:30Z",
+ "segundos": 6.969,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTUK3aYtkWLapRe3DDyy",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Pelo direito de desistência, provavelmente não: o CDC dá 7 dias, a contar do recebimento, para desistir de contratação feita fora do estabelecimento, \"especialmente por telefone ou a domicílio\" [cdc-art-049-p01]. Como o fone foi recebido em 2026-12-03, o último dia do prazo foi 2026-12-10 (contagem em dias corridos, sem prorrogação), e hoje é 2026-12-12, ou seja, o prazo está vencido há 2 dias. O texto consultado não menciona compra pela internet, então a aplicação a compras no site deve ser confirmada com o jurídico antes de responder ao cliente. Se o prazo estivesse aberto, o valor pago teria que ser devolvido de imediato e monetariamente atualizado [cdc-art-049-p01]. Caso o cliente alegue defeito no produto, isso segue outras regras, que não foram analisadas aqui."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2812,
+   "cache_read_input_tokens": 2394,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2812,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1349,
+   "output_tokens_details": {
+    "thinking_tokens": 1023
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

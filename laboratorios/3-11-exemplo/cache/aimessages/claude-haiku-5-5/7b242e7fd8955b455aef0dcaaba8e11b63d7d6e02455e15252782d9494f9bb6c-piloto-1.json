@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T03:35:21Z",
+ "segundos": 2.492,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSrAYKEAgkGAI4AUIIdGhpbmtpbmcSDLKD1WbZ19ckuI7T9hoMpLH9S/JDvNacg8XaIjDn2HmFGkC+9IAJlkekPGvU3PwDXAMVmRPfAzhAR1u2KxtUscw70BMkiRZCkYdEDIAqyQX+sCSoRWg5giYBy3OyJgFYPiPWHJ6ZjnevjjwYaBrMyfUEcUkSfavFjVuJrTUw7rgv9jyHsDF41nya9OK3ZXVzuiANf7hahg0AioSLpey3RIso2XfSRTVi9mJiPjwUPnPYFQFItuxJcXk+oaEx6OvU5cdKw6rHdj4FX4fuYgu8HKX5nk6cY5ChOrsxMZWKW/Y4HzMtbKO94M//JUKJyAlWhb2tx+UVU0Nea3ovtmgkGQ5IqYT8AF5rAd1X81uTfOMMc+VC9BmSoDpVgPP0f0dnMVkkB4w8MELkToiSmh4lZk6baKsj/FioP87VqIZPVX54fnlzkDkud+YB9hel/h41pOBqsNR44nwmXjGHI68POzEl9b92QRNpjkC5BpO1cPcdANGUrCa7uSWm8mkJ9iD3HG/BgcyGYidb6TVaORK8xL6pIkEDYeW+2cHwU7U/Oi+z29qJMVr31xqDXcG6AS9kTIoEHwwZAF/VB97AYzUCcccSDFP4A0HJ7mk53bGqFmkCHiWAzOWdqyJLB//nNnaaEN8vE/A2JyTzNBmUCt511dChwKONubQf1wMvY+tSPQnrdo2JZslK0KWm91IeO+YcGq7uAFx363ttY4GvkTuWWSgLUySMvbzXQThW6DAaMYRWxVmNdXUQrxhKUeoNPli8Fhx12qDSUjrMrXfb4r6MvjgjAZWRiiK7N8cWxD7QesDcxZtK0xSFVqCnKJBgNLURsDgHL8x3ImZChXiAfUKtqAdLKvr7usosaLuglmqzFCjILkfIvD+6U6tuNd4Tci8H3YrJV/Qz4R6L9NjKsUWw4F74XUpEgwe8BBJy/rtLzn3FEVQe24n8jLbe06FCDYZqwYyGzozdwMltBZJ8ArP3yx7rX8zqxcNlcnDhkJiRtG+Tr4YzpbdmCq9ACvZAYIYhbHYXKnO24XoQi+/500wYNfYohXhlLWe+EBgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Sobre a desistência: o CDC permite desistir em 7 dias contados da assinatura ou do recebimento do produto, na compra fora do estabelecimento, como a feita pela internet [cdc-art-049-p01]. Se a contagem partir da compra (03/12), o último dia foi 10/12 e o prazo já está vencido [cdc-art-049-p01]. Porém, o texto conta a partir do recebimento, então é preciso saber a data em que o cliente recebeu o produto antes de responder de forma definitiva; sem essa data, não dá para confirmar se o prazo está aberto. Se a desistência for aceita, os valores pagos devem ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. Quanto ao CPF, a LGPD exige que o controlador comunique à autoridade nacional e ao titular um incidente de segurança que possa acarretar risco ou dano relevante [lgpd-art-048-p01], e isso só pode ser avaliado após apuração, por isso o caso foi escalonado (protocolo ESC-7b32a6e4). Oriente o cliente a aguardar o retorno da equipe jurídica sobre o vazamento e não prometa indenização nem prazo de comunicação.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTRV4fxs5xpYJcHDuR8L",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 775
+     },
+     "cache_creation_input_tokens": 775,
+     "cache_read_input_tokens": 7766,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 453,
+     "output_tokens_details": {
+      "thinking_tokens": 22
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bab7-86a0-7139-ba43-1af729e12590-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 8543,
+    "output_tokens": 453,
+    "total_tokens": 8996,
+    "input_token_details": {
+     "cache_read": 7766,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 775,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 22
+    }
+   }
+  }
+ }
+}

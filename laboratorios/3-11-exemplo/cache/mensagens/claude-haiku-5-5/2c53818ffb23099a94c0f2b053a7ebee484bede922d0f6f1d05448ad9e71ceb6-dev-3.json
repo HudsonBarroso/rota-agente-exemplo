@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-28T04:22:27Z",
+ "segundos": 2.432,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTV5MrNcFv8e15BFgFuG",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "Não é possível orientar o cliente só com o atendimento de rotina: o caso descreve um possível incidente com os dados pessoais dele e um pedido de indenização, e isso precisa de análise jurídica. Registrei o caso para uma pessoa do jurídico (protocolo ESC-3d9ac96b). Pela LGPD, o controlador deve comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares [lgpd-art-048-p01]. Quem causar dano patrimonial ou moral ao titular em violação da lei de proteção de dados é obrigado a repará-lo [lgpd-art-042-p01]. Na resposta ao cliente, convém não confirmar culpa nem prometer indenização antes da apuração, e registrar o que ele recebeu, com data e cópia do e-mail. Não consegui confirmar prazos, porque a data de hoje não foi informada e a lei consultada não fixa um prazo em dias para essa comunicação."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 347,
+   "cache_read_input_tokens": 7608,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 347,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 359,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

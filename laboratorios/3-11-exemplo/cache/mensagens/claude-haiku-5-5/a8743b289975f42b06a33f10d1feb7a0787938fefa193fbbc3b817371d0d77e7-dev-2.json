@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-28T03:57:02Z",
+ "segundos": 2.791,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTT8wPb41Joq3gS73qwW",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSnAYKEAgkGAI4AUIIdGhpbmtpbmcSDIJSq03PdaULeqmQVhoMVMeT67bR9bHMrQFdIjBozCFlxWcMa+l5738Cw1CutydtL9LLDFbvAqpjwFqvZy6HNMVLai9wv9e9+Z3sWzYquQURDsCrjHP1/lKaTPQcJr0B6rsPilXPdJ3m9u84lAglwwlX8US1I9unh7DfbugsmNln0WX2XLdkCNvZ3TY24wzdCCkUcmVnrzhXrW2S9EAgBYppEvFKz0YWDEHVzJrJOp6920y8fuGyLe2xMybZNGAJ/AF6YmxlzBlazw0FPK2gAg3HYLZT8EY6F7u8Bi0DomDC7XRlEO35UaoloO3A1YxIwYD5Aklr3m93KewHli38WNHPDu8AdapgmJsaa8JeOpQutP21T1Z2UXf19KvqYxpXQ50q0GuMpeicWKMvWMhWl1XUOPyubli2kisL9YHOiz/OySX5EfXqcDD9FHsPwPZKscE7sZDa0vy1HX1rF3u9rroIlOMQ2Ucy9E8gkAFEcFATB0S8d9TA+3UvmepPGJnKX4NRHa2H5p+lv+0NIt5/zwkIVIoQOqHdkObl+kY0aBMDUXjOdLbNH8Kx6boHrjhT4Jd8+h3WCTX9tILHx/XNDKT1kASnd+sf7bn0hgBXGoa9e4/1x65pTMlViVZyvC3cMgDI3zCQz+dn946iyJTHCJ6sb4fkCrKt7+jDIx//u4q8D//+o5OXlc6WhIwWSK3p0yW702PU1xwi31p3Ft0XUGRnbb896qfyVhHNlRpi9QXro1fDRnbSf1funkEMkqEjusPFOkgjLR0ke6pEojlYwr+ZuvcDfQBg5yx5cLxndZ/qx9pAgqnkQpeAkQW28PSFMpv1M6HkCbVntkn2UxvuxrA80OxSu2biqBm2g31P+uwG5sTlwzVr8LTuPx/Vi9wFOsGKj1rcUBp3CLwancdm3P3y+6DznUJSjuO/djxwYCDNyFduaUxxqgwzuNXDC76+/y1eXkAKDRBrz8hP0LOSl3fNTWtYxNsXI/qOXzrDsbOo6eXmFMSTwng/C7GYw0CimkZCmsM3xfvBGAE="
+   },
+   {
+    "type": "text",
+    "text": "Sobre a desistência: o CDC dá ao consumidor 7 dias para desistir de contratação feita fora do estabelecimento comercial, contados da assinatura ou do recebimento do produto [cdc-art-049-p01]. Se a contagem partir da compra (2026-12-03), o prazo terminou em 2026-12-10 e está vencido há 2 dias [contar_prazo]. Mas a lei conta do recebimento, e essa data não foi informada: confirme quando o produto foi entregue e refaça a contagem, pois o prazo pode ainda estar aberto. Também vale confirmar com o jurídico se a compra pela internet se enquadra nessa hipótese, porque o texto da lei fala em contratação fora do estabelecimento sem citar expressamente o comércio eletrônico. Se houver desistência válida, os valores pagos devem ser devolvidos de imediato e monetariamente atualizados [cdc-art-049-p01]. Sobre o vazamento do CPF, a LGPD manda o controlador comunicar à autoridade nacional e ao titular um incidente de segurança que possa acarretar risco ou dano relevante, com a descrição dos dados afetados, dos riscos e das medidas de mitigação [lgpd-art-048-p01]. Por isso o caso foi escalado para uma pessoa do jurídico (protocolo ESC-9c80db84), e a resposta ao cliente sobre o vazamento deve aguardar essa análise."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 734,
+   "cache_read_input_tokens": 7650,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 734,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 520,
+   "output_tokens_details": {
+    "thinking_tokens": 16
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

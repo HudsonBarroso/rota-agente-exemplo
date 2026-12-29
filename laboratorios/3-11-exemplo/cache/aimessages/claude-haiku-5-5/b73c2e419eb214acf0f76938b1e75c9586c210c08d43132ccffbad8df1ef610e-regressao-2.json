@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:44:23Z",
+ "segundos": 2.438,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS4wYKEAgkGAI4AUIIdGhpbmtpbmcSDPZuCWk55S08B6yiuBoMC0sxrsD0DfU+wXyYIjAJm1jfxXgjnScaQsMnfd8F7WSzn9qtG0EtetqJe8pgyKLKQ8xwoZ0RQtMm6J9Al2sqgAbznQqsDlf5zcbkexDT5j+CKCnrqcqEoq6kB9V+cEWpBzMJCQfP2UjEJWTzexpD6cU2U78sPhb+jnm+4MKLoQJ88wsshOty0foH+YK+aCV8L3kzIp5yJMLGrP3WLo8gCjNu4+LFTwTEeSI3UL9+Qljf5EoYttOZtsEOj9tSDSzsRBMhC1WbpjY+wQSrJDWsNBU0oTXRRBHsTOl9ifqu0louMd6s90mwtNBFyqWSi5qlaccJtUrc8UXthRKROK4Ey8OQ22gLXZ0d/Q3gtZjHnYeYsK8MW3SPOFgGUUAgf4R81OlhYaeqxanCAkmEEul/tYBpKsPrl1hUabpY1bo7D/U7vka2mq8rvAeu8TK0+mhDLRmPrzpSQe5tubgQYpfxZ1fqBnTjNcpA0q9WOnLezsElHr9BGHKr7YKS1lNzRHrt9KU7tQnvVzEKifniUkNYeTpWd8XgqbKL7mNpiuRiO5j5v/XTua2pa36fp2iuNOoyG4ZyPxkH05nPHmnvisBudmir4k18mHsj1xtiRJTkaTyigqDfuYiM4aRHPS3WtR3ZCHubxSL93kZunakfm8BJXv6A70L1FGxiq6NI2Gv2ak+uCe90jjPuHYGfxfW0CSBUDS+B+SsHsJj4KpQg9TY2gz9LJbSff1q5Slrv6x/SB33fpuqV0J1AMIki6FSJXDMTFwb+tAAZzSNU8DgJtWH7LikNAVL23q2tYMEecc0Gucd5LkTJLNHYOxWMg9eL3Z33daoJ/ysBcNQsYfrc8GQH6qTbF+R49TH4ogu2Em41XzJqaCt5YfYTMV2B0nZ2K6wXt9CTDjzjvwyZ303qtRqW4wEG857ioRtSwLHWg204N7cxecHMhu0StqtTW8nYOD0LUn5LexD6psMCB9InqmeBol4HngdZuojh8lKgeD/xJ9snThTEPFRHnU85P2kNe+aYVZoHuBlruPTpB4T1ybE1Rb6njj/BCSUzEXaYZBW/o4j3UOecSy6IAeML7K9JpAJNB0qGN0QnvwkH9RCWxOqyS/oYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Os direitos básicos do consumidor estão no art. 6º do CDC. Entre eles estão a proteção da vida, saúde e segurança contra riscos de produtos e serviços perigosos ou nocivos [cdc-art-006-p01] e a informação adequada e clara sobre produtos e serviços, incluindo quantidade, características, tributos e preço [cdc-art-006-p01]. Também são direitos a proteção contra publicidade enganosa e abusiva e contra cláusulas abusivas [cdc-art-006-p01], além da modificação de cláusulas desproporcionais ou sua revisão por fatos supervenientes que as tornem excessivamente onerosas [cdc-art-006-p01]. O consumidor tem direito à efetiva prevenção e reparação de danos patrimoniais e morais, individuais, coletivos e difusos, e ao acesso aos órgãos judiciários e administrativos para isso [cdc-art-006-p01]. Outro direito é a facilitação da defesa de seus direitos, inclusive com a inversão do ônus da prova no processo civil, quando a alegação for verossímil ou o consumidor for hipossuficiente [cdc-art-006-p02].",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWkMUG2ou3xCuB3W4bX",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 5316,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 479,
+     "output_tokens_details": {
+      "thinking_tokens": 67
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf6-b87e-71b3-95b3-d66e9914282b-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 5318,
+    "output_tokens": 479,
+    "total_tokens": 5797,
+    "input_token_details": {
+     "cache_read": 5316,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 67
+    }
+   }
+  }
+ }
+}

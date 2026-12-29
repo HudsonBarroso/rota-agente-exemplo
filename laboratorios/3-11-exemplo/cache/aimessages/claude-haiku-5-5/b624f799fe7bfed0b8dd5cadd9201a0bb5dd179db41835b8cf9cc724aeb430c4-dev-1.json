@@ -1,0 +1,115 @@
+{
+ "quando": "2026-12-28T03:43:28Z",
+ "segundos": 3.844,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSvwkKEAgkGAI4AUIIdGhpbmtpbmcSDNcs1TMpw/O2Ha3fRhoMR1GUT3tjIWmSjXDRIjDcSdt3qg04loWUTlXshgDH/s1OlC8/vkrWVvek7GESLShrUHvLISwY7A79Idr80GQq3Ai5MYK5G5m6n+vu2c25bVPVWcJGlK4NRsUkT9WhYpmpbPJoq4PxQX/OLUoja/31o3AxPUsbNWbArATnj9v50GNx7HFfKkNleBe85WOkts+zOL3SA1dGZmHiw4J7v6QC/Q9sBd2qLxc6FNoisfjGKdZga8C2vt+yWq2pThVB2FGblpq0VIyUcEV29hWr9CyDCL3m3kAnauyasOPZnhDGKzA9zPrUkiX4cx6tZ+Hh05fKaIosryUPsHRuqokEsDm4nVSNpJFrMnLZ70a5Xo9wOzetjHikEZwGC63evPqRDUpzjGMSkCrotk4v5fsG4Jv9tv8aez4VFFe3/83wjSMLOGhOTuKvSpshA0cS7AFtivSPYCiYgc3S544fg3LpFTONEHYCQ+QWAreaAltlPPYQUtEmZGjVCn1Gobai2SNsoROd1qeJoRDXKTxqb0hQFNYs+JLd4yBTSRwJvit5SGBBHJe7IhBZgJy8j80yEYMszQIjuYhw6SX7DmPPxFMf6080PgdmwhNM+qJd+M0wQOo37o2kJs9ZblKEABf3g8wZdARvhKQgZGu5QPMqk+fYdke10KVXPHrSUikPsu/65m1X+QNOCX8h4JEw+DNMUwIDW6iN8N9k07nqiG7jpw5WLdqNSk876Y8ylCFHUsmLL4VVdgG4Joq3V5kSRqtrTgEVQRv6uCF+i4qxOWGlyUE2nhJb/VfE8Hpssaq43PNcYwlGkkoZhlRYaPirjG+EpAoR8xMEj16Mpftv6IS5diQtTNIk+q0gnrItgcHaeDv6G6vJxZmPCmVyUoLqCOV1ZlnGVY512U/XLs9wWxiRlvYbgJ40eV+BCs9YYHbkW5ModDF+oVrkcFi2/pqaicNpFvVyGagjSWUuDtf48ga75lgK0OQL0FKq6HkZ3IYnUum7P3xjkXkHBpmseeQXIw8kimlnsiY+IkV66l6Zor3E2Ge3HtC0DQ2Qw+WGfjeeB5UqTtTC4/PVl2FLYC+/TlHhcOFG+gFLKGnbp7pWTfaw1HOrhvF2L30CLShjiPSjzrZUo5hsqe3fou55veWdw5xZuAiR3Ti0pBspol8nvMOre3FAog95g7GA7rCilMtLHl4t0VhxevVyYL+4vH0eMbITrVZOK0NlCH+Ixq9IxOqP8BRz+f2oHcDaf7tPh8GXTx0UtPtaOpsgrKogKRxEtdBrxCgmZCp4i+mvVMhGHcdsUyaKtt7wqBTguPXar4RBUgwX75Wx3wo8J5U8LTubw13brhGzbH6Xm6K1m+w5NUGAMOyiWlkyBZAX3DSs/Csz/Nlo0zRatyTYEIHPR+UvFzQoUvOWzj7elgt+aYYxyJIQiyffpHE9jCf5fOAHF/KqitORhfWadKEh1j4Qtu4lMqH6z9sXJgpx93yApvdozf7BoB3RHA0Wz8pfHGLTQVU8uVdLNPnvr6mteyt8dyjNTgLKj2UffjbFFFv8V8ueqF63m+FnRR/3OJmXH9BYdirhPbPH9psYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01T5oCZSP27AvbKkVbAVwFQT",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento sete dias recebimento do produto",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01S731s3THqMEk6QWVbXXuf2",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-12-03",
+      "dias": 7,
+      "tipo": "arrependimento"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTS6vpgw6rRx9dzy2oCG",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2394,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 409,
+     "output_tokens_details": {
+      "thinking_tokens": 200
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2babe-ee39-7391-9111-3fd519ebfd17-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento sete dias recebimento do produto",
+      "k": 5
+     },
+     "id": "toolu_01T5oCZSP27AvbKkVbAVwFQT",
+     "type": "tool_call"
+    },
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-12-03",
+      "dias": 7,
+      "tipo": "arrependimento"
+     },
+     "id": "toolu_01S731s3THqMEk6QWVbXXuf2",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2398,
+    "output_tokens": 409,
+    "total_tokens": 2807,
+    "input_token_details": {
+     "cache_read": 2394,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 200
+    }
+   }
+  }
+ }
+}

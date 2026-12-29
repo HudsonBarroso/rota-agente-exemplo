@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-28T03:44:48Z",
+ "segundos": 1.849,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTSCrKz3pwNEa8wGcbwk",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSgAgKEAgkGAI4AUIIdGhpbmtpbmcSDK4nTK4t6h6zdk4b7xoMCv0kFAAD8RznL2geIjDCB/ypaFwGQl/TIdF38I44cprSuQ5LLAVPFlvG0GMrbb9WoSBhr1DHHBqk44z395AqnQdv9fUyWK53UEm0HS2BCI0MWoaG6XuU9YPgBhNPMTuyBYQokGCfCnJ0kl7OJQgMcrb6locgieAjT9CMwTqxPcWcZCDtQiSSvs3w872u9C9MH5IS7rSmzN+DCakx5FTuZBgjr40Bim1Bo5Z/KrvrPGkuthaqBpqKwte/O11UholZlYed95omFsZrl72pLj260YpkEz4I0BiYZ7s/0I9J+6DJESbpab6RnPfgwl7WYnvVKySCueTMv8nIy6nNesips8ongGtQ0f9uk2utw6dvp/7iQAIJz76agJvOuUiP8lDdPkGylpYAuxQXr17e+0U86SWHx9KEdowSA8kk/75GOnmCWJjzk4NyA4i4pvldpjHQymYKChift032CaZP2o8dQpTgNr+V2ngHt6O8aYqjxMeJSNgQTJV3pXCMJqASZwe+3Rf1IjLA9ZAEfcGzIF3VrubcxtcBCcLysGo9Tdbl4Y1QvDWqkOBc4GRWDThZt8FzMG18/e1sG26XrOPT1eccck+RYGtNDhe0QM+u+3jOVhBSfkq3bFIrkl58iF4QuXqqVJfwpPWXiPLL/8hhrrNkwV21JWKJ21L0MLWaM8pwE5O0IeYoxF+NW1lWOKXfEVlMTkVIheMm/EFVeH09vo/wjIl8klb7CMpKvEQQ0hT75+cqvvWmCiDnVsA4VX6Y8dY7dp3KaPWyUDBAIPlw+bHsTi+3DS9E7z9IbSbnqGCi/qTgEOc65D/hNdipaPuNCDsduNZPvlLpeU0LEVHb5vf12uZWoWuhRSNDBpbs+t+DIU8PvAqL+g0trOztNVe69ec9JS8p4uCkOTSaZhgDuNstuedEhtlK3fjWowziPkcLGrJSyWnSzACPJstUhrZM0xrvuJqvWGBSma6c0sJkoW/R5fhSXW9WpTKPLUGvQcNSJHYtFeBslgc429HMDcMN4mEVJSX5qLfRQH2nfIiLu6vFbzBDlziMkynQ5E/zcCGDSesObts4MWPcrf85ZEfLQRtuOSwbwM8ifLYrfODxJfnwwMDth6pDFYIuj0pqVpz8sD9dcfl246x1t60eH5aMLqr76B+Qm4R8ANvvx/nCs+evHMGInIi3Aw4cxf5xdJQe5cvbT8d55A083g3DVlqvzyHOk+V09cS2FSFkP47dpgDPDbQNYxuhU+ZVzTBoBNsZB9W0/3/9d6biPVGSZwtyHhlbz0e9hya5Jxkpft36X7X0Q2lFiUbMb34rbVAIOvniGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01H8FdNwnQXEc2ANSbkMVDeC",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de arrependimento compra fora do estabelecimento prazo de sete dias a contar do recebimento do produto",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 155,
+   "cache_read_input_tokens": 2221,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 155,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 249,
+   "output_tokens_details": {
+    "thinking_tokens": 137
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "quando": "2026-12-28T03:46:08Z",
+ "segundos": 2.338,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTSJkknhUayti14i1f5F",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS2QgKEAgkGAI4AUIIdGhpbmtpbmcSDNtUiF3DL6l/OYbiYRoMgc0Qnz2/h/XEUJ9+IjAWBxN7gzxfhk0wWITACl2kYihS+OTmKOiHA53YYQThaTpb/4cernW7eaOeGZK9BtAq9gdQrbXo2eeSiJU0cjY8OMJ8Qfiz+lIIedFHSSpSKR+el88wV9z+GnqpqMQP1OC3YM0IKujuwZ/vigsbW5klK3oVZZe4Ixde7SDtDYD5je1gJoQIYtjgLrseBCQMk3Bkr8Bbm6Y8TlJYxp3bLPsSj+Q0UQnjb7S5Ki4BfzAxM/w8EP08Gr+0qBd66NoIR0H+BRfuM8XEtbITG8GqGYvS4RszFYC+CJR3hMFXZ4uIATpn7ybtQbQF8j31PlsP25hgVTGRNesWkJd2p2429QnoDFhCcKhIEwi+J1mRSrthmGliO/uZa5VlLhzCJJgW+1Uy6JpZ+ieON/5j5orEL94fFab/+r6mNKnThkJW4tunjDctAcflTpRXbFrIRBJlnMH2RtCsNnESsrwKUlBUfjOj9VIbJCDjxd9hboTyUu6TCP9mkPItN1EPpcywZAbG58zPyts15eeyDLkzsuEOg9q6mgJ3tX6ZJVJIogwRM4WPKDkFxFVgToT3ylzK6OSyRrhFQ2QPz0K+9rdJx/S8vQf9Do6MXktX1TW8ZR21MEJnVp+6NHrScRfEouN9DkLFsH17zJN704Ob3wkZl1a6VLf30kIE4YJXJeS/wmJavD8BINeRp1ikSaTNSTvM1bUGrJv0YQNplNYLjGzUTtDgHlpb6dSQ++KTaK5RN4JfaJqukCc/uC5+r2UkqmN3cAoxEAl+oP0YfwbDqckTFMz52eeruSmUT0ykbox+PALfA+Y2JZ2AbtNUkcwSJlteX26z3rOoM0y7CNK5YLXILpjjnsNPGNn6QJM13Bwzk8yNZMDkbooNhzg8OZVcLuZZ4A/eyRMJKmIo5c1rbyd9VQONjXexmubDdZK9kVJgll68+VSe2mwRafNegVnPD5OCTdka2+QGxLBltdf+Z0v8Rea9JN/eiLfOT61ta6tGBlmR/L304q/QcOHwcosG1gxZcNSMjQZ1Y053ztxL1+/80p1HbkpPk8zAFD738hq0ur4aYy1Nftk1jFRp3g9InF3bFJ9ILGQdZYhhOJtOc+ieX1PhXbCjXd75QXQ8YKupZx9TNJTZz7HsGRmtuiAQglUT7aP26QUXqAe9QuLs11E/aC8zE8DtYBuIJ+LvlPtAP13GqrESvZvYnHGdmmAuwrAc3otrbCpe97zX6Qw9jYkl/UifdUeRrveCo0qo52PKAycx7aqsY/ZkNrQnEkbVs8UcF+nYRaIZ6PTXRKPrkvycuBXNxqEVtLeQg0CFvvgpmraDdQ/Vqf3nZLrHSqzrMPg8eAa7y0Y5JyWee8GWj6geujoARxSWM9RoOWKqsBY+op3c+wrdXBsDMrvk7QFX/eKRf2YmmjJZ91sNJbTHowAYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_018Q3pqRV7XhtVcQBmQJz8rJ",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-01",
+     "dias": 30,
+     "tipo": "vicio_aparente_nao_duravel"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1923,
+   "cache_read_input_tokens": 2384,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1923,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 271,
+   "output_tokens_details": {
+    "thinking_tokens": 153
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

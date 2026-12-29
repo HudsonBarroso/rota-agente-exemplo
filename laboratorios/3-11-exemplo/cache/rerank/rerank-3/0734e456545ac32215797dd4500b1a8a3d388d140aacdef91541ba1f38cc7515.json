@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "responsabilidade do fornecedor por danos causados ao consumidor, indenização",
+ "ids": [
+  "cdc-art-014-p01",
+  "cdc-art-051-p01",
+  "cdc-art-101-p01",
+  "cdc-art-023-p01",
+  "cdc-art-095-p01",
+  "cdc-art-020-p01",
+  "cdc-art-019-p01",
+  "cdc-art-012-p01",
+  "lgpd-art-042-p01",
+  "cdc-art-035-p01",
+  "cdc-art-025-p01",
+  "cdc-art-013-p01",
+  "cdc-art-018-p02",
+  "cdc-art-054d-p01",
+  "cdc-art-027-p01",
+  "cdc-art-034-p01",
+  "cdc-art-091-p01",
+  "cdc-art-018-p01",
+  "cdc-art-022-p01",
+  "cdc-art-115-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8555036783218384,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8001405596733093,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.7213278412818909,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.6558584570884705,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6522659659385681,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.6437193751335144,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.6329046487808228,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6085677146911621,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.6036373376846313,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.5831498503684998,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5651731491088867,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5646194219589233,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.5558227896690369,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5426379442214966,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5388093590736389,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5381979942321777,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.5108123421669006,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5017234086990356,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.46262991428375244,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3472136855125427,
+   "index": 19
+  }
+ ],
+ "tokens": 4245,
+ "segundos": 20.946,
+ "quando": "2026-12-28T04:21:40Z"
+}

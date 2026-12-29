@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:49:16Z",
+ "segundos": 1.225,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSywYKEAgkGAI4AUIIdGhpbmtpbmcSDHSL/o5+fuY6FLKNeBoMfu4QAORvamgVQnf4IjAi3kGJWg+2l/v7kqff3P0RKPh4W/hMEP52UE6IhDpK4nK4c0B5zz0o3BJGxnUJxMsq6AXwZatWhWBsMwtXtaB6xTBcOwSzYsWiPYbQfFW0dbKSdjvuFSMKvT2n2Gq3kwx9qSOJDfcQXFaT/YMpCwRPjaGU9Swgc5X+YSD1YWXjDPjNuqL21OwYq2+Jm8uWuFg+Sdo8J2DaiTQKkAEcj17LN/uTIE4PUMg4r+wo6F/ym7HNUDjjplB8ftZq0bH1tjVKgnO6NdvDhxj1f3hpxIFCOvdvPDa4FtzSpxcuFRREqkny9DdVY3GefrDPocLaVonU31/78R+ZQ6E7waFSWcZeMRYBzKoiskC7W7BR/ecWu+Xym3f/biNkTQbIIvscOguCpY0qcDsyqXdDfT+QAw0r9bhhDP5knzkgoDq1OmRB1hiY047/Ljk4XHd/FjRh90W/uLTJaL6qJNvf/6QXfApDXLz0G9f45iEi+t9QZUFQ61LKXa+5xPv7mbwYd8rewMePL1iBWe39WKIyjX/dqcaprZ7EyJGXVD0n/n/Msp6feGVhRbwlCKJZIdlKBd5nobvSCAC5m9D7cFHBCll74leOd/3HQ7h585R+nAQlrENklM1r0n86vWUqQqO8Uv1yTg/tn6noU2XCAqDnI8hUojutaU8uraLG7thJZEP5AyAG+hxFpeKFTCqDBwvIz2BDiV5wAQCucCstssiFdxtIYSR0lu5D4pnhvrwmxtxILi18P9KN8huqjf2rktMj2ICRjJaKbFhQAJEZzN1jZZfy17ydOX1G4w4MIO3X4wiM+rPaMNjPn80UiGsWBYoIukVvvHiX6SQ4RCkLAM5/GvB+lWHZ5FFRKrnvQFn40xgBbCbQK3Go5qSm30vmIrGB0lhmqD8SAubu+NSI1YYQHFlKc3tslUcWqXOGgD3f/Ln463wiKSfPkV0Wh4EraHegXjB/JgYWkyGHxixEE24hFN2lyP3hasr6H85VI8gKXhl+GfV66oT8eCDdpDZnZXSYcVacPtDmmecnSBYZsQ0er43aS7sZ35uIf2XdCXNH430YAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_017A66nSknLmJr7xTrwf2dLy",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "imposto de importação compras internacionais até 50 dólares",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTX82aKiFvVbpJH4EuXZ",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2342,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 153,
+     "output_tokens_details": {
+      "thinking_tokens": 60
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bafb-350e-7499-957a-994e3b8fc40b-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "imposto de importação compras internacionais até 50 dólares",
+      "k": 5
+     },
+     "id": "toolu_017A66nSknLmJr7xTrwf2dLy",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2346,
+    "output_tokens": 153,
+    "total_tokens": 2499,
+    "input_token_details": {
+     "cache_read": 2342,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 60
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "quando": "2026-12-28T04:28:56Z",
+ "segundos": 1.706,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSkAcKEAgkGAI4AUIIdGhpbmtpbmcSDAs04sL7WTfbVU5nGRoMAlMDXlFVcZ5szl4sIjD8V5/BgoRM93KSKraXvi7u4btZLzXKRYinWHdf1ewIznvsoiL3e114dGSNO3Ry/nUqrQbNkCDRi5MMMi+cW2R+iWd4WlxP9zcqRIr3ZnDn+LWNVo0/HQ0ECa5g6jU6D4JV0V0DzaW79p9SlfMYSnXjhpi/UFFn/52Q6FTUrhKVj46XgD8pD7K8Ru6Ne1AXat04hDXV39NAbSWScgxNpLLcre/7K1Yjdo7XQGmjGOlU40BL0UB6KFCamczRX3SKNJ9DNytXOjH+dYBl9gNU+bG2keu8Tp2pYEshIllDfvG7XrYgGSdPIBJ0vHyaIrFUiyw/O3VXEixJBpT3mk9+QhgZVU1MsbsKZoCkHXo6JpgUVo/pxRgnVqpruE95bONAFxcYuLqdJZzcpBF747icA3eoDOyh2rTGR5qS9IukVdqaFW4g+9alrPeno30YNEMxQAgjZgb+QBs3sRB7V3tBND0QjfAlnEE8ZUAgt0J4apyJg5KK128Kh9lrkAil1HYyfD1vObmuoH5TYrh6E4vxmTeRvq4HpjZ2WioAX5s42dab44goaFY/oWdFdPagFo9FKLieHSn94TYXMw/vReUcNcoapFtDLXv9lh7EaLESBaiBdqHCORSoHNFiNXTo1xjTasC0TfJnG6wXp2xM0U4RJPy1e9OYFzQgPvH9YNtpcmhZHdYClmltt5fT1e+f6rPjvkotylaGrpbd1H4Wc1Y4cz/QQz4hRh33fPnmxJ6rXo9gK+E4RXH4f58VcFlBngo1Df0zTobCUggLBZlD8OydHgzgxc4+625lvXGzr6mpeG9nh5IFqwkYHWLrEE0oru0v/anSuAUzZz/MWBXC3YT1Iu/neDAjTFobVQ0Sd//vVHWV7EU9E/ExXgsd1uo38NfA4+ipHOrYDJFvv1P/QkLB/c00nPHtRdJNK2VgIUreJNyFObNGW68AyO7K514Szk0PSEcUCQ6vVJUJie2gJCrUEsE4IKm6aCbKrfIj8G5bvYB+NhHbtGOKmXmt12Gg+yQBA+rORnl1Uh0uZb/pHNC1ictVuOjxaLmusSa6VwgRLRrG6Mjh8Z7QdlOv5OJbLjj36FTUZEAQJ7I651SWJ2u0Sr9N2sy8qDKSoyTH/h/OAw29Ss1U6Im35r7UyzpGn6WIl7UYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_012QTpebVq8Yniaz6fTswjmU",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "LGPD art. 19 confirmação e acesso a dados pessoais declaração completa origem finalidade prazo",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01StNPZeiSPrFaDb2WGULYon",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-11-20",
+      "dias": 15,
+      "tipo": "resposta_acesso_dados"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVa6rnhmi4qMTRqeTWe",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 168
+     },
+     "cache_creation_input_tokens": 168,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 330,
+     "output_tokens_details": {
+      "thinking_tokens": 108
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae8-97b5-7037-9fc6-f6afcf412596-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "LGPD art. 19 confirmação e acesso a dados pessoais declaração completa origem finalidade prazo",
+      "k": 5
+     },
+     "id": "toolu_012QTpebVq8Yniaz6fTswjmU",
+     "type": "tool_call"
+    },
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-11-20",
+      "dias": 15,
+      "tipo": "resposta_acesso_dados"
+     },
+     "id": "toolu_01StNPZeiSPrFaDb2WGULYon",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2393,
+    "output_tokens": 330,
+    "total_tokens": 2723,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 168,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 108
+    }
+   }
+  }
+ }
+}

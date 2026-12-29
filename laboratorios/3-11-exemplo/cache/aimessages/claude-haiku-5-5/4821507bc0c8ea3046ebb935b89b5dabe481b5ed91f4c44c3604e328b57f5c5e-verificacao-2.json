@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:34:26Z",
+ "segundos": 4.66,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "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",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "A empresa deve atender a eliminação, sem cobrar do titular. O art. 18, VI, prevê a eliminação dos dados tratados com o consentimento do titular, ressalvadas as hipóteses do art. 16, como conservação por obrigação legal ou regulatória [lgpd-art-018-p01][lgpd-art-016-p01]. Quanto ao parceiro, o § 6º manda o controlador informar, de maneira imediata, os agentes com os quais houve uso compartilhado para que repitam a eliminação, salvo se essa comunicação for comprovadamente impossível ou implicar esforço desproporcional [lgpd-art-018-p02]. Se a providência não puder ser adotada de imediato, a empresa deve responder ao titular dizendo que não é agente de tratamento e indicando quem é, ou apontando as razões de fato ou de direito que impedem a medida [lgpd-art-018-p02]. O requerimento é atendido sem custos para o titular, nos prazos e termos do regulamento, sem prazo fixado na própria lei [lgpd-art-018-p02]. Não contei prazo porque a data do pedido não foi informada; para o prazo de resposta a acesso, a lei fala em até 15 dias contados do requerimento [lgpd-art-019-p01].",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVzBq6oLSUUJwyAHogX",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 5681
+     },
+     "cache_creation_input_tokens": 5681,
+     "cache_read_input_tokens": 2388,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 888,
+     "output_tokens_details": {
+      "thinking_tokens": 444
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baed-938d-73a1-b199-37dee877ad32-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 8071,
+    "output_tokens": 888,
+    "total_tokens": 8959,
+    "input_token_details": {
+     "cache_read": 2388,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 5681,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 444
+    }
+   }
+  }
+ }
+}

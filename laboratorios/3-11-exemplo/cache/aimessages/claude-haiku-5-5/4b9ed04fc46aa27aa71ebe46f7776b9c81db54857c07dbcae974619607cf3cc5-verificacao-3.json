@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:40:00Z",
+ "segundos": 3.594,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSogoKEAgkGAI4AUIIdGhpbmtpbmcSDLHJBikc/jvjmE0lnBoMBELmK6vCrD/zZOFhIjAabOQbEveEvIgVoWMhOqtLDphNdaoza4/dnYCTNfnoxNEfcpWs+Kj2cHAz6D69TVMqvwkDwi0jW5vtPW01YZ5E70GB4cSQCpEnM8q+UU3tY5eHU3GA15mJOPqKbdyGOJxHj94rG2m/JpbGuozGfZWe0q9leCOcBmKUknKDYXKA8pjPxsenXWnZuqjoOaCkdqMokcBKX62FEPowfwrEIwl5gQ6rglGCqAxGnvxkqjdlB/QWxY6FI7L0/AdfEfWXN4XVUQJMKj7gYFVt3IK9Au9+D+3snVTlQRNzpYpgZxq1LBIGGOebr9dEFJZ6jhtHb+imHejlSTSbaAgMs9lcv1XyQ6s8O1uIPnU8K8WyEYMypLDscSFrX6c8ry+RMhuQsVtnQcbhQl58BUoUaKe0hf8n/BJcnitK6crsgTDqsXDLLQYexQeU5GaSXJw2DKOIaoP4Dv0kZMskvTJMGfuxgUjp6Tq6BVhBRXJ2NXlsGuhibAhh1ptcdtjg22lAFma64g8BCcee5pskBACePHRjDUgtAr+L/8oU35vECl7+UjcoikS/g4/KdsLTu95Y+KVcXtN62M6sgz7i71Ug1AolISOtJb474DD5bt5Pv+B+AFp63Hc7HGCIU8TV3Amy1pYPsjXJ1k1wjAHeXjdqD62255nA4i+vcoK7xjkDdEGg7ZccrSO8NpjPK0cJZTb8aZwXN5H8i2UPkP5+c4KH0+xRlTVcfeVQOhLYiYalnNd1ul+j0GKZ7waxEu64aBO379FS3wm4PVXCPwmAMmt5KIpt8q4C9yJfD8Kmv5cYF+x4WphLZfweJ9VIfF+ge9OeNNGCBiCPPQKa800leKk5+Ttc5xl29+C4Pgjrjl1M9MfD4E+sREntiPY/qt9Bs7N7P63R0IfOPtRqu9CJzvtueDWQQfQslk428cjvtTwB66KKhSM23Pf016ADQNN+a946MFULuyWBvaxQpTqEMIaCiFKiBcYoGOLgczP4pN6reE0a/rU0Tu7O+9G1UAFLyRfhKQ+CU2Mm9pOZMwY15xUAqAX97regPj0diZJNviQULjPlC3546d65xLWXe7vBoIeqweH6u/6dZQm1j0DSFUsRZoUhmHRYPXwQUAFW4UKIVQrTGPEZRc0DlW4aiBVNm69EaddWLXpTV4Cq/xeVruGxiIimhZmNaV/hM9Oc4kI8rQh8qobpBnnI65nmjk96GO7uF9MYvPGSdNl9JvGUiyhAAgSIBpCzRY2RHZY2dqM7LZx7Sy+vOPcgnbuZl775aJDSzcxmSpb2NPTIbqm/bLwe5knqhlEZWUbwvtd03nGbUNq+ANvtkXko1B+BpEmlIF6YZmxMF9P+vlUi9/miaKwqBQo7ZDQbWHSoXBP4yf2CawG/oOcajWu+QCeGvpJ6UHo5ZMXBG9iLYrMgAUt+r9LahyiUOsENeh83OxUCKzMcuqIchjRDIkf5CJKVT3ZuvuVj1qYOhfBb8vTxcpaqeYvg3idT9SvQ/4A6/G/xiAQ225AbXhl0qUHAxrItBaJoLXx/wCkSKPU/ojK20ZDEQ++GKjHnNCbwHr6sDCnZwrU6FjlTLlfGtk66IStiCzsORRdqhEAvA0tTV0UKKQtcxSe+NgxtTOwk99MtJ9Msm3xi8IrtOcnwXYXkvm4SdxvLus8E505aTUdJ4q0Fu5+9Ja/PZgkwZjKcXaQYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "A empresa deve informar imediatamente o parceiro sobre a eliminação, para que ele repita o mesmo procedimento, salvo se essa comunicação for comprovadamente impossível ou implicar esforço desproporcional [lgpd-art-018-p02]. O pedido de eliminação de dados tratados com consentimento está previsto no art. 18, VI, com ressalva das hipóteses do art. 16 [lgpd-art-018-p01]. Para dados tratados de outras formas, a eliminação pode ser pedida quando os dados forem desnecessários, excessivos ou tratados em desconformidade com a lei, nos termos do inciso IV [lgpd-art-018-p01]. A empresa não pode cobrar pelo atendimento do requerimento, que deve ser feito de forma expressa e é atendido sem custos para o titular, nos prazos e termos do regulamento [lgpd-art-018-p02]. Os trechos consultados não trazem um prazo em dias para a eliminação, então, se a equipe precisar de uma data limite, deve consultar o regulamento da autoridade nacional, que não foi consultado aqui.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWQvouibW5XnKiwRubS",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 5435
+     },
+     "cache_creation_input_tokens": 5435,
+     "cache_read_input_tokens": 2388,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 594,
+     "output_tokens_details": {
+      "thinking_tokens": 205
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf2-b2a3-7428-9bc9-37b839b29033-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 7825,
+    "output_tokens": 594,
+    "total_tokens": 8419,
+    "input_token_details": {
+     "cache_read": 2388,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 5435,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 205
+    }
+   }
+  }
+ }
+}

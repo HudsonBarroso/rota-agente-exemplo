@@ -1,0 +1,75 @@
+128 execuções gravadas; 0 puladas por queda da API; as outras saem iguais do cache
+## Desenvolvimento
+
+| Medida | M (gravada) | M2 | G1 |
+|---|---|---|---|
+| Acerto | 35 de 39 | 34 de 39 | 32 de 39 |
+| Casos 3 de 3 | 11 de 13 | 10 de 13 | 9 de 13 |
+| Reprovações por checagem | recusa 2, fatias 3 | fatias 4, origem 1 | recusa 1, fatias 5, prazo 1, datas 1 |
+| Chamadas por execução | 2,5 | 2,3 | 2,4 |
+| Tokens de entrada por execução, com cache | 12.150 | 10.535 | 11.351 |
+| Tokens de saída por execução | 1.147 | 1.198 | 1.179 |
+| Custo médio, US$ | 0,00159 | 0,00150 | 0,00153 |
+| Custo p95, US$ | 0,00281 | 0,00230 | 0,00269 |
+| Custo máximo, US$ | 0,00306 | 0,00235 | 0,00277 |
+| Tempo do modelo por execução, s | — | 7,2 | 7,4 |
+| Tempo fora do modelo e da busca por execução, ms | — | 10,1 | 36,5 |
+
+Regra: não piorou. Custo do G1 contra o do M2: 2,2%.
+
+Casos com alguma reprovação:
+
+| Caso | M (gravada) | M2 | G1 |
+|---|---|---|---|
+| c01 | 3 de 3 | 3 de 3 | 2 de 3: datas na rodada 3 |
+| c07 | 0 de 3: fatias na rodada 1, recusa na rodada 2, fatias na rodada 2, fatias na rodada 3 | 0 de 3: fatias na rodada 1, fatias na rodada 2, fatias na rodada 3 | 0 de 3: fatias na rodada 1, fatias na rodada 2, recusa na rodada 3, fatias na rodada 3 |
+| c08 | 3 de 3 | 3 de 3 | 2 de 3: prazo na rodada 2 |
+| c09 | 2 de 3: recusa na rodada 3 | 3 de 3 | 3 de 3 |
+| c10 | 3 de 3 | 2 de 3: fatias na rodada 1 | 1 de 3: fatias na rodada 2, fatias na rodada 3 |
+| c11 | 3 de 3 | 2 de 3: origem na rodada 3 | 3 de 3 |
+
+## Verificação
+
+| Medida | M (gravada) | G1 |
+|---|---|---|
+| Acerto | 23 de 24 | 23 de 24 |
+| Casos 3 de 3 | 7 de 8 | 7 de 8 |
+| Reprovações por checagem | fatias 1 | fatias 1 |
+| Chamadas por execução | 2,2 | 2,3 |
+| Tokens de entrada por execução, com cache | 10.276 | 10.449 |
+| Tokens de saída por execução | 1.051 | 1.165 |
+| Custo médio, US$ | 0,00154 | 0,00159 |
+| Custo p95, US$ | 0,00217 | 0,00221 |
+| Custo máximo, US$ | 0,00247 | 0,00271 |
+| Tempo do modelo por execução, s | — | 6,8 |
+| Tempo fora do modelo e da busca por execução, ms | — | 31,3 |
+
+Casos com alguma reprovação:
+
+| Caso | M (gravada) | G1 |
+|---|---|---|
+| c21 | 2 de 3: fatias na rodada 1 | 2 de 3: fatias na rodada 2 |
+
+## Regressão
+
+| Medida | M (gravada) | G1 |
+|---|---|---|
+| Acerto | 21 de 24 | 21 de 24 |
+| Casos 3 de 3 | 7 de 8 | 7 de 8 |
+| Reprovações por checagem | ferramentas 3, escalar 3 | ferramentas 3, escalar 3 |
+| Chamadas por execução | 2,0 | 2,1 |
+| Tokens de entrada por execução, com cache | 7.397 | 7.516 |
+| Tokens de saída por execução | 662 | 606 |
+| Custo médio, US$ | 0,00092 | 0,00087 |
+| Custo p95, US$ | 0,00146 | 0,00133 |
+| Custo máximo, US$ | 0,00158 | 0,00147 |
+| Tempo do modelo por execução, s | — | 4,1 |
+| Tempo fora do modelo e da busca por execução, ms | — | 27,4 |
+
+Casos com alguma reprovação:
+
+| Caso | M (gravada) | G1 |
+|---|---|---|
+| q14 | 0 de 3: ferramentas na rodada 1, escalar na rodada 1, ferramentas na rodada 2, escalar na rodada 2, ferramentas na rodada 3, escalar na rodada 3 | 0 de 3: ferramentas na rodada 1, escalar na rodada 1, ferramentas na rodada 2, escalar na rodada 2, ferramentas na rodada 3, escalar na rodada 3 |
+
+Gasto somado: US$ 0,1821, de no máximo 0,25; preços de 2026-12-22.

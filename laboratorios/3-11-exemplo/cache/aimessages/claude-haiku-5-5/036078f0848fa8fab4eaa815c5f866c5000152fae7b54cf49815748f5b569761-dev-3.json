@@ -1,0 +1,115 @@
+{
+ "quando": "2026-12-28T04:16:03Z",
+ "segundos": 2.728,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSlwgKEAgkGAI4AUIIdGhpbmtpbmcSDC+8ed2X3cAMuYePFxoMj1OmTw604IJs4YSOIjDW+Zlg72OxQf0h1hanNrveRar/MzNj0mhn4Fhe5lmpnKbCFcTOdafuiJJG4IMcezAqtAe4eP5mTmYCdwJdy7xAbxkSSBONpY+Z1bAmcMZZOMv03XtJ+fbKX8PidzNw49dEFwYA2xeryaeS8nAo4tmYRRZdYqLbr1cCUk9JKyhLmmFyXq/bU7/3a4S9oZvtgX7KAfB6KVZchpWxDID+oy+g7+BwHtsIGYFCX6N4SNBvplJKJOchXqzl2SqeKpiGND8f1w7bnkNJuESCPnbhMA8d+0LErVZx/KXARIbM6yrYvvc2/hF4KnE94+/NeFo+gbslsJGMNZE7/7blArillT4Rnt6iWTI3MUYNEUtRk8b2Pb+i1brDFEFW4cWVPAjY05BNtaSfGiVIiwSFWpSZJXUj00WpEjfncqou42vJjDXm2NpxgaQWJCkXXOHnQKXHrjfuK0XM3/jIgN1E9f/TSfZpgiomYtp0gx23/G/rS+hLsXhPwoy+jdndenn8j3g3roEQB9NxRGq69JgYY07Ye1OIC3FL2h9x9IYdmhFjVI3XMDQ2b1N2v3fySxAInckeSMvmjP2SnU10pdfizV82jq1uQaYHwYvTcB/S2TaTbUHU+wMvKYfxHV/aCAo+K73S86GkjaOIF2GeZKYF7zoH/51NVFyZ/LAzpKMRbjzbHQzUF4IOAnFxVICm5vZcxaHkiNvJS0bzmSnTAPwnmDZRQiJYhqCafN+JAYggip64lFahbwWm1vn8vykoyl0Tlu/dH0Gay2lUpGMj2ggHdWb+JuqeM/ddc5Wj4rhRenJOYHDqpch9gXAQjHAFY+eIUqXwYqEj0USwDIwXZVFgBBbUoTADJQ0SeS2jkFKleTdDWGXnvCseNB/rTTPhIvCt4pPQqO8F47638yJgh2n2xLhADb6zj/IA+pIYNaxjuRGGsxlLFfOLcjxCHjOOB8EUtQzgZA3W3sukcmW3yNp5N/WFtq9Tt+fxaG258iBncmBb9l61txXAGjLkddCpYOLsvUox5YJ3FkSzrfAIxqavrD4Y+Lp5qaPSqb4u8aMlOXa/fqcd8eN/3IrKCZ06C55uynpNYD6B8KP7//S9c9Kz+UXMySoq/iVDKGezzHh1PNx6dGX/8uffK0I1Vh5N4WNa4IGTot0xpTOahmYbi/xzSF6c0cwR4qW0mytxMW1W8shi8s7nnQwudWM9eegFkL2fHxLsxi13uXGEBOz/S52VVoiuNP4y3PznoRDtx20VHmDotfyF5cW3Z0j/Ja6hxlvebgxWcAJal989ciMwb50Te00Jzy7n2Oc9/+puQzrWQwTwfVIDZk9SnUugx78YAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01FDmb3RYcPxXMScKrHP9YPn",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "prazo decadencial reclamar vício aparente produto durável noventa dias",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01GexBDrvKPrrPRnEKBQVc1Y",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-10-01",
+      "dias": 90,
+      "tipo": "vicio_aparente_duravel"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTUb35yr7zstR13E4KF8",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 164
+     },
+     "cache_creation_input_tokens": 164,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 358,
+     "output_tokens_details": {
+      "thinking_tokens": 148
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2badc-c7b0-762f-ab07-62979129eaa5-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "prazo decadencial reclamar vício aparente produto durável noventa dias",
+      "k": 5
+     },
+     "id": "toolu_01FDmb3RYcPxXMScKrHP9YPn",
+     "type": "tool_call"
+    },
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-10-01",
+      "dias": 90,
+      "tipo": "vicio_aparente_duravel"
+     },
+     "id": "toolu_01GexBDrvKPrrPRnEKBQVc1Y",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2389,
+    "output_tokens": 358,
+    "total_tokens": 2747,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 164,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 148
+    }
+   }
+  }
+ }
+}

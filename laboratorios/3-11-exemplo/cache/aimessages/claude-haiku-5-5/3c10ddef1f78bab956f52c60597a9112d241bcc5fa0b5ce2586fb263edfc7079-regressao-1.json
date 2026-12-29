@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:43:06Z",
+ "segundos": 2.6,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS5gYKEAgkGAI4AUIIdGhpbmtpbmcSDLA3i0XSrihFY3xPVxoMYXoupoj9V3DrEAImIjAQXuoLRq6uQjV7bn/ls78k5hpzm67BHXHwB4/uslXI3I8H+lwTw9Q25iwz61rapGMqgwaIfcq9tKwJzUlw9zIRhnMhDZRuFgb04nBusrtss71c2Oglu9SlXrhRruKuXqB6b9iYiRgZhSceXMJcg1iXFOitq8AZ9eKJNYwHhwaLXQmKEaDnYiWocpH3MzA5zL+5+AsyvSWagEzQT6WOpo+sfG1RJY9iJ3l0w7Oc9OCiGFZ+ebvya0HMwuxG7xnjepCrimY4mA55iLsDBU0+4Ss5e63PwyyRLpwRq+aaqVhmXAJickHZys8/caOh8waJNppYVvryt1Qft+uTYxbxyh8Mu0H/SQPDC20Jv/yRJ2HN+P2gtxiG0H/Jh90Yug4A9yISmA29grZ7/+DySpyoNVoyFIMknsIjzMQKVLy0/QgZUZifMaZ6yJCUaIEK8l3f11EZyzqEB35F11TnEJOMuekvNFxswG9v6QAQkVnTC3kujBKbOly1JPfHEv6IeF8RGPCk351aeqK7gbBUZXTwxbNZskHXuyza1RYx892jf+MtlvfJgN5I4n7bU/3zsXzvlcmLFuGZt8+3+aP0qGsLQlq4CfQoIoZLYimbwqfjZkZNq4zzhUMSWqR0OVDuqJAXyKTPj05FckbGToX9OgdJx4sVusQP8MvVrb+61QoZBFsG1WSYBDGEdruL6LaS1fCHXH7GHD/hKVnLZWHLVzjfpqmmJnzyy0k6iHXXdq+CfamYRrXAl1GUnKK4oDo7gKkbWrHDzDIuEUhd2BKAGHGQ0JbJScW2+fQZd8awSIKCp2NzVTDMd2g6yN1yJ5FrZIQXJmiRHY2fXc+qX6sY5r1onIYWwrkH8ewnWiGEbPV6X0wYmNW0ec5DTTr8jpzQNzipKHQo9Uofku0prx2LFpYUsHSHfsyAdu8v//H/w63CBO7yQoBWG4lE+3UJsA0QyTWomTK2+EH4Uk77eYHfc0MKOSFgjPlb9h7ErJHQHz+kI44RZ3czpo5ZEiPhQuLmrINuE5vJz1tMl2a0GzmioXsIjSbitl259GudrD2yoeb/XoAtHy3WPE7N85J2YXn0bm7bhQISu3yngDUYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "O art. 6º do CDC lista os direitos básicos do consumidor, entre eles a proteção da vida, saúde e segurança (inciso I) e a informação adequada e clara sobre produtos e serviços (inciso III) [cdc-art-006-p01]. Também estão previstos a proteção contra publicidade enganosa e abusiva e contra cláusulas abusivas (inciso IV) e a modificação ou revisão de cláusulas que tornem as prestações desproporcionais (inciso V) [cdc-art-006-p01]. Incluem-se ainda a efetiva prevenção e reparação de danos patrimoniais e morais (inciso VI) e o acesso aos órgãos judiciários e administrativos (inciso VII) [cdc-art-006-p01]. A facilitação da defesa de seus direitos, inclusive com a inversão do ônus da prova em juízo, quando verossímil a alegação ou quando o consumidor for hipossuficiente (inciso VIII), também consta do artigo [cdc-art-006-p02]. Os incisos XI e XII tratam da prevenção do superendividamento e da preservação do mínimo existencial, e o inciso XIII, da informação sobre preço por unidade de medida [cdc-art-006-p02].",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWegBEJSU8VaPEjJoZG",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2986
+     },
+     "cache_creation_input_tokens": 2986,
+     "cache_read_input_tokens": 2330,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 512,
+     "output_tokens_details": {
+      "thinking_tokens": 80
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf5-8bab-73a5-ac4e-6193ac05adcf-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 5318,
+    "output_tokens": 512,
+    "total_tokens": 5830,
+    "input_token_details": {
+     "cache_read": 2330,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2986,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 80
+    }
+   }
+  }
+ }
+}

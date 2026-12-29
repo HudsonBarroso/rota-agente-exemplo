@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:29:30Z",
+ "segundos": 3.105,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS/AkKEAgkGAI4AUIIdGhpbmtpbmcSDCP1vcg6R21oGJ83txoMducmYw8Km7GXSpfMIjAhMn+5bqyz6cj0W6rNlLmVo+0sOHj4IwUvZr08jVveOExXbd4NUgwL4jTOBI8b2xsqmQl5QDIaJ51msxo3dSTyTksIFkzoNAkoMvnofhbP5OeKMHm8XFC5H1l2g+6iGk/nAP8xSaNUdamOAdtkQUOG35rbTpSyjRMX9eWg1LH5+XCwuT0NO+uQg2jBp79HyhJjnqj23168TXeQl6mi6JnKU8DO+cB1YQXz7m6DPfF+uyqC7+6oG9fvPvvslh4AmdKwR2FYSUKDg7NWG9o4i/RGEl1ywFEP16QDPjeKlNIGoQ/r0owS8P4LiiauEBcVfuaxGzvIhkPkKD8sjhGoI1jSXm8CvtfK3lkCoWy+B4a2zGhDFNPuug47UedR9V4yk1sWhVquK56SYw9ITIozUwqqgRz9puCE/SX6hDQL3x4/ZU8xWOsAxfJnlT070tsUyTKjGePSKlhBxAc0woiXlCemmZIjZ16j+Tl8Z0ENdEE7zAoiSF2NzqOQZ4VVtvXYtHhoTUbnBtO2f1+tEjCpVKzn9HuL18ij0soMqTsmgzDKnuwUNl4cNaAa1cQH97hX3QL7AOYuft/5sJuTDo7JLCapcuLmCGXkdFP44UAo2tE/D4ycHvE8jsQzDMKCXRCUOdFn8s3oIkL1S9uiRUPmmixkMp680UutdS9yDR3hoyjJF5chWYT1lTVqlWJyNlDcSeGBAIyXYCULpkTLL6E7q2Eeyav7uqIekgZBKduvccmj8wDrJDh93yndAZPauEmpFuzCUP9yHGHCla20hzvQP7RxB6xO2FlElNLzkWjZPbYwjNo0arsgWzZHu5Y/bV1IJI4vS0zSBPzmh5WURg4DNuAO6hBA1y8QGooAsxTawtnnwMs8Uc9SXgraqzuNcfP3+au1sQr7XAntySKKODlaeZUG7UIB7Lg4kGCZshwsXegEFbiW7tKhoiumDHFwVYTUsc4U4bMldcD6yGj2JxBrucLfXMbooZIdMajECU88QQUO1FzNYQ6Jjnizd2faoVde4NfvcU68+ZTX0P2g0bK4vPvf8UXrH5cYM+mg5P7dYb/QTr65KPmQC9EdzbW9AMiQseXNy9p8d5y9ZKcDk4OFy8n6+X59P9VSKQtQLAfUyh+1uWrIR+n1+AdodGHqOVvNP46LxpcCu1Xnb6V2qIb71fHZJ1gKQbUV1+jauETiIMlg5nWF2PEOvSuH4slEaXpDpnoJfA0OBx0nPy/JR6i9vC9Q6fey2QJFiJ2AAsLoH35tZs8+m1VnYz9/0EtDi7xTRXvdmv+GbTPDzMjiL/PonJEXU18X+PGzTtQhaTWfWCOcCOf35DETvlFyga7O+oOxsSbSzWyhRepiuOlJZUoBBcCvfvp8sfHFE7+EtUrsKxDb1AOPIylqmB9dJvQ2QzrmnyQSOyAFlLoZO3p60DhAcBOBTtWrrCaBVz8/O5/BI75jmM7G/8llZ69RbnPjEi+wUnYWQzB/qjF7vlQVzkN+4lfgA4VsKDZ262lBgB20k/FfrZxd/OrjmbdZo4Dtc5fiNw3TreaoJ3v+mLo35NeYnjsUwYpky5dm2s3Fb+WbcFwVgy18zyi9fKy8tpbwEeGhoxr5wyEvp+ldto1IkI6FEihmMcgL7hBdhgj85eZuGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Sim, a resposta está atrasada. A LGPD prevê que a declaração clara e completa, com origem dos dados, inexistência de registro, critérios e finalidade, seja fornecida em até 15 dias contados do requerimento [lgpd-art-019-p01]. Contados de 2026-11-20, o prazo venceu em 2026-12-05, e hoje (2026-12-12) está 7 dias vencido [lgpd-art-019-p01]. A contagem é de dias corridos, sem prorrogação para dia útil, e o resultado deve ser confirmado pelo jurídico antes de ser comunicado ao titular. A resposta deve observar os segredos comercial e industrial, mas isso não suspende o prazo [lgpd-art-019-p01]. O titular também pode peticionar à autoridade nacional contra o controlador [lgpd-art-018-p01].",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVcUrffjn5DnbRgUC5K",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3540
+     },
+     "cache_creation_input_tokens": 3540,
+     "cache_read_input_tokens": 2389,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 493,
+     "output_tokens_details": {
+      "thinking_tokens": 194
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae9-156c-76eb-a9ea-a03a470c117c-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 5931,
+    "output_tokens": 493,
+    "total_tokens": 6424,
+    "input_token_details": {
+     "cache_read": 2389,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 3540,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 194
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:48:36Z",
+ "segundos": 1.442,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSiwcKEAgkGAI4AUIIdGhpbmtpbmcSDOEG8aBB9D7YBsegLRoMEOHIb9asUCK1o8z+IjAVsnEuFOrvNn1kl56WfxB8MlYSdgKvHnbbTy3KLYTo1I+TNm2xzE5IeNdN1sALEu4qqAY/NFNdfD4wxONcpuAdAWctXVcYJi1oxvbrV/ZwK4ikE4kCHFa7nZsGz1UymNPIo+CXSGBQzGQOx/LXqOP8Sl68aA9p2Du25maq6f8iAY4iZETCkwodD+jte1hQcWmmdszRMxmG6ro5kEmYrbds412rXwzv5Z/zHW9138rToHtRRw0Q/DVvs7vgvqmVsVqMuqWSA7HORkwtT19LJ4+syPgXkTHofkyVKdiaYxTq00vYsjCq0ppHraWTAl9/MELzMUtmdWDSpl52VNLDzCdWQViXnWdq3tepmfft1qvBzqjqTq6KIFWEEpzNIcI26fTpPtDipn/YV474hKYIhOnmq3/xmvMBHPOS5qsK6SC6Z3g/TE4Cz1tyjYTgJrk4UKWHmTE+DCVNCUj7wCjv+d1nzryRVqHkTyzXSRDY7D7/Ttr+zLAwxOJar0J1+LJU+oazFuQ5gQnl+sIoPmE4mQ2oojHB3H6ONbEUI9miteHdHWvHVJbTHlGdCS8ImwPUlGZpyV4Z1ppY34qhoI3r0k0XifnDm5KKKvnXfdQTz44H0347k605Tr8Q507E9DfGe5mQZwTtOUgjInOYsado7DJLGaH7pOhjePHCvYmbk2oz9JNJ1HRtJ00HP+bRluULNKeWcsamVqpHwd6BmdHj6PjquKHNfQfVnUiIeLRBfnGPppXCrBxiTQwZSngCPHA8nqcVQ1Ps5l1xNTNEslALDIDMnkeZ0jXAhUYSWjHmxFtSogOWbRplKp6u4uh/zw6cUdSFwv9nPUVRkYzZlJ/Z+Y/NC61JAMIcmfFnQk1LCABiwJEL6ya3vmSaPAGAUbEEPkOAarLn0znDlNDdMmsaFTH0G5Oi6n3q+yU1RqHgdJ3VlxR8SYJaBX7Ub8t7/B1jUOAibLuBWzVe+050UPqBXS43gMIz9vxXtExhHXw1N2DAQ2zoNDh62cjgFFsUCn+EQMwfshSmy4KuvLcpOmNldje/fHxvYmFDaPTDUYoBKl16drnFuPOAqP//XzwSn54TWWub+UwIY9u37oJWqrXK0NjRcBcNuC2BXbA/dKlxOovyNio9RdWpYoRxteluGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "O Conselho Diretor da ANPD é composto de 5 (cinco) diretores, incluído o Diretor-Presidente [lgpd-art-055d-p01]. Os membros são escolhidos pelo Presidente da República e nomeados após aprovação pelo Senado Federal, e o mandato de cada um é de 4 (quatro) anos [lgpd-art-055d-p01]. O Conselho Diretor é o órgão máximo de direção da ANPD [lgpd-art-055c-p01]. A data de hoje não foi informada, por isso não verifiquei se algum mandato está em aberto.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTX56MwviC48RdNVfQN4",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 1905
+     },
+     "cache_creation_input_tokens": 1905,
+     "cache_read_input_tokens": 2338,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 275,
+     "output_tokens_details": {
+      "thinking_tokens": 67
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bafa-9989-735e-b41b-2c814491f611-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 4245,
+    "output_tokens": 275,
+    "total_tokens": 4520,
+    "input_token_details": {
+     "cache_read": 2338,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 1905,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 67
+    }
+   }
+  }
+ }
+}

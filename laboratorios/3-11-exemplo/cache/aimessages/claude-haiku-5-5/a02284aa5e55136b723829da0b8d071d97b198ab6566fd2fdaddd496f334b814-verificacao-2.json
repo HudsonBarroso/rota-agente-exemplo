@@ -1,0 +1,115 @@
+{
+ "quando": "2026-12-28T04:34:28Z",
+ "segundos": 1.844,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSyAcKEAgkGAI4AUIIdGhpbmtpbmcSDLow79pY0IP0rFsiSxoMelMysxzmMEuEOj6AIjBf0zcNc3AhMWDwWcxMpLxbOANlxa3KG5T5A0wWULyDlS6a6A4t4MzYGSwzKvw5yK4q5QY47JncYxZOcrR9gtG+GrdKcshH1OixCBDrsRPDfgNzsMSd0KWMaOwNka/mcOhtaj348qe6vp8ggPra58jxPIBamCd2GLpSGIfUTKykuDBolDz3S5XTdJz7KgLxGd3M4RiTGF9HJ7bRqu6i2A116voz7yhIpMeCKp0QCaGLcwbJSvTEDqcTyABrhNe+XkZ791S/GgacA1krFOlHyQgk2UQCovAf5iFV/CXEvhgM+RiAHFWDONffh9Eo1PHUOiuQS9TzNEHSFSn0twOASse4HLn1poOOz/BXtK9NltpEsfqMWkrL1d/c82MKkHzGYh7qQ22b0Ijuij0+FB9CsAT1T+ooqwjO/bo0ljfEz5vn2MyITUwRGX5SQHfWJh0OH7KPqP0mLTSHGe6Z5Hlt8Ki7Xgg+cCFNvqAs5qbAncKo2m+HiyXLxIVgGAYlFuHzAJs2cmg027Xq/k8jG/CIAik1blinUc6qV4bZGtL05uUQqlGxli5G17gK1UiuJYLAAErcuXHLGvOktnJWhqXr32kkTpjyJrM206YujTpmSfQXq6to/LU9ulymeapaPKxgiFkBbPJ17kAC4FbaACcPqCCbgt1UUc2ZWzcwCPZMWMv99LRLBf94jjsQfUINptXNmO1fOmMJDgbxWX6fIxaQKs+HvB4naQm/vjoUKdNFQkp7HRG6XTeHCb+lwpwdwrhcc13yAgLL26ze9sb7D+wIT6QvnK3L7DysGpZ+3jyoHn/TMweSXszwnPX/mRIGGxsQWyjwLr4lXqEBUggxczbkcFgdIyR9bL/PsI2T8j29TGGbw/5FxwE4I1J5jcCZtAeYSLHN/0ofg8yRGiZEDqw2Ii8v9X1vkRzR7eA/xC67fH0ggMy9JDeJWngvBbV8qCpmVqz9SUBkvoylX8Uo3mS7NokSlNx/ijIq1yJGp/1Dj9CLV4ZnOP5U3NUCX/a+a8wdFvkDL7h7jU1u4elC/4b2OxB5V17Ria3tQCQalPnU1sAVi7SLL8HdIuyBL9rcJ8YRSLHTQ4uKNhjZgtYYC15mji5DfkVKgA7U0FkwhGS72tMn3oM/eH8k+WBo02RO0Nq2ey9sevY4D4iJzr/22PDsbKFAgbcgm5doJg/nMvlGVkuYBjYI8/EOcDjEGSWGwU8BgfgzTEwqbrBoEhgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01AH6h78b4AEcvqUv5H2aLmc",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "prazo decadencial reclamar vício aparente produto durável 90 dias",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01W1kJ9aqLfqQqvm8gd6uRcR",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-08-20",
+      "dias": 90,
+      "tipo": "vicio_aparente_duravel"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVzXL7M7HLxKNbGdMio",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 152
+     },
+     "cache_creation_input_tokens": 152,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 333,
+     "output_tokens_details": {
+      "thinking_tokens": 123
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baed-a5dd-7326-91a0-a15030161b52-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "prazo decadencial reclamar vício aparente produto durável 90 dias",
+      "k": 5
+     },
+     "id": "toolu_01AH6h78b4AEcvqUv5H2aLmc",
+     "type": "tool_call"
+    },
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-08-20",
+      "dias": 90,
+      "tipo": "vicio_aparente_duravel"
+     },
+     "id": "toolu_01W1kJ9aqLfqQqvm8gd6uRcR",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2377,
+    "output_tokens": 333,
+    "total_tokens": 2710,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 152,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 123
+    }
+   }
+  }
+ }
+}

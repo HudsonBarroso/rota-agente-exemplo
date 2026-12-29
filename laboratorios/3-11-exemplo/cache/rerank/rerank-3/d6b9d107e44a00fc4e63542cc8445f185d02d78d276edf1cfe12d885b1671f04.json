@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "sanções administrativas aplicáveis pela ANPD advertência multa simples bloqueio eliminação",
+ "ids": [
+  "lgpd-art-052-p01",
+  "cdc-art-056-p01",
+  "lgpd-art-053-p01",
+  "lgpd-art-051-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-055k-p01",
+  "lgpd-art-054-p01",
+  "lgpd-art-052-p02",
+  "cdc-art-077-p01",
+  "cdc-art-059-p01",
+  "cdc-art-058-p01",
+  "cdc-art-065-p01",
+  "lgpd-art-055c-p01",
+  "cdc-art-057-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-055j-p04",
+  "cdc-art-073-p01",
+  "cdc-art-068-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-064-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9110579490661621,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5964134931564331,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5028281807899475,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.49684205651283264,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4964231550693512,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.48037445545196533,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.47564056515693665,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.45403435826301575,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.43582993745803833,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4247500002384186,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.41225963830947876,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3948555886745453,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3935243487358093,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.38605767488479614,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.38289129734039307,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.36139360070228577,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3335852324962616,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.32705628871917725,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3213135898113251,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.29162076115608215,
+   "index": 11
+  }
+ ],
+ "tokens": 4590,
+ "segundos": 20.929,
+ "quando": "2026-12-28T03:48:54Z"
+}

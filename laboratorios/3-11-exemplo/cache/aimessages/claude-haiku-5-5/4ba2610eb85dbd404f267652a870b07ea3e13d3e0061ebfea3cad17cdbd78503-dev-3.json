@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:21:05Z",
+ "segundos": 2.357,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSjAoKEAgkGAI4AUIIdGhpbmtpbmcSDNSSXc3gRM3LCA2W2xoMka071q+W2s9r68FtIjAPq//SCxyN+jmC7RUAi73mY1mviaedUGauuwrIxrqk+vOy4/CwnW2GwZESUWB8WSsqqQlw3TEHnsuNK9RdCcK2ToYPolRmqli66qZF5POkPgN4fvSk2pWFNks9yPUnQ+22MLz2XhbEi6Mm7//bKo9GxAbkbNKIzZ+pyVNFNg4UIUYn/pU+8uPwheq5WNR7faEQ4Y9bq6yAIgGuFBzNSDHsIkEi2G0TuVtXT5Gvyx9NVMYp0xuXrYHzNpWV3SWd82s83maO578fC8/ak9lHcFGyqeoXfVtMgkE+6rG0zk/aPPceqN5igCYXlJ6/QFuq2hidm6Vao5PSW6cKK/Oo+S0+XRAyFr7GEE2xDeDzRIrAsW3ey7xJgxn8QklWm3W4DMRZlYtENRu8rAFOX8Z5cYw98jSCyN1uzupgV2OgfaDu5Eg/9jO3xa4zieOeM9uvdcmT53T9QeE6k0S4rk0ozw9cqiFYOUoP2tI3qpJx4CyerBEnxfdNXcuoFAPYCnja55eWeYkwN/T1HmBWxC6dKY7Eyj1DMgavUm3aainu1yv1ZBxtclB99NlYL5EufCyPiZubUPRWoqjx095EP+5i+A9tVLov9rgnDST3NrEFTmWEODCpVSZJNBGrgeN32CIw6qvcbCO4EOYL2aA3F/xeDpBNKVTjrYFTmnP8iMOV3vU35VhK6HnJL4HEAWOeriiZD3gvJAxYUGrC00Sjb7pJVtDlXSpFmvBNoRXcke/2SRvbATn+Q/HWKVoX/X/h1Z0nqugHBTOpP9ho1ORXRNQ1brG8AyDMIe0L/nD76Hpfio6C274wj0hQ6WcuSPb3uwhn2aXP3d7XkxQAGuCnM94XcHsCYgYt7NrpdXoWiX2ihziA7RlHIDPGFBRqZVEhOZcCEQW8vcdF/Qr7GMQFrJqfppooiMXCcuRCt4eKRJn6V3Khaq4WwuCAth35HnIlZ0PujpseTxD9Dg+XozLo0IZkFTSf6DhIw0tUMXq+qCvGEMYsBcm0mbtWp729EkTO+S56K29HICQbkYxAQn+eFH8mgVFG5H/fu8iZz8CaUuCGEjboj20VX/lGXXZxHeMfDsRt7omR3upHGIw1jHqUK5ZfOsocNoAZALGFWaoRFB6iOnzr6GkjOlHYIs9KMNAi4qOJs7lIw9dVIYmbM81/Q5hUX67fb5XQlVL+9J61QQOAg8YXMH0DwUJ7OJJ/Kx3WeWLibD3/k6yy6N+TXgDOUsOmiV1ogwO4k6UIdF0uIDE/c0+8gQzpHjynjgUSjyA5tNc3zZohGmNGvMnEdGO7yYO9E7sp7f1//gmtKvgiV6/r4jsWFuwmKfzibbFk4vjjmaYU/6Oz00QQ6CYVpNlK6MSIVelYQMOzNIEUMOH23vlj/6Z0eeS/BG+xm1c+VrVMvAHDkOSpR+KqpsLB/74EnOnCEBPRM1zc6WgO7qqRLrWV4sxQRQQuVwv00ipYHQXeXsFN02uHkCFBdZAU7fDzXuDTSsTXSvyvb4D0Plc/hoT8AhFMr55QoBKxSKvUjUaokfmWZ3mDCF2Xn4cJf9tgIU/skiSZKTNb/FgxweGiWPbGhVtXBYCtOPxKD/vOHRpVSyzfgwZCjOQQAIcNXdcv3r1t/i8t6AhPZCj0z4sjNqCgzhG/jcTRtDJYQkpf951q6hgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01DKTa4CHFkuswVWjh78Esgh",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "comunicação à autoridade nacional e ao titular de incidente de segurança com dados pessoais",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01Fo3qcjhmfiLk7vWZ8qtHbZ",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "responsabilidade do fornecedor por danos causados ao consumidor, indenização",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTUyHn8qYNeZ8VAhzgMv",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 148
+     },
+     "cache_creation_input_tokens": 148,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 410,
+     "output_tokens_details": {
+      "thinking_tokens": 207
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae1-62eb-7132-a7ec-14625a1c38ce-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "comunicação à autoridade nacional e ao titular de incidente de segurança com dados pessoais",
+      "k": 5
+     },
+     "id": "toolu_01DKTa4CHFkuswVWjh78Esgh",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "responsabilidade do fornecedor por danos causados ao consumidor, indenização",
+      "k": 5
+     },
+     "id": "toolu_01Fo3qcjhmfiLk7vWZ8qtHbZ",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2373,
+    "output_tokens": 410,
+    "total_tokens": 2783,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 148,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 207
+    }
+   }
+  }
+ }
+}

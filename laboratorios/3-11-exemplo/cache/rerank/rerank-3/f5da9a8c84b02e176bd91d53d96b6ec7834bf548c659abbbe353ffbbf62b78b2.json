@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "extravio de bagagem prazo para devolução ou indenização",
+ "ids": [
+  "cdc-art-100-p01",
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-049-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-099-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-084-p01",
+  "cdc-art-054d-p01",
+  "cdc-art-103-p02",
+  "cdc-art-054g-p01",
+  "cdc-art-018-p02",
+  "lgpd-art-018-p02",
+  "cdc-art-032-p01",
+  "cdc-art-054b-p02",
+  "lgpd-art-048-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-013-p01",
+  "cdc-art-101-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.5337061285972595,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4763445258140564,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4448365271091461,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.44259175658226013,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4078860878944397,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3709801733493805,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3493805527687073,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3218432366847992,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3176855146884918,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3157114088535309,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3116554319858551,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.31004777550697327,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3088180124759674,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3036265969276428,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3004355728626251,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.2939026355743408,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.289895623922348,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.2823783755302429,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2745159864425659,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.24413371086120605,
+   "index": 15
+  }
+ ],
+ "tokens": 4951,
+ "segundos": 20.467,
+ "quando": "2026-12-28T04:40:39Z"
+}

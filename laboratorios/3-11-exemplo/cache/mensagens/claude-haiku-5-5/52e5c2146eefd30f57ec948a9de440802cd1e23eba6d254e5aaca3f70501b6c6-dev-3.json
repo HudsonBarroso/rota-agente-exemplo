@@ -1,0 +1,77 @@
+{
+ "quando": "2026-12-28T04:13:27Z",
+ "segundos": 3.557,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTUPTwdM2WxujCNKXnbK",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_012GPvGv9ABA5BZ4z8tQ5WgZ",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-03",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Wtb5ce4PMV7x1zdUqJVUVr",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "direito de desistência compra fora do estabelecimento sete dias",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01KCLePuipif2Uf1nfZCLTTY",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "comunicação de incidente de segurança com dados pessoais controlador",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2386,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 642,
+   "output_tokens_details": {
+    "thinking_tokens": 350
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

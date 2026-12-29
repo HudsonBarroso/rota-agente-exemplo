@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-28T04:23:17Z",
+ "segundos": 2.262,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTV9387DUwsgGQe837LL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS5ggKEAgkGAI4AUIIdGhpbmtpbmcSDJ8L7Sz/1NJaGxoHVxoMYNuzNzywlUyT5f0SIjAyjiTCZFTcYSYVIRYym8DG17FLPY4+5cHWNHizPLUVRH6LSREfqxWHeHChT+XkMbUqgwjQ7C5FqIeVMZ6KaBsBjtMO0xzW2N6QPW2qQX3gZMGtbJ9XGaQR8fBVALTKL5QbIYgoY5ku3nIYZ8ORB3J/L20jeFpYlniwLhDMRLYkrQ3KTWqdwX7SgJonevss7Gl5obKL/19lPCAPNBC5mUZCX+PYKNkwqx1h6pR66dsDMH4xeuIq8P0psvVrWJKC2FRnbehRQdESa+WFbnhptN8Hq81Uh/1NwIXGVsnqHj3OZAuubRus6rcr2gZxS1Zjxt7MEAsftA8VhfSznekaEOf5krXedZZ6Pu+qtXNmNQ6Juim3n2M37BWGxt521YRVm66rETe209Dz2oWMW1R9LL6uSVNvgmg0koWpFusNfst1q9UX7/RjpAH87AnOVZjhO1EkfzeAWNOesDe+fBIdI1dCWy3sYQeBT16n+mNZdHYGoXKlDWFIPoAh9lxm9FdOtgyqE4t5Ic3gGawYmtsPd/DLT8lrKqfpvGQHQF56bYPwrI6R5kTMHG2d9shv5ga8CLyJ3bW3+YEvnQiyuRoYffFiRsFQ38+tpgT3ja1TzproW8Zr0n27GPP5xozQNu8GVQz8cqfWI68YELuM4gALsuAt2Lm7EK6GCGr2DhAz4tei22cQRv8MOisIpelisQRpmmy9TtJWY2VPvSy+8c52fCPlngvtkeRZFN2KzSyfjaKgdJG95wcYTbFTq5XW6RthSUVIamD2lKOS4+KNRQeqjaWPiK43U7Hb0e5cWd3HfcGG+8Uu92sM67dc92KxdPwY8KAqj0FcUHHD65VefsmPxgfTe2gXcr3oBajEb9udMg2V1f7BXHvbvbo0ELCE0k8JscG0gMCfICuAJgQ+ubsfTFOWtB3rVBIuRiLL21HDJRCA3hyvVRRLki+Zp407qJW5nXRaEyC+c2XTYWgLhEykBTGFFsQdPU6O0rG1bUbckBd+tjqb/TKBztXWnly8K5+U304SsRTYTgyhkxguC6U1K1uf2kDGP657VVTruy2sv5dm34z7O5qqJXRcOM0Qg32Cjb5jY+O9gMNsoW5uJBEiZQO0+8i33lmJuPnBmMisNacQGmOt9NJ3N+MlscVdrZTLTDv91lIOIVNl0ER9iYUXrpWqfcK0/58F8tF2Q6pbH3gT0I0sl5J7KoS9xfgBhKevsOqlZnRezQiVofp6p0VTAbob8egojQ9g5xAW9X7tc0BQ2Jpa71+Hj9iAtNnnhL1EDRpq559yzvdsfQmmNkT9Kcxq9X6ewIlLPYLTwNMaQ5EtAJ/2MfDUzsCnk0NSEFhCb8YTuP0yE3PsFcb/CBG1gC9iIutqh44DB+T4tLcHk3UkqPlLmbveVtKWc2ZQUb0/dF06YXBvK+b6ow9yqHVUROO3NR8GYLS8GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01LpGfdqHBVgMjq8pMx6hkgU",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício do produto prazo de trinta dias para sanar o vício, substituição, restituição do valor",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01FvsHaG7ib7sfDSFHUP4LZE",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-11-05",
+     "dias": 30,
+     "tipo": "sanar_vicio"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2372,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 392,
+   "output_tokens_details": {
+    "thinking_tokens": 179
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

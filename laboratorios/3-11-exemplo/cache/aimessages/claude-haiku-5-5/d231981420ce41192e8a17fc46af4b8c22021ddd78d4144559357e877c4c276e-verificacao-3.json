@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:40:10Z",
+ "segundos": 1.901,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSlgcKEAgkGAI4AUIIdGhpbmtpbmcSDEoGvIVooyCyl7GxtxoMD18iMGph9YDCy2jcIjDyYE5xoEHvNadMrnzwCgumwpuU6UtyUiDwTXLssMIXS+bFZtnyrZR/Uw1SwQUNKvEqswYXp+HFuR4kbb7i7KcCmVpHmdWWcxxPSxHGTQY2OIrUbW360ORQVX4Rnm9KXJPkLqaejVkwTWQaPHLgoz3rcDsYsLUKStXIzEu+lot+ruNNdkEgVDWkJB83RPmcT4L0+m0aWip5qQ/Gp1CoSAiMUShO5KrqSl2bTqjavlqTUAQ+X7JGoJQGhn1baJXkFy39ZiFjxgLhL3MmXOB8cAIbebxYbIwFDFe4dTCrsgqGSYXvLKeteEtnQPVHqWmIxM6WwFx34VzSsR1yZog9iaTBeYr80ktatX1XU+pgzGeY2ai93XcAQYUJ1tEWXxRzZPW/1G5I6+K9EaYMks8aKPMvVtJNfMzpC6ni/zvzohAMuwbyDnSp8EjPSKukq0YORERkrguQnnHqYkrHeOrj4XcAgo7jBxW71CA9srWo7pvYrNby7Uip2yz/gSAQS1CvJeMp6/cjEm8FTSDLSaF5I8TExp3fVAb8L069EvZJ24A7VetbMzbLnSeZ0La3UKGm5kY5RTWx2EwJ30Z2+mYRbr8WB4LOI1N+TQvKM2zbSC3IWHVfYqTrKw0WENaTwSbNC8qWFhquxDqvg7XX9cSG+GpKdtP+RnWPwnmSdT5BV7q2mmvhrahxAoeEBogZYc9euWIJ+VEQl/qm/zdPGetBJe0DNrqVqcpxkhQcWvT18p/qXAdJZVNliOTMsincB1pRMdjP7MpSKT/p7ORoJIYgJq6GXaWToNAg9F8qrariZv1SO9fjxg/bB5kKLDhIPxKYbhSq0CP9OdJaLdyYRWq6gQ35B32+qdN1Jl5D7WbyUV1IP1CJAWAheqYxl4lt7q3TlzemPYU2SUNB6UXZik0VZ4Nw8HeDar79QRvUNuS08baxFESKtUtuEOuqSI8WBtP+09ytqzh9Op2eKlz3keiwFEMQSenwTDaCTpxEEtyoOf5djzNU1AKv1hkoshT29+MrVhlf36uwG+JDYxqfN4H56+yua6mGTsjj1yW8jt0ZJryG9rCFfsI6H2cI5IByfc7IFai8oX8lOJGOCwNt/SKGqxmvd6JvM+nlf89QcgWUn7Y2O7Thnil9yM23iK8TdSko+rbshA1dSRoYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01X92Ja5C4ZYM1xvsfPdTFm8",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "extravio de bagagem prazo para devolução ou indenização",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01BEuQGG9BCRyBDFqWE1UUrr",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "prazo de trinta dias para sanar vício do produto ou serviço",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWRjQqPhp5U8Ewfa14z",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2359,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 270,
+     "output_tokens_details": {
+      "thinking_tokens": 83
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf2-ddaa-7658-be68-bf1a1cc0e440-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "extravio de bagagem prazo para devolução ou indenização",
+      "k": 5
+     },
+     "id": "toolu_01X92Ja5C4ZYM1xvsfPdTFm8",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "prazo de trinta dias para sanar vício do produto ou serviço",
+      "k": 5
+     },
+     "id": "toolu_01BEuQGG9BCRyBDFqWE1UUrr",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2363,
+    "output_tokens": 270,
+    "total_tokens": 2633,
+    "input_token_details": {
+     "cache_read": 2359,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 83
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:35:50Z",
+ "segundos": 5.481,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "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",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Não encontrei, nas leis consultadas, um prazo específico para a companhia aérea devolver a bagagem ou indenizar pelo extravio, então não há prazo em dias para informar ao cliente. O correlato mais próximo é o art. 18, §1º, do CDC: não sanado o vício de produto em até trinta dias, o consumidor pode escolher substituição, restituição da quantia paga ou abatimento do preço [cdc-art-018-p01]. Para serviços, o art. 20 prevê reexecução, restituição ou abatimento, sem fixar prazo em dias [cdc-art-020-p01]. Se o extravio se enquadra como vício de produto, como vício de serviço ou em outra categoria é uma questão de enquadramento que as leis consultadas não resolvem. Para contar qualquer prazo de reclamação, é preciso a data do fato ou da entrega, que não foi informada.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTW6M2fJV7PQdr9sHEkB",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3852
+     },
+     "cache_creation_input_tokens": 3852,
+     "cache_read_input_tokens": 2359,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 992,
+     "output_tokens_details": {
+      "thinking_tokens": 681
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baee-d9fb-73d6-a6e9-6d3e9391b75b-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 6213,
+    "output_tokens": 992,
+    "total_tokens": 7205,
+    "input_token_details": {
+     "cache_read": 2359,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 3852,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 681
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:01:59Z",
+ "segundos": 5.099,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSkwkKEAgkGAI4AUIIdGhpbmtpbmcSDPkjUqJdguteoDC7PxoMeTsIN21HkiBByAqDIjDj674+Nkuir4ft6sQHc9ISdPyT0Y0LIWIx0xC+AS4d47Qq+TWLOQBGOTRI+a1ZXOcqsAgWB6pvCfoJAN2rU0cEvZ1qA5miHKDaCnjE636WhVso+JPILylQ4+b5ZjqDKimzyEQyZoYlPC7Hvivb1F/uzj4tDMDoVkWGO9xHlJrU/oaWaXMkIUpnSesVcVAQSEBMQlt8WE6imrQRuAHMftyEkZDu/jwXV2OI3UVSxiDoahBrnzVSiWa/Z/aeELY+pSwI4q9+7actENixVSKeMOj2npDcxLB84TqxjEEhBiZnBf2wawF8tP8ToY4lrVN7+MakJQ1pZUocsogUqjGVnOqvcTKrsK8b6Il6oOCfAPPNOIg6Ibcxikj5ezLZ1gMOdSnX+eK9lVHfAQOGedPNVCgpy4W1OHvmx8C1AN++3hlZmjK0DhD+07jRTl0ocX8IZbFNGylSWTRzjQvLajLyAdFZrJmSegBnLh8sDSROhZn8W/XZsY17MNHuDcxXGnkveyfG2/3OZ86DXiT3QAfeOYTfg5pn5QYb0kVES3Mh9wJjIsDh77uYLnoQssDQpTG27G+dLv7BCW68j7GU0sgWRBC2e4Drq4unzQ73KGiw8cZ2ckH1IBG5g9qYKtWACTAR0sCW+YEHIkhJFVocA+RLE47OY/0H/EAZEOBQQ1xLraUcjFf2T7712It3tgqOUnTtcCnd0wjaRfeuEkBj6KKgS7in0JSIhnAjR/pgULNv+YvK7Mn6G8LYKcyFpOauGMNIzxnNQxCY6PLwlLhZExiBVmuVBR/rqpEaxcl5zveAM5oJ6E/6imQJEoE6ZDqtwkupC3kxrcBuNzI3FuTIfshM37HWqX33kMvXzXJ+NaYISU2z0sJxNBczX2IR5OVyBmIEP/tQiKOFwlAbbHERo1Pyd276Sg+RqDqNStdMo28roLKFEozL/dqgSLzJkMy3cT2THWlOOwEXmyuo/ekXa7xSBhKBopM6FVR1vTiAnMVbdXC4bLehqlpUbZ4QQjMjGhjRxSCI8l/9P2jpAAhWaHl17MdoXuw5VOa/paMWOGON9drxFnhA3qQr3+yw5sQiDwFwsqFMYEpulZiv4sHpHMTWGXnRh7AhpXAh0G7xM+mZtJVT0QZFXmmy66wj+ID/CRlnSF/IZV55/CmxcZhNOyWAxgItdPVg7tU4RgIDP7rI/7q/otuetbUMiPTq//QdjThyXW4hCoANTJ5Ggztb59ymyuPCW11JbP+iFxZ8wrCPU+WZiToggIrNjfLw1a10iPE3X0CsigFZO13dzUIp4MxdaJwcUu/aJ23uJbVY+SpPJgAHzFf5Ss5Yk/Sy6bOuJy6sa3bM20yjMFitQFnXPFtaKv1ehyxjikRShbSbP5CWSkACx17HEu2vTSrYWXJgzaerOjytQaJi7bj9wZHYHyu44/NHYq2wgwpqplbl+GkrhrGh2OsDmbHTZzsMJlPvpHSJjraj9uW2NEpbOq04dg1pbahSYt+5GAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Como o fornecedor não sanou o vício no prazo máximo de trinta dias, o cliente pode escolher entre substituir o produto por outro da mesma espécie em perfeitas condições de uso, pedir a restituição imediata da quantia paga com correção monetária (sem prejuízo de perdas e danos), ou pedir abatimento proporcional do preço [cdc-art-018-p01]. Se a troca pelo mesmo produto não for possível, como no caso de o modelo ter saído de linha, a loja pode substituir por outro de espécie, marca ou modelo diferente, desde que haja complementação ou restituição da diferença de preço, sem prejuízo das opções de restituição e abatimento [cdc-art-018-p02]. A escolha da troca não impede o cliente de trocar de ideia para as outras alternativas, desde que o pedido seja feito dentro do que a lei prevê. Se a troca por outro modelo for aceita, convém registrar por escrito a diferença de preço a ser paga ou devolvida. Para confirmar se o direito ainda está dentro do prazo, é preciso saber a data em que o cliente reclamou ou entregou o aparelho para conserto, pois essa data não foi informada.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTTWcsUfczT6KHsmMWfC",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2504
+     },
+     "cache_creation_input_tokens": 2504,
+     "cache_read_input_tokens": 2395,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 569,
+     "output_tokens_details": {
+      "thinking_tokens": 152
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bacf-dbb1-70c2-9551-81b3f001506c-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 4901,
+    "output_tokens": 569,
+    "total_tokens": 5470,
+    "input_token_details": {
+     "cache_read": 2395,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2504,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 152
+    }
+   }
+  }
+ }
+}

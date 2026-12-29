@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:47:08Z",
+ "segundos": 2.752,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSswgKEAgkGAI4AUIIdGhpbmtpbmcSDPaRbyCCngEF1ScxgBoMMV8JHkTiNWvMn4CDIjDweqIJauEtH0CydpWTXo7D2C8Uu+J8A4tJmRzr33JWg7szAppQhmeinQitHb8hywoq0Acg1n5MS2BQYFK60iop4rppitKG9FcCA3jhrL8SFFy61EJvRTP032dOxS0qaZeTwItQHqqM6EhMcqudiO8/38Caaff/PSytqqqGVPxcNp8Z1altc/WFpAfj66KIFhlppGEhMu6Y/6uhoYSz0JlksTjxRodTq246Glv3cVin2JAM3fZ7KK0CTd2U89fLl0WXB1DxP8RcgyDbsClGw4fZ7vzwLHwbjq39e3pdbJ08cXFa1IJXqcNOmZK57OWyagp9bQGRLgqUtxcSwnVtuEe09QednIuQkcOiRrHLf2Zmy7sThJScefy3Pd4S7L6Lnvg7FbHZa3ZxGJkYaAI3d4NkCkQBXETzHSSr2HVQQDH8dKWCmuGXzuzu8Qmi18PYSB+cKm8oNMp1bokXYzgjh5xz4BwRx4Ln78bzCdxS+FJrOFJa8YZ486sgfnROFMsDwDwEED3p7ybdF3XMncFaQPBB+mWmhfFZsORDJZEuSNMk8KCHThG+kHuK1/6Vikq7d3XxoIEgNWHxrtYlO3rtA/I7VoVISRydOvBtv0dO1y04NUBeLwaFBU0cIr4i4GpxBlhJe5mDh/8C4G+TQQZNyegxxfLWDgEAH7lIsdKKslvk90is6QnNXTTINrvCkSvAFGd4b0IIYMd6a+VeUxPSs1fKfIQ9k6EVihXLIfO4qxtDJ+iZKVelJfuN2A5Koo3C6Lp9LMFCZukvNQUT+XaKse0rlZOJ4na7Re+XFbnoMkbjDOtBbzxFY/NN6pdxH2UtfTZ5sHvIwR3O0Lzuw8NW07550QFl9XktpKhgZlPVRDeXZRXqKAbvmL5A7Eru5xMaP+iNdYtfwdR83EpEonDqauFc08y7wK+0vc2MciOZBcec3pyL1deTLMCSsf3TXur8ec8jSKP7DKpXitmztkV+tbUvduJ3cGfnyL/+TwfABeZ7hkozNPFX474qGasdxN67diKT0Zs6NDE+QZM3BbBVMH68AIu8yWMn89t9999CWZ5xZePHx4RYkEp9zzUtLL5PWcbO6gXlhH0wLgAzdXGO7/eIQxVhB9jd/v/oY1Qj6KpEz2rm86KKW7R4nMGVQzYBahR8bqZGpgUrw2WxRwMKD7RQoF6NELfMC31ztuBNFEl8Clg4tChmgHUf7evBohLFSawuwgkHIw/Y7xAGdEbuUBeg10PMnddmtDUB3h2AbziqgLb8SfPezyHDLJ14MWt7ATUnPzzo0v9e7KDpZr/poGE/sjYx2z0p85FTn5/Lf3eAEDkcOcqBWLrDq1qb1KzL2mFzmaeTM7UlABxNKA0wm+Q7hRRHGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "O consumidor pode desistir do contrato em **7 dias** quando a contratação ocorre fora do estabelecimento comercial, especialmente por telefone ou a domicílio [cdc-art-049-p01]. O prazo é contado a partir da assinatura do contrato ou do recebimento do produto ou serviço, o que ocorrer [cdc-art-049-p01]. Se houver desistência, os valores pagos durante o prazo de reflexão devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. Não consigo dizer se o prazo ainda está aberto, porque não foi informada a data da assinatura ou do recebimento, nem a data de hoje. Para verificar, é preciso informar a data de início, e então faço a contagem.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWxXdXik9eLwSb7UW8w",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2526
+     },
+     "cache_creation_input_tokens": 2526,
+     "cache_read_input_tokens": 2351,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 378,
+     "output_tokens_details": {
+      "thinking_tokens": 113
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf9-3c31-7211-b381-3c1f20e3343b-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 4879,
+    "output_tokens": 378,
+    "total_tokens": 5257,
+    "input_token_details": {
+     "cache_read": 2351,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2526,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 113
+    }
+   }
+  }
+ }
+}

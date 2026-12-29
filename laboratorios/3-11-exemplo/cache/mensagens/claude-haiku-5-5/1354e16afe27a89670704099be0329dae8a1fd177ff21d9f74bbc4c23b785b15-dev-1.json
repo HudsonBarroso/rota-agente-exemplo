@@ -1,0 +1,39 @@
+{
+ "quando": "2026-12-28T03:54:36Z",
+ "segundos": 2.954,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTSx9X3D3FCqVokPaZfd",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "Este caso pode ser um incidente de segurança com dados pessoais do cliente, e a análise cabe ao jurídico. A LGPD prevê que o controlador comunique à autoridade nacional e ao titular o incidente que possa acarretar risco ou dano relevante aos titulares, com descrição dos dados afetados, dos riscos e das medidas de mitigação [lgpd-art-048-p01]. Por isso, recomendo não confirmar nem negar ao cliente que houve vazamento neste momento. Diga apenas que o caso foi encaminhado para análise, que a empresa vai apurar a origem do e-mail e que ele receberá retorno. Sobre a indenização, o CDC estabelece que o fornecedor de serviços responde, independentemente de culpa, pela reparação de danos causados por defeitos na prestação do serviço [cdc-art-014-p01], e que o consumidor pode buscar a reparação em juízo, no seu domicílio [cdc-art-101-p01]. Não encontrei nas leis consultadas um prazo para a comunicação à ANPD, pois o art. 48 remete essa definição à autoridade, e não há data de início informada para contar qualquer prazo. Registrei o caso para a equipe jurídica, sob o protocolo ESC-8fa68e59."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 379,
+   "cache_read_input_tokens": 6715,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 379,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 445,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

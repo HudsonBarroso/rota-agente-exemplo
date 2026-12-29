@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:28:50Z",
+ "segundos": 1.805,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSwQgKEAgkGAI4AUIIdGhpbmtpbmcSDLlHQjGamDtdiPxMERoMlOPJrg4J3fmD4DTLIjDoP8yuw6xPqdsLmGcUarvqaj7AyDfReHDcgexKX9/SxvUntFgIz1Vji/B97zPZD7kq3gfkpXaFNaQ4drurnyv8hXX7BSzXXGkDecmjXtYrV6cJiGwp5cXyFFtXe7JVVunEs1hYT9Roszc5RXbGRjMf4XvNcOC5CphHIkIMoLUdA1HoHIVi9wUGFvliVnCCwRbi3HbBPdKVD6HeYtRJ0lM2xXBV1sc0eSKdVRaTvNk6wGcXNMnXhS3Uy9rbDBEiJVoFmZ8e7ku7xxzaB4iokbNX1sijGlWm6B8QCWyjXJcZnD7ybq7IV1ml4jbHCjTv9rg2a+OnIhjiL1yUj0eccJXaq9RbRiUeXFDQsO2ZyBxtksnF0v9TPLJ9J1Bt7JU7if0wmMVkXUReLqc493zP9/LKf00FLLG3fQ1yt66DmtopT6egz81BFNC1vBqydaH4/1aGarJ3CzjBkSbJfcTIk7qgMbMDw7iFDs0CDzkveIOo7BOJE3zYxnJYQqZ67CgKgYZGafHjAVxi0TV4lnqrCczQFYMdR/bvEXSWcGLx4mNLJfM2KJAteeSAlNGYQX/hp49BPQgWId7kIvN0U4gHnxMmKc5KZ8yEtCkhTia7czWIYFVGaTH/bUelAFakOflhhMyF4Or83almuSxYfcQB6vGznSuO6MlxLTf/SU/TocqJrdhmlKv8Rt17sou2XnYIbsvHcNuuYJULuPSs4aKx4CI966SDcQrCdtvZKOcJ/Ngbj4RTEUdWKP2OySDCMWJQLVgwNHAb+wXryY4a4P7EMwHgcGuX2Jwin7hx+nd9sFW3/W4h6hTE6IYBFUYK0e8fEuzqS50qtmYO97zd6Rr3cV+vQOiuTS63//6dUrKseRescQkZxWV3McQNSG1qegtuIcXlk765QOZpLDpE81kSs7TlFLnV+yRInv6aIjdGcf6J5gPN++YpnwdcNBzoTbJFxwAtEaOrF1dLIQjeno4gCiBlfMoN6t60ecfoZ+2c8ym3AjYkfvF+wko0H/txAdN7qKGZ1496cZVDXSaY8oEnVD0R8lUZm5JiioFeaYYsQ7WV+zp1LwQwuli2+6cV5jOBnKD7UWyIBrZinh3+ymq0KTuye7EpAq2BVans/UNeEjOhEZdOYJd7oV+rp9zQxmw7rJzgJTzGiqWSJUIrE6IPVEz/EHQ6YU0LiAfo9WOsCbPcbuGyE7OrJlA4lCM7Y8eavOc+4h6TyhXkUvf9L9lO49Xj8ad2gL+5xwhqXRmBTPiJSGk3gHc8mxI93GNQn8Od9nvS9IyFzo/Ecy2bT3CHw6O5DSXUoepr3yK15xUSaQVr3lKxyJlThTGyCDorJUfqV9f9RPHtHcx/tFPE8Vq3HRepf6E3gsFiEFkRzGB56gJ6AbUYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_019LWfTNz4XjuSnvQSDDbPZa",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "comunicação à autoridade nacional e ao titular de incidente de segurança com dados pessoais",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVZc3vgCzMuE64sDmMy",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 156
+     },
+     "cache_creation_input_tokens": 156,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 239,
+     "output_tokens_details": {
+      "thinking_tokens": 133
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae8-7d63-70e8-9c29-c96add189961-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "comunicação à autoridade nacional e ao titular de incidente de segurança com dados pessoais",
+      "k": 5
+     },
+     "id": "toolu_019LWfTNz4XjuSnvQSDDbPZa",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2381,
+    "output_tokens": 239,
+    "total_tokens": 2620,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 156,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 133
+    }
+   }
+  }
+ }
+}

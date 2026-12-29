@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:43:48Z",
+ "segundos": 1.087,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQStwYKEAgkGAI4AUIIdGhpbmtpbmcSDL33xHEXmXkoERqaChoM6VOhxpy56l2Fu6giIjC8sGhcyvkKgEg/JajIBKKAcGx3/EQ/+cVYjBFuc/7aIsCxqdHR2D7fGFsCiLD0meIq1AWFmXmbc0yuRcdHUiIcO2TFyWZCDHhpId/WRnB3wqdQFXBe/ZC5r5iTHaD+97tEAx3wqT2drX3e7Ex+mLGCIFoqpyWhma3bZ2becNgwgYbE65VprfhfiZI2ifa4cbFpQ25Hvh5Bu0h1DrQow7hXyJOk3MvEKcsOheA2r7vWdE68J9Ukt7Uk/HUWMT6irkKrTKP2KOHl645L6Dljy5ChNjwcs8HIrffpudcivHlzeE7O6tiY4hdo8sIdGycfpk+HTl6NJSoR5q6ABIXMQwKxedPijBRCbu9XONkEWLwfiuwT7d50a7kmelySEbJRBBBaMro3MjmH+mV0xKIEhacpUDqGSPsk+ex9G4ZSCKzaOrRSuyFlWAwyqBEOl1ps1Rzhgp0RT8gM1BlR9HPyib4eIZCh5n3Ou+Au3Fd6diUd9k3L9pK/hLRullKNV/R8xU3ftNqXepCRtcZ31sBJ5BuHscPt2uulj26U2UllxPl98n20TgFz9YG6vT1jQrKMH/N803YlLpaVJOGzsT1RZKxpUvhVi7l6aeTb6fWbPAA4UoCOoj/M5lq+LTmWwEJEZuxQp8KEteMUPGNq1A/zvYuS389IyFkoSFoKyOzdZ1mLtbPOS0vgaN8SfXCbSKdnwgFWqnVcfTaqYqt/vtsdpl0cVIwiMKKCjyFfog+Gu0OYrn4YIsZWaWne/ZqRPav6zIbgwnnYrYILP1D/lbV9GpIlQ2I4IGfQcuM8tqMcVYhR8rZ7v0iqmfWPOxlRmmVAfA+EnKf1LS+HGPWSL4lfB/nt5fxkVoAU9y7c6vbfnvuH1d8YbgnmyQf/AIA54nd2UL5/WMpInRrdpmmQ7oPZQeFuzQdXIKhE70gCNaQhFqisJ9WRkjI5np4HBMhhhTrJEjCa79YrtnvV8Kn5RDGDs70XjXJAjg09l0TraB2IKaJDoLARKj2493PSk9PS+YwXGlW4rkmaKNhzGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_0174EEbbK9QzfFffsqSeWzDZ",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "portabilidade de número de celular prazo operadora",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWhrJ2GUuf15bhws8o6",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 123
+     },
+     "cache_creation_input_tokens": 123,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 145,
+     "output_tokens_details": {
+      "thinking_tokens": 55
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf6-338e-77b3-b1fc-99a5ebf25674-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "portabilidade de número de celular prazo operadora",
+      "k": 5
+     },
+     "id": "toolu_0174EEbbK9QzfFffsqSeWzDZ",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2348,
+    "output_tokens": 145,
+    "total_tokens": 2493,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 123,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 55
+    }
+   }
+  }
+ }
+}

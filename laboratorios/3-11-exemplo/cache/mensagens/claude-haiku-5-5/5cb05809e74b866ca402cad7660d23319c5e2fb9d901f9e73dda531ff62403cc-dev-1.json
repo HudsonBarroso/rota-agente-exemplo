@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-28T03:55:28Z",
+ "segundos": 3.043,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTT1wrRoitepszB6QsbE",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpAcKEAgkGAI4AUIIdGhpbmtpbmcSDMo9DxiEuMuPACmx0xoMED6NnK27UOR2dDBIIjAd1PftM+gcs1Qaar1Wg1NpayxB+FkTMG5/doi4eHDdOf8Ls4sCQlzpaNAI/Ca91TcqwQaVIHLhwe1pelj+CS8kakoIMQwd91Apk73y3yfVtnZzQmUkiHLTmSnW3pYHBjF4uFR2sAN96Svd5uHP65o33MyZuVJBKp9huywQFnsrHlhw7iDPkCZG7HRUpbO8PdfMw7gvAx/Q6LDO9Ir4tHqvBNAvitNJUSXMznoT9hg9kkyAkX9e5R7/F/IhSlO8vGdNcUOTWe188XszrKw9aXyzXC5CYBhNoqd17KO9kvVevBrtcsARJysWZI3l+kAnYCE4ltQkF/aBw3LoQNZWZRuNiyHDZCZatcU8+c29nlzZu5l1dAR2aKwEcyUeXX/6bLuRcy5sdoYEqGXzC9eVxvjLalpReG+4rIiRHbWFJq79ldfxDJpaVNIoFxg5dk86a1/EQCrVX/36SgExQ6kebMEXw+QTzx9JWO1Zp246s+akq3vMlkajF8g6Up/zA6oMUr8cMwPoOq02V9Z46zw/nh20bEaDzP0F903ZwCRVakTJ0GE9Un/qaJn9XvWpnib69nna8FaK5+4MRBF18zoLjtLid6S/VdNcvWR5lAuNhYGjcLj1Jn6WDzKIU0JU4vGu+Xnuoce3C/HAcEJtL5pT20RG0Ekz9pC36m2/e23EFHueTtw0hvTvSzai+EMBYIWH3Jt5hxGcgQav/hgsFuuKvtgsZERW373P2qz5mcxUK5Oz2cn9a+PY/gW1JSVdZRTzCu39oMJwY0oMet4yCjI683MMnOyz3KqhFBNA6gnsoF7+O99uk2PfuWR++Klr+RawnnCyXQYHKSiGmknYYFnEIHcy+hq7TaFSq77K2KifSrgYtmYf2v1REAC0pmpj7FDfHkrZr+AbVRupc4TXWE30O3A48KiDvrgLae8iqBn3H4MkYtNlXm3K3m5XK0CNXneLLjMs9CqXPoqurd2tw8ByZ6js5rPe3NTIVXGkqaplcy+vCPuMmC/IY9JiFZLPER+fAfO8LKGb1QcnOGxXksTUEGweHDOR+taE+i2Jgyinixg2BMs2VaDeVdYp0gYymcErLzcx9HQvD16UhzSVjb3IjUUW6xqBm2F0wQMrB9b/wkfJcOgB7glIV68LHqvcYWckf9XdJAYkCSIfjBD967OI3GTlK2XAsRgB"
+   },
+   {
+    "type": "text",
+    "text": "Os 30 dias para o conserto, contados da entrega do notebook em 2026-11-05, terminaram em 2026-12-05, e hoje (2026-12-12) o prazo está vencido há 7 dias. A lei não diz expressamente a partir de quando o prazo começa, então a equipe deve confirmar essa contagem com o jurídico [cdc-art-018-p01]. Vencido o prazo sem o vício sanado, o cliente pode escolher entre substituir o produto por outro da mesma espécie em perfeitas condições de uso, receber de volta a quantia paga com correção monetária (sem prejuízo de perdas e danos) ou obter abatimento proporcional do preço [cdc-art-018-p01]. Se não for possível substituir por igual, pode haver troca por outro de espécie, marca ou modelo diferentes, com complementação ou restituição da diferença de preço [cdc-art-018-p02]. Essas alternativas podem ser usadas de imediato, sem esperar o prazo, se a extensão do defeito comprometer a qualidade ou o valor do produto, ou se ele for essencial [cdc-art-018-p01]. Para reclamar de vício aparente em produto durável, o prazo é de 90 dias a partir da entrega efetiva, ou seja, até 2027-02-03, e a reclamação formulada ao fornecedor obsta a decadência [cdc-art-026-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1484,
+   "cache_read_input_tokens": 5324,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1484,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 553,
+   "output_tokens_details": {
+    "thinking_tokens": 68
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

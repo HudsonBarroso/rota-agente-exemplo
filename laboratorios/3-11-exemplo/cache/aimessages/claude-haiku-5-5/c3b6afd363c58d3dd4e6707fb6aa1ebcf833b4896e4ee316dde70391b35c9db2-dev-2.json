@@ -1,0 +1,93 @@
+{
+ "quando": "2026-12-28T04:05:26Z",
+ "segundos": 2.671,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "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",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01BeeosUHQoWj2PPu7ogHUxM",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-12-01",
+      "dias": 15,
+      "tipo": "outro"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTTn5vpt5gvWngvVikHf",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 5113
+     },
+     "cache_creation_input_tokens": 5113,
+     "cache_read_input_tokens": 2408,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 382,
+     "output_tokens_details": {
+      "thinking_tokens": 276
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bad3-0f1b-7416-9783-ac5733242392-0",
+   "tool_calls": [
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-12-01",
+      "dias": 15,
+      "tipo": "outro"
+     },
+     "id": "toolu_01BeeosUHQoWj2PPu7ogHUxM",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 7523,
+    "output_tokens": 382,
+    "total_tokens": 7905,
+    "input_token_details": {
+     "cache_read": 2408,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 5113,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 276
+    }
+   }
+  }
+ }
+}

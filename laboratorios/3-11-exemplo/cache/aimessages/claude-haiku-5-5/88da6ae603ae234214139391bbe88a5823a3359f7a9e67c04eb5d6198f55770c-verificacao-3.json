@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:40:43Z",
+ "segundos": 4.141,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS6AwKEAgkGAI4AUIIdGhpbmtpbmcSDP+s41fDA94aLSlMcBoM4d6manjT69k4Nv5vIjBTFj5g45LYf5V/U0Fp8pruqiBiM/vER9EwpWDGNhxofIw/cfu5c6JJ4uvbwppf81wqhQyDRLyuI9z7FHgG0rySHZ2dMm0kKz+uXDW0+IJIQIQ4MbhFofclD46FWHA5tsRY7W/RqpD44Kn0B4vC+hxADfgIpO9lY2ihbI+/TY7NPQW84elhtweGYrYOCh/aFFQK+yCLGu7pnuin+rlJFzUP/nZkrlWnbG/Owj3ydnPD24XPryKiNkcK2eciG9fjrB9uvnOdiB5O/+ktqjpFTrErHHUI8wloGtHQHlwKXzd93mFZs4Uf4K7/fdkIL6dypECDTLYRcAeJC6Tj55M04qqvGFHTGFosD49sslW3x+SQOaAy6aAfpRCSsd4yt4zDexUS+b4tIsNZNHKR21rkZrm3d+d53624sYRMm2O5+uuf+kmDOfTW0tIf6TY1bd3yIs/gw4XzIMDu0+brjCnczckz7DpgBo74HHjimTNXcC/m/P+1lhtet3HLCdWwHLVedHKN0R6BtpZA+WWwKCH4JKIhwZj2p1MZp6ihZEBHbRt9UPp3E1YxMAEfIXzpnzFTYXB8oKdo/haYfbVMziP+GX8RHv1Z13Tu8LLnYhGx2C9CkOgWw2XTWCbH+FPYf8rxkMUqMaLlHfBJplvaplZPrOcuomBVNT8q5y00ubNBOuCoG4SzjjVVB2dSLAlXHeQ/92oLuWmSsnwsUpE0b1sCuUjPXNgArrKUuhgurmq/sa8Y0Tbu5qVKyxnQR35g7wFMOxFUwbDLLSl4dCKzMGATWMjOvT1og2cXuaD2pwnoCVnzqa3WQPYMcycRL57fxmr/Ja2phjAzL7dpWSIWwpeW0GqKaCI5MhvSc5VIajuXW6HKTU/P48RLqBkTr6rrjluwV37NhEV/PX3OV1RaxbK6e1QfGDKFnG7GECyuYeCeYvtvwfanBuUnSjm79L21yL1GysYTE6VVLfCnoCg8AFKiHqVSsYwS9yhJrKySIni0H6UrQH0W05BjNWDyTQElxESwa5Hnv5SuXkANNR2HKxhAsN2+SWjNHOdktsoiSddqHl9aObOhXWJNdv27hZkoDLvwgjJhXks/yk51Xx7nyNecqfyXWG1gFp3LE3kOdbgQpMNYew/jtWf6Fj07290R8sQEi01lUYfD2UMgMfWBIuRyWiqmY1dBRLBLOWZf4dEurzBEaY6H3KR7sD3bUamgW0Gzgmo8a6T1pMzTXsOgawtVyfXKlfgJ5sC+Mx9bmKoV/GUkyk50u8BMqY2ndqIgvzMWcbkLlyqKdTzjZ+MzFQP6yIjaDdBqdXW319rSJgxaHEk9M+PWomh4Ih9MFWS/r7XWLATybW+dV8rN1mb4/qzGmbz5JQmPpPavwgT8w2dxx1FI8EI8ZZz6EBD8XoD3/iR4MDPnG+MJw3FYDz12YdqjElxEIxIoY4uiDUlPlHLkFxSpoEHFUC04QVe6++Ayq8P2wLKYGDKjY3mQUotdk3No9RmhJoKrLtN7cLO2SsrqDEMkjXw63UtnrrQzG5xSRSBPpEZDfjR8PNLrrRjwDk9Kai9xWHZ4Se8GB9CZCuo+0Wug1uE3xgA+0jQRsmwfryWu4DnXgVoYrwvqrV/YlmenNOz0ihxItb8b8uwWo5kF5dEo1bSvTBHIY0n58pFFHtvBmfbirUsPDkK67CebNtxhDhM8g30B3257ATPW9hu4RYcbOVV1ETiZd6JYfFjICXwr7Kdllb2u4+MkdFQJUdwWI88xvyc96HKV3C/UeQyGGJpPy1vlgKPkDWK8rbj9KAWDX/GrHG7akNiDKA0UMExzloSQAKbdZ7JJmAzWnn9Kiwq6a1VLYZ5SKRdgEd8F8ugsZL8bapxNg78DRBNnyGAxlq6knPvY/CItOqbo2INAYHPKyYTDcprpVEAUWDY/Nb8y4QhG4OYrGGG0E2HfRTfXu116tHabEBxvzys1DXOsDdu5u2Gf+mg9llgQ/FQf+e5IFUp9PYTGUqgoCGa4MMm9GOXpIqrHdWufHo4J6A9zefQHPhrY0mutYSSWd29eYa/dW6UaIoPZN5G3TIace0pfqpg5+dzjT8wZDAYDVF5Njtu1hhEkeUy1iQi13q3a/frr334zIUwvp7Oa0BgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Não encontrei, nas leis consultadas (CDC e LGPD), um prazo específico para a companhia aérea devolver a bagagem ou indenizar o extravio. O CDC prevê que, no caso de vício, o fornecedor tem trinta dias para saná-lo, e só depois disso o consumidor pode escolher substituição, restituição da quantia paga ou abatimento do preço [cdc-art-018-p01]. Esse trecho trata de vício de produto, e a lei não diz se ele se aplica à perda de bagagem em transporte aéreo. Para serviços, o art. 20 dá ao consumidor a escolha entre reexecução, restituição e abatimento, mas não fixa dias [cdc-art-020-p01]. Como a pergunta não informa a data do extravio, também não há prazo a contar. Recomendo verificar a norma específica do transporte aéreo, que não está no corpus consultado.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWU2cFBAeUQBguigMDJ",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 4086
+     },
+     "cache_creation_input_tokens": 4086,
+     "cache_read_input_tokens": 2359,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 613,
+     "output_tokens_details": {
+      "thinking_tokens": 299
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf3-56fa-71b8-b3a6-994c78cd704d-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 6447,
+    "output_tokens": 613,
+    "total_tokens": 7060,
+    "input_token_details": {
+     "cache_read": 2359,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 4086,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 299
+    }
+   }
+  }
+ }
+}

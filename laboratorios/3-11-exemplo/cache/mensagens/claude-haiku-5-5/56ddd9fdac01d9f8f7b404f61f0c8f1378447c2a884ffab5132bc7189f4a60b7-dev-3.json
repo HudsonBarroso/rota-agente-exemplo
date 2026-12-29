@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-28T04:20:23Z",
+ "segundos": 7.166,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTUutrAJCAFxSRtNC5qK",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "O pedido de declaração sobre os dados pessoais está sujeito ao prazo da LGPD: a loja deve fornecer declaração clara e completa, com a origem dos dados, a inexistência de registro, os critérios e a finalidade, em até 15 dias contados do requerimento [lgpd-art-019-p01]. Contados de 2026-12-01, o último dia é 2026-12-16, e hoje (2026-12-12) restam 4 dias, então o prazo está aberto; a contagem é em dias corridos e não considera feriados nem suspensões, então vale confirmar com o jurídico [lgpd-art-019-p01]. Para o cadastro de crédito, o CDC garante ao consumidor o acesso às informações arquivadas sobre ele e às suas fontes [cdc-art-043-p01], mas o texto consultado não fixa prazo para esse acesso, e não encontrei prazo para ele nas leis consultadas. Se o consumidor encontrar inexatidão, pode exigir correção imediata, e o arquivista deve comunicar a alteração aos destinatários das informações incorretas em cinco dias úteis [cdc-art-043-p01]. Impedir ou dificultar esse acesso é crime, com pena de detenção de seis meses a um ano ou multa [cdc-art-072-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5906,
+   "cache_read_input_tokens": 2408,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5906,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1314,
+   "output_tokens_details": {
+    "thinking_tokens": 863
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

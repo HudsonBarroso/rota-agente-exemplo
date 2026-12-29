@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "responsabilidade do fornecedor por danos causados ao consumidor por falha na prestação do serviço",
+ "ids": [
+  "cdc-art-014-p01",
+  "cdc-art-035-p01",
+  "cdc-art-023-p01",
+  "cdc-art-095-p01",
+  "cdc-art-034-p01",
+  "cdc-art-022-p01",
+  "cdc-art-051-p01",
+  "cdc-art-024-p01",
+  "cdc-art-101-p01",
+  "cdc-art-020-p01",
+  "cdc-art-027-p01",
+  "cdc-art-025-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-052-p01",
+  "cdc-art-018-p02",
+  "cdc-art-013-p01",
+  "lgpd-art-058a-p02",
+  "cdc-art-018-p01",
+  "cdc-art-091-p01",
+  "cdc-art-003-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9279129505157471,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7325859069824219,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.6360003352165222,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.6294316649436951,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.621051549911499,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5956604480743408,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5896148085594177,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.588705837726593,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5831836462020874,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5816269516944885,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5518313646316528,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.537686824798584,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.5001547932624817,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.49192488193511963,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.49104154109954834,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4888361990451813,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.45621034502983093,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4463525116443634,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.39418312907218933,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.2893097400665283,
+   "index": 16
+  }
+ ],
+ "tokens": 3700,
+ "segundos": 20.343,
+ "quando": "2026-12-28T03:54:31Z"
+}

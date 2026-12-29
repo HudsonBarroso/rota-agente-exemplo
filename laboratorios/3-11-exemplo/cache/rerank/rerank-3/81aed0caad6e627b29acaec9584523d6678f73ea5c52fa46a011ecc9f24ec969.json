@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "venda casada produto ou serviço cobrança sem solicitação prévia",
+ "ids": [
+  "cdc-art-039-p01",
+  "cdc-art-052-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-053-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-039-p02",
+  "cdc-art-058-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-051-p01",
+  "cdc-art-034-p01",
+  "cdc-art-107-p01",
+  "lgpd-art-055l-p01",
+  "cdc-art-024-p01",
+  "cdc-art-040-p01",
+  "cdc-art-102-p01",
+  "cdc-art-002-p01",
+  "cdc-art-010-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7701078057289124,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4644125699996948,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.45859184861183167,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4446285665035248,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4265604019165039,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.42475417256355286,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4212662875652313,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.40201619267463684,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3877830505371094,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3530334532260895,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.34265902638435364,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3420705199241638,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3315565884113312,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.31496334075927734,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.30512768030166626,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3031967580318451,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3025129437446594,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.29798924922943115,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2768256664276123,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2633037269115448,
+   "index": 14
+  }
+ ],
+ "tokens": 4044,
+ "segundos": 20.972,
+ "quando": "2026-12-28T03:52:24Z"
+}

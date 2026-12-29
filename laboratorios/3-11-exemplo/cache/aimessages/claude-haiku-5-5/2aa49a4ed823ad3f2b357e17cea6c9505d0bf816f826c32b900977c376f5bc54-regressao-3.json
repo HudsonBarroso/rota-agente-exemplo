@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:46:42Z",
+ "segundos": 1.186,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSkAYKEAgkGAI4AUIIdGhpbmtpbmcSDCctXAIM4X3jTM1azRoMziOS99BTo8ay5tX3IjCuWDYQTrn2VM/KU9SWQZ4OZUPuj49oa3crOj6neSqMvPtM9TFl9IZd1gkUKgNGeaIqrQV/B8lHF3X7kufRAU38rVO6U4PAbQxpVe6WK42s6eJBIS3fRUm5MyUvbCazef1zcDClLO9dyD/duxl/AL/2DkMZ1m/0XAHqvoGJtzeeW4ba3DPeSsYDr78cC2CbT4uNoiISPtX6OQJZbZzYM8fFALYX/GzH3SWhzBArdq3Q/Yc64IJlwTGyEDZwJJl54kDRuqJSsOSfdHB7y3tSfL4/noNAlqQxFkiOvBZOYu14g3ist0p725zJetWPEaPi4JiM8NUnqNh+CDC9vmKjqPOWEHohHWsI2RRFw8oLxdqTPaRoZILc84a/rfftDhaSYmbpP8xrj+98qnIJu6GBtfLLzI/+uSELh/mIY5yI8iwWjP8m/5/s3yrlOSva1gkfvg9wEqh3rSZzYrp65rLOmwAh5cLiqaJ1hqXKawvhsLP6UOykmT2otxGKO0Uz5LPCdhlksW5gqKiZpsWDaMAj68eAIswlPDOLfK83rH1IlVI2uE9GvsguC9dDZTNXRc5++c08rgBroIDUhVHRd/Nljy5F+vLkzXwRfa22sa9Vo3bGWG4OEbys3nK6DIlmGHVyVCJAVnkfMystrqTTIJ2KTw7gD4IjwXJ/9CNuyVCgWlL+oXwrt7BP0NirX3VzvIzdrQNXuqQ9JZfwipHUJiAAqGHUNCw9qbeENsjCtb5MlgbygdS5FzJS73BjDfDsIU9JeENjzUWXLR1Cp2j2RWuTuQlVh6+7tdHGAtgxnVcr7ruIRfgG47CeC1ZNbxPWBT6wW+ZJ3cuJBUPlKob02nvizyFZmV7cVdqCElQ8C49CXp0pTh/gEMD/u0MBC9KTbx73fhRtLxazgssI1yEn0miHDVcfi8lxjwmKDqLZL4ZL8DtHQOgymqjtmqApO8ta50po3xI/CHo7rFY/qMB0VbE5ImrZGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_013DiyTteUwXjnZygzBQGLsr",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direito de desistência compras fora do estabelecimento comercial prazo de sete dias",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWvjaKXfdNnznS3SpvJ",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2351,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 142,
+     "output_tokens_details": {
+      "thinking_tokens": 40
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf8-de94-7458-a492-6877c7272bad-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direito de desistência compras fora do estabelecimento comercial prazo de sete dias",
+      "k": 5
+     },
+     "id": "toolu_013DiyTteUwXjnZygzBQGLsr",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2355,
+    "output_tokens": 142,
+    "total_tokens": 2497,
+    "input_token_details": {
+     "cache_read": 2351,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 40
+    }
+   }
+  }
+ }
+}

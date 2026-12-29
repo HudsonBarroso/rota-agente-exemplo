@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:41:25Z",
+ "segundos": 3.812,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSwwoKEAgkGAI4AUIIdGhpbmtpbmcSDBHPfIsKC1QKgN4uiBoMKAmXW55WnzBj1zPpIjBjAUnCd9B1lXyrEk4nxFsqcGBNRD+rHMyluaxmca4LodceQA3FFlDBXaZVnYIPiJ8q4AlL8rJnTAyF3dTMWj9TQmk9ynQJzdsG6/TD2Dy9ceta46pf5YChZvjOhRvRRRiEFFGfryHRoEVsYmOpIHSPEtAOQT3V6gn58pNdb1wlG/1fhm7Rhco6hl6DXiQVJXWfM5mum+oO6CGpCySATgzao5Ecu8rMveOeI9pc5KIhyaiCAZnXJyDl28LivgtFMhgCWFEvR46DbwSO/W2qOWUcn5mUPDAl5ITnqx14QX4nmCiqUnKo3RGJpHy7mD7vxvVu1O9HkYjs3q3CSOQf7KDfsc14iDOGBq9lcZBbQqecm3cnPI9oIkQo+zY7YBg8IYOrWJemB4asM6C0NH/1lmdca3socThiVuPWNf6HvY8ZWeEyA0pMNe8PKFfGgeC6JC0c2EPh+jYyviPjGxKpproz6yUCENAXt7vFQPtDcecUBwEwdU8LtiNJ+g/1qb3Djp0j58yCl8t4r80RoLQKszPMl+ttfPYtkhZd6jl4YfGXR48q7bdwNt7ajZ0BNlL4gCr+FkYxl3VwDls+xJnW1K9SSMtvKa8G8WdlyHA17w0/8iubWLWYyprMiJxY1N01JH3kKkWrpeFYAfjM0xLd0T19fechXqvREsiIaJ9ITOP+o0vdFgvgKG0SFIVlUGOdb7TdCKLrUcds2qOKtQsqXc80jRYjwA7KlTu2fiYs0+ZO1FIEJCFqVyW58B7nOq/sLw51J9TvxN6tX4S9JgDzajBhkY13cUFkSHcLZEt/sDOuk04o3aXjGIJnO42rGqcxE0KAKoT8xGK6mAcDm1+GPk1m44rfiYB99dYlb8MGKT38Roqhs5neFWmyccJm03jwNu/b0fDp2MlWei9nzUwLil27SdC9IkpnMFhQqFW/+FtF6g92MSpSnsjmMDOplI8UskdvsbtVTxtw+sR6iq1ZSLfO8RxrExjJWR1axvOZ+u/Ov2b351jKm8a6CdkDBpXPWz/sr+rTJs7fCOF5Cm4Ded4AqlCGjfB7uoWktCJJFXa5IjbR7OSSEhDO43c6/047EaB39eTcHf7xUx+fpVmwO8o8VrJjfiX75XpdeONsXpK3XmuTyb/kHjqK8Or1xDiRR7TvTrWLsQSZV3eg+ENSJKc4Odv9kiDrR45e+PNWWv3WCkqZj5Uv6VwtkNnEL/KUDaaT3sl28MyWlRj8eQB5pTp+un2ijQHsfMerTE9Zg1UKYSy3nHiJDq8JYckc5a7BNQN/E3RJVdMmrVQM6qiPAh7nUuL/q/kedp92kYUMSfY/xDipMNt1zb+rZ1YKkUN1sWBbj3e2MaOOEUCz0yWGPEZO6Is0dX/iJqKmUTwpm5iU5UCNKGpsCT9xsQUHO9D9uu3EOXzGsfS5KS2clA2owZiqsOfQKrH1dEd5oyfLXUBuoF8bdc39y9FE/owRE+/t3qa2lrmNaDXCSxch7XSJsGRUQY5cKl6HY8kA1zCnJaROogHzBTEK77ZuYoWqMf3b0V2MastQwO/SCsJI/XLAGk/YxXybPseEPS0IoFwz6+dxhFhXBEv9HjOg8NXfJlfEnePPg6epNK5Esqx6/3/5tNJVdWpDI62F2yqSrnUNNJhMXFoaPnAOUapbFpQVDjzS+TSqw4x2CCjRo0C0yLKgAyRM64teNHmJ4gahn6J2HxxfXtzErfzO9crpN0a+Dtc5PO1wLlwYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Sim, a empresa está atrasada. A declaração completa deve ser fornecida em até 15 dias contados da data do requerimento, e a contagem a partir de 2026-11-20 venceu em 2026-12-05, sete dias antes de hoje (12/12) [lgpd-art-019-p01]. A declaração precisa indicar a origem dos dados, a inexistência de registro, os critérios utilizados e a finalidade do tratamento, observados os segredos comercial e industrial [lgpd-art-019-p01]. O titular tem direito a obter do controlador a confirmação da existência de tratamento e o acesso aos dados [lgpd-art-018-p01]. A ANPD pode prever prazos diferentes para setores específicos, então vale confirmar se há regulamentação setorial aplicável [lgpd-art-019-p01]. A contagem é simplificada e não prorroga para dia útil nem considera feriados ou suspensões, por isso o jurídico deve confirmar antes de responder ao titular.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWX8Z1mdLDNYWuzKPkA",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3506
+     },
+     "cache_creation_input_tokens": 3506,
+     "cache_read_input_tokens": 2389,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 572,
+     "output_tokens_details": {
+      "thinking_tokens": 227
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf3-fb5f-7315-aa88-1a49b587fb4a-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 5897,
+    "output_tokens": 572,
+    "total_tokens": 6469,
+    "input_token_details": {
+     "cache_read": 2389,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 3506,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 227
+    }
+   }
+  }
+ }
+}

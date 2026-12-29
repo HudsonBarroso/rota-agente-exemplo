@@ -1,6 +1,6 @@
 # Laboratórios da Etapa 3
 
-O código e os dados dos exemplos das aulas 3.1 a 3.10 do Programa Rota: um agente que apoia a primeira análise de casos sobre a LGPD e o Código de Defesa do Consumidor. A raiz deste repositório é o serviço da aula 3.8, pronto para publicar. Esta pasta é o caminho até ele, com as medições de cada aula.
+O código e os dados dos exemplos das aulas 3.1 a 3.11 do Programa Rota: um agente que apoia a primeira análise de casos sobre a LGPD e o Código de Defesa do Consumidor. A raiz deste repositório é o serviço da aula 3.8, pronto para publicar. Esta pasta é o caminho até ele, com as medições de cada aula.
 
 É material de estudo. Não é orientação jurídica nem um sistema para atender pessoas.
 
@@ -17,6 +17,7 @@ O código e os dados dos exemplos das aulas 3.1 a 3.10 do Programa Rota: um agen
 | `3-8-exemplo/` | 3.8 | o serviço, como ele foi escrito, e as medidas do dia em que ficou no ar |
 | `3-9-exemplo/` | 3.9 | o subagente revisor, o hook e as oito execuções do Claude Code |
 | `3-10-exemplo/` | 3.10 | o README de decisões e os textos de carreira do exemplo |
+| `3-11-exemplo/` | 3.11 | o mesmo agente em LangGraph, a pausa para aprovação e a comparação com o laço à mão |
 
 Os quatro `.json` soltos são os dados dos laboratórios que as páginas das aulas mostram. Cada pasta tem o próprio `README.md`, com os arquivos um a um, e o `registro.md`, com os critérios, o que deu errado e os números.
 
@@ -51,6 +52,19 @@ python -m unittest test_servico test_api
 python avaliar_sem_rede.py
 ```
 
+A 3.11 pede o LangGraph e o LangChain, com as versões fixadas. Use um ambiente virtual só dela, a partir desta pasta. Nada aqui chama a API nem precisa de chave:
+
+```bash
+pip install -r 3-11-exemplo/requirements.txt
+cd 3-11-exemplo
+python -m unittest test_grafo
+python grafo_mesma_chamada.py --portao
+python comparar_grafo.py --refazer
+python pausa.py pedir c02
+python pausa.py aprovar c02 Ana
+python pausa.py limpar
+```
+
 Para o roteiro da 3.9, com git instalado, a partir desta pasta. As cópias ficam ao lado do repositório, e não dentro dele:
 
 ```bash
@@ -72,6 +86,7 @@ Outras peças são parecidas com exercícios das Etapas 2 e 3, com regras difere
 ## O que custa dinheiro
 
 - As opções `--chamar`, `--chamar-correcao` e `--tokens-consulta`, e `python juiz.py julgar`: chamam o modelo da Anthropic, a busca da Voyage ou os dois, na sua conta. Cada programa tem um teto próprio, escrito no README da pasta.
+- `python comparar_grafo.py --pagar ETAPA`, na 3.11: chama o modelo e a busca, e para em US$ 0,25 somados.
 - `exemplo_ferramentas.py` e `agente.py`, na 3.2, com um caso ou uma rodada fora do cache: com as chaves definidas, eles chamam sem perguntar. Use os exemplos da tabela, ou não defina as chaves.
 - `python rodar.py NOME PASTA`, na 3.9: chama o Claude Code na sua conta.
 - `indexar_vetorial.py`, `recuperar.py` com uma consulta nova, `medir_deploy.py` e `verificar_deploy.py` contra um serviço seu: usam a busca, o modelo ou os dois.
@@ -97,4 +112,4 @@ Os READMEs e registros são os do curso e citam coisas que ficaram lá: `scripts
 
 O código está sob a licença MIT (`../LICENSE`). Os textos de lei têm origem e direitos em `../ORIGEM-DOS-TEXTOS.md`. `3-2-exemplo/stopwords.txt` deriva da lista do projeto Snowball, sob a licença BSD de três cláusulas, em `LICENCA-SNOWBALL.txt`.
 
-O Programa Rota é independente. Este material não é da Anthropic, da Voyage AI, da Render nem da Langfuse, e nenhuma delas o endossa.
+O Programa Rota é independente. Este material não é da Anthropic, da Voyage AI, da Render, da Langfuse nem da LangChain, e nenhuma delas o endossa.

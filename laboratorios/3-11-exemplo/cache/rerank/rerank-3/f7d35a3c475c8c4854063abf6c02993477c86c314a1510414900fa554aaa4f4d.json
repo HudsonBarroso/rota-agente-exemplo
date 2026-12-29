@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "portabilidade de número de telefone celular operadora prazo",
+ "ids": [
+  "cdc-art-033-p01",
+  "cdc-art-049-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-018-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-100-p01",
+  "cdc-art-039-p02",
+  "cdc-art-042a-p01",
+  "lgpd-art-033-p02",
+  "cdc-art-052-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-026-p01",
+  "lgpd-art-023-p02",
+  "cdc-art-027-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-054b-p02",
+  "lgpd-art-033-p01",
+  "cdc-art-018-p01",
+  "lgpd-art-019-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.48361289501190186,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.43233633041381836,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.42061442136764526,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3247312009334564,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.29912710189819336,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.2966424822807312,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2884320616722107,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.28774625062942505,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2771720886230469,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2691434323787689,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.268330454826355,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2676836848258972,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2654767334461212,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.2639826238155365,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2591674327850342,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.25438398122787476,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.2517147660255432,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.25095438957214355,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.24702787399291992,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.2462785542011261,
+   "index": 11
+  }
+ ],
+ "tokens": 4601,
+ "segundos": 20.96,
+ "quando": "2026-12-28T04:49:11Z"
+}

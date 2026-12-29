@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo para reclamar de vício aparente em produto durável e não durável",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-018-p01",
+  "cdc-art-027-p01",
+  "cdc-art-012-p01",
+  "cdc-art-050-p01",
+  "cdc-art-058-p01",
+  "cdc-art-024-p01",
+  "cdc-art-018-p02",
+  "cdc-art-049-p01",
+  "cdc-art-044-p01",
+  "cdc-art-100-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-032-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-074-p01",
+  "cdc-art-023-p01",
+  "cdc-art-056-p01",
+  "cdc-art-064-p01",
+  "cdc-art-034-p01",
+  "cdc-art-070-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9212477803230286,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8181356191635132,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.531328022480011,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.44034096598625183,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.43705862760543823,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.42235976457595825,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.413374125957489,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3914238512516022,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.39075419306755066,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3808727264404297,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3599092662334442,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3482106626033783,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3477092385292053,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3435860276222229,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.32655927538871765,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.32142579555511475,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.32014310359954834,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.31185153126716614,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.29616621136665344,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.28657904267311096,
+   "index": 13
+  }
+ ],
+ "tokens": 3445,
+ "segundos": 21.305,
+ "quando": "2026-12-28T04:28:03Z"
+}

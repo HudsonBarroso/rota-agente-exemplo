@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "reparação de danos patrimoniais e morais ao consumidor e responsabilidade do controlador por dano ao titular",
+ "ids": [
+  "cdc-art-006-p01",
+  "lgpd-art-042-p01",
+  "cdc-art-014-p01",
+  "lgpd-art-041-p01",
+  "cdc-art-025-p01",
+  "cdc-art-091-p01",
+  "cdc-art-007-p01",
+  "lgpd-art-045-p01",
+  "cdc-art-027-p01",
+  "cdc-art-028-p01",
+  "cdc-art-020-p01",
+  "cdc-art-054d-p01",
+  "lgpd-art-044-p01",
+  "cdc-art-095-p01",
+  "cdc-art-042-p01",
+  "cdc-art-017-p01",
+  "cdc-art-070-p01",
+  "cdc-art-018-p01",
+  "cdc-art-018-p02",
+  "lgpd-art-009-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8356065154075623,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5947754979133606,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5743556618690491,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5308417677879333,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5253087282180786,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4883188009262085,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.47919991612434387,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4779851734638214,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4293648600578308,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.42632630467414856,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4035346210002899,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.40219852328300476,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.39962148666381836,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.39781299233436584,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.377267450094223,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3574434220790863,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.35166439414024353,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3455467224121094,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3338245153427124,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2817358672618866,
+   "index": 16
+  }
+ ],
+ "tokens": 4428,
+ "segundos": 21.099,
+ "quando": "2026-12-28T03:53:48Z"
+}

@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "vício do produto prazo de 30 dias substituição por outro da mesma espécie restituição da quantia paga abatimento proporcional do preço",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-019-p01",
+  "cdc-art-018-p02",
+  "cdc-art-020-p01",
+  "cdc-art-026-p01",
+  "cdc-art-035-p01",
+  "cdc-art-049-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-050-p01",
+  "cdc-art-012-p01",
+  "cdc-art-051-p01",
+  "cdc-art-027-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-032-p01",
+  "cdc-art-023-p01",
+  "cdc-art-024-p01",
+  "cdc-art-041-p01",
+  "cdc-art-052-p01",
+  "cdc-art-021-p01",
+  "cdc-art-037-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.941184937953949,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.8228423595428467,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6701473593711853,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6155832409858704,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5860615372657776,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5162315368652344,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5136417746543884,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4924902319908142,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4462745189666748,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.43650299310684204,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.41493573784828186,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4122307002544403,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4085627794265747,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.38021528720855713,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.37946534156799316,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.37060415744781494,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.35002797842025757,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3427114188671112,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3003692924976349,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.29624292254447937,
+   "index": 19
+  }
+ ],
+ "tokens": 4790,
+ "segundos": 21.328,
+ "quando": "2026-12-28T04:01:54Z"
+}

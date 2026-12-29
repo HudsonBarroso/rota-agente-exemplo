@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "CDC consumidor acesso às informações existentes em cadastros de consumo prazo cinco dias úteis correção",
+ "ids": [
+  "cdc-art-043-p01",
+  "cdc-art-044-p01",
+  "cdc-art-072-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-049-p01",
+  "cdc-art-055-p01",
+  "cdc-art-042-p01",
+  "lgpd-art-009-p01",
+  "cdc-art-073-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-054b-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-018-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-026-p01",
+  "cdc-art-027-p01",
+  "cdc-art-104c-p01",
+  "cdc-art-006-p01",
+  "cdc-art-040-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9397147297859192,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5845843553543091,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.574681282043457,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5617973208427429,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5522412061691284,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5491607189178467,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.49398231506347656,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.44772863388061523,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3947969675064087,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3836709260940552,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.372761607170105,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3596019744873047,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3482843339443207,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.3441850244998932,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.3369600176811218,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.33538001775741577,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.32742732763290405,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3265255093574524,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.32204753160476685,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.28535863757133484,
+   "index": 16
+  }
+ ],
+ "tokens": 5675,
+ "segundos": 20.985,
+ "quando": "2026-12-28T04:05:23Z"
+}

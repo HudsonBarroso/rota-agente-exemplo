@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:43:02Z",
+ "segundos": 1.915,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS8AcKEAgkGAI4AUIIdGhpbmtpbmcSDFG4TsiXLPolUaCmQBoMDn6m3mLiOW/BqgJHIjBzI4vlSH/T3o9l0ii5DsRGrjXr/IO1YyJ2td1uIc1M8mQBFlu5v7zWYgRgU58Ki0YqjQd71EVRi49936NO3NDLv4QSrNFWIyzGV0Qxlrve4BAValfihdhOjfzNUCNEfJiIq6xsfvTgFMIeqp3nEZXU7FMRySTYksgiE5YfRq6x3nUSOZbTQ0PT80klUCFOytlojgKYHKUjwnP/eZ+nmR7iOOLISQDASkqgYbMQNzs69qyzuRLp5uDrZwwWfsuJJ4Wkv+0cDwUow7Iw1ZVzkxQXsaNKfCX3YBsTeA1XGwbGDtdb3Otd0jkFc6Ppw8FufHdUvrEiWXIAx6oEes/31M7dVSJGLz/7A6ZsIUJO5gU4Ika2vpTFZ8/F/CHdULVVeea5C/je2gCsxrwh5xhycS0+GQDae5+wxJsBrTv21olGpc52wxDSAE6gUVpPz/kQw/y8VIabbHfOi125mgYUx0jTiejGBQq0pmVhy+vutKWsP9bmh/pT7qNN1zpmXK6SCcTmjcuWF11Sw1DIwCCCqSmi00XaEoWuf45+CVQtipdS/JEbeyLFmaBShkC1eVnjJyziUThGiQtEUJq9fKN7CyZUUa9n2LQZz74tRCQX912mwHcCugt37PjNJSfakgBmimz1V0sZfzgHX3ONdeoUKuj9gD4jUtke4ux4A91yejvyHLaJ0Ajg3PiP/BItgiFAWtX2cEcufxD9VnKsOKyxZloKbunHF3dSFaTUj3k4iwUS8ASBQkebBd5MvxCGBXjzHZAvNknk+4uD4bvWi0s2YwousqPtOg1zyif33HyMU8RsuNfZ5AAZ6NPYA9PJKdbJOHGME8QMhwkk2JZm2c6mFaArozDyVAo/SUXPpkcLNnpzrcQVn97EthvBVoTjdTFaQTKgDKFvCRwC0qgSHpmQJELtSNF7Lz6yiicAX3++DNyi3SFhy/qCJi3sNday0mpMiUtNsu6CkbfBydfAD/mncFIGm2BP6hD4oOr18jyvEchzBR24PNo6x95KDHDF0w2YfAM+Fw74s5nJbrQ5emmm22pkYMbCRBCy+pNnUpfAiEc+hFt+RVXBSrjbnEL6Ez/yuOr17g0lCUyUj5wX7v75paNxr82cAPb71obn5GMmnX2SovCt26gPjaQFt9cIxJCeRQv+J1sICtq4g0HtjYus9vmwCii0kP9Xj0cioY8xJpETOP9bIdwnSuFvRHntwrJjaD15exjuBiG+5XG1fJEziXmVFpJgK3ebwdxRPMkN1gdHhSZpDFTf8p4ysxAV0mmnve0YAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "O consumidor pode desistir do contrato em **7 dias**, contados da assinatura ou do ato de recebimento do produto ou serviço, quando a contratação ocorrer fora do estabelecimento comercial, especialmente por telefone ou a domicílio [cdc-art-049-p01]. Se ele desistir, os valores pagos durante esse prazo devem ser devolvidos de imediato, com correção monetária [cdc-art-049-p01]. Para dizer se o prazo ainda está aberto, preciso da data da assinatura ou do recebimento, que não foi informada. Com essa data, posso fazer a contagem.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWeTVzLmCNknaGn4ia2",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2543
+     },
+     "cache_creation_input_tokens": 2543,
+     "cache_read_input_tokens": 2351,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 299,
+     "output_tokens_details": {
+      "thinking_tokens": 84
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf5-8013-75f7-aa21-30811a3f62e9-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 4896,
+    "output_tokens": 299,
+    "total_tokens": 5195,
+    "input_token_details": {
+     "cache_read": 2351,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2543,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 84
+    }
+   }
+  }
+ }
+}

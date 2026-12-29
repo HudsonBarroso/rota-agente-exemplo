@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T03:46:57Z",
+ "segundos": 1.932,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSmwgKEAgkGAI4AUIIdGhpbmtpbmcSDHl/4qb3W09qOKmvAhoMHHiuF0ijYlAEG1NhIjAPa1Pig6xhJz91/nm3pWVdtwtOkz7TdqlZhjMJAQSQ03kpgm+viJ05375Hn2Uk9cQquAfwHwfE7Xn0bhqTXCl9K5N6qMuuWmo6575ewAw5v7oKlXPdA6QbIM2gIhZlTx2fvyI9wydPU5Iug6hr8XHC1XufeZ/NLrSp2ezkUy73qMJ9FZ3Xf1MYhoB3CPi+J1Km/jLFfx6YncmaBENOEp99oHphflzCgbXwKzSEz0QJWPIjgxCTB1BWUCtSsnBchFmX4NxIthNEx7OD7vI9YfTOCYvmM++rJEs0DgHlt7hR4+xuxMen6ePApXLRCR/sC9OhEF/uKcnU2pROEsHSFTAJDUfKt2k6FBnn0dG+ahJhHwZyAtVXaTiSapCBSw2nwU3rJlqkDkBBCch8KL3+s/UMJePocubRtzJma48M6rsSys3QjUvnDKKKaN0mdcoG5RQHwirwgUNerWuZxvGmWkR1PWTtP5oYzVURiAfucD0BgrDC/LbEsQ1VZ0nXDRLMK8DG+OzjrUpf+fe4TjOum9jF8QyipGqyB55T2DZQ8cTOvk74xJQRsLuRKPHqhlVTfdeV/Lb3LoepiHxdi1U4ukxXqKPk8laZtuCXoR2xsJIyrWamTxMizE9QU4kZynWkGXdswe6+e21XARXb/iIFzJ997gWiDs4WuAvTD33JyYfBda1A8VWU28NcMQkPuC4+R9qH6+Rhwb1nzR+L11SQf+zH0CqDLiaE4GBKMPIBmzaXCMuc7ubUcMiW54K/KddlpsUnm/zWCPZGscqDXjiL2yQlAHUUE9N3vZDPDSm6+usaFV0O2Lt8q/m5YanXz3qIz22p2N65+kRW9502r9ssUYChXIaKxz4MQYWd5wlbIh1UwzUhGQtQYG4ocyEHe5QM5N/pFIO+suvy0Aka9DOwROMdoJI0tIjfccDOzoQntre99JY5kt4TV5rowHqP729I7jH2bvUCTivaBduJ79FsR8NGWw56azYHaeaTMsQun/DJXCSelptkN0JffHUzicuZVrGrJlf6r7gqJHmWg4obuF+JfPILKMfCo09OC/axjQUb0Juwzh5kYhtqFhXcebzqWcjy0jrLM9D8J5z2SJEUJq4VakHKzOyMUG3xIZcITaHpELZF5lrX6+mbWuW/EVu0NQhQkyHuSHeqVBcThAgy9OwnDMYF590rNR1lj1ofJkUJAKOR2C8u7ffZiU37wmwQyEpBIOeFgx7yZFBdm31Kq+mIjIcE1R7FWst+Bg0LAgB6dTF1WAnmtvOIQDHYzCRVwd0fO+pyNspsDdgxhudfk7GbwMqHPKqWgv3OYpGGUb5bwYdskBW6f4/usVO7GAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01Chvaxi7M4bQtc9m2uCS8Ka",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "vício não sanado no prazo substituição por outro da mesma espécie restituição da quantia paga abatimento proporcional do preço",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTSNMBpDXN2w63d1nWeK",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 174
+     },
+     "cache_creation_input_tokens": 174,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 256,
+     "output_tokens_details": {
+      "thinking_tokens": 139
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bac2-244e-71d3-9983-9c3efac2247a-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "vício não sanado no prazo substituição por outro da mesma espécie restituição da quantia paga abatimento proporcional do preço",
+      "k": 5
+     },
+     "id": "toolu_01Chvaxi7M4bQtc9m2uCS8Ka",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2399,
+    "output_tokens": 256,
+    "total_tokens": 2655,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 174,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 139
+    }
+   }
+  }
+ }
+}

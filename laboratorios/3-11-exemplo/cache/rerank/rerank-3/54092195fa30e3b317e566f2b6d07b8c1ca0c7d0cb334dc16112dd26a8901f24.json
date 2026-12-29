@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "arrependimento devolução dos valores pagos incluindo despesas de frete",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-054g-p01",
+  "cdc-art-020-p01",
+  "cdc-art-116-p01",
+  "cdc-art-042-p01",
+  "cdc-art-087-p01",
+  "cdc-art-035-p01",
+  "lgpd-art-055l-p01",
+  "lgpd-art-050-p01",
+  "cdc-art-053-p01",
+  "cdc-art-037-p01",
+  "cdc-art-041-p01",
+  "lgpd-art-055j-p02",
+  "cdc-art-018-p01",
+  "cdc-art-057-p01",
+  "cdc-art-051-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-088-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7558770179748535,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.5656362771987915,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5575307607650757,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.5447641611099243,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5144069790840149,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5072346925735474,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.4886118769645691,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.48548153042793274,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4813413918018341,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.47616496682167053,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.44310420751571655,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.36617934703826904,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.35350972414016724,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.31738999485969543,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.30811607837677,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.27553826570510864,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.26914170384407043,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.24914492666721344,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.24627962708473206,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.2444402277469635,
+   "index": 14
+  }
+ ],
+ "tokens": 5155,
+ "segundos": 21.282,
+ "quando": "2026-12-28T04:31:33Z"
+}

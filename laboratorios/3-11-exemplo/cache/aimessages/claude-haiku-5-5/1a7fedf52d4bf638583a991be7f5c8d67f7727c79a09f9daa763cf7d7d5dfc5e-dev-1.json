@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T03:49:03Z",
+ "segundos": 2.057,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSjAcKEAgkGAI4AUIIdGhpbmtpbmcSDBUbHeTGvXxHqPrsKhoM9PycAmKelKA9yfbDIjC09LicInuuSkNAq6JTHyzTQ01ctSzz/gu2fP3p80XVYcuHURQXY3gbAYVNDcefjSUqqQag2tOmHcqupz/ipkpqWUqqmXgV+r4d3xpuk4Rtk51z5D4rWWz1nhpVQUcNY0kjk8fKB+TnTljiH0pAHuzdbS5jQCT6dpJ4jyGLcfE30wBIIAIVncUldIIFPE7PPecOM4OvdVrcUMp/u3+ID3Vu6Uwxw9AgyqTS29EaESyagJqhsyzpc9q5LsX5GDsX8F48IqURIAtR86MR0RJOKEevh6++HTCRms2ix5LH4B6NC8gVvpPfkDxunbSnukA6TBUnsHv8G6tOegriaKpHiz6y/KL7OkzCPv4LcGj41RZUubgEGvrHoPZiupbdknkqlk1HDkaSGzJTsTfcGQOvfXc4Qsa32/mt63uiqejngQ/+ogBd5nz36PNO8LWc5WajBh2SnZWF+LQdmT305a9y8tIPhpigPvFjNxjfHsEqwXtPn65PX/s66LnfYcolnW87alqKx5GFxI6TBWDWI6zmh7Mu3N04G+OhIc65qnZjzvM/IGbOSfVmqsMz27smIEAIdF7gS9qcR2RBC9rNfvMzzh4NVWJxEzK89g3iLcWPlttxY2Q2L8Usji+13VD3RI3GqLzstWmFRNpXvLzHcGGSXseCBO5feFBqPVwra3G3Pw1GAu4JUihJ3o8mZHq/Jbtbh31EZRqDCVJXYbm2pqcsxbYRX27DrFcRsdVsmOQlx+Aa7OlmrTg6XT42vmr/CYfTbUxYpye3UUAP7w3Y7nHZJy/P9yH818afxqv//jtWbUc0bm+/g6+SiFt7/XoEJ1Ksx6KxXChovzdv6bWj9qlhvR362HCsyXn6lMqWShHQiWN6nZBpaq1BZcwgbHnwHZu8AURCWeVJ/KZhCfumuD7jkIWLZJuSj2RXxjww9vP8hMBLO9TlXh5vnKeYPYrZgV/UzqALEnliE2fU2b52QVPg15E7WsSut/IcyRnEr9Bg1Tdaplrp3+iyyW+V12HmJNdxWQ/SKX4WnUTBlanl/h30Ruw9S6hhVHYEzDjALgGfFTFGSW+hfUar9Pe8Ns7EJ9xxOPRnzxEBg+OSPCyL8YpuE2vc4IVUYK4EPA/JKzQPfHfWNbCol5+zsBG7Uo3JPxgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01NLFi3C7zJVYM5aQ9Vs43sf",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "comunicação de incidente de segurança com dados pessoais ao titular e à autoridade nacional",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01UAdTbeVK98ATdqc3eW7P8E",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "sanções administrativas aplicáveis pela autoridade nacional advertência multa simples bloqueio eliminação de dados",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTSXgxx4yR38dC1M6TBx",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2389,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 310,
+     "output_tokens_details": {
+      "thinking_tokens": 93
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bac4-130c-765d-8483-39cf9142b0aa-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "comunicação de incidente de segurança com dados pessoais ao titular e à autoridade nacional",
+      "k": 5
+     },
+     "id": "toolu_01NLFi3C7zJVYM5aQ9Vs43sf",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "sanções administrativas aplicáveis pela autoridade nacional advertência multa simples bloqueio eliminação de dados",
+      "k": 5
+     },
+     "id": "toolu_01UAdTbeVK98ATdqc3eW7P8E",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2393,
+    "output_tokens": 310,
+    "total_tokens": 2703,
+    "input_token_details": {
+     "cache_read": 2389,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 93
+    }
+   }
+  }
+ }
+}

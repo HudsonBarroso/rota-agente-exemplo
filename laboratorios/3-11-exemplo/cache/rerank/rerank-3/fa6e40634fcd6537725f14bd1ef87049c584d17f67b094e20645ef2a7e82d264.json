@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "orçamento prévio discriminando valor da mão de obra e peças",
+ "ids": [
+  "cdc-art-040-p01",
+  "cdc-art-032-p01",
+  "cdc-art-079-p01",
+  "cdc-art-052-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-055l-p01",
+  "cdc-art-039-p01",
+  "cdc-art-021-p01",
+  "cdc-art-046-p01",
+  "cdc-art-070-p01",
+  "cdc-art-054b-p01",
+  "lgpd-art-054-p01",
+  "cdc-art-025-p01",
+  "lgpd-art-053-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-003-p01",
+  "cdc-art-042-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-006-p02",
+  "cdc-art-056-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9007367491722107,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4690251052379608,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.38549986481666565,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.37652453780174255,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3437787890434265,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.32426854968070984,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.316985547542572,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.30970701575279236,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3081547021865845,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.29793110489845276,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.28066521883010864,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.27936220169067383,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.27011141180992126,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2651384770870209,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.24984928965568542,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2491472363471985,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.24819324910640717,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.24816158413887024,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.24652880430221558,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.24450761079788208,
+   "index": 11
+  }
+ ],
+ "tokens": 4209,
+ "segundos": 20.953,
+ "quando": "2026-12-28T04:48:29Z"
+}

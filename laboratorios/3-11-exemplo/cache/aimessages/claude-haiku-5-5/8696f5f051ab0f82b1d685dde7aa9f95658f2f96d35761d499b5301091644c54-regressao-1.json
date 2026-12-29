@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:43:46Z",
+ "segundos": 3.672,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSigsKEAgkGAI4AUIIdGhpbmtpbmcSDJ+m0nkvpEVMFwzbGhoMSDEJh9NYJ27aP7wYIjB2twjvIe4oVsl43u2WvjN39Mz/zySY32gZgdovHwE8lY/iHghZNy4r9wniLUSsaysqpwo2o6bl5awTkcDuD4MVGqFLnpOTh8CRKk3+wr0I7pA+m8qNN9pedL55sPN9MdsVZ3msdZOPEcUdgC3MP3FeNykMBoy+QP8Jscyw26aDH9AWFJYHTunUSMT/XulbhS755RZ3T18g+qZFJHbOcB257zaahfZX/eI7Px/DuyfXuMjUZbkHRSdGwJedz+PruKJXH0zFHW7Jzql/32iItkCEgQp0dnfM2sMA1UL+8qLvMp88cPk96YaK9HUaeWfvAqTd9lOFPEa41kV638x0zHgNBsIxxAQ9epAX2oTZx8nMXqfoXsRIokAp7tdjhI99vnOgqg3qWvuaVwyu5tukmQbbESGo/gqK0jJqUo3ZZLvrj5m2vQe9iaxJC21kJpS8ZtCOy4PmItmZEIKskAOCYWppNpKi4dBSWom/EFIX8B06wpNWnTb8d3S9qJtpg27J39ayzeV8k/Xp93LY4g3dUMDdb+cGxyBSUn0u6A/OXS/qZ6AJeNkImxasRLC2Oum6Cbp6NlN8ESrmJWY+8jxMEb+F07xAUmbJNL6aqWxmf2EcGWb/SsXcX1+z96a6Bw1g8mxH447he0ritTavHrmyz85BF4dSvkgVGisvnch6O7+N79dwpor76eFru30+mgV04S6ngrWVvLwhGtP+qT4Fyu9TCHhRqcHUVvvRuuZa0nXasBtNRCXfn0g+qv5TcW6EwsX7VpkrDL6k2Vr+3n9Sxn5JSIWPw4Gw5RMVf1fpEEeQ2wxK7T3nL2Wipmxnk5PlvWAUnS9+aY70dDatby0cx4bjmsytMc49tiP50hbcKsiUy2ru/AKWJKCh2GvA7UT04nnL/DlcmUlPjR4mMfN5rBv37QEL9ykPnpbcVDTsnnpZUX0fNW2aGn+02eV0T6vn5f2MwgIQSiLvrtxBBk4ZIMANUvuZIxplZfigEnmn2LPizB3Z8xkCSH87wyVOm5hGPwEDlhCuVDdveKYAVTqPkT86knS2B/sLJ9X5pWCDF30PNVUwJ9YdcHlyFss06f/8knEF5D2Ydw4FXmuyjtnuXezMsFnbCC3aOoAhNvI3MExJFGyIGrBhNUzEG3Gs3ZWRv3EkQs0rpyyEk9ZGWcTka1lQZ5D21+Rm8P8ebnt+Vn92IatawdCGkzj2NZwwb4AoC5CTQxgWdpJdfZOueVDMHuDXIPyRrMa9u390Be8Mp7qesWmDyfUg3WUnknEoyuuYP4DNGFxx54JQIrIHt0gARCuBC4D8XJxChtLgPy6oDi00e+pLA16l9O0uyK9OFcDRJjDrdNXGqMwgl8no/V7b2VG1h8hNbRlbwTlJ2DjUvNobVJejFXEcEZyjOcdbZzWDM3wDtKuGj+A5qoA0Id4xK5g/3NjrphUvEffvVjNQanZ44YzRYrCK3obKeNy0DMm+R2hr9r1FzPy+uvF9mJ/jiyKr67m379wyKAiQDu9wP1p00tJQhCPQOs/74astfCzvTLU+44MzTlzV4n9uNzBvYl7z54ZhRKy6uVVVP1zFRAyXc0jivgwZ+Dqs3979gJvWDRP6ZHMQ8DjPMako2/8zSNu4q/HVMZ2nDmiKT0Et5RlHsaDhGQZd3UFY4G7b83xcFnKH4IjKGwxxoXvsiYAuZs9ShNKRUrRsWCDY84oSZbKMoiNBdpmk+T+Ge49LygZHulNa9oWmt2LqZhyFlk3hYnjm6v7C/f/4lDbXOQTq8yhVXr0ixQ8D5M56m4bdS9ebPtm6lyie32zds3CN2qegrqJb7eOU4ZT7ulyVXBgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Em regra, não. O art. 49 garante a desistência em 7 dias apenas quando a contratação ocorre fora do estabelecimento comercial, \"especialmente por telefone ou a domicílio\" [cdc-art-049-p01]. Uma compra feita dentro da loja física, portanto, não se enquadra no texto desse artigo. Os trechos consultados não trazem regra sobre devolução voluntária por arrependimento em compra presencial, então não encontrei resposta sobre isso nas leis consultadas. Se houver defeito no produto, aplicam-se as regras de vício, como o prazo de 30 dias para produtos não duráveis e 90 dias para duráveis, contados da entrega efetiva [cdc-art-026-p01]. Para confirmar se a compra foi feita fora do estabelecimento, é preciso saber onde e como o contrato foi fechado; se quiser, posso contar o prazo quando houver a data da compra ou da entrega.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWhaBuD2P3BvRzWyvac",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2243
+     },
+     "cache_creation_input_tokens": 2243,
+     "cache_read_input_tokens": 2338,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 575,
+     "output_tokens_details": {
+      "thinking_tokens": 246
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf6-2521-704b-a9ff-4d4345e98d75-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 4583,
+    "output_tokens": 575,
+    "total_tokens": 5158,
+    "input_token_details": {
+     "cache_read": 2338,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2243,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 246
+    }
+   }
+  }
+ }
+}

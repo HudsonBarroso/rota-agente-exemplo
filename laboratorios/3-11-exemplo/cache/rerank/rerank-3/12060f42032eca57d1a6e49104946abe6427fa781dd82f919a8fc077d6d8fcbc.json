@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "cobrança indevida de valor não contratado pelo consumidor",
+ "ids": [
+  "cdc-art-042-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-040-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-051-p01",
+  "cdc-art-054a-p01",
+  "cdc-art-052-p01",
+  "cdc-art-071-p01",
+  "cdc-art-020-p01",
+  "cdc-art-039-p01",
+  "cdc-art-039-p02",
+  "cdc-art-004-p02",
+  "cdc-art-051-p02",
+  "cdc-art-079-p01",
+  "cdc-art-018-p01",
+  "cdc-art-043-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-041-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-101-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7558295130729675,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6880843043327332,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.537291407585144,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.519417941570282,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.49807173013687134,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.49656420946121216,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.48378491401672363,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4783259630203247,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.466863751411438,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4554825723171234,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4455544948577881,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.43895378708839417,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4362298846244812,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.41856497526168823,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4134491980075836,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.41336002945899963,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4125838279724121,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.408338725566864,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3762776851654053,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.27682164311408997,
+   "index": 13
+  }
+ ],
+ "tokens": 5126,
+ "segundos": 20.398,
+ "quando": "2026-12-28T03:53:06Z"
+}

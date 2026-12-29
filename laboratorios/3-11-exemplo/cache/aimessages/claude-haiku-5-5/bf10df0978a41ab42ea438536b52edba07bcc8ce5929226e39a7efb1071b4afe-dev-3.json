@@ -1,0 +1,115 @@
+{
+ "quando": "2026-12-28T04:22:35Z",
+ "segundos": 2.152,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS1AgKEAgkGAI4AUIIdGhpbmtpbmcSDLLWT1dAkps/jYe6qxoMfWjVDIe8nQkiQzusIjBW37bQeTV3mCr2rarTsQBl25P92vM7zsvKd5ixg1Rs6dM4Y6ZINszc313YUxeu7/Qq8QdZ4160cQYKW3IbUWXD9wOHmksBfQFhheSk+SWcyPcMAv9wbPxtE046+4xwRmeCKN8ksP0JzSrgl4BcVBg2RPJl8tTgYERXxQsQ2DpygmLLLRp3qoReW6Ilj8W3q8usxRvjgerv3P7yS8h0kEoLQDjiRTCGT+TP/IW3u8n3u+aakX5zwLR3zB5rfyeGRV4KVYYmXL0knxNmgouvFztVjzTUuzgCSWHMEJLUefSIC/sLHboXqtfU2ZgnH4lq/yvi36hdFZXs29Da9VR0dlghfXckC/nBOJiCO+whSTIrh9zl5Opub7+s1Nemhdvdj83se/CfR+RuQ7D6fGDHJS3baFOzCEfJl+SgaSaRo1FH00Bc3pNJz/lnNuDnhzYV3YHzjG5k1zLaov/Vvyr4zI/nGS8HwE/xSQTcyn3OlCeTf5uz1njEEBJgqD6uqHq+X6ZR0uV5psbViK760uht/Y83Q2niSKA18LylTxfhXtW0s9L87zVW87IN6CnEkf+yH+0KtGl6NogMjqnR72gTIpMfZ+0wmCSVnPyMba7gJ291xubnOTe3wOb6+QvkCdnlCQnFooRU8dYnRV3Tz7pQznUojMUJxyLKHc21W3v7weL7d9vvyHYHua1EEZqBLc7tcNbMD0FaAL3yMqpNEnhYRAfy65GxJkGuJzCctJOcdIwgoPZoCD3H6mxVR0Qq8+AQ7imkgLTTGlFiCk2Sbir37yW4PR54MEFzZ3JYVDzpk3LjodLJ/SGhA0I8ZdL5htYdnUaZjrNRSBNbJLw0eVUPocaEbFSEsST3GMtQupvRrVLLZQ754ilaTYStzUKE+Xm8USGYlUL386N3b8DHMZ+hj4E39n05QMsXUQhVud+4iMQUegH42v7nYZYM69TNPKFKhIdGcQGq0Aq/DCiH27THx2w1ixqtivJjndmo4zGuyp+AyhKMSIR+llIEYc9SmyOBNhAL8oZBFtX5XG09o4fHwzceClraoQKKM5kk/t2EUH9LSSIjU3pSFz3Hk6iRN5FH3cqvWgAr45nYLBUTUaIbFJaHvYbbyyR1zbzwiTkeuxx3ti7qndWYucfUVnD2yior/G9extIvqu6YYe55XWvY0aSDDJ1JjX2nLPPVrHpZo0d8Urzdsjr2SIl6laQmmfZZwiAsESPyX4Xy1UK2ERLw4lcDQnEdY7/ND0kVAIeyOiVmKHnFnAGmXRwm2s1i3mLWnt7wYHmgeR2STm4X2tU3k8TlZjY6Gd3HXW04Chh0BhKJfCxPOgSwIIwJDcMXqGeaE6RMqw8O/MlL17d9beNEdEUcbKjqAaTe01FfdujdoK+kkB/tQOFVHQFDZK0fg7pPrM/wBCwpGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_013Y54YwK6CDkWkCq7hKXrzQ",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "orçamento validade prazo fornecedor vinculado ao orçamento",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01XUZcCGCTWazyXUxmD4RJEU",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-11-30",
+      "dias": 10,
+      "tipo": "validade_orcamento"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTV5zH7tkFntDCmc4KyV",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2386,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 370,
+     "output_tokens_details": {
+      "thinking_tokens": 165
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae2-c5a4-723c-85b5-ea51951dd617-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "orçamento validade prazo fornecedor vinculado ao orçamento",
+      "k": 5
+     },
+     "id": "toolu_013Y54YwK6CDkWkCq7hKXrzQ",
+     "type": "tool_call"
+    },
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-11-30",
+      "dias": 10,
+      "tipo": "validade_orcamento"
+     },
+     "id": "toolu_01XUZcCGCTWazyXUxmD4RJEU",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2390,
+    "output_tokens": 370,
+    "total_tokens": 2760,
+    "input_token_details": {
+     "cache_read": 2386,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 165
+    }
+   }
+  }
+ }
+}

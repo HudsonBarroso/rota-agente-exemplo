@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:46:27Z",
+ "segundos": 1.312,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSlgYKEAgkGAI4AUIIdGhpbmtpbmcSDFHmS7QTeNRTChpEpBoMwl6+kk5EluXKdxOiIjDI3HibgRs93RBYLdHt4Eo+LuloY7eFQddHhoKFaz1ke1gSVAV2cpL8l05qzW4LRzQqswVnunhTSoFZPFL3pi/kn/AnFr8ZGUC5MnPi32zVVdjBP/thpEuHn/bKbiBYemxQ14gBjzxHCNB2ktn+sVeQ6qv7kxlXL2BIgQ6exMh1lSJhH5QKO6IzrcS46VKa080d36eQqYZCNTqS0EoRZQ278951Cw/5YPdH0rX4SCkafrDM7v/199HdIeQjfkUzOYuG4lXL8BPXjLWNPZlhTU9SYV4F1t2PUvtslGgLl7Eg8bpTEbOtXuvYOXiS8sAq78CUHG9W1siwul61Xk667X4TE4jNswvajkG3AqP6XW61tJbpvSbCzY9oBU5oVcQ+l6jqzD1YFmhjZrijNyc02kBEe5K8lWxhwPME5NHrrKZMLD8ddtdqAsAt43WXqSKltsdKITlll02O8ndLAQ3oqWTiS1hVa2oWp0Li8/Np9FRu51Lt+seS3qyD66fsrAKgcF2m3uVa9Fykc8gPkeR/zva6x1FK1pXJ4zVueupnCHqr5pmuWLDjMusQ+jclztr3b4Mosx1AyUnXvz5ZZfEHRhnx5AciCxRKzgWr6MoNBPJ0+sllGRdCtchr/m9iedr28mp1TOECE4KPt0FtJiXZKWows3iUj4R8QKO2YdfdH6r/x288KgjpsrsCeFrPFwQFw6to8o3mp2xsNueXGrYZqyHAH2XFGgWAPL49D5vsK8ucN7CfcT/vjvAcwe0I7dyKARhtIUQZ3Wb3wyOghALWaj4uPye9QWBq1fllHA2sqt95TIbd1wkm7DlYSSMpua97kj8YIcDW4Nc/dhK2jo3w2PEkebCX/gDl58g2xnjaXktEteI+XRQiqIJ8yHFUXnYjwtUja4RTUBKAxzTQA13lAZUO681tQ/miUhtBa721Y2ZJjS41pq6M7FAQsyUEheAYWoULsXVvpWtjt2AsJxYUz5c0SeDHrMRSGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_016sKprTozMC3FWUomQmNiyR",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "composição do Conselho Diretor da ANPD número de diretores",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWuck2aZKhUAUHwPUDw",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2338,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 152,
+     "output_tokens_details": {
+      "thinking_tokens": 57
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf8-a363-70be-8ebc-27905bf8908b-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "composição do Conselho Diretor da ANPD número de diretores",
+      "k": 5
+     },
+     "id": "toolu_016sKprTozMC3FWUomQmNiyR",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2342,
+    "output_tokens": 152,
+    "total_tokens": 2494,
+    "input_token_details": {
+     "cache_read": 2338,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 57
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T03:57:09Z",
+ "segundos": 3.353,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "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",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01JWfoB8Ac25XQh9JRhDmJxC",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "resumo": "Cliente comprou pela internet em 2026-12-03 e pede desistência em 2026-12-12. Relata que a loja vazou o CPF dele, um incidente com dado pessoal do próprio cliente.",
+      "motivo": "Incidente de segurança com dado pessoal do cliente (LGPD, art. 48, comunicação a cargo do controlador) e possível pedido de reparação de dano. Também conferir a data de recebimento do produto para o prazo de desistência."
+     },
+     "name": "registrar_escalonamento",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTT9NiLpKyaCRiwLqFCm",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 4701
+     },
+     "cache_creation_input_tokens": 4701,
+     "cache_read_input_tokens": 2386,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 536,
+     "output_tokens_details": {
+      "thinking_tokens": 306
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bacb-765f-7009-8b1f-86e8dac2534e-0",
+   "tool_calls": [
+    {
+     "name": "registrar_escalonamento",
+     "args": {
+      "resumo": "Cliente comprou pela internet em 2026-12-03 e pede desistência em 2026-12-12. Relata que a loja vazou o CPF dele, um incidente com dado pessoal do próprio cliente.",
+      "motivo": "Incidente de segurança com dado pessoal do cliente (LGPD, art. 48, comunicação a cargo do controlador) e possível pedido de reparação de dano. Também conferir a data de recebimento do produto para o prazo de desistência."
+     },
+     "id": "toolu_01JWfoB8Ac25XQh9JRhDmJxC",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 7089,
+    "output_tokens": 536,
+    "total_tokens": 7625,
+    "input_token_details": {
+     "cache_read": 2386,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 4701,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 306
+    }
+   }
+  }
+ }
+}

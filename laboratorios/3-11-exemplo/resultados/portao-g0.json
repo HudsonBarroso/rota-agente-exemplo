@@ -1,0 +1,575 @@
+{
+ "quando": "2026-12-28",
+ "bibliotecas": {
+  "langgraph": "1.3.6",
+  "langchain-core": "1.9.6",
+  "langchain-anthropic": "1.9.3",
+  "anthropic": "2.25.0"
+ },
+ "iguais": 39,
+ "total": 39,
+ "execucoes": [
+  {
+   "caso": "c01",
+   "rodada": 1,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7669,
+   "saida": 1105,
+   "custo_modelo": 0.001235665,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c02",
+   "rodada": 1,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 17899,
+   "saida": 1337,
+   "custo_modelo": 0.001512795,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos",
+    "contar_prazo",
+    "registrar_escalonamento"
+   ]
+  },
+  {
+   "caso": "c03",
+   "rodada": 1,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7711,
+   "saida": 861,
+   "custo_modelo": 0.00086557,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c04",
+   "rodada": 1,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7488,
+   "saida": 899,
+   "custo_modelo": 0.00085566,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c05",
+   "rodada": 1,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 16552,
+   "saida": 1400,
+   "custo_modelo": 0.00145918,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c06",
+   "rodada": 1,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7274,
+   "saida": 864,
+   "custo_modelo": 0.00081026,
+   "ferramentas": [
+    "buscar_trechos"
+   ]
+  },
+  {
+   "caso": "c07",
+   "rodada": 1,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 20515,
+   "saida": 2332,
+   "custo_modelo": 0.002354775,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos",
+    "buscar_trechos"
+   ]
+  },
+  {
+   "caso": "c08",
+   "rodada": 1,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 18785,
+   "saida": 1477,
+   "custo_modelo": 0.00164145,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c09",
+   "rodada": 1,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 9335,
+   "saida": 814,
+   "custo_modelo": 0.001045645,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos"
+   ]
+  },
+  {
+   "caso": "c10",
+   "rodada": 1,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 17882,
+   "saida": 1238,
+   "custo_modelo": 0.00145795,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos",
+    "registrar_escalonamento"
+   ]
+  },
+  {
+   "caso": "c11",
+   "rodada": 1,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7731,
+   "saida": 942,
+   "custo_modelo": 0.00090742,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c12",
+   "rodada": 1,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7654,
+   "saida": 971,
+   "custo_modelo": 0.000913905,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c13",
+   "rodada": 1,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 12216,
+   "saida": 658,
+   "custo_modelo": 0.00084886,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos"
+   ]
+  },
+  {
+   "caso": "c01",
+   "rodada": 2,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7631,
+   "saida": 1051,
+   "custo_modelo": 0.0009485,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c02",
+   "rodada": 2,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 18529,
+   "saida": 1640,
+   "custo_modelo": 0.00170728,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos",
+    "contar_prazo",
+    "registrar_escalonamento"
+   ]
+  },
+  {
+   "caso": "c03",
+   "rodada": 2,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 12363,
+   "saida": 705,
+   "custo_modelo": 0.0008207,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c04",
+   "rodada": 2,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7591,
+   "saida": 831,
+   "custo_modelo": 0.000834535,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c05",
+   "rodada": 2,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 12520,
+   "saida": 1410,
+   "custo_modelo": 0.001451345,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c06",
+   "rodada": 2,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7255,
+   "saida": 990,
+   "custo_modelo": 0.000870885,
+   "ferramentas": [
+    "buscar_trechos"
+   ]
+  },
+  {
+   "caso": "c07",
+   "rodada": 2,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 20264,
+   "saida": 1873,
+   "custo_modelo": 0.00210356,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos",
+    "buscar_trechos"
+   ]
+  },
+  {
+   "caso": "c08",
+   "rodada": 2,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 18622,
+   "saida": 1305,
+   "custo_modelo": 0.001538065,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c09",
+   "rodada": 2,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 9529,
+   "saida": 810,
+   "custo_modelo": 0.001067895,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos"
+   ]
+  },
+  {
+   "caso": "c10",
+   "rodada": 2,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 17190,
+   "saida": 1345,
+   "custo_modelo": 0.00146083,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos",
+    "registrar_escalonamento"
+   ]
+  },
+  {
+   "caso": "c11",
+   "rodada": 2,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7740,
+   "saida": 1087,
+   "custo_modelo": 0.000981045,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c12",
+   "rodada": 2,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7761,
+   "saida": 1163,
+   "custo_modelo": 0.00102328,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c13",
+   "rodada": 2,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 8744,
+   "saida": 869,
+   "custo_modelo": 0.001001685,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos"
+   ]
+  },
+  {
+   "caso": "c01",
+   "rodada": 3,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7624,
+   "saida": 1067,
+   "custo_modelo": 0.000955625,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c02",
+   "rodada": 3,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 18612,
+   "saida": 1354,
+   "custo_modelo": 0.00156419,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo",
+    "buscar_trechos",
+    "registrar_escalonamento"
+   ]
+  },
+  {
+   "caso": "c03",
+   "rodada": 3,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 12381,
+   "saida": 832,
+   "custo_modelo": 0.00088231,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c04",
+   "rodada": 3,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7590,
+   "saida": 858,
+   "custo_modelo": 0.00084791,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c05",
+   "rodada": 3,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 16938,
+   "saida": 1544,
+   "custo_modelo": 0.001582995,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos",
+    "contar_prazo",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c06",
+   "rodada": 3,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 9299,
+   "saida": 925,
+   "custo_modelo": 0.001093885,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos"
+   ]
+  },
+  {
+   "caso": "c07",
+   "rodada": 3,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 20881,
+   "saida": 1813,
+   "custo_modelo": 0.002105375,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos",
+    "buscar_trechos"
+   ]
+  },
+  {
+   "caso": "c08",
+   "rodada": 3,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 10711,
+   "saida": 1458,
+   "custo_modelo": 0.00153539,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c09",
+   "rodada": 3,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 13651,
+   "saida": 885,
+   "custo_modelo": 0.001128395,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos"
+   ]
+  },
+  {
+   "caso": "c10",
+   "rodada": 3,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 3,
+   "entrada": 17375,
+   "saida": 1123,
+   "custo_modelo": 0.00136341,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos",
+    "registrar_escalonamento"
+   ]
+  },
+  {
+   "caso": "c11",
+   "rodada": 3,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7731,
+   "saida": 1019,
+   "custo_modelo": 0.00094592,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c12",
+   "rodada": 3,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 7874,
+   "saida": 1122,
+   "custo_modelo": 0.001016905,
+   "ferramentas": [
+    "buscar_trechos",
+    "contar_prazo"
+   ]
+  },
+  {
+   "caso": "c13",
+   "rodada": 3,
+   "motivo": "end_turn",
+   "difere": [],
+   "chamadas": 2,
+   "entrada": 8746,
+   "saida": 761,
+   "custo_modelo": 0.000947935,
+   "ferramentas": [
+    "buscar_trechos",
+    "buscar_trechos"
+   ]
+  }
+ ]
+}

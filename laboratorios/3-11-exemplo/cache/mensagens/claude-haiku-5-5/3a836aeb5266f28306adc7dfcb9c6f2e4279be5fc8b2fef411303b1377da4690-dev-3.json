@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-28T04:23:49Z",
+ "segundos": 2.978,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTVBNcgFhTF6dgnwpNVc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSxAoKEAgkGAI4AUIIdGhpbmtpbmcSDLjS4HvSSf1V1dvOnhoMTakY5GHdbazcE1awIjAtbrmz/ZgVIrC4FOCvPz0kEbAIEhZqE1rHazyeC+Id4cLJJljdTUbElvS3xYSXEFEq4QlHr58EcoESu6P+nLyeGN9SLy6DY6tpqLWz7+b3rKX0Vm07GMn3VUQi1t3zJinAlfh52xKULHE+4QXi3il31P9RlqFsV/i13uu3mGoF88xJqz7p74xiO5582Rdf/MK0zZ9YOTlS4u6HMTY316TU/OiBKXkz0mKAgUf3tpdnnqRl8iEPgTXwx24i1PtbUgu9llpSQwVURzMjVSFKBEurW+sB/UPXK+JeAMtRk9g7PBga1rKw1YEPWF2BNFMgvPdnSsDk2SchlvyfmcC3DJ0tEM30oz7Q2pLYQx7sdBxWpHDs3vSRn2F41PvlEGrxfn4/UUhHH4AV8WepTKEdIjYWfAmpUyOawF5smA//yGc3TK5+T5NkqOCz+DB0wsGN6V4llMsb3QztBm70OaV8owEGL3+TLhy74RVICLfzkYG3jkUE9uTXQhE1nYNYUPbf1/pg6GVVAA9AtGepsipMT9HteqZ7WGAewArbQolLHHKGZXhAJ3ReMhp74XT9uOFNICPrLz5lbdPMbgc7nVnt67ppoi9EiaXm5YckBd62o+VWEfoTxn8aXXVTP3a1ivy6Jp8vT8ESoYiyvSuhCNTjefEp62lftaqjYQKNVzQewrRnnkZh1hsY4brlm78fOEYf1fF30UuxYXJMeLwyDOj76KooZ5lbBuQkrU2tnAyt8EpeZEjEgdi0tHWXLYVnLA8kTQam/gk1412XBcJCUrJtabynjVBHWuIoMrKZ13wLVfDiXAi2YmAAUnH8inuW8BlAnhBrzr4bQgSbcSZ7GHFAeQHWSt4bJHYg14DRW6Vwp85VEwLnA7B7VAnGWya2lbNo4nqJWN+m0C9PWkjZEZFTtxGkXUeoKXS/nYMpy7rXKE09ev9p35q9IRWpGtONn4L3incnR+Nj/NyfNPaSrS35LduQOzK5/b1WT3XsNei/StaZ8JjMclbdqVW2PWVygBODGxo+HoRS8zf/MdhmQlgL5W2TjuHZwFNYSMoF39cj1AJ47sKqkJlzd/j2uAgMzxrv3j7n+2x+14WWQc0f9dwJgbhHgNcFdP4OpKm73s7jYcNUXfQdDpVJTC77QVXXll5CV7pE+PNE+hd6xBPtIJkXSq70oHYDVTyaEuV8iPPI3Q8DIQtafl1cUcNMdSKJhp4duOJSHzQVra2QziobiD9G3ixmu5fMFva6yiqi4vrpFyfi2rNus772PvF1jJtESWBAeq+3dHqPVsxbp5LF8A6TZGA7qQMAin8kXU301qxWNqRxIEquwoA3QNUjomOYTyQMy0IC3wpT75KrI9E1dFSLP3lmtcnlkb409lv+31GsFh1iXSJoB1TRLnQj2KnGztsDxCaQkvWg6c9fukMcuyo+xFZaOsZjlx1fMgY0QbUI9WqYANX6WQYNilaeWCXxrDp9+XnlRbA1beeUuRtboi312lrPZwlvbaaUx0WO8Ammrk5ahtKYkEoJrNED4g23sg7k22V4PPtRHViaypTRiXmMTLihilpAGVzfKW6NUYDQn6CGG4KcnLUx4aqmAMLoRwGHCGXSfJ5FD6reVdDBVDsPXJ0QXYf650tLobIQp1hLmCcy92Ql6vN4Tqsw3GkkBObIgQvmTRzSWetMeaEcXuU14KaVMIHpE5xjB/veSykIQhw1RNXFkRyuuJQkJRU4Il4l7ryX9RjrGAE="
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei, nas leis consultadas (CDC e LGPD), nenhum prazo para devolução de caução paga pelo aluguel de salão de festas de condomínio, por isso não há número de dias a informar. A busca retornou apenas dispositivos sobre outros temas, como o direito de arrependimento do art. 49 [cdc-art-049-p01], que não se aplica a esse caso. Essa relação costuma ser regida pelo regulamento interno do condomínio ou pelo contrato de uso, que não fazem parte do material consultado. Para responder com segurança, a equipe deve verificar essas regras específicas. Não é possível contar um prazo sem as datas e as regras aplicáveis."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2189,
+   "cache_read_input_tokens": 2350,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2189,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 445,
+   "output_tokens_details": {
+    "thinking_tokens": 204
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

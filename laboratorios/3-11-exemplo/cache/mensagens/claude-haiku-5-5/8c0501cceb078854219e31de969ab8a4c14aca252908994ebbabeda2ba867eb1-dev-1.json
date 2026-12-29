@@ -1,0 +1,77 @@
+{
+ "quando": "2026-12-28T03:51:07Z",
+ "segundos": 2.826,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTSgnAjWfULEuyVHq3pR",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSlAkKEAgkGAI4AUIIdGhpbmtpbmcSDPenTytcwLzNGE3uJhoMAJaGMQNxAe/p5O/lIjDOE42+OBElrV0BN8oCRFLq0L0/YWWr+cSk9mschm4ywzmShTSoPMTTnmNAGa7QoS4qsQi8ErufFlyUqOABUkYig2BYiGWUfo9qQJGMTqwzJLsFaucHk2EkPAEqwWzNkq1DWYoEsTlNF7OdFq/YAhTr8MSycFG3zKhjsL4d1i/mrjVvkFLsU7gbuLKAWrYIdVH8HEsq6ltBGZchVdKlHOsYgXIfK2tJ0XsnoVlQhFyP29aNx3B2GT3SWDvNzL814x5bNTDyxL7raKno91Yjem3Pnz/TDqpfcz4tQbDURLTp2rU/ax85REN37liERuMQuQ8UsYth9IEAs+6J5RWYC9AE/LjvnpwdcBiIBA8vQUCX5Y9a5AodU3FFouYzx2IWU1StaDbMsReH5x1lgzHoI6WEKthbjhUXLnxjt0Qg5C7DFIIStS4RlqXppzplNe2uMq0KQHF6ERpa2gJDb16mrffOlgKbApm9/6PCFa/mETiuvfZSs/rRev6RCEGGQn6VZbgFFRd9tfU2Qft7aqXNKDVTW3T6gV3AYl5zCGad1DE1Hj4wKpQCImHxsEpFGROqPG/aD8KDm9EumaI20MFp15kepOgcPhIE2wkditBRqcoLxPBq7WvV9eTQ5kK4vmR+3CNce1lioyh9zaMMT7ag5F0/w5dGQNeVrki6PkVmPb4MU42kQhbzdGrNCR1j0GaHQztAE+xS77DLgvzzoFkvjGXj/8fR/DZ9MS+Q0GGqOLsBHLoDZjHsjM3y0Y++wLjA2ZoVOB0XPCF+lyGuwXyRbArTPEnKPyQp6CCfcGOKzA/eyfClk9EA8xisrrHXNmk7eS410kNQBminmKl5+BnjpV9ksuVduohUWcrz95KXFsMrB0GaiiuzaHNRJZ7kxRnJd24AMxYnvkHquH/YjzZ1740YGQFEvWNYU4mGRZnbqRI6eDTKEgvgZacCVB5Y69U7/Pz6PVvOnvh8w4PFNh7j8dfA3h8K8nksS0qbhlooWfT6gBxMPvxLepTXcEXfWAcv1+ryRp4r4MoTidQVJgdfT9uUzKkgESuqGblZPO8HzvKIYk5riVIjQOftRSxOMvjWjeNRmfaveZMZcQ5VQD6svRMEvan23MndXHKf84NqPYY2bv0IUBon5Vk8Q3fUFxhugKlqw9R/NLt9mLhwiVC+/JqyHy7F9ZIqfABDcBHEe6C6bZi2MB/K6jA6HpuB8kfSyNGQ0GoupT2Id+MxTRCMBt5+ZwTzmBliawcxaTrrwcdBJhsL2WnLxcXS45oDWgntyJK9qSFrid35ZPQ6RVuxtWXiI95kCStbx5aRVrP2XsKwcEhoYXMUfgmSUL+Ao/NhV0m4MrpoFdOlV9uBU3eN7IFQYYmTA/Hek3n/XB74hyie5koD+zT/ER8p9x2NZIy9ihVGz2SkO6iMH77HILDfC/NtyNNVR2PoNCGsbd+jSglVKSfz2/NPy2jlICye4/GfhDf0McOl5/YVp8l3HV8mCCwjX0MC1xgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Ph6TnHAynh7BkDjB6ApQk6",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-01",
+     "dias": 15,
+     "tipo": "resposta_acesso_dados"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_011yz7tSVvJhSyPLXtn1xfJJ",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "consumidor acesso às informações existentes em cadastros e bancos de dados de consumo",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01XTe5ZLP6VHMvHuzP3Ecopj",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "titular confirmação de tratamento e acesso aos dados pessoais, prazo para resposta, origem dos dados",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2408,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 525,
+   "output_tokens_details": {
+    "thinking_tokens": 204
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

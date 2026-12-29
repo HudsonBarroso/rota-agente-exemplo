@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo para o fornecedor sanar vício ou substituir produto",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-026-p01",
+  "cdc-art-050-p01",
+  "cdc-art-024-p01",
+  "cdc-art-027-p01",
+  "cdc-art-019-p01",
+  "cdc-art-010-p01",
+  "cdc-art-021-p01",
+  "cdc-art-035-p01",
+  "cdc-art-008-p01",
+  "cdc-art-018-p02",
+  "cdc-art-054f-p01",
+  "cdc-art-032-p01",
+  "cdc-art-034-p01",
+  "cdc-art-023-p01",
+  "cdc-art-020-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-049-p01",
+  "cdc-art-074-p01",
+  "cdc-art-100-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9182736277580261,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7538684606552124,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6188259720802307,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5551822185516357,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.5498906970024109,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5388836860656738,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5302190780639648,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.48011282086372375,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.45150992274284363,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.44395726919174194,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4419795870780945,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4354769289493561,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.42511430382728577,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4215453863143921,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.4066770076751709,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3769456148147583,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.36825186014175415,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.36492782831192017,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3635065257549286,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3412584364414215,
+   "index": 16
+  }
+ ],
+ "tokens": 3310,
+ "segundos": 20.742,
+ "quando": "2026-12-28T04:28:45Z"
+}

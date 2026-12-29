@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "LGPD art. 19 confirmação e acesso a dados pessoais declaração completa origem finalidade prazo",
+ "ids": [
+  "lgpd-art-019-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-023-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-007-p02",
+  "cdc-art-043-p01",
+  "lgpd-art-010-p01",
+  "lgpd-art-033-p02",
+  "lgpd-art-005-p02",
+  "lgpd-art-029-p01",
+  "lgpd-art-013-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-008-p01",
+  "lgpd-art-020-p01",
+  "lgpd-art-009-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9408513307571411,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.6308063268661499,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5398483872413635,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5139819383621216,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.4704696238040924,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4660390615463257,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4491927921772003,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4317205250263214,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4298621118068695,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.41278114914894104,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4021909236907959,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4014473557472229,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.39768823981285095,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3965614438056946,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.39616549015045166,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.39420855045318604,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3870326578617096,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.38293877243995667,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3612324595451355,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3583305776119232,
+   "index": 5
+  }
+ ],
+ "tokens": 5652,
+ "segundos": 20.989,
+ "quando": "2026-12-28T04:29:27Z"
+}

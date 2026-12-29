@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "titular confirmação de tratamento acesso dados declaração prazo 15 dias origem dos dados",
+ "ids": [
+  "lgpd-art-019-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-006-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-023-p02",
+  "lgpd-art-016-p01",
+  "cdc-art-114-p01",
+  "lgpd-art-018-p02",
+  "cdc-art-104b-p01",
+  "lgpd-art-033-p02",
+  "lgpd-art-005-p01",
+  "lgpd-art-008-p01",
+  "lgpd-art-007-p01",
+  "lgpd-art-010-p01",
+  "lgpd-art-009-p02",
+  "cdc-art-043-p01",
+  "lgpd-art-017-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9371414184570312,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7141348123550415,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.5851510763168335,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5014353394508362,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4788685739040375,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.45477840304374695,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4383077025413513,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.429718017578125,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.42697522044181824,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4255969524383545,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4206663966178894,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.40914738178253174,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.4036429226398468,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3984846770763397,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3884744346141815,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3530175983905792,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3378850221633911,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.33349481225013733,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3206406235694885,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.24800634384155273,
+   "index": 9
+  }
+ ],
+ "tokens": 5828,
+ "segundos": 20.982,
+ "quando": "2026-12-28T04:03:59Z"
+}

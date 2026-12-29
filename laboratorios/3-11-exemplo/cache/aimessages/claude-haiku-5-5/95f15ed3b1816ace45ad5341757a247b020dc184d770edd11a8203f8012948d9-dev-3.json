@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:16:56Z",
+ "segundos": 2.125,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSjwcKEAgkGAI4AUIIdGhpbmtpbmcSDJGR+UtD8ybKbkqWFBoM0C9953b1IkMbeD1EIjA2fAdJcLr6Zed+cmSqRR4JO15jFxwXIaRZWkotCqeouVWTXCWGmflaeE2ARNKmWwUqrAaoVP6/DcfvPorgDIO3trwlfj5jjC/wQFonrkmwU9Y2Gwjzx+HNzF5RO5L/Bbi5XYp+ZEWJIC6t+qQmT1+FCJne9INBQL6vD27d1wCQdWbX1FunO51jnWffrJp7mSWQA10IXUrj16GWL1JTySPuCRAnZOZT9j2owhf8eOgmtGiyeKKFTBGzWNvdKTKQdGRzNLxLSzksRr0fNVikK+XMu27fzvDVs0Fv0h7gWJenMJUudLHxOSjDNz/ru/skSmITPcBnANZdsbB0/TAi6alSLBMwF1IGERLDFIaj5xOd1P9lOulds9Zicahx68Yq3qTtb7XzlD+AfJF7B3TeP5ktaIPsCGGG0d1K+O4AH6SafvR6qyZMXEvk62PoQ+y3ggxv+vAby0yFIaf9hBYr7DrcAvNeiQN6Y+peAJhAuxYi60e1DL0+RN7duDnjfd0qhCf7R16AjnFVkogGWV/dOWmDnHKOjXFOvYjttKjF+U+Ok1dtevpyHNmLnsRoK8rWJ0uZTAYHXmr9uk1Q+zmrDHuBFzVM4gud9nIx4LAQkuC8zNnR9kJtPmnIWz2ciNbQipTvwXAe3V7HS3rWHbFOEqti6fTcHLE2GgXzhLC83+1xJ7GzDh1G6pUOwMhdPa7egwTIB+gAUe8Qh4hWrFU8K4nAqZptdoLqZQ2KAQkfP6yJ/lhdNwkMXGfstAW5EGukwGIg2UcjUleLNUwWuJjj+wt96RNm16W/33iW/iZtY81jJP3d/01OR4/rufx9X7KL40Y34gPCubPEV6Io8MJ8wJyP0BBTfZoMWO24+Nr84v5yxCi6lOFOqAa6hwE0VnrlKp5faoXJM7/rh9NGcEo/ae3n7G2sRwMjxEF4spEZ/9mMJ1h9/6ZYzGVYN5SENiyUAJTx1MTz5q29Cv5JJQoCLIoq6FQqLE/zH/CVGyRnXT9GzbvOmIfyTu94Zua16GmcQ5OnHO2RH9cFw0Dy4RzSij+ZUsLZh9tfknQQP+EjKIf2Nm4hR4c42jMwx4dNdezSOe8Lld8TprpWnwwn2S9T01gMS3Fc4KqmEeDqfZ5baH0ReH6xku5uaCKzl1wRltKNfxgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_012h6Be1qUqb3bBwAt3B53Ug",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "vício do produto não sanado no prazo de trinta dias, substituição por outro da mesma espécie, restituição da quantia paga, abatimento proporcional do preço",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTUf1NuLLkYV2nNdAHsL",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 174
+     },
+     "cache_creation_input_tokens": 174,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 219,
+     "output_tokens_details": {
+      "thinking_tokens": 90
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2badd-9a26-77bd-b2fa-1e72e2a8472f-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "vício do produto não sanado no prazo de trinta dias, substituição por outro da mesma espécie, restituição da quantia paga, abatimento proporcional do preço",
+      "k": 5
+     },
+     "id": "toolu_012h6Be1qUqb3bBwAt3B53Ug",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2399,
+    "output_tokens": 219,
+    "total_tokens": 2618,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 174,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 90
+    }
+   }
+  }
+ }
+}

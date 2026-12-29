@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T03:53:51Z",
+ "segundos": 2.644,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSuQgKEAgkGAI4AUIIdGhpbmtpbmcSDPqNtjklePFIshwbChoMz7pg+tfqDOfF5RwPIjBIo9ZS1FhwrZI0ptKog1myEQ4t++eZlh1TmV40aySlDe2irxjyJrZmVWv2qTvHCCwq1gfWDSXja5QFr8HQeQ4fe+UZntBwKBs4hBLRfkHYz9S+Li+HfTS6eWZbYuc9sK9ex90AQDRo1t4iRHl9j78lSzxxKwVAyyQ+YIWYwg0/jIYXtimZicZxDgvRDEQRM6wJ/KNRwrX3QRLQK7z3Cm8Bf53lTusycIQtMm/JuLun/bLdPD2QarP7A7YdjEEJiL02/0R477loeovQQZz1Gv1EAPTIOHrPu1DJHiazFFmDXGiY4xezGQfCPZSJY/bfKZhkifKOyUQCesXsXhsAI0vHJq3dHJ9wp+lZVTvQapkgRmyD4aistXn6mUssZzJdPRglzj4CypafkSqjwYfqJydSWALu+fVtzhEnn1JzmYQ1vZsPU/JW1wSXGI0Y3qkH0k8IzSpaG0ZpeuIvW5IXq2CwZwpUU+fMN2biJWpdVVSqBkXBCM1/rG+le+Mko/p4IQE5tf5O42a2qL4KIkphaYUg6vAYDHtYuIQNTgyAxA0CAthKJtPEK7l3aWLTaNhF959NWb60T7sF5cRC1Ael3mUiQGhQRfzZA0u7AhHSjZr5/0D1SFj2I7AIeIfWrASmHsjQLFygjjnA82ZO5+LsTPExEHMsI5GHH0kjko8CnHHRVpkgXJaJUvKycYdw1QojOWJSl5QzVn6MzaVr5sIh5n0TE5vGlZgx+H2Xi7D5NRph+jwelVShB9IkjXH1XxRzL5ZsXrsg0jc/AeAF6vvSrIhQwBjwsp+1hV/UDcSu32S9T4MN/zi27ide6f88Gs7jLz38qDuAX2pd/ggIh+nr/5IbfiV9QO+iZ0/nE52COy+JastSPHb8rHl9E7yKiBHgIGdJ/JPyoQJ8r8rYZ4OMzDK+f6uhxSeRP9GCnoPp6M+V0BpCwz19UIvZQtlBejsla6saejKZrPJGTEXHSKtMLp2ZHRK1xBxvxfP10+XXHWiGd6mA38yBFnItpwYFISCQv9KHIC5JFc8gJZZabvp0rTd/vuLY+NVndMgGEJLiFE6Hl+6ArJq7lSJKELizUVA+8xlooMPxGkagjofuzsXjunHnCvY9wEJeY+k+l8fEQ1zf6AVz8PBPxF+McDzO1f0ImGO7Vx4Uuf/7LJKcC5flzNkI4m4sbGFNYpd2AitGnNh6HVQaNPB6WMpPjv55r6fZCVKhAhi3ZC+z2ohs+WAry32AIPxZUGBi0EDHDKk1uprDiLPiZPjLCsQ1kmKLfUh9KSEdLLtgObOEGgLaE8bu8/v75Ay/oQpk5oPKz3lnhwpcQjDFPeIj5a5UuK3/pzJ/DEEtpYgjSGEJHYu+n6y9yEoh2uwcUTyaGnMxGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01AwLGBsz69dP4BcVLMum8Ym",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "resumo": "Cliente recebeu e-mail de outra empresa citando dados de uma compra feita com a nossa empresa, o que sugere possível incidente de segurança com dados pessoais dele. Ele afirma que vai pedir indenização.",
+      "motivo": "Incidente com dado pessoal do próprio cliente, cuja comunicação cabe ao controlador (LGPD, art. 48), e pedido de reparação de dano (LGPD, art. 42; CDC, art. 6º, VI)."
+     },
+     "name": "registrar_escalonamento",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTStq9uLbzrTiwcovKK9",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 4893
+     },
+     "cache_creation_input_tokens": 4893,
+     "cache_read_input_tokens": 2369,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 342,
+     "output_tokens_details": {
+      "thinking_tokens": 107
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bac8-733b-76ac-ba8d-15b9d1629420-0",
+   "tool_calls": [
+    {
+     "name": "registrar_escalonamento",
+     "args": {
+      "resumo": "Cliente recebeu e-mail de outra empresa citando dados de uma compra feita com a nossa empresa, o que sugere possível incidente de segurança com dados pessoais dele. Ele afirma que vai pedir indenização.",
+      "motivo": "Incidente com dado pessoal do próprio cliente, cuja comunicação cabe ao controlador (LGPD, art. 48), e pedido de reparação de dano (LGPD, art. 42; CDC, art. 6º, VI)."
+     },
+     "id": "toolu_01AwLGBsz69dP4BcVLMum8Ym",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 7264,
+    "output_tokens": 342,
+    "total_tokens": 7606,
+    "input_token_details": {
+     "cache_read": 2369,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 4893,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 107
+    }
+   }
+  }
+ }
+}

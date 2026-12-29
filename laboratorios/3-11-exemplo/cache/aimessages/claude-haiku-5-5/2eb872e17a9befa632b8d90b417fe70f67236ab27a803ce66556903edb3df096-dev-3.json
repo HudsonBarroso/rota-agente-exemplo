@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:21:43Z",
+ "segundos": 2.522,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSmQoKEAgkGAI4AUIIdGhpbmtpbmcSDHlCX3wgP8i4nQ2HSRoMtld5PFrrOehpjl/cIjCWGIlwFfJotjDx8090sFAErgqZ7WyBOkVYJ2gIvvBmAPzzaz1zm/sHjgO6gWwwPNUqtgltT1nkmaz+LIu/HizNztw4ghMxHX9bsnDirGK47aWPbS6kNJSJSQ4ObT386DPWM3SpLRy5n12SYVFixxocLAS1kau/cgmZatLfjm9V+tQ+Pftlrxt16DoLiDCbiVdIkurL4EVRAv82doGBqFRqS8jCApdJQH8Q4yM/wALDtEKwH+C8/MSpAPsLaPqcHaUJqpb6d8xgxthJBxW8YVpIlEauh/+A6ma1nNfdO/kizlp8I059F0v9dXI99HyoSh9XxiEcfsHpiWtuJRX56x1j9xnqBb2itFc5sQbGCM4564Tq/PbifgEHTouPuL65NomuddDKg1B0uk28dS0+3KgR9gb9+BF0s1Jaeuqyud9s5S6Wbnk4Ndur9NHM7nJXkNO0BVXKWwpmYFYdUI+pehkQoMmdP7Ao3BNZ7ntL99SHFiN6VkuiT5KMvp3C11iRsOXN/lQiqhLfMhshCScqzbJoUwRDyEmZkj5TlAL2ddOwluLGo9ETEXX1401ILO5nrYdLIRw9w3J/h2kMprt5QQa8CZz6OYr6kMl3A+mauGSxt3Bn2KKwpZEui6IywGQXyww75hIymcdC8k0mKmOc4WOyeT88pCHfNr+b88S90QBJ1rOJLrt4Jmds7RK5bDUMrXYwKBumihX1Gr2ZJjgo6bx/d1eF0pWhuFXgY9yDXZqP1cZL8vCOTvjajTHWpmU1+EWkTMGeWSkeGu/wyl53mdoG4t+aM8nP4v0gmHtW32+Ya+5f4eNQtkvuMr/v7h0l/jJh8rYEFaWx/Do0Sb1N7MsJVX9scC1DJv0Wu5GOeVDgs86Bu0wU6QWU1OPwIvNzg752JOVjc5uaU1mlXnPwfaXJUllkfH0Z0kCtDhK5dcVJMDyPISq/0AYq4WIvbO7N4l0CzYfW1YOZC/+IDgmfGnKHbe1vLIGyrEAKjOaaZGELxDvbwqUr7cQXp7ibhUiwCeby+ydW/0yGoE77JN2XvRpLSVD5yCnfMHwKgBFFZCT02v0rAzPtK9LBSMauC+0g+VgTHOkGV2lbb77pGUaG7kyBPbpUilQV/psH8IIPTWlIZ3STe5n1lV4Rc/weXl7OJCx2qZKuEY2RCUvx8iDviLD+DGbWphOSSTSBJp/m7le+BHfJroN1hOMNvjqQe2pchUv5woY/Cum/FIiPCqzqcaF8Ly8VytgWjd12zhyMsW1i3hZgLDuBP2QJFCnPi6bjzhYRNXV3snnfwG9PGSHar3/UpCO5zb2jRUjtTyievG0UriskeqF8BitD9ii0+9FdIOgX3xxavjDKYAMws+ip9mX7RzP0/Eja5AY/m3NWEh09ytp4Hy9MBEViL8qZ8m4DpTLblVF60zhAu1dZr2gzWDkmAfo0wqdiOU+PrIEsCbZxtxILj3p/cBzn0F4VLAd6Obmv2RXklZ6gJ8fRkVnMulEQx7lPWlqBVoxs8d9wCXXH6UwN1Dsk59zMSCx50zhNVzdNZ3+wZjaope+A2STFxVpopg7/MgaE9HgraBi/54zE/fM+faklc16Cs7QxcLHbseP2NUK3vMmJfeJfJdRzjft921/ZA/xeCtXkYjnmE/sF+ORcZOimy3CtVx53Wh6+WeN61UTtDlLpAtwYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01BKHcbq3CLj5hu9UcyAGYJd",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "resumo": "Cliente recebeu e-mail de outra empresa citando dados da compra feita na nossa empresa. Ele afirma que vai pedir indenização. Não se sabe ainda como a outra empresa obteve os dados.",
+      "motivo": "Relato de possível incidente com dado pessoal do próprio cliente, que pode acionar a comunicação do controlador (LGPD, art. 48), e pedido de indenização por dano."
+     },
+     "name": "registrar_escalonamento",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTV25kAr4FJoc81dYzp2",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 4525
+     },
+     "cache_creation_input_tokens": 4525,
+     "cache_read_input_tokens": 2369,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 400,
+     "output_tokens_details": {
+      "thinking_tokens": 187
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae1-f66a-7549-9e2b-09d85b830934-0",
+   "tool_calls": [
+    {
+     "name": "registrar_escalonamento",
+     "args": {
+      "resumo": "Cliente recebeu e-mail de outra empresa citando dados da compra feita na nossa empresa. Ele afirma que vai pedir indenização. Não se sabe ainda como a outra empresa obteve os dados.",
+      "motivo": "Relato de possível incidente com dado pessoal do próprio cliente, que pode acionar a comunicação do controlador (LGPD, art. 48), e pedido de indenização por dano."
+     },
+     "id": "toolu_01BKHcbq3CLj5hu9UcyAGYJd",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 6896,
+    "output_tokens": 400,
+    "total_tokens": 7296,
+    "input_token_details": {
+     "cache_read": 2369,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 4525,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 187
+    }
+   }
+  }
+ }
+}

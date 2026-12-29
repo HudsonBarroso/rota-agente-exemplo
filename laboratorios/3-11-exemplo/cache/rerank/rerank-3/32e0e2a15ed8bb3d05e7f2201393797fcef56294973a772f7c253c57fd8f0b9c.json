@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "acordo entre controlador e titular afasta sanção ou dispensa comunicação de incidente",
+ "ids": [
+  "lgpd-art-048-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-052-p03",
+  "lgpd-art-011-p02",
+  "lgpd-art-041-p01",
+  "lgpd-art-018-p01",
+  "cdc-art-113-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-055e-p01",
+  "cdc-art-112-p01",
+  "lgpd-art-035-p02",
+  "lgpd-art-005-p01",
+  "lgpd-art-055j-p03",
+  "lgpd-art-055j-p05",
+  "lgpd-art-033-p01",
+  "lgpd-art-039-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-051-p01",
+  "lgpd-art-054-p01",
+  "lgpd-art-018-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.5955382585525513,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5545585751533508,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.4153021574020386,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.40513238310813904,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4049815535545349,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3919179141521454,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3690294921398163,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.364648699760437,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.3642755150794983,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3491019308567047,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.32464486360549927,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3119449019432068,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3052409887313843,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.30292069911956787,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3015706241130829,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.29891228675842285,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2790115773677826,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.271112859249115,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.2567145824432373,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.24641117453575134,
+   "index": 9
+  }
+ ],
+ "tokens": 5331,
+ "segundos": 20.912,
+ "quando": "2026-12-28T03:49:36Z"
+}

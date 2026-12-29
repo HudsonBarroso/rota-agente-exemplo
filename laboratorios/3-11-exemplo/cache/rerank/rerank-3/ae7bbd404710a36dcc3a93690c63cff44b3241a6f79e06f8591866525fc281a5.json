@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "compra por telefone desistência prazo",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-033-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-053-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-027-p01",
+  "cdc-art-039-p02",
+  "cdc-art-112-p01",
+  "cdc-art-035-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-104a-p02",
+  "cdc-art-039-p01",
+  "cdc-art-100-p01",
+  "cdc-art-104b-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-080-p01",
+  "cdc-art-104a-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8603538274765015,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.47105443477630615,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4563916325569153,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4445495009422302,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.42243900895118713,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4186874032020569,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4132070541381836,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.38066625595092773,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3803699016571045,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3796336352825165,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.37857380509376526,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.3641839325428009,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.35121557116508484,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.34940990805625916,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.346299409866333,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3434444069862366,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3377073109149933,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.31939104199409485,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3014255464076996,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2842923700809479,
+   "index": 17
+  }
+ ],
+ "tokens": 4571,
+ "segundos": 21.09,
+ "quando": "2026-12-28T04:15:54Z"
+}

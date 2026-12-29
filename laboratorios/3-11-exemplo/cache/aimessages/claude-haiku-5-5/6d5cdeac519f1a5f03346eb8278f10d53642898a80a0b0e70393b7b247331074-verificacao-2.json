@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:31:01Z",
+ "segundos": 1.969,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSiAgKEAgkGAI4AUIIdGhpbmtpbmcSDM7+Qvs1kYTOCUtxThoM+Fvar5snYxZdCegkIjDYGGVFaGdEfrcDIp+oeFMfo9z7UeDG5ecKBQfgqQx5C4Jw8GnHCWE4irr9Bp2OosoqpQcnbcr5erXIvDPxEnFf1CDSNnHg2TKF7c/8FGXSgEVsuNGU/H5dv1UQuj2SoUB5IgZaRBTZrWuQkm0jVf5w/ytfyfJ2v/bCYOvEfjoLo6S6aG/BAUCm0Xp9VHPxCxHS9qcZSsnGyCAGmnG/jrtKsGFUSHMOUgkuigCBVsjNPb5Nd3yZ5Co53/qzETZne1Cm2ERIxdF8pM6kdtkDcq/fPAqOFnJCRt8qY39P2wPAmIBOq0xCiJxkIj/uue7CZFMzUy+Dp7RbbyG6mVkfOHIUVOJ0QmTPz08i/+qvasd84/vcc0MsJNrFcYfFD9LwhSrVErjbaaIZuf0Stns750WY5D/EiaJezoAXReur5RXg4bpn9CmPZ7wsvY1kZz1MPfjtg80upglYOuJk5DCBRICL8Oe1p7XceHJ97wQ6rr4vuSXUR5F2QLWYvQ8JAy5Cg11O1vopjuyWmGcft5ZMzUhHpyKu1fjjebBA//VQ19DufU1Uee24NeKb/wwzmD18zPl0YTqm/X66W2UvQ73n+FjVBP8n5P9+Xcymu6qwGcB9dUzF5oKBzKZgS1AEluKuxVlpVd76LdJPt2QB3pOVKorVqjRZ3H2wVh6slCnZ/I9gMu3DkpNDIrcRvb216jEjI3vlhJn/wouLMrlHKouMiMT1gSJ4LLDnogGdPbse4Ko2oPP+VtVm1M6u/BkPf4bQYhMNoNPDkpgOvo/DkZ4YGblSVgiH1f18PoRBM74lBuq4RQptkx8870bogO7Gylx8Lc0i7Rlw1SEB2ro1f6DCisVYpTdrVM27tc0nyhPLRrAe9Cy8/Z2AMm8k98xBuW6zW24G3QfCB9WQMa7XCXlPhWOpOfQC9BrApcBeg9FcOOXKreSg8j0KRaWxdPaOYpLsxKUqCSjog+60Xo/AvTQ4HADMAyZrs8LnBhi+puOMi6Nj1Qj8foqhVp7ernpw3zymnN6UkjsFaXo77wO9EvhABHHb9hHCB0R5mS/mxEdA4DCufBUjHlDPNDfdagkxalcLgByk2gh5n5LBYqCJX65HcOXzliayjz2R3kjAmoKQZTWF0TBwAMSJdLz/lvJdDFkaz246oTClD4kEz29L1prw2yTlX7zZ70RXuSgI8hoJk2Sn1R6+To7pX0/fzqfkwdjz48ts4uIpU4ZKYIzjGbAeQH1d49KgEyQJ1BdsP2+1ZqA2OxXHP0QF6mWDJL/sDszTIuhNJxP1OyZMYwfD319qiTplgSnai313LtwYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01AQMU8uqiBa4kRxsetWwhbS",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento sete dias recebimento do produto",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01NNNDxLvNwT7uatRVB7BEwX",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "arrependimento devolução dos valores pagos incluindo despesas de frete",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVjGg8pV7fc4ajNL81C",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2376,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 333,
+     "output_tokens_details": {
+      "thinking_tokens": 134
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baea-7d95-7692-92ff-8aed10489096-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento sete dias recebimento do produto",
+      "k": 5
+     },
+     "id": "toolu_01AQMU8uqiBa4kRxsetWwhbS",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "arrependimento devolução dos valores pagos incluindo despesas de frete",
+      "k": 5
+     },
+     "id": "toolu_01NNNDxLvNwT7uatRVB7BEwX",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2380,
+    "output_tokens": 333,
+    "total_tokens": 2713,
+    "input_token_details": {
+     "cache_read": 2376,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 134
+    }
+   }
+  }
+ }
+}

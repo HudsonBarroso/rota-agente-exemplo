@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-28T04:04:03Z",
+ "segundos": 4.096,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTTftfzPHLRKpMA46BjL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "**Declaração de dados pessoais (LGPD):** o prazo é de até 15 dias, contados da data do requerimento, para a declaração clara e completa que indica a origem dos dados, a inexistência de registro, os critérios e a finalidade do tratamento [lgpd-art-019-p01]. Contado a partir de 2026-12-01, o último dia é 2026-12-16, e o prazo ainda está aberto, com 4 dias restantes em 2026-12-12 [contar_prazo]. Essa contagem é simplificada e deve ser confirmada pelo jurídico.\n\n**Cadastro de crédito (CDC):** o consumidor tem direito de acessar as informações existentes em cadastros, fichas e registros sobre ele, bem como as respectivas fontes [cdc-art-043-p01]. Não encontrei nos trechos consultados um prazo específico para atender esse acesso, então não é possível informar uma data limite para essa parte. Se o cliente encontrar inexatidão, pode exigir correção imediata, e o arquivista tem cinco dias úteis para comunicar a alteração aos destinatários das informações incorretas [cdc-art-043-p01]. Dificultar esse acesso é crime, com pena de detenção de seis meses a um ano ou multa [cdc-art-072-p01]."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 6018,
+   "cache_read_input_tokens": 2408,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 6018,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 750,
+   "output_tokens_details": {
+    "thinking_tokens": 302
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

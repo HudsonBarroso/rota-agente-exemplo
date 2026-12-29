@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "direito de acesso do titular a dados pessoais confirmação e declaração de origem prazo",
+ "ids": [
+  "lgpd-art-019-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-009-p01",
+  "lgpd-art-009-p02",
+  "lgpd-art-033-p02",
+  "lgpd-art-018-p02",
+  "lgpd-art-007-p02",
+  "lgpd-art-006-p01",
+  "cdc-art-043-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-020-p01",
+  "lgpd-art-021-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-017-p01",
+  "lgpd-art-055j-p01",
+  "lgpd-art-023-p02",
+  "lgpd-art-023-p01",
+  "lgpd-art-040-p01",
+  "lgpd-art-008-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9378442764282227,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7535235285758972,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6222596764564514,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.605879545211792,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5686081647872925,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5500883460044861,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5241004228591919,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4535673260688782,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.45320582389831543,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.44184818863868713,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4379781484603882,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.43736910820007324,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4372337758541107,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.41512998938560486,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.39662715792655945,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3915846347808838,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.3899088501930237,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.388887494802475,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.37837156653404236,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3733616769313812,
+   "index": 4
+  }
+ ],
+ "tokens": 5458,
+ "segundos": 21.485,
+ "quando": "2026-12-28T04:19:35Z"
+}

@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:28:11Z",
+ "segundos": 2.406,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSpwcKEAgkGAI4AUIIdGhpbmtpbmcSDOlOuXnW3JzIUEq2vBoMBPFave9RcR0M6cY+IjB7mT44XUNnG5OvxI6HOwxV0fjXpfiIEasN0/7JB61c/LousG3wq8xOf6iymxKiP6wqxAZrlgyljTDGj2aVWUwbB8kO14g3EJLMRWFVcZk/9XuuK7cUoICI/Cfsn95utx69jzCWV0YRdzbDZj+dP2zr79NwPf3V/TnaB+qZ6WyT8T5khtmYlezenoWhmNafWG4+wQIOILxxDLa2tEteqAPR80rY8PX//4LHnI2RL1K8aog8BNyjcwvsvcLVmfF515cKpgIwELFwaraGA2tbu+nL10S3QPw4OR4UPD5LfCkXm0MH2l3xqP2iw8utcczpHm+rePkhefq3WkxASAXyF+dHUz2Uk6ePt/CuhGWgfefYz4Fe1LYo6MZ+7GxyWrso2esZhUnMmp7d3rmbMsX1INf4RxTfcbAu953AQn1NISHFzyf1GSsLuEY0K2l08XJ4aQl7/Qbz4nH9HpDqZcBQOCLJUyK6FRMJgYpNNOIWgx/TH9xsl5/SkGi8mybUf/MLGja6bafBJisjn7Aj3mLOy8UV1RJ4mUJ1IgR7dM/yvg/b9z8HN4md0StEh/i+mjHAzK9c2aaG8ddSojRzaPWgkM/2DjgHyof1780k+lQ5H51YX0G3YSrFCJeOqdPXXNUMYK40qxgWHX/jJT1p7Ja9Fj962hMr4P8iMWcYNU6n3XDYxp9XKgD4XFXYbimZd7QAsPjvBLyh8UwlsD0/G8E49xJlQOnb6QqRarDhSKtPM+8aI0g3EoXaS+z2N/b4oWVDzv5MlMX5Mzk+REwphau4faseZohqlgoxSPW0ZSqJh7M/JrbTWBEsls0eIQ1S0jJnwpfCRt61eLdxlXcAFiAiMIhAMRiW/oxDmo33GdU2CS0NPJiYn54bTgAji6WisVOlYdK6XTFERVdWducjQx7HAwL96mddi3ksVXvr+Vn7ndOrt8cVJl5eUFStG2kzeW9LoJzyWWhgqgqMRBlAXoVfmRhi/jctgffnbvWX197WM9K1b9yo6FshPzzh23AQfDyGJdxphQ5jc4ope23yotPtgamXcevUr2NDXEKOzpAcxnsG2LLuDbvMy3412/8nBVuqkYhcUlJRqBIa7F5veyvSfsYQC2qKXKncOQF97tYoud8BKU3szrnfZcwUYhD+5HOuXyiT1ti5abj3uJjaptKEBrmINf5dY157+RgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_019dhq34LGKLixPgt2LioG9i",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "extravio de bagagem companhia aérea prazo para devolver ou indenizar",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01FfwYHcPyhwvqEzwijiXeat",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "prazo para o fornecedor sanar vício ou substituir produto",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVWjNNzhB4qZChYTGny",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 138
+     },
+     "cache_creation_input_tokens": 138,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 287,
+     "output_tokens_details": {
+      "thinking_tokens": 94
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae7-e48a-743f-ba8b-55a49651ae0d-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "extravio de bagagem companhia aérea prazo para devolver ou indenizar",
+      "k": 5
+     },
+     "id": "toolu_019dhq34LGKLixPgt2LioG9i",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "prazo para o fornecedor sanar vício ou substituir produto",
+      "k": 5
+     },
+     "id": "toolu_01FfwYHcPyhwvqEzwijiXeat",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2363,
+    "output_tokens": 287,
+    "total_tokens": 2650,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 138,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 94
+    }
+   }
+  }
+ }
+}

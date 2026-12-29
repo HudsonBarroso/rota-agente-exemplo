@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:49:18Z",
+ "segundos": 1.835,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSvAcKEAgkGAI4AUIIdGhpbmtpbmcSDNskBAfFw4GyHBEglxoM12V0LpKQLOmvaPbAIjCndBdfc3DDMdANU3mPpknkML+bBxYhSk12N8oyhVqTC7BfhEC2viuHxxCn0byHPYgq2QaxrEiYasT7kiJ15/OnBVsZBsyVskmTQsAMTDBren8tnm7Nht1ztzgkB94WOd48YlnszSIZWuO01qGxsnKv+POKTqgnCGTs4oBvT6RpGAHM8TBs5ayw6aTFFnLTrmbjVWkvbxrU5hp7RZuFP2zBzwxPp4eSfKW+H2tOUYth2035VGaraa+D/s/cFVSS6gA3pI6ye0EytZhm5tOmJN1sVBjQR5t16xdoYxDfwRyrEoy1qFUNGFjqXDBf3VpfmNA+FM+zeYGj7Oij0qGmrEjK2k0vPe0CKfeySjIuZrfIIkeBiTee4hmO7RJYfLSGFJl896WYLPn+iHKiuIxi/l+OvqiDzTRNgt5FbChbtZ7VKn/QLIC9XwRUyAZAMmcM4CkHwEoBIeoNjMcDkphX07BXF7GbQcnjnNj1XXo8VbKsXzfygJ9kh9G3K+ycrv/qK8+mBbgCdkEvHe59i7qHMtvMHe126VesXeh/DzzbCvf7gEEbHEEWHdjqYdKt4a2zcRS1k2vuR0Z2Xc8trqVRN0NYoTpDSXzDBm+D+jcJMlBT6agWtpwtDky/sRktpMnnOeZs0O+u9UHPaLVa+QRouQsJ2U5EHesCnLH9I3Do7H1XPyRdJuaQ1qHmQIHgxB5bLGJlPZAJkWq8j5PVc+7+T7mASxtdc2t4JvGSR5kuvurYHJermDCL5zmmFfbNn20qU2cVjUtBc0MIg95folQSkoE8aEmEHc8mQtwI9isppXYGNc1gdnXSgd+zdpuaCfwr6VlGBrSrYeMI+IxmbdFc9jfrLm2TXEDMw8iBa00wlkSGwN2rBLS5gs2EkZ1ISL2RltS2Uty8G8o5xvTro/UoEkE7QpsTY649d6hCNntOQWW/TTfxA+Lz4VANVzBQxkbjzlf/2Yc3v5BOzIp2gR4YFS92leIEXysJCoYTh5qx1BpTlj3UVsyOocjIe9KlmW52Mg6lVYKfqqF+Fo2hD8znCcPnJn6ogj7rGVssZ82sY3/KHwzQVuU0ziVpdUM/ieHy0A9xtlq3MFiqubEexx26n+LUT+mRRpavahs3HkME2QBCjcxt3qkiYZTPN/h3lZHX+8TJmYcch3DRQKTrdzrxTuWnetP2A4FBnkFvPB1NSnzjRrJHWgdRmmDs/xVc0BgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Não encontrei nas leis consultadas (CDC e LGPD) nenhuma regra sobre imposto de importação ou sobre o limite de 50 dólares para compras internacionais, então não consigo responder a essa pergunta com base nelas. O que o CDC traz é a definição de fornecedor, que inclui quem atua com importação [cdc-art-003-p01]. Isso não trata de tributos nem de valores de compras. Para essa dúvida, a orientação precisa vir da legislação tributária e aduaneira, que não está no material disponível para esta consulta.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTX87qabnKmbLgMT8rxN",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 1498
+     },
+     "cache_creation_input_tokens": 1498,
+     "cache_read_input_tokens": 2342,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 285,
+     "output_tokens_details": {
+      "thinking_tokens": 91
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bafb-39e1-76dc-bf64-20d28a1b3270-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 3842,
+    "output_tokens": 285,
+    "total_tokens": 4127,
+    "input_token_details": {
+     "cache_read": 2342,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 1498,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 91
+    }
+   }
+  }
+ }
+}

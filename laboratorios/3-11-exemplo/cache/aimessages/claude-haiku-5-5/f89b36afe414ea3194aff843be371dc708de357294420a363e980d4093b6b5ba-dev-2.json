@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:04:07Z",
+ "segundos": 3.011,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSvgoKEAgkGAI4AUIIdGhpbmtpbmcSDKW0S8lf69wTNDw69RoMmyLb/ytoElCTYWxIIjD8sb5/u5W8fz/pXjbf0Lk+1gOGsAFNKD6bIRi0qtWMdo2NVCYuIr+pS4vKIzoLaXAq2wmxJb54kun3t+1nS4LblKrmWE2XYcdb9f/dwGxfS7fMu5GwOqBv5kpvbo4in2uV9vDosAX+/JUOsH71BKpL9xDTkqalDhGL5yjJt48OxNGPpRFKQS/RcXxfWPUEDnwXUS0AWTqo00pj9SeRST4Y7h1wLra9R20rXOHlLtpkq6mJ+1zwy6O2deYH55AnUkGo/W7+zKi1LnKzoj9xKNo+rdY7+MB/+/o+7PQd8Q+4lLQSGgmu6OgHFPVoUTh+XJLB08VfWKjtf4of4xd+D/TsZmUI2IvMK3Spjxqusn4zVLjLoGOg4RjjabsU92G4SBQO4hSl4HyxQv60qn8s0NYj/tffGMnTul3G0fYKv5AI3erk+sro2vnZnKj5a/dBatlBO8KoF8UF+BUIz9n4TggWU7bI6MLjhw4yHlM942AGbCdiEKa9v3BMc0wwkaY9qKhYbHLlAsWHEvQUc4+EJAjwYLFWOsBH8mdZc1uOpCuCsFJC5J4xWuB8ygg0JFZyVSiBlRXNitrMER0I8Kk7e8ObMTVFbM2QUi24XMPDeYhRSdUVmQaSDuLJMUhZzuiCs46adQmp7mnM6t7ID+XQ+0fKVp56Q9x0qh7i2AE0hsdNwMmMxuutmvioRL4Q5JUQ4EJSgr8KnCYfLv3AKnk8VvY3k44Y1L4T7q5tkgZIaeDAUEGK2deZnAmPtJbWGf6A6WIGaoGDFMpWHuDwhY7wtu7iXWpZrC6WVn4Vg8a3qDZQ10tV7ItpyYgIUKhvfi5QS1T6UXd/iSljpZzrlObzNatcP2SYA1eqj58+cXFiS+0XtgGX8yZr0I6W9LH8hDecNbIIjbQLccnxrh+HVsxfZCGcZDqLe9sX+79/rXY3zjLj7B//ps/pvjLt3Ekzv6+ZD/GJwpvcbHP4el6XfVw3tvINC71Rzw5toNihYf6CthRiAondMlGcMdROVGNREBOfBLs3UFBk+GDzesa3aKzlcSubVxY6pz2IKSWCLPwQ5KkDI6QFHcNi0woeXOd11GwY3oYcmULgbPO6bpWeEO7LT6AAqf5suYPSWZeqdVlspZWkh2lZQGZa1KaYZmrfxLa7DNfix5fPwpLlANj6kxfx5RcwUtKflQjr3ApXJ4dTRoXBNoalXbtlfKBRkvC5o3T0FtQPrhGjxDDqdrnDefnH7makdmXCwkidlYRxenO28XVA2dJe4AjIIS4jeyPaAqD0FUYC43cL/MmDV3cz8PJpYSIDWhdOwufN8+aIeFrmbtg1jlZH9IRoMbLNHGvoAmUvHb01JB9RiboG/HGdGwpOstaFYSv17ol5IwfhO+PSGssk8CQZSobWpfryA0vEWLrooGrWxX9/X+uCCOgiJoG9HBoSCYnAKXyLt8nf0GLV8Cx+89j5Xgrw30Ugq54q0m0QbpvilcQD5blogEVXq58LfrNvXr76wNZiR4RNPXrFx2ySWvIRjiVb0S0EIVmniHxO7WW9haiCHK6VQ6rVe6ByyPMK1+p5SzMEGRU7Kd6nZ2CSVcV8X+9sinMUL6HkGxiDOZTDJB+Ug4/0TUfwFi5tLBq87o4u8RrHZ9Jl44s13VciOqBBWDrNSmenfCCVaMHEAewJoP/OCsdwfoZ8MSe1PXaI1XZeYUnifIsQy5tJXzewI+o8r/itnkOZzeexcM0xGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_014TUkAaEA3k4h6jfRmgxW5u",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "LGPD confirmação existência tratamento declaração completa origem dos dados prazo 15 dias",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01498FNfni9uhvweZLCUTatm",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "CDC consumidor acesso às informações existentes em cadastros de consumo prazo cinco dias úteis correção",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTTgC7EWZ6fdW5JTsDmE",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2408,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 482,
+     "output_tokens_details": {
+      "thinking_tokens": 267
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bad1-d723-7641-9bbb-c53f12302dda-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "LGPD confirmação existência tratamento declaração completa origem dos dados prazo 15 dias",
+      "k": 5
+     },
+     "id": "toolu_014TUkAaEA3k4h6jfRmgxW5u",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "CDC consumidor acesso às informações existentes em cadastros de consumo prazo cinco dias úteis correção",
+      "k": 5
+     },
+     "id": "toolu_01498FNfni9uhvweZLCUTatm",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2412,
+    "output_tokens": 482,
+    "total_tokens": 2894,
+    "input_token_details": {
+     "cache_read": 2408,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 267
+    }
+   }
+  }
+ }
+}

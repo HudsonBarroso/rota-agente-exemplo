@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:08:57Z",
+ "segundos": 3.635,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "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",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "A oficina não é obrigada a manter o valor. Na falta de estipulação em contrário, o orçamento vale por dez dias contados do recebimento pelo consumidor [cdc-art-040-p01]. Como a oficina não escreveu nada sobre validade, o prazo de 10 dias a partir de 2026-11-30 terminou em 2026-12-10, e hoje (2026-12-12) ele está vencido há 2 dias [contar_prazo]. Se a oficina quiser manter o valor antigo, isso depende de acordo novo e não de obrigação legal. Uma vez aprovado pelo consumidor, o orçamento obriga as partes e só pode ser alterado por livre negociação [cdc-art-040-p01]. Recomendo que a oficina emita um novo orçamento com a validade expressa, e que a equipe confirme a conclusão com o jurídico antes de responder ao cliente.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTU3ZsG84LXKfsaxiNUS",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2982
+     },
+     "cache_creation_input_tokens": 2982,
+     "cache_read_input_tokens": 2386,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 635,
+     "output_tokens_details": {
+      "thinking_tokens": 325
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bad6-43c5-7191-99ef-5670b2643224-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 5370,
+    "output_tokens": 635,
+    "total_tokens": 6005,
+    "input_token_details": {
+     "cache_read": 2386,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2982,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 325
+    }
+   }
+  }
+ }
+}

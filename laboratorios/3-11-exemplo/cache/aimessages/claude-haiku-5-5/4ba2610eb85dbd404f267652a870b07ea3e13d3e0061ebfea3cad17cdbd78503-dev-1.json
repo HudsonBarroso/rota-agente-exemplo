@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T03:53:12Z",
+ "segundos": 2.383,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSqgkKEAgkGAI4AUIIdGhpbmtpbmcSDCrfmhu475IcuEDWdRoMLr/E2FsLfxPavVoGIjBkqIeX0ZScUX6vcFgx7yxY7iyaB4aceJcMjE0GC5OrTLbj8yxGnehhBKhKDz6jRY0qxwitN7E1JWQNYNZVdPUGdtPbOzm98rXHX2W6nWMsS75A8wPsKLvISWHuto4biChI5+FF4K69bTlIsnwDneyay49gVMmEKPCEByHSXUmwU9gTkeLqA38LO/vLGvPzLsu79gaed5aUg2Dz8f7I471Fuv7ia4GlQZciiw1pHBJ0LXXIYQsuJvZ9p19l7Ju0Ga88UyZMmyd85MFKKyC9EKVylM+fCm5cYC3I84xn/N3ME4lN/w8kV8/egW5sqQHiy02rXDAe/yACoZExytu+6pD7q27k+U570qjYSb5bgv9RDSSWxn3V+FqpTD8cVaEA89cpXJEKNNGVJkHTVXw98gng5zODpaxATMT3Dc4mY/Ed5wy+idMW/xlnX/EuCWFdo+GX7zyE5rfnp4clw/ug0+OjVVxNZKo5KD1NY6CHHQ4PkpVPLTCU5qQ4TKAn3Zcp8JB19BxXS9hf1qqx3TLaGHE22KVghzN46qlDR4NQaSpZ5YbESKjRggB+pqGJgBhOue0VgSRnrLESwVRhihLN2+EKcsxhlZ9InceY5Fxc+4ogr3n5mIts72Q8qMutG8c4rQfvrgL/JkDlnZqW+BSILcLZefcv1yPkC6YX3vfde7pHmEutvOAPweORFZHc8ADmRlI7Gkf07eVJKCyrw0NxtnHTtTi7Vp0nXqFC6uJXHT/nhjRwdvkRVRI5c8sIr0MJbrA0rKeRZNdep8xvEdF2wfWr7eQaPsaESzMZ12/xy7HhEE9LQTnMErH8+SiZSmqAegon0iCn2deTyTBEqrdfrKMAdb/XVTeETdJPCZWFIY8QvS5N09eEN4XlTqaQH9MwVNIUllReBNTxcwsOP9bKlr1BxF/hlurMi1dADOjXE3Ox7rhJYvJGLuJUOqp5ywJ9pjnzH4I6m1ctUuytFjvKIixFOXMvke0VKu7RlQC5LcaJVRMGyOQnsVnDfxCTFHi41ld/cVD9nG00+2hKSk4AUyNgBTB4CKkgePGUciPFpz8JN8lanCqc+H863LjBDBJYI+aze9w+xVwYU5LAylPTtYnoSXQYKbkz16bGtk8LpWiID/RxVaxseZF9EAzZ/Sy7VB5lbvGf8VF7VM6K953ZgU7tgHGp4ad1MopYbQqe9S1u2MCHF1YQ8Q5pQj4mS3Rpfl6FiadqLGLxUsLsacbWTklAyNF0a7g009v4xZT3kTY8ae45nuAjNu29uxiW8HpEErOZnnrudl9DWR0pmGR5m6lsL2iZOkEOsuKoZuM9sPyCqPtf15pehO+AHqiJSBIgp8xKpTLbxF1mkZGfcoM2IsGccprOEh7gjtWnb4jw1MxviSjrCZC8zcWd3qgdj1pUKNMA6m3V8xJsD0KLJkngUsY+IfOG2cQZlZ1SK5GTjjX/lrO77kJA11TjmTIBXgCN2jjU1/VjWOEnkB6q3U8qMj9mmb+XBx3R57i2ONmy135vubgVZEu4+troaOwYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01ERC6hcTU6PJpALkM4tPTBs",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "comunicação à autoridade nacional e ao titular de incidente de segurança com dados pessoais",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01NCzFJUJggyb6FjxE4S2LyE",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "reparação de danos patrimoniais e morais ao consumidor e responsabilidade do controlador por dano ao titular",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTSqzMiDg7PDTHr44zJv",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 148
+     },
+     "cache_creation_input_tokens": 148,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 387,
+     "output_tokens_details": {
+      "thinking_tokens": 172
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bac7-dd08-76df-b232-c00ec2208cf6-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "comunicação à autoridade nacional e ao titular de incidente de segurança com dados pessoais",
+      "k": 5
+     },
+     "id": "toolu_01ERC6hcTU6PJpALkM4tPTBs",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "reparação de danos patrimoniais e morais ao consumidor e responsabilidade do controlador por dano ao titular",
+      "k": 5
+     },
+     "id": "toolu_01NCzFJUJggyb6FjxE4S2LyE",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2373,
+    "output_tokens": 387,
+    "total_tokens": 2760,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 148,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 172
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:42:49Z",
+ "segundos": 4.57,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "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",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "O cliente pode exigir a correção imediata do valor errado: o consumidor que encontrar inexatidão nos seus dados e cadastros \"poderá exigir sua imediata correção\", e o arquivista deve comunicar a alteração aos destinatários das informações incorretas em cinco dias úteis [cdc-art-043-p01]. Também pode pedir a correção com base na LGPD, que garante ao titular a correção de dados \"inexatos ou desatualizados\" [lgpd-art-018-p01], e essa correção deve ser repassada aos agentes com os quais houve compartilhamento [lgpd-art-018-p02]. Quanto à dívida de seis anos, o CDC proíbe informações negativas referentes a período superior a cinco anos [cdc-art-043-p01], mas o texto não diz a partir de que data o prazo é contado, então a resposta depende de saber quando a negativação foi lançada. Se a dívida já prescreveu, o CDC também veda fornecer, pelos Sistemas de Proteção ao Crédito, informações que dificultem novo acesso ao crédito [cdc-art-043-p01]. Não sei a data de hoje, por isso não calculei nenhum prazo; para isso, é preciso informar a data da inscrição negativa. As leis consultadas não tratam do prazo de prescrição da dívida em si, então essa parte não está respondida aqui.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWdK6wC4Exnq12m7Z3n",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 5661
+     },
+     "cache_creation_input_tokens": 5661,
+     "cache_read_input_tokens": 2368,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 812,
+     "output_tokens_details": {
+      "thinking_tokens": 338
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf5-42f1-732f-af1f-802bf3c35646-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 8031,
+    "output_tokens": 812,
+    "total_tokens": 8843,
+    "input_token_details": {
+     "cache_read": 2368,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 5661,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 338
+    }
+   }
+  }
+ }
+}

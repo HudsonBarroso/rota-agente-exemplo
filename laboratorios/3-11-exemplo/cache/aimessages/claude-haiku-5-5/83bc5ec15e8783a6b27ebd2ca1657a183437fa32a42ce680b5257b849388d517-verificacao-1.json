@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:27:25Z",
+ "segundos": 3.801,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSqQsKEAgkGAI4AUIIdGhpbmtpbmcSDEDMoGqhlxLlze9hOBoM8QRI6GEUAC20g9zXIjCTvFwPSP8Q5gYHnh0nSD14POmNMGtG5j+HTfrFQ7+z1tYQBhxNGRSU1fxxqAHz2n4qxgo87wR1SopKL/GFzw/0r9dkpWFi7/WNCYuuH/8yeb8PepZW+4oabd1RbHTedh8NWHIjlGht83DcgFIgQv4ZclawBxjpFmPzjn9yULEwoEg6D5ja1SHnEgpRVBbfJ++iogzWA6G+wnG/LzE5X3m0T9+zuLA1Y7fj6bdwXlP3fhwz4ffA8F318sP75kHKaLxbqZODbzUOymcuhbwAB+4mskRHAWS/0fDDkm1qYBPr0c7AoGHfXZQgBC47bQrO3CIqtv7IsqGEzMa2O9vYLnTh//onHUE68gXdqrW0nFoxY4+f4YTaE5Or7VBD5xhNhZ4yzMWg3Ob2Yyy6WbSMWAky8yrMkr/yjhyo4ewxh6d6q903HMYahjqcwoD0H40z04tIepfYgRfjg8dexDkwbV8qqT2yW4KdvIGUGKA3YxT5MWmJS3P4RbYod6ctGQkh+l9fTMXG10q/s5PcVkvk7cU6VKJk81UDCepoQQOVzuXuARx/1Bzrj0Wv7O45u8lUYSmSS1We76gzlih6bTMLYjPM2Os/qJ051teovNBiHZYMNFE4HT1DZfq6sVxVwylZ5n2Ik8DhaPKb0632eaXWdHw6ZjEaAaUJaCHo8vHTig/dyF3T/arUt/iUpkfM86qm2V2NH3J4a7C9TKdKCfQSqFelh4CGm8jU7TG6cwQV9SMaUFkaxEWUYjsfqs13K3cqG2SG8HXg0Bqc54t/O0mqnqgo9T9Iud9sSnLy1FEIa9eZCatfXfrr0I3hlJjF299LBZKw3tGFIHQWFum2J7t+mrsfQGL/eRJ5pt8VX4+9jDzvvCbDFI+KcpV3inoIn2pBlehRGwWvmJ0S79HpdqYg5UQ8O+ciBpegbsQ+VY0UiLV9IGq0iFl2h+ZSL/MGOnIWQr8K5sEKQr0naeP/NnY1bEwmuGC6dGySQchlo2hnPkrSvVKVPqmkQWBiIxyfMWiGmRb1qCM2s7hd9GeSz3qg/mM7gbjCWrqCnbmB7mNlabQPNaxc3cKFRIbGxNrm7aG2QUqHB9Yf/iehHiDGGWqLvDFrRsebFlhlJfWDR5pd596Lz16rPRsN40GPjyb3cxVDxidIT5ZO4wA/UR7xgJjt/zED5lkev3UHOY9fIDk6eUvp+w/UluAN91gsk6O24Y8dYdh5ZQ5o9UwL9m529NJpCSZFH4IHpg+2ayr7PppraoaXegJzZ4XKsuY2F5u6XsqRy2PLdRhCXnObvAzX0YMIMEw8rZvdo2HzqhpG4ALBBY16C3ntJCiQwA4niRX5OswQe+uQVBobZZuPDkbDob7xG20hf2WMvCOasGU4F3odRuwhXAQcAMWPGKg1bq7yMtjtwFY5xYx7yHdSrytjVBBpQY9sdStsbsZScDzX9OhcSqNGXHAR40V/q+7gCp26Tr0PFGVDK9VV3b8sfkSNA3meuGoMINysogDv+VuyGnnk09BFJuqYD80OdOeyK6j/XKoq7ZjjJvNaXMaNrQp6qBnzoKYqAXGIqvkZeiiAYuvU5CaZ8KFAyf6S4j3gFGbQ8ulfSSqbnnv/NX4/Gdt6S0szYbN/+0SjTGOiUu0HkJWRT+1hcVQ5d1Ornnuzm41toKc4E/wYLSr9fFVGfTEQK6PCdVy9ZIpTfWzIue7UL0Go4o1Xk2GF5U9WHtvCWuws/cYw7hBF+te2C3glC6Ad96lyRRCYOc1+++fOxWtsJYkuMXL3fXaaZtiIKL/lt0pOB2pkyvbRTBh3mj5CaMsZ+RXjGNI8oQC+fTsYJbfmSC3mH9kA6cWruHDnKEeKpa8pr6yy7g103ppWRNDnf/IYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "A empresa deve informar **imediatamente** o parceiro sobre a eliminação, para que ele repita o mesmo procedimento, salvo se essa comunicação for comprovadamente impossível ou implicar esforço desproporcional [lgpd-art-018-p02]. A eliminação é devida para dados tratados com o consentimento do titular, ressalvadas as hipóteses do art. 16, como cumprimento de obrigação legal ou regulatória, por exemplo [lgpd-art-018-p01][lgpd-art-016-p01]. Não é permitido cobrar: o requerimento do titular será atendido sem custos para ele [lgpd-art-018-p02]. Os trechos consultados não trazem prazo específico para a eliminação, então não há prazo a contar; o prazo de 15 dias do art. 19, II, refere-se à confirmação de existência ou ao acesso aos dados, não à eliminação [lgpd-art-019-p01]. Se a empresa alegar impossibilidade de cumprir o pedido, deve indicar as razões de fato ou de direito que impedem a adoção imediata da providência [lgpd-art-018-p02].",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVTCDoWQT84wCo1poFx",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 5524
+     },
+     "cache_creation_input_tokens": 5524,
+     "cache_read_input_tokens": 2388,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 678,
+     "output_tokens_details": {
+      "thinking_tokens": 283
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae7-2934-7100-85e1-73c18562b244-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 7914,
+    "output_tokens": 678,
+    "total_tokens": 8592,
+    "input_token_details": {
+     "cache_read": 2388,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 5524,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 283
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:05:33Z",
+ "segundos": 1.597,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSyQYKEAgkGAI4AUIIdGhpbmtpbmcSDMNUcqajtZdpepSTARoMLmZdVh4y1ehs+M80IjBP6p5Rax82j8Xdpl7m6/9cIg2qZ8Pl6ThD97oj5Ot8tDxQ9J8DBWmIPTIyaoReVxYq5gV7rIN4cxC7mQOoQYkxPoIfNkXzETFda7DGz/vnCbCYNm1aGL3FZI+jO8KmFZBnjP0zmtCRDtg9OxisiS/+HmlDYDnRXZVNgdQzjtVuCobJHE2rK7O5ukBljB86bZWyiColO6dW/QOYRE9/njz9ZAirCsFyYWInlaiqk6D73mB7/ZwMBeMwUrG0PmSoq6wLitYiz+Pm/sA5SMdR/eg+FslPkXShhIUk1BCSs0nq1HZxMWxYmE7QmHViaGIPUllphQNyJXHyWHE6kSXmyCvEw46OFxHZnRcM8q6Xk0pUG4oPgQ4hzq0NNbgwkc8rp6zQp3tWeGQbJAiM42KgemtDaaRGO7VM85Ot2byIoCIrAwUGWgiEL0SjRqh0r/JmU4raxKyjT2oUDqF9Dl6/WHbi8wpGlpk3/eI0NYFq52xgSbzxxeClRil2r0QQlpwpl3oWacUSL3OiQ+nb16f/JnSk/B8LsvtrRhvoXX+zXj7PYl8dDBCUE+c70ICG3c60cN3cBXm3Y8BIpLEs1mLj0s7PgaqxTe/PU++RkBCDLjEa6obGFMTLtittSa6OcbzX67lcRwgPg1J+oa+Ywfb1nMaX3bqJ+rCXkGfDw+7cLkoNpMMBsZDwIES15au0sAvYv9Z2mSApCNAKV2j/0GbMlv1lgWL1N8uXGUYagzIEn/dtVGf+c0O0CFR2oVJOi+7mQSaUgurpu85TFNLChLbtDt/5lGHEEm86pJEBwrNKFiGEzNpo3A3yAZiSZ222zc0BR0X26phbx2cJgRfI6c4UZg2pO4Mtd7Ph89ODJs55UTKQvEQVbE+ygUEWIFsoytu5jg1feIhz2FkDD6PBC2cMsCOG3RGDGMrVhfBvPklADdwRpLCgGdJ9FecWCp9Oui6XEM3u3BbqHVfqpUnNY6o9MBzdh82BoLsgrE7Caj/4wPnUW6kRlishXWUCFIkd2p1iXnqD4xYT2s5cIqc3S/pqlTe81/ue4m8F649BGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01CVtpRwuHmCC1L8iXF6mMBg",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "taxa de conveniência cobrança ingressos percentual máximo",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01RnwaN8miSdgjkSosbqKvrc",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "venda casada produto ou serviço cobrança além do preço",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTTnfXQozEcpmdvDEkP5",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 150
+     },
+     "cache_creation_input_tokens": 150,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 250,
+     "output_tokens_details": {
+      "thinking_tokens": 65
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bad3-2e6f-7698-b73e-556e2f4afc5c-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "taxa de conveniência cobrança ingressos percentual máximo",
+      "k": 5
+     },
+     "id": "toolu_01CVtpRwuHmCC1L8iXF6mMBg",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "venda casada produto ou serviço cobrança além do preço",
+      "k": 5
+     },
+     "id": "toolu_01RnwaN8miSdgjkSosbqKvrc",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2375,
+    "output_tokens": 250,
+    "total_tokens": 2625,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 150,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 65
+    }
+   }
+  }
+ }
+}

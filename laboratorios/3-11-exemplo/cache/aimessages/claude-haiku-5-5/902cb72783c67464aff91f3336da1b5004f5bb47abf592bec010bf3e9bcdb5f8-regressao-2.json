@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:45:04Z",
+ "segundos": 1.973,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSjwgKEAgkGAI4AUIIdGhpbmtpbmcSDMilTqWWA5nr0fGIqxoM1WNdYZtBPzGNUzY9IjAcb0/hutWyKKcs8a0WPA+bdfqrtItTjGLCp52AJHVCqegAsyUBQ0JRBBLBDN9zhWUqrAcODssLocmLasGrIJpvmgsJ44+XfdgHSJY/bIewAKilCvpoNFh53QD59BY4awL7PBC/hm3kvqxYy7x0HZ12PVdsFVxui8aJJyCAMzZ8lsuONaaPNXrxnuJaHpJOPK0dNSFjZiTEPovBZR5kgEyZp287ISIAwRP/a7q43RTvdrzvkgTVL1SQjz5lFkhfJMz0OgHovxKoQejs90LSh2B3i0ixxrkQC5QctysWrAvljgiiWHBN+iqZS8VY5U07VVd6CpG21t/QvxclUw8uWOIh8sU9zIWn9XGJy5NIDtr3UXpbud6c10bYo8p5hPQjMOVhszYc2tQrQ5FktmvVYVVP2Uty8YBqah/J1UKvN77IflFN4O7Y8MApPb6O0YxJ2yz0xynS2B7ieFUyk3lB4O8iuNNu3eGYI0R9PGdoBue0/2ep0yo7E02eNR4XxlR2klt6esffdv+6A6WtYx4fhwdArXpWkU/+EhjvbOOrIHAukCrcmlSje+L6eXzivV73T8BX7IrmyCFvBaP+w6xc8efieDtQaIIRcMbHh7XO7pfi/VOkC6lRTF6JalgRGz8+d80ODKj5jUFMAj3VOYDfQWR9jWSz5OoQUkhZI9SVPK1ieRcBNGe6PXp7Ch7ZRC0GGl65JUj3N3SglqIA4ZjKnAnxiEH7GhcZhRdTX+01Bepa2VlQ6103rr1XQDBQ5to47LUiE+N78HuqqxR4gQ+k1SohHez8qDlaxT7pucAt8o3rgZHlhG4/InH6AF4Pa5X6MyzJr1Tqt1moQi8jZssSqzrM6PiM+ErgC89NyN/i+F4tBZ0I4YhGM4XPqP7PoM0HvSSB1rnbf/pInKWPH+BQ7yNttp9FjBuxD8xFvZSsSn/HT1MzzTGBbcyLg+jZctq6P/3VtNIgxUmiuEjdzfN+7EFML3JAUBPx566HKv73mUjVtJFEihObRyS2FOV7XhLIUCwPHOb5EbRCp1mji7Y3j5x8BRoWAX78C5q2VkfFmcxKt3AIXRJz/1VaSeCxhh6OhqsgSlevYL1/FzQtsi2hWAeX/1+DnFrK7c5rEmInHOwZEfEqti3U64CRgzpkLV4uxjgXkoPrL5vVrK2WD7hlCVEkzBEfx/J4z1t4lys5/lADtQq8r8Ya3XByXSXN4CCF9Yu4vDSpLXzceTxMV3L5IUxc+KlsZi3sHuJS46weVUxi6U9IfhsFgq0SsN4o2n0L5AfTjp6F3cQqjnps2zd5SHf/zpjHrFUHIyrAjZ6eU/CbGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01CxGbhJd5A9JGEphkUwxaCm",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "serviço sem solicitação prévia consumidor não é obrigado a pagar",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01Va5KitETPF8yPuMRZgozFU",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "orçamento prévio fornecedor de serviços não pode executar sem autorização do consumidor",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWoRmK42F8Eq8uSferR",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2345,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 343,
+     "output_tokens_details": {
+      "thinking_tokens": 142
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf7-5b3e-7504-a71a-747ffab4495d-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "serviço sem solicitação prévia consumidor não é obrigado a pagar",
+      "k": 5
+     },
+     "id": "toolu_01CxGbhJd5A9JGEphkUwxaCm",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "orçamento prévio fornecedor de serviços não pode executar sem autorização do consumidor",
+      "k": 5
+     },
+     "id": "toolu_01Va5KitETPF8yPuMRZgozFU",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2349,
+    "output_tokens": 343,
+    "total_tokens": 2692,
+    "input_token_details": {
+     "cache_read": 2345,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 142
+    }
+   }
+  }
+ }
+}

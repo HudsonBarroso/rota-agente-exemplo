@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:29:32Z",
+ "segundos": 1.762,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS8AYKEAgkGAI4AUIIdGhpbmtpbmcSDDOjb8Z9E1r/+DuhURoM084fJUS9B8aAd3CsIjDR/0Hc9XtBV7eiRB2LsEQL9Jo1cjTRPwpLuDM2VEAhdggYnZnX+Qx2HfJeNdmPRfYqjQYXgab6LsOqnaMN9VZ4aXqs6cgJl173N33grMxG4S9SW0ver9eTWvxIZ52952cSW1aW7CYT9XRxczkM98dBF16Z4zPFOUyCI3msXfNpelRMW7WNwuaMsESL/o7ngLTpwsCOKyVvZjAkCVLQbIhb714p7nJPtJ0728wiVG+JW9WHhhfHsNQixATVDGM3RK68Y4JPnPSuVSp3vWL3fS6fxdWEBHASHAc5lXXXFreD81tFZyG74TQM6pKonE1+hBZKXNbIOHnZPJh2ytVhPlSB8b8rB4P6q+tpU8LEMNE1lbeefqVg3oBXehczugW4VapRcUYK9L6OirC2n3XRDcJxBef7MRyOk+pPFYC9TRo/XGEDkJLFXuh0eItVYGnKZLtHcX3mUwxAeVG3+F+Ir3+fob8juxZMh5x4++DHsEdhgGaWnCGgd7xuX67V7apnMRrqbQE1x5vK3C3NKG7k+oDRk7ocPiY9FlYeBkGntoiMOUlQ02TTV5oa+kcPWIc/J2wRaCICoKqHx9x5yKt368IdRWIfMQ57scwFqDtfCB5skOVqEeGGxxaHYu1IBHYnXshz3KlMlZ1TMoQECCD2aj/fsgEFNwMeeKjTLzI9tncQw089CTK9ojYXdKH+wv8LFpXIO3d3iCSfk/8Kpu2+BZBAC0LptK1lLqAp5mCTKtM024hVVbHOKbMA8Oc6qRYj0T7HBfgX1OJFPLWksDtmwrgCUCJEz14LiSbtoAvo0dPVvVWNKOFHYGJopAg+/NLJ2tC9B4zxTv0a9T3Omo8Ru8UErQcLj7PLCT1HMgNknLbdLPUHwo/v+Ye2bl5l5iPleQ+YJJBec/kbcUYyXZMlTWeNZaG4QPhVHmvFJMDtNcyDf/e/HNqMEBqJRX0Eet9cqcdrztiSOb0Na2xz45i4atYtEeraT/NlwF/zM+vxZfeJqkxY0fa18yi0iN5Pn6WJpmPZq4iYC9cIsSK+IeWZC29NY1yI+PL1BppBeSv4GsIpu3QipPZSAXPk6XJhw8XDtDH0p/BuW3vm7wTNi4kbWQ8+GAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01CtEpCeemqzWhdQgCHEnYBJ",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "cadastro de consumidores inadimplentes prazo de cinco anos para negativação e direito de correção de dados incorretos",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_017xx7q3xnE8bUniDRDZgkgd",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "consumidor tem direito de acesso às informações arquivadas e comunicação por escrito da inclusão",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVchuzJr2rZXPUWULoA",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 147
+     },
+     "cache_creation_input_tokens": 147,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 299,
+     "output_tokens_details": {
+      "thinking_tokens": 80
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae9-21af-7535-8d71-e619d97378b4-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "cadastro de consumidores inadimplentes prazo de cinco anos para negativação e direito de correção de dados incorretos",
+      "k": 5
+     },
+     "id": "toolu_01CtEpCeemqzWhdQgCHEnYBJ",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "consumidor tem direito de acesso às informações arquivadas e comunicação por escrito da inclusão",
+      "k": 5
+     },
+     "id": "toolu_017xx7q3xnE8bUniDRDZgkgd",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2372,
+    "output_tokens": 299,
+    "total_tokens": 2671,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 147,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 80
+    }
+   }
+  }
+ }
+}

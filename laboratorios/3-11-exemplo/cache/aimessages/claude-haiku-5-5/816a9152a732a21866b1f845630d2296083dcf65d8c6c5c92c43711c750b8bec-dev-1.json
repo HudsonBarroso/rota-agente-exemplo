@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T03:44:55Z",
+ "segundos": 2.186,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSjwkKEAgkGAI4AUIIdGhpbmtpbmcSDE6X/J1qeBy+LdzM0BoMVbqz5iZALi5gzcGSIjD03KIVlCDYiq31pFRATSs9JPtzEp8rEfhiqbzwJ6U5Q1ri4cME7wLDZ0Ula8oDuqAqrAh0i/u5KzU5TLuWmO/DOu8uOoygnXvneCv4cFScPpRsWJngYnvdc8KQT/0F2fqwQolgOy6NEN14EH6BHOnj5ycfby/C5FMnfyqRhKSSg0Nesgq0vOidsRVnTf2qalLqTEbZxoYHrQx/RDY4QqGeWnjB6KSmMe7K8wojZVkzDWkXks7TvM/X/7QiXN0QW6IVEayelsO3TfdA8THF3Mcrup2Lv1Ao3/LFY3T8cDBZK2nWIS8te0YX/iLO0WpvGbGG+ncT5ntql7bzTT2c3iYL7iDuc5TG6YW1/Zu30vCB67ll1+0pjSkApeywlWnfurEOTrz4wJl5GxZBHoFUpVGHUhsbPGTD4WY07uPttVYrk7K54wOiUd3RsF47iQq/QBJKmjbSvNl+W4Jr2rErZPt+mP4OBsQ2UOQaF7woSANoWPAgesBw5pMnAlZCB1iS9zySvgTg1FUQBCfjCn1p/ZDPUkBXM2r4UGNZIKMFXNvyBcqP4eTAcDIF9wrCw3mvRuK7uAymFqG+DCUoVrK5RMtCIg2aye3nij9MmmLYF/5IZAWc8CgvZF4frbOvVA1I3NAiaBq/4tXwCs+moqo3/Z6f5Sd2g89pE4EQU0VcKqASANJWsxq/WJwbaG5esmsxlYRUiYf/61oIsqn7tulYMdPOXnxDKiE8z65MSlaEw6oyAOvO3m+LN64M+VGxqtgBWl8GdsMYKvb38GjsmEIJbJQM45p5tuIqOVxUFeyRVz02P7qQhEXOzXl8ZlNL/FqpD3XOCdsj7Fte/c3F2xcY9Phz4es85mC7D/A4Fyt1419Jw5NujpOtyi2YVkz3jYVUp9V1x5oBfkDaWtKO3mNkJxfgF7AtqcNUZmoRaq6TYRq36JzILkQgvk7bjyntkE7MA2dcP6bqvO07qFjLWRjnuLtvnfFmPRrAKqP+6RrwNg/37Ing4CQZc9z7cq8vnI/KozuoiS5S5xIysFouF7Tu+cVWyyVYjj0iRbxS6sxkkvHUDNUSntRP1gjzZgONJs5xS6y+0aN1H1xkaC0RwxeGbImlAEVyuB7Mokze2MmGjD3j1dFY9iuAIc8Y025rSVjiZnNOhVn6ppedMv9HuGUPNL1iVkHlHzhs8U3N64RwqdwQoyjQ3lPPlJz3GrNwAq+vcLIZHB1FgFnXLCzlFLmWenY/nsXjrlpXo00iBSix4wR7+PblwtC/jIyvO+LPZGT/W0GwPCywnIiIpsPpvy1/6YhfVVes5wJiUPp3vSXhBV8hJfKoI7htr3WHwCPnbiMnz+hbHv7jvyQFA2bTl7ArYRe0GlHXMZ93mBTZ0smnkTRFgfC3wkTmbdnsq2mj7szpODR+cZbGTHkV3G+2mYd1Qmqtmi6umaE6ZJ34JPl0Tg11exm/gk5ey3gfEODbsO7RRJ9qHQpNl3gn702Js3JtFqsYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01JtoFfHCpu4PPPsqD46sFZE",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direito de arrependimento compra por telefone prazo de sete dias a contar do recebimento do produto",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTSDP1Cat3jqQJBHUbWq",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2376,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 298,
+     "output_tokens_details": {
+      "thinking_tokens": 191
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bac0-48c8-7710-bbbc-b7d51ea3646a-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direito de arrependimento compra por telefone prazo de sete dias a contar do recebimento do produto",
+      "k": 5
+     },
+     "id": "toolu_01JtoFfHCpu4PPPsqD46sFZE",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2380,
+    "output_tokens": 298,
+    "total_tokens": 2678,
+    "input_token_details": {
+     "cache_read": 2376,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 191
+    }
+   }
+  }
+ }
+}

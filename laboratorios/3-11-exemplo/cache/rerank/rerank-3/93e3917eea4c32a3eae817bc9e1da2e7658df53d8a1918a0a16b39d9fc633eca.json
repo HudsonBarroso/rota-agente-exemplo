@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "eliminação de dados pessoais informar agentes de tratamento uso compartilhado",
+ "ids": [
+  "lgpd-art-018-p02",
+  "lgpd-art-018-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-005-p02",
+  "lgpd-art-009-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-005-p03",
+  "lgpd-art-047-p01",
+  "lgpd-art-007-p01",
+  "lgpd-art-026-p01",
+  "lgpd-art-004-p01",
+  "lgpd-art-030-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-043-p01",
+  "lgpd-art-052-p01",
+  "lgpd-art-055j-p02",
+  "lgpd-art-011-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8774523735046387,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.751810610294342,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6149042248725891,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.614591121673584,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.6038438081741333,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5866039395332336,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5712224841117859,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.5358368158340454,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5294911861419678,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5022580027580261,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4993916451931,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4954266846179962,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.47229546308517456,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.46846631169319153,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.4618235230445862,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.45206278562545776,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4409067928791046,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.43699461221694946,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4271460175514221,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.41092154383659363,
+   "index": 16
+  }
+ ],
+ "tokens": 5712,
+ "segundos": 20.424,
+ "quando": "2026-12-28T04:39:15Z"
+}

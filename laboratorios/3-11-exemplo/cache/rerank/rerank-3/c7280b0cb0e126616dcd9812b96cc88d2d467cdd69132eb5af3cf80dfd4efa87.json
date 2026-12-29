@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "revogação do consentimento do titular de dados eliminação de dados tratados com consentimento",
+ "ids": [
+  "lgpd-art-015-p01",
+  "lgpd-art-018-p01",
+  "lgpd-art-008-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-009-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-060-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-007-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-033-p02",
+  "lgpd-art-019-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-057-p01",
+  "lgpd-art-010-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-014-p01",
+  "lgpd-art-009-p02"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8728156089782715,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.8161706924438477,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.7530068755149841,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.652635931968689,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.629088282585144,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6240501403808594,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5519243478775024,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5110560059547424,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5091935396194458,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4859861433506012,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4842028021812439,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.4506964683532715,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4163270890712738,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4158523976802826,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.41135016083717346,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4025186598300934,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3910377621650696,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.37352073192596436,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.37249433994293213,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3164252042770386,
+   "index": 15
+  }
+ ],
+ "tokens": 5712,
+ "segundos": 21.029,
+ "quando": "2026-12-28T04:26:39Z"
+}

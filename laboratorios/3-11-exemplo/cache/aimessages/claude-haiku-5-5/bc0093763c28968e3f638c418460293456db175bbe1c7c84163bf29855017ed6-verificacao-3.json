@@ -1,0 +1,62 @@
+{
+ "quando": "2026-12-28T04:40:49Z",
+ "segundos": 2.005,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": "Este caso é um incidente com dados pessoais do cliente, e a comunicação à ANPD e ao titular cabe ao controlador quando o incidente \"possa acarretar risco ou dano relevante aos titulares\" [lgpd-art-048-p01]. Ainda não há como afirmar que o vazamento veio da empresa, então a decisão de comunicar depende de apuração técnica e jurídica. Essa comunicação deve descrever a natureza dos dados afetados, os riscos e as medidas de mitigação, e a ANPD pode verificar a gravidade e determinar providências [lgpd-art-048-p01]. Registrei o caso para uma pessoa do jurídico analisar (protocolo ESC-55f2a322). Não informei prazo, porque a lei remete o prazo de comunicação a \"prazo razoável, conforme definido pela autoridade nacional\", e não consultei regulamentação sobre isso. Oriente o cliente a não atender a ligações semelhantes e a registrar a ocorrência, mas essa orientação não está nas leis consultadas e não foi verificada.",
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWUcdP7Yp3Qvhj3HJPn",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 435
+     },
+     "cache_creation_input_tokens": 435,
+     "cache_read_input_tokens": 4743,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 372,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf3-7672-7764-9cbf-8f476c0342ee-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 5180,
+    "output_tokens": 372,
+    "total_tokens": 5552,
+    "input_token_details": {
+     "cache_read": 4743,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 435,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 0
+    }
+   }
+  }
+ }
+}

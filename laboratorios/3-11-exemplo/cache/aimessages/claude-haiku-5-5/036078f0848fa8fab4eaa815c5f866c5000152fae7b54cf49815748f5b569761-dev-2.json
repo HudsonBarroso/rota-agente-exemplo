@@ -1,0 +1,115 @@
+{
+ "quando": "2026-12-28T03:57:54Z",
+ "segundos": 2.52,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSpQkKEAgkGAI4AUIIdGhpbmtpbmcSDIj/IGwYKVkY2LSwbBoMH8lOZS6RQoifU+ZVIjCTeFPGOgzQMOhTfO9+t1N6e/OglGMPQKEpfU5bmijKRQuMlKjUPEVXT1NqxWQwSNoqwggs/gYdKJjUl/DlkIQ6DIKwhZUkEGJpBG+OOHD/rGXJpV9BEdkVL7AYiIUPu3cK2X5u46PKTSB6fw1COG8S8FEDBPKCs5h73UADoV6YW4uMiY85wxde/Agwb3q5RrdkZKKqwwoSxr94oxDX1TewJDyDk98DLHJDtDaKNV449CZhZiKBarpy/Rm16f8J/G7FuCvU8ddUbeXHPJV0szpLJ0hwK7v1xk4ynQjocwAJ4qtR4CPuyrSRBSeQnp0nQ6PTX7/F/uqdDB/YcbawTWKznA+/Q30G0RhqyCdwFSRiFL7gr0w1t92KfSuJkERQLdqunhHsSk2Gmp+VMDI4FiUv/Nsr755ZiMIzCnVSZyfi8Hfbtdmr86nNn9Ndexaempu5HBpbPW9hEh8NUMonaFOq3rrNWjqyxxAb1L0Q78QgoG69DH8dwTN16k9zwynJTNdDUzvfr8LH9tbfFv2O+zvo/HBrhEv0IcNtn9T3GA0Tq6MA/LWAoT3EBajIgRjov3L9Djr4G5W78A3FgNKvcgRBrcPu0yJGzNVXWWyJugtrLPRsgLZ35aftnCzFZbr61Tt6CgmgvFJ7L1PXBAyDqEBsyUEgMT7IcprbnO6YJWCARMxABkrmUwTwnEAZz9j+ym8qvRzvupbR/KPj6fJK56WqBNpb5EEGUo8yHel+9z6tSiZFaEIbroVH0xEwIKY5Ub/rvbBFzTdFAg0nD7jF5qQjQf0p2inEXSYlpWw8jipV97iE8J0JADK8zr4gyebb2tbHfQ+yzgrsh9Y7xuadK+Q+6K+inJZapwQE05dsS+Jn8rh0XS0y0//Uyk5LPebXiE1Jdw260tV/PKDZVM+XY9Kk5nfBdj6Vg0mOcKivKo1t6dy7VdwMY/CzLRthW8KKOn258wWXWzEqNmZ4DpLeUQkkNijftTDxNTX1gPMYJFWYCc80iUMim/CXRVXYbr1yG77vajqejtSJTnluf1cImJr0f26RHJKFphy0WcgdSHhZy52qeA+0WBAV25eUYdYTI06qmcZOu+loHCIIZ59I7vgV/xUV8CaOhfB1ch73tRa37bU01kBz3cDyBBgzuDCAExx2mS59whrjaLUm+L2guZtkG9+Dv1f44OmSxzVh5xeLdYbe2u0xmO61dvO/2BsoFT1PcdUvON7HEmYnDb4fazc3VWG+auPRcekNtOpkJyrPbHU9ONhT10ers4k0HpO6yzM2pdvyo8bpIg/Xl42Nq6uP6xncigeGEYkvm187h3gz0R9ukujxMG58RECcdqRt24K7fWkA3IDJ7MyTTYJYIIIBXA+oq40QHqdGPU1yWj5pqodjvbiF9VJHINgwyqcpb0HhkUdzxVq3qlMiOj+e6WqCZvTU917g3eQCB6sw2YuXV7bAFfdJdgMr57CBc2wnijcKbZXQUqu0MxVbbP0v2YMb+ydglCCz6g4MRZNzDFnQhFqkF6xXGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01UHo4K6dXhXuNJAaaZVDejR",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "prazo decadencial reclamar vício aparente produto durável 90 dias entrega efetiva",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01TzHvqxuuSnHCEudSnGBAWP",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-10-01",
+      "dias": 90,
+      "tipo": "vicio_aparente_duravel"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTTCjx86TQJsEL7bHege",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2385,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 418,
+     "output_tokens_details": {
+      "thinking_tokens": 201
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bacc-2850-701d-8b2e-fd68c057e449-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "prazo decadencial reclamar vício aparente produto durável 90 dias entrega efetiva",
+      "k": 5
+     },
+     "id": "toolu_01UHo4K6dXhXuNJAaaZVDejR",
+     "type": "tool_call"
+    },
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-10-01",
+      "dias": 90,
+      "tipo": "vicio_aparente_duravel"
+     },
+     "id": "toolu_01TzHvqxuuSnHCEudSnGBAWP",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2389,
+    "output_tokens": 418,
+    "total_tokens": 2807,
+    "input_token_details": {
+     "cache_read": 2385,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 201
+    }
+   }
+  }
+ }
+}

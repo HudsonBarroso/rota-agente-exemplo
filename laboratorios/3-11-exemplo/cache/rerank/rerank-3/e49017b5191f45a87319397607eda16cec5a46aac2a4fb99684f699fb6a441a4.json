@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "vício do produto prazo de trinta dias para sanar o vício, substituição, restituição da quantia paga",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-026-p01",
+  "cdc-art-019-p01",
+  "cdc-art-020-p01",
+  "cdc-art-035-p01",
+  "cdc-art-018-p02",
+  "cdc-art-049-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-027-p01",
+  "cdc-art-050-p01",
+  "cdc-art-104-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-012-p01",
+  "cdc-art-032-p01",
+  "cdc-art-041-p01",
+  "cdc-art-023-p01",
+  "cdc-art-058-p01",
+  "cdc-art-100-p01",
+  "cdc-art-077-p01",
+  "cdc-art-031-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9405027031898499,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7370042204856873,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6914022564888,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.593816339969635,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5695513486862183,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5105879306793213,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.49939224123954773,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4659455716609955,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.44024619460105896,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.415860652923584,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.4085749685764313,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4011384844779968,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.38340890407562256,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.37085631489753723,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3628106415271759,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.3588907718658447,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3247358202934265,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.32013121247291565,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.3137395679950714,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.24827663600444794,
+   "index": 18
+  }
+ ],
+ "tokens": 4190,
+ "segundos": 20.832,
+ "quando": "2026-12-28T04:10:17Z"
+}

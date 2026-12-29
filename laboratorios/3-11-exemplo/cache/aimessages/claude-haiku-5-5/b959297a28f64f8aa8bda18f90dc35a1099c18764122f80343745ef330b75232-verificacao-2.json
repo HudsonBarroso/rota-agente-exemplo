@@ -1,0 +1,115 @@
+{
+ "quando": "2026-12-28T04:35:58Z",
+ "segundos": 1.881,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSqAcKEAgkGAI4AUIIdGhpbmtpbmcSDNs5SHZ2FucT3UhIuxoMYXxZM5aBpgqQIBW3IjCX1wUqh3J3MHJKl1u5WmjazaUROQrt9jDCadsfRgB48R4fuS6gSR5EZ5aBCvJKL68qxQZ6zsNiwVy+eXu1e3jYAKxsFp3RZp8fmXBLOv54Qdj1GlFIpR+6BGjRw0rR6aHdqddc0lE7i0d0bgsgZ7+OuSOUbkNgcLt0IaZ3R8S+Cuxp4qQrKNT8QeK6MLXdrN+wFkziHFDF7uKHyreHCRmAvy2qpFXZw1k2HBedq2vzK1DOX77fpJ/D8/nZJ1uEL5F3ujNvMDeKrI8kVkgixCEiKVtHb0SM1DQ6N30hyt+P9/5LqXMVkyoOwzHc3qChtkZOM30vQRpC97Oyp7WkxRJT0Np6Wt+HEb3tYF6rqiSr39LoRVPsoyKy3RTpOmBy94xitZWBzK9tV3AuWRX+Us9M/PWCdqwZkQeI5lUZftxXY0g+nXgV0YsEC+sYlUpUuJnplWZk/kaPdwJ6Rii79XVrV3DDEbk1wVy1br5pqTODk0V9I1xoxb6xdGXUAAvRZcJQYos4khtolUcWpPW2hg8BjY7LH6szO09A88h6NgXYUfuiUntFfu4o/P8aqvatNe8YeTLmDG4DM/03yfn9w2egeT96yDnAeVYSjy7kKrPll4NUGfYlY4McXVY/X3aC2LGy0EPz2CDi7wWaCm305F9O4NESGQ9pQQuFzntjqSQI62oBhfD6IKF3hqUIlpsKBXdV7q4JmwhdAIx90gbrAlauAxB858grlVqtOi/4VtixsqUhNjGow0bSS5+P6B4JhsQHvP0VAX8cc+hUn2uh12m74grgIfOysEJx+AKLFJV6FwqsBVuyVHDfNSuWak5Z9WtKBczauz60f0RmjS+xXK0w1njFq1cRa27lFTA56l4eukpwl88pUVr10rj4WUZwcxDizIlUMIDX/gSTmDlTtIKeDSVnWnUMkPQDKLUfC0JbSI6UEOU9I4/Db9TJ01eOXLV9Bi436F/EMn9Cte9vzdIkxdGnUKKFUdmHDpBDKGsV6M6ztOOWADGwxyj8ri1hljE9qk67or41XBsoqb08V/ybTrLDwJolLT50UgHFYqAdPnlaOIowknqvq5SbjBspqO0BZminyBSfjFdISOdp5ppTaLMU8gEM/BCaxtlgjHu+3S5adzB7MXMQ9LlWjeQ9tjm1ReMiSJhx2pTlb//Sgzc76xRy5MSl89gYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01VUKQR5KL3rgGH9UtbfDbDg",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "confirmação de existência e acesso a dados pessoais, declaração completa, origem, finalidade, prazo de resposta",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01Wp2iCiijqJpK8kwYSZyVnX",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-11-20",
+      "dias": 15,
+      "tipo": "resposta_acesso_dados"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTW7C7QsPyacSnY4G4n2",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 168
+     },
+     "cache_creation_input_tokens": 168,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 332,
+     "output_tokens_details": {
+      "thinking_tokens": 108
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baef-073c-70c4-b39b-28f13e6f8661-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "confirmação de existência e acesso a dados pessoais, declaração completa, origem, finalidade, prazo de resposta",
+      "k": 5
+     },
+     "id": "toolu_01VUKQR5KL3rgGH9UtbfDbDg",
+     "type": "tool_call"
+    },
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-11-20",
+      "dias": 15,
+      "tipo": "resposta_acesso_dados"
+     },
+     "id": "toolu_01Wp2iCiijqJpK8kwYSZyVnX",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2393,
+    "output_tokens": 332,
+    "total_tokens": 2725,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 168,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 108
+    }
+   }
+  }
+ }
+}

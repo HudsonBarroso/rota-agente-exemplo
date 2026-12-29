@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:45:02Z",
+ "segundos": 2.579,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS/wcKEAgkGAI4AUIIdGhpbmtpbmcSDHHv/q7/tL+6XXTxrhoMKgk1RHvQ2NmAlxbSIjBhY/DRTpVqIqbuy4EHoHvLmwuWGeuH0C5d0Llr/jBsnbdg/jGoAgCo+ULhqT249EkqnAc1fZ4hZ3uXvaetedQtj5fEYau1epQBtowOYo9dNnSwsce4khaWmd/X8jB6mVvilWE75b770SevYkn/VBSmZj471RRf9pYY4EPz4vMHexqe+7CRIO5RHEcRagW+oV2la/Fv9Xh2jvpYInH6AYdeQNcGXi+KkZTGLJyHBeOtxLID88FVj0e2v43BoS+gT84DT3R9gbpZ/PxL4j7k8oLQfks5cq7z1w4o5sNc3thKSjwA1KWBo6lY8tmRgwEK+v8hohOA+3EjNgtxQCJFBGzvmrCeE4cNobCzLBcwyVv1cm9RBwJC8kvN9Nb6gA1zFx3pcxxwCKboGLJRjis0WyQCTJkTwuby2yej8UPkADrg61QlPuPtXbzc7+hyNvBYqBDPzy6Jmok0m2btwZaMnp1h7JGCxGpXPSz1YQs45QIvwltR+XImI0hU/mWVg+c7KFXmeKIpOkuLNsvQB3RBqyvPYa6Nd42vkEm9iQ/L6+dlgiuz0/2Sf0bF+tWw2LakXxkVDIkeJW3uNjFJ03/M+VPugJsBPj6Doe6V4I8ssWLr4UbxzaswEjb6+/Lr9O9gqWe1eKBJJITjfaz99HazLzHyQBmT/HV0sKj5Dp9/p4xQBd2BYRZiACU4FNAXhWxhqoPjOE6MaXVpBDt9CbUZtkn5SeSpLBmMeZEEPrapp/5SjhlIBqYU/NpDoSP9GgRc0IymkXh/rTB4a5dHAgY+FesHPatqcTITMPhhXGJjtfK0DW0a6ZPwq/Zy9e2NO0tTmhpw+LFQXwBDcjW+CiBzW6MrBFY4MHKNAI1gc8GGofnGQKtHDztEQqOB7oYYwciwIpEHfYnoeeHfI3QDxQmb8coDy2vnX6SiYfZMTSD44hXKfBaTboH3xmw0QbVCBejr5OgIGnPWY+0DFJ31D0fj3oUgoZLHMRmZEqvmcZm92Pbh5mL7HEAYv1m4uaAWeCJeUva2tEqYelW06S2B/VENWF2Bgf3UskOqu+Zv4HKhyggXPONjKaRrz4Kby76vNo+E48DG4FBIY2OjN/48ph4zAARyCGhvbAmLqa59GOIEbSdj1inna7vkarEeufHmg2OB+VPk2R2mq/cvObgfgjXiCdc+tSTP11Nmlgcw1gc8zYL1SHwCbd4d1OkprYXZxBUdcs0QaxeR8C86kQnKPyaEv10qZR3na8DdbLGDJgpk0YoP8L69XueQn51x6nZg9qoOKlnVMGS+vpMuGFmhgqNWfloYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Sim, em regra a empresa deve comunicar o incidente, mas só quando ele puder acarretar risco ou dano relevante aos titulares. A comunicação deve ser feita à autoridade nacional e ao titular [lgpd-art-048-p01]. O prazo é \"razoável\", conforme definido pela autoridade nacional, e a lei não fixa um número de dias [lgpd-art-048-p01]. A comunicação deve descrever a natureza dos dados afetados, as informações sobre os titulares, as medidas de segurança, os riscos e as medidas para reverter ou mitigar o prejuízo [lgpd-art-048-p01]. Se a empresa demorar, ela também deve explicar o motivo da demora [lgpd-art-048-p01]. Não tenho a data do vazamento nem a data de hoje, então não é possível calcular prazos. Seu caso foi registrado para análise de uma pessoa da equipe, sob o protocolo ESC-b4464cd2.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWoEozqyA5s376hk8pE",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2767
+     },
+     "cache_creation_input_tokens": 2767,
+     "cache_read_input_tokens": 2344,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 446,
+     "output_tokens_details": {
+      "thinking_tokens": 108
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf7-5107-70fa-9c36-cb8cd0665591-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 5113,
+    "output_tokens": 446,
+    "total_tokens": 5559,
+    "input_token_details": {
+     "cache_read": 2344,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2767,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 108
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "quando": "2026-12-28T03:54:50Z",
+ "segundos": 2.687,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSgQoKEAgkGAI4AUIIdGhpbmtpbmcSDG0NO8kCRxGkqc5WTRoMoo8ybLxTG1gnuzxFIjB0p71iWG6/aSqrd5xwd5/o7Oq6v/w7JL5n0R/IJz8CcBCGLBwwhCmXXz7QB5FfQ5MqngkKstSdGzSVSa68+L4eUft4UY5BCdxam4lJ7FfOIh5SXH6TflbBb5xp0bKihhOtJ3fe2Np8Dg7STaXhm8HqIOWdpUmMzyLAAFiss4EKWSR/556phPw7cKDbHxrLYAGUaTZlhowrUMvF6vMXBL7SqwkjuZCedkp0L9hQOuS5ICKvjQID6A8E6zoC00WNFRSd8qe6GWJ5IYztlmMqkRbYFPTZ0c6s6JMW229RU7XIViMzT+vo29cUT+T4GqviOVz8N5frj1JGdUdFAp+VnYsCplaak6OPi5nJgJZno5pEJ7JmsckjIu7P5qt+lgQzaW9L686hsSRDXEsB9uVwdh1T/oHG1/sZv7RjrVTT2AZidWDL245oYKV2ntOqs1F5KpNo+/I/CQ4nJAjwPoGN2ZZZGx+xyh8Heuw0Ugb9ddq9YPJdVrOHzGyjuKK3ZLgnBqcOFq3lgoQFSSvgmEC4kYsHq7YMWrOuJPYQtkIYna4lcs5f9SSnTn/OmTQylV5UTVYJOQIP1+sYeepBoeY8mWyC0fdRD8rzTqT19MmEIXrZVU1h4TylKO8ensDoZocCxW4FQccx/5TPDsfYaIJMcZUMHp/hDTViP1/3Ng6OepBSqeX1MecgR/+jQiEYMIIv5sMpJr5cW4VFEidEWpSRtQhzL0EvX7/AOwPfCCLLt7URKnI85fNt8ZQNZLFzAeLqcnIxF8PvKgWq1AjoLLkDC55z1knHAwEqD3CGlfcZc49o6Qq6KMjGnZnLIk2h8nT7YXjMLc8ekryrweDDpHi99tiEKl1BTCVJQbqFij7wr+dyaE4mS9EpS8A6M1piK56J+4Is0PMAWSQ9N88cclsGI+VfJHrxQEDo3pQmQsotvT4K18Lg1SmLCBEdCyK9vL+KvExhACDgVkNpENCZ/Ax3ooGJ065531lQNhSrjFM36owt3sYf1TK3meEItv7OQRF1jyTEweUa9itJ6v3AZAuDDDTOCeNqldoIglGDWCmS0aY8JaPP/LHPW5ghzg/UzbHfctETcuVyFDZ/tPNcKjq2glIyy0boewadP5Kc85SQRahWPuf4qogd4BghEehhliegLwAkpP8vC01CV1CcgxVfAGkgLbaGi++NHynD3RtxhjBe4oPw20D9xAKpNRV2PCbzxvfZ3MN9kRmy0e+ym7aAU6/GbSvEKnivWzP5EIYhE8kXAobrRh3r4Dmdv+bBRJ0kRF6FN/UdynQUPJNsh+Py5PRkZvUtWZVD+sfAq2G+ioOQgscNWDOL1s/tLAFObNqNktGvd1sllaez2p93MF219K+1dFXttoBx57GqBI35CAfgFRoXXjNtyz+DcmWY9Mu0xxxWyISsrFO6UhVlC9msByoo120Y0ziO5GrJ4xMl53tpwqru0fwRnwZfD2ZrwnSh5+bPWzeDCbcTpMo0ZX+PqeYzAU7P4nMlBrmf9GYAdMC66sCrfHcTeMFFe9mBjg7lAJhRGb2ARhv7vm6OHo+KkjOxQD/l/a4nUOISopnfiLGTJDu0fnQnyFWHtpVOuHb6LVYogzzaGfAZLdpnsaf9hwv2GWw74BUEV7Y8PuHVXPhsqRIYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01WN21MvtkjUNNJEJN4JqiMf",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "vício do produto prazo de trinta dias para sanar o vício, substituição, restituição da quantia paga, abatimento do preço",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01XwxEzCJ4gDT9TezFn2dpVG",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-11-05",
+      "dias": 30,
+      "tipo": "sanar_vicio"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTSyDoHoTo5xxuqwATkH",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 151
+     },
+     "cache_creation_input_tokens": 151,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 454,
+     "output_tokens_details": {
+      "thinking_tokens": 230
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bac9-5c51-71d3-ae10-520bbdef7242-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "vício do produto prazo de trinta dias para sanar o vício, substituição, restituição da quantia paga, abatimento do preço",
+      "k": 5
+     },
+     "id": "toolu_01WN21MvtkjUNNJEJN4JqiMf",
+     "type": "tool_call"
+    },
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-11-05",
+      "dias": 30,
+      "tipo": "sanar_vicio"
+     },
+     "id": "toolu_01XwxEzCJ4gDT9TezFn2dpVG",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2376,
+    "output_tokens": 454,
+    "total_tokens": 2830,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 151,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 230
+    }
+   }
+  }
+ }
+}

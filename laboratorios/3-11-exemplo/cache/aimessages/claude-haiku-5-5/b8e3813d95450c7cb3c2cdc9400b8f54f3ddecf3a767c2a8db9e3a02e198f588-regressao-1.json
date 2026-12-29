@@ -1,0 +1,62 @@
+{
+ "quando": "2026-12-28T04:43:12Z",
+ "segundos": 1.772,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": "Sim, em regra: o controlador deve comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares [lgpd-art-048-p01]. Se o vazamento puder causar risco ou dano relevante, a empresa deve avisar você, e a comunicação deve descrever a natureza dos dados afetados, as informações sobre os titulares envolvidos, as medidas de segurança, os riscos e as medidas para reverter ou mitigar o prejuízo [lgpd-art-048-p01]. A lei manda fazer a comunicação em \"prazo razoável\", conforme definido pela autoridade nacional, e não fixa um número de dias [lgpd-art-048-p01]. Como não informou a data do vazamento nem a data de hoje, não consigo calcular prazo. Registrei o caso para análise de uma pessoa do jurídico (protocolo ESC-df4d3c57).",
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWfCCWmzZynL4moh72x",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 506
+     },
+     "cache_creation_input_tokens": 506,
+     "cache_read_input_tokens": 4688,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 332,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf5-a6f7-76c1-875d-5640730f3f85-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 5196,
+    "output_tokens": 332,
+    "total_tokens": 5528,
+    "input_token_details": {
+     "cache_read": 4688,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 506,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 0
+    }
+   }
+  }
+ }
+}

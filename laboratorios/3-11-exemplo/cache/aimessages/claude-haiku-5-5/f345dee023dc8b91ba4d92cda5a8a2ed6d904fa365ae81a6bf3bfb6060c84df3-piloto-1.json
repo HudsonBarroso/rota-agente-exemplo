@@ -1,0 +1,93 @@
+{
+ "quando": "2026-12-28T03:35:15Z",
+ "segundos": 3.237,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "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",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01NeemnVdpDqbAsfYuRRjTWz",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-12-03",
+      "dias": 7,
+      "tipo": "arrependimento"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTRUZGePhxEFgTrgEgeT",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 4699
+     },
+     "cache_creation_input_tokens": 4699,
+     "cache_read_input_tokens": 2386,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 400,
+     "output_tokens_details": {
+      "thinking_tokens": 291
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bab7-6b4a-7326-ac4d-8d1292b02b67-0",
+   "tool_calls": [
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-12-03",
+      "dias": 7,
+      "tipo": "arrependimento"
+     },
+     "id": "toolu_01NeemnVdpDqbAsfYuRRjTWz",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 7087,
+    "output_tokens": 400,
+    "total_tokens": 7487,
+    "input_token_details": {
+     "cache_read": 2386,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 4699,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 291
+    }
+   }
+  }
+ }
+}

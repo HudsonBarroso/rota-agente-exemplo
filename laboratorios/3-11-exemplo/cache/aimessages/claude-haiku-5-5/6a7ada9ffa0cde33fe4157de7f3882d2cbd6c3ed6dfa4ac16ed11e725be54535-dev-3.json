@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:23:14Z",
+ "segundos": 3.522,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSmwoKEAgkGAI4AUIIdGhpbmtpbmcSDFbIRjKmXbMES2OONxoMqTHqnZOBaRCz/WTDIjDPoZsoT3T/ycxb231NXGROwmzn1aodaPOP1gg0D+lamaA7tvTy1kswd/oIqMjON/EquAmI4u5ykGv93LKw90RBZvhW9nJVS7rd33vDREeSAw7He1o0ktif4LvfftcWAD5lkdlABWkxmKPoCa7PY2flWS3aC+yewgc8VaTD8m0aYJXvW06Aueo2bNq4UHgyfIXORTReocNO1H3H3Yi9MmAIRl/VK5xtMNKHVsk++0ktesbUM1yuAvkBhw5ISce1IhxhSnkO9v6xi29XguVfIURmsGBnZwjoqjH3u9rM23IG7no9Hs9DcbNjq0bxFAafaHwGSikOg0O66sG573m4czZdRT8cFj0ltm9c+LwwzkazrEziZkl8f2rT1c3JuP5HWHQxu27vZZDqUI2UiMtB7nMhVcyH7tZMQErQnFNCIeKoOxclMSCmMi7A7evhCsozySiP9jY0FVmcVsTiGsGKzchAxjarXz+hS3fVhYlgSqKalY9r1vDU23okvnmDGrWarHd+mLUDmUGueOciUmdNXCiGd2yndmGGB3Ds9uKebxh/6IBsdgXkDGNLgx8U+9qSbBPYi/O9U3345i5WNguemZPWQNbCT1SPPizu+TkZybN72k6vulEQt5xVX5TUXcQUO1tcQaDaZcNTTkZyQVIRjjsDXTHWR2gDOxw++3B0gtq5+l85fgfKPAwlE6Del8x/7MvJem7WY4z7xImn1DMjwXQPQN6dXp6s9Zz7kidL1u8MQcOlkOUwNbQFxFYbGq6yFNt08Mi1lishMv1VUtXrLDgrP74h3L2jC6iob21lA8YgxlBwaoeJeSVd/6h2rD1hwXFL92SzI07y7vsXJ2+EzEaXRka6FvXOSbOTCTasC16JvrDLV4HiQkEy0SvyTlZyld6ziHFcULHxU97cIVWSBgJZuVyLOoM7a6fzHcIn0b+S7NRteBjEO8l0mERCfNZkYUsFUMgEIcfap+vIt92/GmiW55adafy+WTxrJINw3yD5Qwnf5ycfVZ4JJVzzK01OrcS021hxAX4+CCQuvd4V3Q1DdhfP5j6jbGFSKa8BNlrbnd3H7kr9N1n6kpbmizCyTKrkhXbGSjy5s1lsEaD/MsHhh9ch0sthSIGxIKLzmhwWiWFqGaymXapsQJnm2X5FywGpiA5sCE4Uyte/ptQDE30hPTrY8DCfQGQV4IONjZAi2UWizRqHZKkAYn1eJq2K8ECMwpWMDtm+0NVtMrgTF08JMq5Gm5Fy/wXAq+J/W0YZkOFqegooLB2gFqrllvKYlNvjyPZgNqnCn6Ww4+UochJE1E8X1pSINsyaWXpPUE4Yo3ven63jwtwzM3MY82OtEEElYjOXL8q291gSHQrkQM6OPZbnEiov8b5MbyavGA65EQan21qIz0kMvcIcfLmCL34/8ABHGQR+zE4YeGJACWlmcioCTAsmSJAn65ROhmVlqBE7swH3n4qi1B7xL6QIteB8//pAG1nkWQ4QHaRy0r6iv0Tgj7/YVD7JZQcXt8R7YhCmsBF6GjsDH5uxE17Pyo81/YfG9Cmrg8I94cAVn2Ik9pKUVF48YPWY79It8RI8xckxUu87zGx3afVksk8NqO2joOIn1FK18fEqHrxHXJ9RkmQftavgmVW+JpyrK+3CWR8sDe7+FXefXNSqqbBvVDbMuu5lzAHaOiomcRgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Pelo CDC, se o vício não foi sanado em 30 dias, o consumidor pode escolher entre substituição do produto por outro da mesma espécie, restituição imediata da quantia paga com correção monetária, ou abatimento proporcional do preço [cdc-art-018-p01]. Contando 30 dias corridos a partir de 2026-11-05, o prazo terminou em 2026-12-05, e hoje (2026-12-12) está vencido há 7 dias [cdc-art-018-p01]. A contagem usa o dia da entrega para o reparo como início, mas o artigo não diz expressamente qual é o termo inicial, e o resultado é uma contagem simplificada, então convém confirmar com o jurídico. O prazo pode ter sido ampliado ou reduzido por acordo entre as partes, desde que fique entre 7 e 180 dias e, em contrato de adesão, por manifestação expressa do consumidor [cdc-art-018-p01]. A restituição ou o abatimento não impedem a cobrança de perdas e danos [cdc-art-018-p01]. Se o defeito comprometer o uso do notebook ou ele for considerado essencial, o consumidor pode usar essas alternativas de imediato, sem esperar o prazo [cdc-art-018-p02].",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTV8mmskWa3i5YrdxAbA",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2944
+     },
+     "cache_creation_input_tokens": 2944,
+     "cache_read_input_tokens": 2372,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 639,
+     "output_tokens_details": {
+      "thinking_tokens": 197
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae3-597b-7558-a799-c207fcff71be-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 5318,
+    "output_tokens": 639,
+    "total_tokens": 5957,
+    "input_token_details": {
+     "cache_read": 2372,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2944,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 197
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:37:24Z",
+ "segundos": 2.056,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS0AcKEAgkGAI4AUIIdGhpbmtpbmcSDJsrJZ6/8sAmVkEiuRoM0WiSXeVOss6qZRf/IjBlGkzyot75q86jbsHM9VLSMft+XSTpDkiQg8kGK0aKs0sArJFLu1W44ikPSNCvCE0q7QaT27Jr4ZbmWwpMvyh+x0FdHQa8FO6q0wsVFWsOi4BpHj9BgOkEUfWxHQAS4nF0d9/lsy2G16T1S1bYq2WNH6CXIufyYNFKK9jrL37RH7J3R4QtIyprNkOqZOe7ejlYZ8LY/A77ss9/Lf2d+Zd6WVoAhh6dQiHeH1i+5EMzYOBuNg+g6LZVpcruyueQcryvmDTbOm0KJoa23U1K2IwEEaHkarwJKMIH0fsAPdvsNTcfwSVnr7WqBI1dVyfc6n+h34AHOrAGdqwVTxxSFrZJaeQlk7ogdO+6ZQgUVrz6LUoFADxmchxEe4VkCUjM6JeqDQex1lkfCj2HR/YqHRCSDaYM+IZiQ5RvTdUc2ECDayNVnr7blJhGzABVLOgHGfwE53XLvb+8cPKnLa97FtHaTuDzUaKufZyPdWR1KVEquBYk9tuQ+PRlij7aGWc3SC52jVojoz8rkxN5mi9R9xeiypygJHZ4eaOCr9ImbZmS9aVaDk8+HMN4pH9CuUeMrMq5PBTL3OYB0hek4NhtCyvlBAXyZs6lCz5FbnoaHfNjpvgchTP0bHlf0kPPtlqsahX3Z+gcOLAQdyV6txTnDENxd9z+JaVpGb00gPSIAsyuQ1395gH7OSMSblAY3YWD1BkTtc4yxjDtCvoRu5ml2T4AXC+Cp02HXq4zGE7RRE0G5MtCICKBgx84jE5u6evgkRgi32Q2NBNhaVmYEa2zVtSCC0KT5+OBZHs8TU7LK+5wCK2ppLrVknKCafl+rKUb5faC0V4lfu/xLQEjVmqCA8HBmYfDHMyl6mxqcaRGUQO0cVHHAktVlOWO7B1+byRlE9WzheiTKIEIqGb7CCe0sfxFIj8VnADe9TOpAhsG4llUcYW0e9lAZyCOzwk8RLs3UUz/y8zuR5Q7CK5CdtI7lVWwfVrs7EAzHH9CZwaQLG3y2c882qraimG4QUVLSBWy5EsfgcnGjivW8so1ijiyCSSa4WP8PrLLGqnYBeYVMxWVWcA2dMi4J7DsxSfMLrE+oS+jlQBCAJ8kAngMw1Y+rvpnFXsxoSaHzfNk5eX4g49ySiNC5kbq5j7/+fp6KbZByu9/TP9wfHBM5UnGFNgytESScXjjMFQHxdCkWqTahuwUiKlTq8PZ/wDmxMaKfJsYK2OGhzQCh3ab3cbqZWUnQx7FGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_019jFde8euEmSxeYqLv9PoE8",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento sete dias devolução de valores pagos",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_016S5VbTQHMwXuUntJ2GHqBz",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "revogação do consentimento titular eliminação dos dados tratados com consentimento",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWDWcKTprH7gbgu7ras",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2392,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 320,
+     "output_tokens_details": {
+      "thinking_tokens": 118
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf0-5607-75bd-946a-32158f8e33a8-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento sete dias devolução de valores pagos",
+      "k": 5
+     },
+     "id": "toolu_019jFde8euEmSxeYqLv9PoE8",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "revogação do consentimento titular eliminação dos dados tratados com consentimento",
+      "k": 5
+     },
+     "id": "toolu_016S5VbTQHMwXuUntJ2GHqBz",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2396,
+    "output_tokens": 320,
+    "total_tokens": 2716,
+    "input_token_details": {
+     "cache_read": 2392,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 118
+    }
+   }
+  }
+ }
+}

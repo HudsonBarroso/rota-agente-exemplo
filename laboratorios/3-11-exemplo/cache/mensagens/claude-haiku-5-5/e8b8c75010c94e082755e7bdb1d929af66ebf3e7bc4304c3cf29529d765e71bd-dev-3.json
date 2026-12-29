@@ -1,0 +1,64 @@
+{
+ "quando": "2026-12-28T04:17:02Z",
+ "segundos": 1.92,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTUfThBnHxLVqGnRVwpY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS+AYKEAgkGAI4AUIIdGhpbmtpbmcSDL7WhMEfIs+yzL96aRoMiVu+Vw+aa5Fh9AOOIjAuZIMOBbqbb1lkzH7MFHvrZtJ2V3Yy6XG5cT0M60dFTEij+h+yImp1oKvogbS9U/UqlQboYlDu1Udvp7j8ROVGc1D2FVKpy3TyR1DJn6pGZ8TzLAK7lEReni+kUyyunZlQ/c1xfQYX9+ncdE09IQKHgGA1L7mGfAnLi8od8jsg5PCEx7mRPkoGaC1ukjmBTkaq3SEiHj7OwGzGEP5MhkxVswA+hxMdWIem3oFKqElFMON+xm6NIQ4LuozMvb24J5kGy5khMnAcgYwFjTojIuKwg1ARs6tcyljNy0HQJCsGOficpKOXCRjJ7qz8glsirGr6IPF63CcvsgsKSmPpS6ZujuHnkTJooOYsQsn/hqJMOPgoCWp8/kTE6YQa8s0ZvDhLNP/xQzTFb8V22gz8x4rHwTeaYHEvosnDgJqQSI6lqZ1CjriqhewZ7kWr5mHA96XsVo4SFE/euxZJzWST9D8LIUcM9GZfREeUyPeBjNicejGapFsgjEg3zLwGodh3IB8iFeURwARP+d/FnKE+hoXG8dHm33g1IHtCTwspN36+0PpVQSY0q+aZqPTiENnYeoEyouoQcKJMhj6peVIOk+t3Abkywiqu14DvscTRf/QqRMvB3BuGHpD5s147XqcsA4N/X0upBBGTzl5XtYzDQ/Ff5B+NtpIEtZogFgSBkZ0HidzS/5OKMsciEH4ES4T0SkAcxWI3AgnTD/Y7YLQJRNCEjxyrqm0/t3zB6P+g6glEbDlMARQTKfwRR2MdfLU58AVSd3NSe2d3Rx4jE+1R7+ZWw4PvZCJ2/qRwKu4wdr3C9DqnyjfpuEaKCJysfKv6poa2JR8XOEhM4WowPmYzYhqj2MrB2qfl66XFYQbdlqT2C22j0Wz1M4mFnwadwS6KEW5t7/MJnhyudSLifB4R74bxJ8jIQXoIhDfq+jdiQnbzFGzDm3GqmDyuPyftkxdQKODe+QJdPJ5AziLOe0fnpyBuMk9Z6PB14b0P6RkTnUu4zo8fh/QVKH1Al49K6YxVl/QGINV3FkjimIJWzwTYntP+YUzPsUH210cLNL/dWx4H0OH8zPc3ZjIcpXFFCV1AeyZT6LvHPNBXFRWrTLX4UKrdzCV2GcNI3MYYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0193bf2V5kDsphRo2BTbkHbg",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "vício do produto não sanado no prazo de 30 dias substituição do produto por outro da mesma espécie restituição da quantia paga abatimento do preço",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01ALGYPwtu6SniaV4S3R37hp",
+    "name": "buscar_trechos",
+    "input": {
+     "consulta": "substituição por produto da mesma espécie em perfeitas condições quando o bem não puder ser substituído por outro de mesmo modelo",
+     "k": 5
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2395,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 325,
+   "output_tokens_details": {
+    "thinking_tokens": 85
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

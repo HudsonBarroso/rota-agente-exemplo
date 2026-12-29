@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:37:16Z",
+ "segundos": 7.157,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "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",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "O cliente pode pedir acesso às informações que o cadastro mantém sobre ele e às fontes dessas informações [cdc-art-043-p01]. Se encontrar inexatidão, pode exigir a correção imediata, e o responsável deve comunicar a alteração aos destinatários das informações incorretas em cinco dias úteis [cdc-art-043-p01]. Os cadastros devem ser verdadeiros e não podem conter informações negativas referentes a período superior a cinco anos [cdc-art-043-p01]. Para verificar se o registro passou desse limite, é preciso a data da informação negativa, que não foi informada; sem a data de hoje também não é possível contar o prazo, então esse ponto fica em aberto. Se a prescrição da cobrança já tiver se consumado, o sistema não pode fornecer informações que dificultem novo acesso ao crédito [cdc-art-043-p01]. Deixar de corrigir imediatamente informação inexata que se sabe ou deveria saber ser inexata é crime, com pena de detenção de um a seis meses ou multa [cdc-art-073-p01].",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWCYNTVnhwjH6HRpzyC",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 4895
+     },
+     "cache_creation_input_tokens": 4895,
+     "cache_read_input_tokens": 2368,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 1432,
+     "output_tokens_details": {
+      "thinking_tokens": 1050
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf0-2254-769e-ab8a-8e33e8847220-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 7265,
+    "output_tokens": 1432,
+    "total_tokens": 8697,
+    "input_token_details": {
+     "cache_read": 2368,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 4895,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 1050
+    }
+   }
+  }
+ }
+}

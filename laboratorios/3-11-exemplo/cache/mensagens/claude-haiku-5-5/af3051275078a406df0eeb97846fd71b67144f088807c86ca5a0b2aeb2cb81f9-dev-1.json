@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-28T03:45:32Z",
+ "segundos": 2.885,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTSG59Vrd4bqj23e7HsE",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSigkKEAgkGAI4AUIIdGhpbmtpbmcSDGV6Vspm7MBtnYHbTBoMQLYX7+3PdCbpaPl2IjClfcWpVdWlSBYS0X/5Z5nrLgrJZzf2p88wsC0X57lM1q/Iz/thgC1SHxM6kH+xWUMqpwjtTaJz0ErcWsGo4sQRdakYh9yKi81IfXwGcL4f81r4S4ZJ58ilD/Hpvx9ToGOnFLymnD8x+gdL66FF8HECrMIiWbQGpxvvSqu6WwQmwxLPhaNmKkXWyrQqZPXL3CCxu4/bwH1iEgvbZYkrhfLix1Tjd7N657iLd3TpCCmrS4bmEW36TZGW1rZWP8BCpyqQ0uVI4DZiu878RXP4R8ubB4yK1B7NXQ44wOnTEcv2wEm7H8M4tAwpkOCyS+Dayb+YjW2VGO/ff9cQBtU2/tgZ75+HSxzKvPZzPhkRtzvZJZ3o4zRZIUR4/QYeV8cb40wXFm5E46ctrNUr3xa8YhKki6r1oXM4ZR4dGAuIVN+mpu3G+nSIJAXIqVH3ZOhWYDCRWsF7EgWpgf3Tgo08+mppYp9jlYAXryAloc78iRiMFLn0GmIjPT1hPklB3y1DizNiQNrpWtydIvyoo/DHc8DlObDocc4mN9GdJ2sULCilkAmc7wc5guC+Y1r5AQqqgsoHQ23wBdKlem3aZFMPlI/6HHYlIOxVCJWCQT5dva44lOC+PQTcYxadJurR7EPGuqwQTzppfENon6goxagY1I/JaulEP4Y/gmLxd+HZ0qX2X2mSMCQj+A0DjrXlhATPxg9QGx3r1U/e1fYi+u+SKn0AuUXiIq/fNPWdu8RaU2vYZa3KXYlzGXQ6pw5wPsvDgAKePAs8Hxe95/vAjfFFGBlMDM5GFByM/ZG3oH8QgDibMwoshKPBRKTRZlzgqUlXfxrKbhQVSKFrGa0z5Wpvho6UMqVgCzYcLzC+mY65az/QoTFzW4QbwNz25cCdoaZ9nD8Jjs6wLMEmetqLGVAs3r7ZZoTYFFWNGi5HFE9CihIeCxKd32GmeC00W9JzjfT5VE/0j/M1oAT/P9Uqyqk8VKe9+wrttJ6WmW6BvPAnnOM4iMzTBrFCSguhKeelIXa3WfGaJJgb2IhsP7kpZEHNSglubQCVTjtfaQ6w9WkaVodW+8wBNIOekZm0uYX8S3/JTcYtGLClZD7pBkXZgeR1MGsvN943knv79zSXjoUOl8O60W6D1GsZGYDpCdFKZVfJxOWWU0kcaIPbVhB7nG+VjYMRevkDMKyvxnOtKFwMaNgtwGGFz1X1b1VcptQmU9JyV8mzhu+jeBu6ccIPdhW13PwHIjt+74V/OwejBQ6KVvVtcD8S+CvI2937+xnUZU+z4vdupdQ+t+vLJ4wNsffm9VAps2gIuwhdJIt7lzJPw2WTaLzHmvZG6+J5N+mImpIpJ7TpJ44PU/irZLu/MIEndqR0+6EzdWeRqrjxYeJbBSudNp3P6CMvaUcZOMw1AjRo626TDMK0XsGS5G8tdCQWMZTVaAUNRCPGSFeP1tu6UbrhN6yAm1aZtRMTjng2rHNRV6TZ+Yolefg0I4DOGAE="
+   },
+   {
+    "type": "text",
+    "text": "Sim, o cliente ainda pode reclamar, porque o amassado é vício aparente e o prazo para isso está aberto. Como geladeira é produto durável (inferência minha, não consta expressamente no texto), o prazo é de noventa dias, contados da entrega efetiva [cdc-art-026-p01]. A contagem de noventa dias a partir de 2026-10-01 vai até 2026-12-30, então restam 18 dias a partir de hoje, 2026-12-12 [cdc-art-026-p01]. Para interromper a decadência, a reclamação deve ser formulada comprovadamente perante o fornecedor até a resposta negativa, que deve ser transmitida de forma inequívoca [cdc-art-026-p01]. Convém registrar essa reclamação por escrito já, dentro do prazo. Esta contagem é simplificada e não considera eventuais suspensões ou interrupções, por isso deve ser confirmada pelo jurídico antes de a resposta ser enviada ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2666,
+   "cache_read_input_tokens": 2385,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2666,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 491,
+   "output_tokens_details": {
+    "thinking_tokens": 145
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

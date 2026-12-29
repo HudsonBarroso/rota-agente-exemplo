@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:43:14Z",
+ "segundos": 1.462,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSkAcKEAgkGAI4AUIIdGhpbmtpbmcSDCoNBiH1yoTqXxz6ahoMhj2RNCydU8Tt/HClIjCiS/EmPobmHoMi8UmTZGk33dIhDpGAM0iIY4bziqzK/+nn8JyNcOFWBoKIOEvzAQoqrQYzK8ETNl3IPZeFWheJTeRXnCauQBtznfNyXV9PT4JOGNSLTUBlRaQAD/26gjmpJkcjsa56y68+kq5gzB7QV39bURext+gqdKRGb1HAThSmg6Xse3NJSDODGInuEniHcmn/4mWQpNb/atJ9pvwwdPmoUsqNQyLz3wsVPv8PxVfz/0mG+bedSqr0T0AF6wAhp/5OdYKNh7dc5FpVJQ+ppDLl0/EWE3APIBZi/bWjyPOyh6TSw69NAtNmZeWc5H8NxLogPU2P+1F7UZvqSJU08c5bpF5rAC5UpT2K/skzklZ1/qQMwUqHbXfkwq5q2A6Bq4P2OvV0Qehdu5hwBZ95OoJQZv9NcjHoD5Nms5QCID9bxGkjAi6a6fEGQqlXSXAmdZa5Kl6ST/1hew6XXDSjqDm7qM942xEkiTtXPo/e8PGC1sfEIB5/j5aQKUUvhqBnyriuhwrtGpJq/uYvmi6pQ3o7Yeh6m2wZfcBFyncZbmVGY91F/U6TG3f45d6Bj+h3yIpm4R3Nu4NkXnnvfocBpdHdc6GOPV+Zx07l0akMy8XMImHm+O/tbxEUsKiz8Wm2ffrcOKAWsmjcgnKFjzhagGgZ2SKQF0YgUAHj9QqUPqWVeW/HF3tpNm+GCbYx8kj8aPnJoplgylxzJmmU3GGag5LmaaicU68s8sHRBDQ3AqrR038NkEJaVjk9k6r/3pj2KjX0caRGvcGZnfKFjp/e7CddWvWRGrgNveUgMK6Y6y/wXR2ohg/s7YdV1jQj6GBcy9jEE+7wPTbOS/3x4st2mVTCiv7Jot3+kIF/sa3O/NY56oMwuDmuKrAg2m6svJ6Bk4e6OVuKpLVJ+wg076EGx7I2iPa1xgDXfNBROhf8H5NsJk/VarBQKzfvjwNKJvfStJoLMPc9GBjwt0oLAv093Sq81jY7H3Z8eV6oXYjunjrD/S8pV/xA6ptf5AKhuPftkZBJGE0NY9UaAuBwtfZ4eO1BSzgCdrLG4lM2O0RV9QY21q2HliyP+2QqF1TsybAMdfdFfPsZKfCUD2FCoiaytg25PQG6HNWhDA8MiIyZi8uTi+cibEcfIVchGXBz2EYYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01XRRqZzDQfSBffjhxdcrzzX",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "serviço sem solicitação prévia do consumidor cobrança proibida amostra grátis",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWfKof5KtfVierNK52R",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 124
+     },
+     "cache_creation_input_tokens": 124,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 194,
+     "output_tokens_details": {
+      "thinking_tokens": 90
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf5-adfb-7282-87c6-484ce4f60997-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "serviço sem solicitação prévia do consumidor cobrança proibida amostra grátis",
+      "k": 5
+     },
+     "id": "toolu_01XRRqZzDQfSBffjhxdcrzzX",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2349,
+    "output_tokens": 194,
+    "total_tokens": 2543,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 124,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 90
+    }
+   }
+  }
+ }
+}

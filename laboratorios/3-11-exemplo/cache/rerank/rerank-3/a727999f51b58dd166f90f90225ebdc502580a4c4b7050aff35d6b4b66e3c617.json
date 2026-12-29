@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "titular pede eliminação de dados pessoais tratados com consentimento; compartilhamento com outros agentes de tratamento",
+ "ids": [
+  "lgpd-art-018-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-005-p02",
+  "lgpd-art-018-p02",
+  "lgpd-art-009-p01",
+  "lgpd-art-008-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-007-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-006-p01",
+  "lgpd-art-047-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-043-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-050-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-036-p01",
+  "lgpd-art-019-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.8696396946907043,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7953029274940491,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.6525962352752686,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6305721998214722,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6143947243690491,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.6003044247627258,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.5774392485618591,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.571930468082428,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5617770552635193,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5586050748825073,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.5485808253288269,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5278717875480652,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.5231006145477295,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4991069436073303,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.44063350558280945,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.43340590596199036,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4064379632472992,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.40041691064834595,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.38087642192840576,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.34947872161865234,
+   "index": 18
+  }
+ ],
+ "tokens": 5917,
+ "segundos": 20.968,
+ "quando": "2026-12-28T04:33:39Z"
+}

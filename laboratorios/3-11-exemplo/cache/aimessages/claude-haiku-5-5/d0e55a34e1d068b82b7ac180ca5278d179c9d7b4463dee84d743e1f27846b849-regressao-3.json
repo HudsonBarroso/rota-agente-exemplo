@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:47:12Z",
+ "segundos": 2.626,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS3AYKEAgkGAI4AUIIdGhpbmtpbmcSDPj7vcS/DSFmiqVY2hoMtc2DP+mHLIK+mCVdIjDVapyFuDJnsqTKrnUt6wB9mdv0tibX+6ve4VN2COo7OlX6WLyzsBMZXEVBsw55Rf4q+QVLqvXQVR9SGuUEjwvoFwulV90+7ZoUBuKPBCeZtzEWr3lgjHAbf9p5LtS8ziABWDNhRtPQnAjVjPgEIJSAGZArGAGApcqRlxy+qnLG1gXeANlCkj1HPxmr2nva0EkvvtNsWlSCH/r0JBSLafMwlrkClOcsjwT12gIrOrJ1T0iFj0qMzH3GEh5KtLf8uruZaBNSu+wH5mQ9y9YxvqQx++kAcdgWa2S7RbEVvz29+y5zYMYiFOvLETJlDAvDe/SDYH2Am7dlPtKAmdJzEqA3NIRfCfDGKe7us9GxVjzVVJnEZ90+96xqhqD03HMV2Xz8o3IcVwLrKUQkFjDk+D1vUa4j2hZjWfu7464YSJEICaTW6QQbEWXOwhHiqU+UM3Ql7TZQoWndS48urrWMJSP36o6aOGBqxrGsr9QHvI6yTIFHgPXzj09oGV1wnCTZEtJ1Lr4QmeQHTI5rdFSihNIadHmdKc2uF66eFRC7NLcR9iI/yS4BRg1bYH7rCfQcxlU8KDN9gvp8V0AvRe1iIxVMVmBz9UpuxqMZaEhHR85abGTaLZuQcdfwimzLZh2RABZ8qQwbaaJgRkzecYleY+Y9aerU7gbUOFkPtUIs6fCCssHfZ093KYPGx6+t2/9As4gXvjxiY9zNIciWOYbxh2Yco8TXEjACmScmqNYDq2DwU++Ly8to+5NBJV8y34yNo3ZzGwdVaDH1FZBHwYLlYZiQG1cEM9yPSvRsYyNqnj4g1vEslaRYhf2z4tXkEBLwKs/3rOjRmgb2E4cO8DhHEUel3sk9wrkYwoa9G1x1CaiHvh9Bhmec0zm+0or39TKrwmxwKpSR2ohSgDBSEle0AHJ+a7BkqbiH7UucpU53uzslqzHRexxKsL/XjlC0UxA/6h8LjBCOqVZYXqFAfdO7wEo35aQUAP8qEg+aoCmjp7fT8PYVkmjb2SefdBcXluBddf65yXJzIWRT3m8/fb6RH2jpeIBWNW4LVjDfKkjcypsjcCH9FQ3CBd1fQxW4wRgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "O art. 6º do CDC lista os direitos básicos do consumidor, entre eles a proteção da vida, saúde e segurança contra riscos de produtos e serviços perigosos ou nocivos (inciso I) e a informação adequada e clara sobre produtos e serviços, incluindo preço e riscos (inciso III) [cdc-art-006-p01]. Também são direitos básicos a proteção contra publicidade enganosa e abusiva e contra cláusulas abusivas (inciso IV), a modificação ou revisão de cláusulas desproporcionais ou excessivamente onerosas (inciso V) e a efetiva prevenção e reparação de danos patrimoniais e morais (inciso VI) [cdc-art-006-p01]. O acesso aos órgãos judiciários e administrativos para prevenir ou reparar danos é garantido no inciso VII [cdc-art-006-p01]. A facilitação da defesa dos direitos, inclusive com a inversão do ônus da prova no processo civil, aparece no inciso VIII, e o inciso X trata da adequada prestação dos serviços públicos [cdc-art-006-p02]. A lista completa inclui ainda os incisos XI a XIII, sobre superendividamento, mínimo existencial e preço por unidade de medida [cdc-art-006-p02].",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWxnoM5eZ9yCHvY6vap",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 5316,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 524,
+     "output_tokens_details": {
+      "thinking_tokens": 70
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf9-4b83-73f4-b52d-b0f3bd50ba39-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 5318,
+    "output_tokens": 524,
+    "total_tokens": 5842,
+    "input_token_details": {
+     "cache_read": 5316,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 70
+    }
+   }
+  }
+ }
+}

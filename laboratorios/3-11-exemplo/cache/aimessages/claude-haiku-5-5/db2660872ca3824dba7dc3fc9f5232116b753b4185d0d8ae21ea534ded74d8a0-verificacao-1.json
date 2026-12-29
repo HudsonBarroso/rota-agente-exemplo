@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:26:47Z",
+ "segundos": 1.633,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSvgYKEAgkGAI4AUIIdGhpbmtpbmcSDAGdZBtn6DcFGY9xKRoM4es8jZZE8OXPk+wgIjBVEcUjgeUGisGrBhSEaAt88p6+3wjcD7h7emrTDxt2VmHpQXGa2P3jTWZJd6DWw1cq2wVbCJxkFefRHis7sp97OafWODjGuAovmYS+y2eHKvjAeItV6o5nVJ++kN8ZObafQy5kSg799TIHzoHB+/uBGLFluSiI1e+SLHxVqQFMlcd2oxtuslsGchVVTBfy9cX/86Mclipw6wqGylrkL9ewa8hdax4WzgWivSDm7rYhxEIWVJUHjXAok0lZgY//gxqqIVcqYi/Gho1cNsq4Sqk/tnzy0QjqvGmyuBJsYvf18OYcMMxbrbn6ky0uSuKR0WTiUBd8573Lw3eC8FGp9ja62eP3fsm2ttBU/2onIxOWOlJ/4t4NU8QnJhEaMRqgY7sBC3PR6mcckieW0D/jMYtYDaCt842PeksPrZsySLSDIO/JD+dLIuaof4BnCqrn+3JItUz7J6HkaitgF8E4IPwc/JKbMFbFfeAz8ryNk7n1zEwu58U8QZCv1Z03kjBCIZwMMoHzx9PwbdTnNfyN8YRrVUeMCujdrzYUkTW+YhLUhysrH4CUu2AHchjgsVtEQaX8oiI/fWGwlC/hDF51s/E6GZCksRuc6vzBQRbWXuw1GKTda39N8AehghRimlczPTd0iP/Psxh8eBycJzw/9l+eTbzU4kJPKrH66q/ZW0BhcqWD9JZSW1R3kmT+rmbcg7l7KxV4hTAK1fXaNGgB/p1DRpEDMEa21cQmdIkiQDmrh8iNpMaSmcCAsm/7DRWrVEmInwYdMG07iaGPtOHsmqXN1z4EYETt/thqpZaesUuJHJEONO+RxxaiAT1G8zyRsUxLut9SeYKlBJEfNt+38Xgco3TwqHiuJ7uGOv+kFx4Wfu0szO6Xt1j9sEh0P5D4nLRVinP0EKfup+sJoQ3vunsqozo2RP/51Ua5R8Pk34W19GpbCgE58KydATvYV+5lzX/0uoooEh5cvd5C4s0i4KLKY2ogtAMY1ijjWZ5vRdcYNup1Rn6Lyk6mxvBcZ9PEwAZUmF57HEifYo4D0JiI8RgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01FXqrBqoLT24cnLJydfAkpd",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "eliminação de dados pessoais a pedido do titular, compartilhamento com outros controladores",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_018R6LXFJpbHXm5Cfr4ue5Ym",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "titular pode exigir eliminação; gratuidade do acesso e da confirmação de tratamento",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVQacrb7jR6EjkBneJf",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 167
+     },
+     "cache_creation_input_tokens": 167,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 270,
+     "output_tokens_details": {
+      "thinking_tokens": 63
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae6-9f1d-7537-898a-b5d181abcedd-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "eliminação de dados pessoais a pedido do titular, compartilhamento com outros controladores",
+      "k": 5
+     },
+     "id": "toolu_01FXqrBqoLT24cnLJydfAkpd",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "titular pode exigir eliminação; gratuidade do acesso e da confirmação de tratamento",
+      "k": 5
+     },
+     "id": "toolu_018R6LXFJpbHXm5Cfr4ue5Ym",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2392,
+    "output_tokens": 270,
+    "total_tokens": 2662,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 167,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 63
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-28T03:48:15Z",
+ "segundos": 3.767,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTSU2AFCgP2sSNvbhhL9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQShAoKEAgkGAI4AUIIdGhpbmtpbmcSDCjLDfnWL3YfwjbL5hoMn50+cHfe0nXiI3pGIjAzSBVdigEVym3LQZNedanjjUKOFoZmdSRTDEVLwgunsLiTnocpXdePX6egCVbcwZUqoQkaFgTL8DJu4+TgXOejSE8/RS7PGbifGpuct5SLcCWVd0EUS/vI7H5ouJuovWSTMUMFgqlN9BtYu1BBSCcTGCcBkkC9umkiKRTkbBlHnrq0WwDfUjaQWqMAhYbzGyTetQYBzsjksVOGGcBQ8DqVvSfUjUft04clqRxExl5SkFw//NHLYBkTYRYgwiLdhUTYGm7sUAiIqbnze78OpbhSBXq+c5qXDX8ArhzYfqqXsQTriNrEMuFi0syzoEEC8kXlydebiFC1u2jxC2ws+0HUgPhIAgQchewjGk9p85fD/yhnmAiv/SMfXJ143wEX930OF8VBwavcW+7aYmNTitcSUM8FK2lNfyfcuwaZEUVumhfY5J3ZlUt9WOV0btBERYMv54ik4INk+al7i/xrVzCDoMljVBlZbt6YcxSXjZOffSJI0JWLIn62dXkWYhpPMIBXNf96hbR5YG/wEXm47uOrTX8Wl74vH6j7Wfp5zFxfjpDQph+TzqPPq4R/xq+foGOX/joBkQ4M1QZBUs+/7gLLhwMjAg9eKsBL2a20Ren2OAG4bmr6ticOKn1IO8DVs4zSF0MYSDbA/MjCgzUXrDkL+T9XhFWzttJ5GjJKK8FGxMf5Rxn03CtNMxyAIIQ4j7mxd3hDlHP4FYKlotZeY6tQcs0lS0ZQ3Dw514FcDryLWzRTxhA3gSdS6wq4J0uclEMOymLXZLJHq6aLov455FK1EGcY3zGCMEtJ9YqB43/5+fn8DlRYh+sEGVr/ia1QJXlivQ5QNUcp0g3yVCSbANiRzKEScumemnISK7ekQlGhej/4kITsHdeG9sTvf51IbRCzulsx3KG5Gk55jdJb1ssOEcKog85F7ty9dr/Sva2EwhDgo2wVz6Q7fcudwIXalbph5MfPnFgDBR5KoRs6OfA3p2ru74FA8l27wISREfMwGu4oi8fwGLnbtoJD0CYafEKBAruQTUFz88bvyYBVqllynL0uCS0fx5Qzdr7d7Tb59/iwqTPIOLKYqsuFWdrnz/wv/oO/IPWkwkCW6hFW3guzPYeIQM49qTBlmIv+3IcXefx01RaKikCdMhX++ifi/JUHtkYjWi/f7GRRGXjzthn2sa3n5ztM0m24ZZv5WX76Ts+mwV7munQMPo2hDALjNg4f/GIRwMNLmQQ5hCgSJXEbTuZlNiIAEXaYsS9+ftxHEAEBnBRWN+4kDCXg18OPOCviVnScBylhgxMoqYjOFTm0BM7P8YueehBkpdFlyzivODMQyNHyjH8jza05VK8e4hKrgCXU7219MqJszfuDh7HUQuoC6mtq2w8oOhXzJ4KsYysOZINhKkUNvDH1IkJcRd/jJLyjHCd8zZg+Iu6AlTSH/XZrhGWqWJWRCwuNcnxjtWAT67zWwJuqtKM+mGdur/n/4+OGMUwPuGPFtSEPSvx1GGk3RLstYs55wkbv07MmhexkhsQCuEKlTqxmMIO7pf3rrj6CqyshiwCAl5EFIpNs60Gb7hUdQscNR40Ug4LC77XJfU4eB44ei82AvhtUTzSbYdkBtxxo9WNLNo4ErQVedJX+UfhDNRzI1Sz/AxIw7fPs5SIYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Se o defeito não foi sanado no prazo de até trinta dias, o cliente pode escolher entre substituir o produto por outro da mesma espécie, receber de volta a quantia paga, monetariamente atualizada, ou pedir abatimento proporcional do preço [cdc-art-018-p01]. Quando a substituição por outro igual não for possível, a lei admite trocar por produto de espécie, marca ou modelo diferente, com complementação ou restituição da diferença de preço [cdc-art-018-p02]. A restituição não exclui perdas e danos, se houver [cdc-art-018-p01]. O cliente também pode usar essas alternativas de imediato, sem esperar o prazo, se a extensão do vício comprometer a qualidade do produto, diminuir seu valor ou se ele for essencial [cdc-art-018-p01]. Como a data em que o conserto começou não foi informada, não foi possível verificar se o prazo de trinta dias já se esgotou. Essa informação deve ser confirmada antes de responder ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2523,
+   "cache_read_input_tokens": 2395,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2523,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 545,
+   "output_tokens_details": {
+    "thinking_tokens": 187
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

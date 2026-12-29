@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-28T04:06:51Z",
+ "segundos": 3.249,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTTtGi98BFxVrRx4rbGH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjgkKEAgkGAI4AUIIdGhpbmtpbmcSDLLbHITP5q1PLltWFBoMot7Ha3Lxb84ERnGAIjBjjMsx6cpO9kbCfhhi3VUw2AEzHkwmT4sqbaCfDvBkL00/vGG+ABNK01BNrT3XjFYqqwhNV5eFhh5d4mxKtjEn9GrAEq/ExE+OTfw7jF61oqBwQxmiySyoSSz8DPRqEXAvc8gGPTaGA0rVsYBgWnVxhTFuy3Zs9cQejquTE5PulB6QGAutsuHn+lXHyKP2uEu0cWaocZUFWSuI4RHS/2q1afKt7Ro6E3LT4cK/NaLgQPwjLlaHbT3w3SHxN8F0VuZixU4qMWDNN1rssrK8SsWwsuz3abhWsPZyVuIHFsnjvBOYtjBBcuXSEREuxhA8/j0s9pJsXpjTcjMq7dhJeDvq+SUPrKrMfPgNUGS9vTjnZpguVaxkNlF+kxo9y2BX9rZPpgjc+C5DjW9IosVyPq0l/MUW3yewPdGCz6N0ACCoDrIR0p5Pho2YBR7s25fVaVALsivAkyy1poc682ZGp56B/Ai7UHlrCdZ3ui7q88JKwFbxiMVR7hNf9K3feuwzl56kiUEWqCSv8ojMLFHSGtBE6EJw6hf3Zsn0/U7++C95a68+GLqlfI0IHTs7X6rSajM9Idq65oJCmDTY72AXg8lte1TGep1dSOjbA3LKjvdygwJ6YOaMLGbgaqO2mjdYTGCAotHTA9Uf6Gia0KL59zDIRLJlzqzyQS3015JIl3i8MDwhIwMnhbAo77+lNewg2akpSEV1iwlWv7TyaiqNF6JYhztpbhN1IH1gBJjyAF9PC4UVJyQ0LIEEHsPfg5swrIFZVvWEVgFzXUzajfPkYEVkLyy7FwCa7stDBkk2LtNh2Fp3VnSurGxUOSWkPH80+NN5ThvpKRubw5b0a2gjIPS2XkU89lY2+WWNnRNMUV/0cpVlEYHwcYmnzUrGMLCIXtmdI3VgaIzHtiLRzINQ9cbngJUEInR9GsQCSXzFMhmN9Uwc9chyYA8uVJULtSbiWsCxvo9pEBsb43CbHnGjfjVKWk2ROavQORoWEP7L1zeCc/MNQwlV/4UFcN0guy4jQ1VKQMagsnx/uMpJccFmpLscavl1O76rKkxh863EzHBkbvRYY+fp24ccalslsQWssnHBKExeK3bvhmxmzpJ69IrK3SIBq69qcdTCiz0sIbVLnuqjfP6WcqjoYquzGgU+rS80kdl067DixjRELBNevVm1KGqJXYYL0eu5XHaSk2kcE2KwgAWRxs3uQ7F5xsFcMeIuKxFzGKE+oNxpGf0JYtdGMRqlYYPx2edJvryafEh+GPug99U8TyQhD7y64cPighUaXW2IX/e3IMaYHwID2Z/X/Uo5p6YyYyI7WG293NNyBgxj6ETAdrvbJmBG8F/caQaXpU60kF5eCBOrHIx2ANe0nxQFOeqpcX93K7ZU7sVUnAktz+R7KKm/jFprlcdSTc5C5OokgLu6Dxz1bE/qajWqMymjHQ825GuoB39iOJwiO7FLmf3kvAcJgQfVPzAnUrj3wCN4cDoPoyI0oPhNLBgB"
+   },
+   {
+    "type": "text",
+    "text": "Não encontrei nos textos consultados (CDC e LGPD) nenhum percentual máximo para taxa de conveniência, então não é possível informar um valor-limite com base na lei. O CDC proíbe fornecer serviço sem solicitação prévia (art. 39, III) e exigir vantagem manifestamente excessiva (art. 39, V) [cdc-art-039-p01]. Também são nulas as cláusulas que estabeleçam obrigações iníquas ou que coloquem o consumidor em desvantagem exagerada (art. 51, IV) [cdc-art-051-p01]. Para avaliar a cobrança, convém verificar se a taxa estava informada antes da compra e se houve algum serviço efetivamente prestado. Se houver dúvida sobre um limite específico, ele precisa ser verificado em outra fonte, pois não está nas leis consultadas."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4589,
+   "cache_read_input_tokens": 2371,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4589,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 457,
+   "output_tokens_details": {
+    "thinking_tokens": 156
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

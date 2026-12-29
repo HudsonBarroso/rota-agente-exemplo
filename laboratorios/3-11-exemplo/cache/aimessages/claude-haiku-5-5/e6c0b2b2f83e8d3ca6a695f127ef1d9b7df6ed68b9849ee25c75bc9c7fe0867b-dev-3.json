@@ -1,0 +1,115 @@
+{
+ "quando": "2026-12-28T04:23:11Z",
+ "segundos": 2.111,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS9gcKEAgkGAI4AUIIdGhpbmtpbmcSDFiMsi095KWbu+JMPBoMPVMLoe7dnwEe0oGZIjAPDzGmBeP+7PEKnEdnCE55pvSmC3eqJrKEMonZbX/fsNvnwGJiSQbst9woY4Os45cqkwcYbXylYSDtV2JoyTpVHwhGwu1MiqfRWWCSDazVlG9tO9Aeyf9L3k43jHis+yjBa2/2KGI/5Xh4f6muCO8fO+XRSxRAlkeMgsD0Qxn48rwDrfPAyHxTvfOCIF+0DGchF3xpnlSYXT7CS4ebiJSbzdWnyB3H3mWZZogB2RFV63tP978vyFKPfYvW/WYH5HROA/cMDIZOSonfhYL532ie6u5PZAbnTrsROM0c8e2CjN3Yco5UKI1Z3oIDYDLWxQd/XkSZNWqoLrCNV9AGA3R0F3k29yfvkkPSeKu3L53oddzFqYHZOT1bVU5BJO86SbsUO0TJbDBxBGknmbQLF8PtP3zUgAuPD9yLbbnh37Ya9gScpqOqjqO5tWziX9Mee+fb02XnfXynYkL9p2S+Jb8Im4swqFSTBYkHpLaTZLWCqYMm4Tysw6SAMs1zCkF6IuwnMEQCFzn3U37nJutCcuOWREvfIjb/lv/WJHI1mpxdfIQUQt1xjXozTu3Q2PYVSylP+Sui3dCCir+ArvR3LCaq9YaTlduubHYQSDD7rjRcAanZQa+q3gsDDNuNwMgkbe9fxNDQSpgK+DlQrB+2zSk/lb0prcHaVcSFkSKCQJBL9VI0dtzE9eIA8bcnFQaCF0tPX6nJmoTgO4uBbTz0wsYuo/qX3bUnF9PTc7SIDNqaEZVwd7Ua9bj/Q9IqWJkAFa7y3yyVAK1iQc9E1fPfMS+bg8BQNfm8WOkDkV2FCNcmH53bRdqeaTL7I3OeZ56z6G++9xdWvY1QQc2viAcZx/J/YEiqV6rAS63lKwSxS7Xpqqa9xa0keEx6WHC4FA6XoXnvP6S7sV1TrwNv9L+T9L0k0vfSxoJzW/TshLO6MRfCg1s5P4qO5oMUeHm4o6DiGFCi/34rTel3zUWbC79dFqA4CaL3oXu0uiWfk55hnKiNxIR67eeo71kOf6b7ujJ/IuD5SpSdm7biqcm+Mm2+BVBX9ob0aNT9ygq56FxVusRQMdEO6vPHdqZmhuRapeBuuEqEc/0yLjBqq2mUKqEugfpT6wst2XUAN+HLwKRo5u1dLNQG6PsOE30cCDAGjrl3cG/qftG+vv2cMLUeLwbJF+bWDAnkryqJSAJ7ZMUMWKtfInRj1pgyUTR6xBYdupJ/+tvBMgE1PeSwvrSX9+BDjX+J3/VRCnkvb01a4BhloqTvJS4LTtmgWd9++heqC0f8eD41f1eqCIcYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01GVazqf9QX7YTF9LhdkzHmz",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "vício do produto prazo de trinta dias para sanar o vício, substituição, restituição da quantia paga",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_015Ho2Xk1j458poaW3gsMoJs",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-11-05",
+      "dias": 30,
+      "tipo": "sanar_vicio"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTV8cifixZ82aLHAFS7H",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 151
+     },
+     "cache_creation_input_tokens": 151,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 362,
+     "output_tokens_details": {
+      "thinking_tokens": 146
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae3-512f-75cc-a63f-55a00d42969d-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "vício do produto prazo de trinta dias para sanar o vício, substituição, restituição da quantia paga",
+      "k": 5
+     },
+     "id": "toolu_01GVazqf9QX7YTF9LhdkzHmz",
+     "type": "tool_call"
+    },
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-11-05",
+      "dias": 30,
+      "tipo": "sanar_vicio"
+     },
+     "id": "toolu_015Ho2Xk1j458poaW3gsMoJs",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2376,
+    "output_tokens": 362,
+    "total_tokens": 2738,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 151,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 146
+    }
+   }
+  }
+ }
+}

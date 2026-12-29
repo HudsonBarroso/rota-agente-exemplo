@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo de devolução de depósito ou caução em locação",
+ "ids": [
+  "cdc-art-026-p01",
+  "cdc-art-049-p01",
+  "cdc-art-027-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054f-p02",
+  "cdc-art-054b-p02",
+  "cdc-art-050-p01",
+  "cdc-art-040-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-100-p01",
+  "cdc-art-075-p01",
+  "cdc-art-074-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-053-p01",
+  "cdc-art-080-p01",
+  "cdc-art-118-p01",
+  "cdc-art-035-p01",
+  "cdc-art-104-p01",
+  "lgpd-art-065-p01",
+  "cdc-art-054b-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.39548978209495544,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3570941686630249,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3553512692451477,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.35104110836982727,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.34110161662101746,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3348986506462097,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.32932788133621216,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3200250267982483,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.31849154829978943,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.31837543845176697,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.31766146421432495,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.31753653287887573,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.31296631693840027,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.30289509892463684,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3028348684310913,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.29865095019340515,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.27944931387901306,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.2709183096885681,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.2540128529071808,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.2529791295528412,
+   "index": 10
+  }
+ ],
+ "tokens": 3770,
+ "segundos": 20.466,
+ "quando": "2026-12-28T04:11:41Z"
+}

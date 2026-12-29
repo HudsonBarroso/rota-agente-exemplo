@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "desistência contrato fora do estabelecimento comercial prazo de sete dias reflexão",
+ "ids": [
+  "cdc-art-049-p01",
+  "cdc-art-054f-p01",
+  "cdc-art-018-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-026-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-035-p01",
+  "lgpd-art-019-p01",
+  "cdc-art-054-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-051-p01",
+  "cdc-art-107-p01",
+  "cdc-art-112-p01",
+  "lgpd-art-060-p01",
+  "cdc-art-054b-p01",
+  "lgpd-art-008-p01",
+  "cdc-art-046-p01",
+  "cdc-art-104-p01",
+  "cdc-art-039-p02",
+  "lgpd-art-061-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9349393844604492,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.3885883092880249,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.3625348210334778,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.36139535903930664,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.3330393135547638,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.31411004066467285,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3094974160194397,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.29917439818382263,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.2976510524749756,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.2936135232448578,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.2934413254261017,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.2920083999633789,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.2895726263523102,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.28381842374801636,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.2680443227291107,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.2670689523220062,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.26516222953796387,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.2630188763141632,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.2484874427318573,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.24522098898887634,
+   "index": 17
+  }
+ ],
+ "tokens": 5267,
+ "segundos": 20.801,
+ "quando": "2026-12-28T04:44:18Z"
+}

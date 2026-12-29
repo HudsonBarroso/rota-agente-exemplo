@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T03:34:42Z",
+ "segundos": 5.002,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSwQkKEAgkGAI4AUIIdGhpbmtpbmcSDJnF+md2i60gP1wZyRoMOFqfZdq1PQqzQEDmIjAswzDnyVMAmMR4qy7bJmPekQetmSQ0WJ5Y08XTOLVgTixh6b4eDkM7LidDV4lTpwAq3gh2X7K87oUoGacdwWGlI9UleH0cJfOO5Xktm3wo6JIpeTBBuPYT2VhYHt8xcN5B/Dl1fRX6Rs2C89y84zXvANS9PvcpFIq8/KxWe4wg3O2wTmvbSBj0sP732BXyP9KRY9eI6s8xQLr3ijxiBIXia/w/hPkORdmws6vLEQNgQHleD2wci019KfkxUGJplbuQ16XVRlaaGVrOwz6zMcsrlfsjPQs3D27XCqEdNLGSMnzHirnN92S6SQduL50gFPYxNEMvlomh3mdj9Hhjr8v7mY7u2a0HQB4tw3y1GXH6xB0ZMlDcqkgEGVKmMqjvVGpFnpY1+4vgGFNvWjx2B6DBIR44bKGf2yxlUPkjJW/TpFNrPxOB7+o3fkdoERi8L+6ZJzNil+bOdK5m76kCKRbNWNLpiXijeWOQBFDl+zthqS45hbFq5PzNp63FW9ZIlu//9/2eYRD1AL2GMbxRLFefNdmKOwTNrZBRcm68LIXZygf5A02wFpodTSEjPXhRFETr1Y+WJuXND97zN9YwhBdTo+BekmnxViDGL03bL4xrhoU6kDwMyftDyjLNoYhwKdgN9Z0MeCqxqQlEd/XdD3LI4mic9NGRnpmqv8blZX/feh45HErA0pae0NDWoNPdyuZFAW4pEgnNz+feYCR3koyfNZN1YTLm3tCJyDm1vNx6FWEQDL4TjSzjrMf7NAhFwXmUhagkISfmo1jXTwSCMxjjPibHjZOkxe/VSGxN5YIiqiD8HspQaGsH/6Doa2Esr4zz0WB5JVqrhsDW2cxK7nSPKmUgFR3aCNi/BLCzc1PX8rPr0Eop9N3t3jl+r2maIYfAxHLkoRbIqBbcdbnWOFnua/BTXWQdhb8OLB4esBYZ6KiaNcCXWcLWnB7QVXKcBvJXDErTo+ZVUVkbza2oCEMMEkYKBdKRAA5nQOhvk8e9y+navlg5kfO+9H4atLxjh8rKkLp8UdFSTW+bVoehLy+HiFZ9lVR70fpb4Dd2AlBtHUjH7BR/9q385B2SqulrhMmgCrsG4InPqwp10Qj8hFOtZWPo7jKpe6TOr9CqSs5aYeNVkBzOVfDF/Qjd/TJt8AgdGPcxoGtqEAOaSaNjLenLSAbzULlKUfo+3/v7j+sbx5DiMvXEA+pmDibCp3UJsdD1QmmZVh4oS6MsQdaDawjBaXwX6veTdVO0e9eYaq3jcZHL7JyA5+49GGHi4WpeezI3p2Ify3U6isYtgKdQX+mfIMDp73pZM0CFaRjSzDoIOTFnd8u9Zmgxkcci+47kv1b9cXisZ4v+tcGJZzvmwfjaJh7dViFjHqfspb+92r/IhGlt059fojPEubjmgATEfzkNdeBRgvCnt5tXzJepoxNsv1ChZhs6BsD36baCpuMrvkPZswYzKVQ2PUWJupZz/KJdYv3JctcMCHFEEOJARlstp7Rd69oGgxR8CvEYe8+zsQIuja3fsd8W3SbfRA3NDleNVoJ1oNWMkaP4Mze5zKJmzhgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_016BQFK56fehmqfAdWQPevcq",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento prazo de sete dias",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_014rsbzyM1bfi9nAx4efhS9R",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "comunicação à autoridade nacional e ao titular incidente de segurança dados pessoais",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTRS8r9vQMnkMdvUZLoC",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2386,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 406,
+     "output_tokens_details": {
+      "thinking_tokens": 205
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bab6-e34e-76a6-8276-422edf670dea-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento prazo de sete dias",
+      "k": 5
+     },
+     "id": "toolu_016BQFK56fehmqfAdWQPevcq",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "comunicação à autoridade nacional e ao titular incidente de segurança dados pessoais",
+      "k": 5
+     },
+     "id": "toolu_014rsbzyM1bfi9nAx4efhS9R",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2390,
+    "output_tokens": 406,
+    "total_tokens": 2796,
+    "input_token_details": {
+     "cache_read": 2386,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 205
+    }
+   }
+  }
+ }
+}

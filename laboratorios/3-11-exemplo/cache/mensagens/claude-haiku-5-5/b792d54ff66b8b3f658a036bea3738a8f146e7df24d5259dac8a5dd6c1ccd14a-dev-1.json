@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-28T03:44:53Z",
+ "segundos": 2.955,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTSDA9Hsqfx9L6aWUaM9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS2ggKEAgkGAI4AUIIdGhpbmtpbmcSDOD5679Bc/xlcmZEQhoMfeFjg5GfKkEPsx/eIjDrhdOcUbdide7z0CxHjTm8XA/GC+Uuw85QbkJF/6Wjg9hS4cXykB7qMEKG9yC3tvoq9wezwQ8gFt64W6YNapZ+tYa/lE4f7qpihpudZGZAQ9t22Qtr8+vSXTN4zQOssvfYYUWrgZ0Cjgt2vEs2AA5eddygGZeEg8jWvvaUR5fjVTyKJcNLWQGeB8/Ii1jx7lT2OKn+A34EpeuAFqBAyw2YcKOkcBigdS/POn2IX4cp0aZ0pH7/TuIZsDLwau7/0nXsCtHyQWO/gR6byxlspGOof7ccbIhCmaRU63+PLG9HUDN5u/ktWQxzEvPT7c0w9QECSD4wV5153Eoul+uT6h/eCfbbvlaBpOCiQqx3HUJCMsUkelbahclrollCV8ZDkHQ/9yNliar6yj/tjgBJMndL93uP8ZF5x0vt0owVJK6VXsrsz15bLXB9rwh7AtesL/HgIwt76N8FEcz+fJK5lzLKKaH71e6OdNQZHHG0vbbpfBxEfEt5mXBAzUnabKQIsOqlPwFEtmGz3fAdiKHToewUbDUeMjDMex4BYRvYBoHM9hzAnBTxNUqJL2/ZUKAj2yvWrWepnqdjnot1xq/Rkxkj704VUUcrLlZAhlkfO5U3oo98chFiVvzUEY8EKAjM44bFzNVSi9wtyG9oE4ZjEyvDnplY8/AIDgDE/hZxQ7cTP7yD72fQ/b8P7S1LQwbsVKjnQxMJa9igB8arAR5pux44Q0bVJdAYindpUye1jJdAc+Nc/1ZjDgBy6Bzh5vtG+mRn1/hRoug6fCa21tMG5fcEvI0t6/TCs1A2MBYczSbG8NfeBguctHI4xX03uBnZDZqWaS5rDixVyRH3JgQeLowtJYjfLCHGrhaGhXlTvxe8u1SkZcLSU31Xy50rE3UOH9drC+SQc9wbqNq9C82m8iLbKSSxgO7NFCjbnYR0YeHRNMuZRkGiZa1nhF1xJeXy1dNhroaEj7JXwT3kOJUgqBFTBVRrK+Fta0hTjngkRqg6gLqcOAgr+luLLytRmqCAnh0aoZHbtNyyB5mBjSUtEuBI56hayF4JpQidXBGeS6tf1HdIf5zBU/tIUb3Ad8ahf0WTcT9pH9PykkndszuaLkLYO+Ig4UmdpVY+K6DH8QH8Jh6WAYKFxyCIFPzrXPSCRBT4917Ar2XpGkWDDe77lRKPmqOqU4gGVp/PpAsxxfwsY3A/oVqVzCWKNl3zS3cibogpiIRe1J5Jm/nsv5wHm/SaOXMTlwfDirETj0ZHMl4qrNYMOV3F9MTDnVBR34cuh2HLTZnj0gbLpW5FaC/0aeDaUfqSfljTM4FL+0TmePUeNJ+uclqWhRI+/IaabY/HU6ZGGGg+g3VsfHpuy9x3IOYe8UBEZDHGFuBZaBrHnI8UxENHtFU440lDGAgTSMr1hpWixFkuCuLuePayGAE="
+   },
+   {
+    "type": "text",
+    "text": "Pela regra do art. 49, o cliente pode desistir em 7 dias, contados da assinatura do contrato ou do recebimento do produto, em compra feita por telefone [cdc-art-049-p01]. Se a contagem começar na entrega (2026-12-08), o último dia é 2026-12-15 e o prazo está aberto, com 3 dias restantes [cdc-art-049-p01]. Se a contagem começar na data do pedido (2026-12-03), o último dia foi 2026-12-10 e o prazo está vencido há 2 dias [cdc-art-049-p01]. O texto da lei não diz qual dos dois marcos prevalece, então a equipe deve confirmar com o jurídico antes de recusar o pedido com base na data do pedido. Os valores pagos devem ser devolvidos de imediato e monetariamente atualizados, se o cliente desistir dentro do prazo [cdc-art-049-p01]. A contagem foi feita em dias corridos, sem considerar feriados ou suspensões, conforme a ferramenta de prazo."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1012,
+   "cache_read_input_tokens": 4724,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1012,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 483,
+   "output_tokens_details": {
+    "thinking_tokens": 119
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

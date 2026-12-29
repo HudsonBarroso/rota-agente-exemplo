@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "eliminação dos dados pessoais tratados com consentimento do titular",
+ "ids": [
+  "lgpd-art-018-p01",
+  "lgpd-art-005-p02",
+  "lgpd-art-008-p01",
+  "lgpd-art-060-p01",
+  "lgpd-art-015-p01",
+  "lgpd-art-007-p02",
+  "lgpd-art-009-p01",
+  "lgpd-art-011-p01",
+  "lgpd-art-018-p02",
+  "lgpd-art-007-p01",
+  "lgpd-art-027-p01",
+  "lgpd-art-010-p01",
+  "lgpd-art-011-p02",
+  "lgpd-art-033-p02",
+  "lgpd-art-021-p01",
+  "lgpd-art-016-p01",
+  "lgpd-art-019-p01",
+  "lgpd-art-005-p01",
+  "lgpd-art-014-p01",
+  "lgpd-art-047-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9208198189735413,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7902897000312805,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.7729045152664185,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.7374359369277954,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.7220472693443298,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.7090806365013123,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.662460446357727,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.5734741687774658,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.5557988882064819,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.5418409705162048,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5358144640922546,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5304310321807861,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.4983944892883301,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.483004629611969,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.4633634090423584,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4622834324836731,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.45961642265319824,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.45672735571861267,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.41717466711997986,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4087395668029785,
+   "index": 19
+  }
+ ],
+ "tokens": 5571,
+ "segundos": 20.954,
+ "quando": "2026-12-28T04:32:57Z"
+}

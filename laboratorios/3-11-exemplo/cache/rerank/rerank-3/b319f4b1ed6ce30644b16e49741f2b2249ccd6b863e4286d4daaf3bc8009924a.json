@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "serviço sem solicitação prévia do consumidor cobrança proibida amostra grátis",
+ "ids": [
+  "cdc-art-039-p01",
+  "cdc-art-033-p01",
+  "cdc-art-039-p02",
+  "cdc-art-052-p01",
+  "cdc-art-042-p01",
+  "cdc-art-054c-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-040-p01",
+  "cdc-art-037-p01",
+  "cdc-art-051-p01",
+  "cdc-art-014-p01",
+  "cdc-art-042a-p01",
+  "cdc-art-043-p01",
+  "cdc-art-046-p01",
+  "cdc-art-071-p01",
+  "cdc-art-010-p01",
+  "cdc-art-002-p01",
+  "cdc-art-006-p01",
+  "cdc-art-041-p01",
+  "cdc-art-054f-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7756455540657043,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7424424290657043,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.4521366059780121,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.4491173326969147,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.44751960039138794,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.4313955307006836,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.4250539541244507,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.4042401909828186,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.40070781111717224,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.39797186851501465,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.3957636058330536,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.3943096399307251,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.39331793785095215,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3638900816440582,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.36143308877944946,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3599295914173126,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3361712694168091,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.32562828063964844,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3196839690208435,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3192683160305023,
+   "index": 15
+  }
+ ],
+ "tokens": 4732,
+ "segundos": 21.13,
+ "quando": "2026-12-28T04:43:35Z"
+}

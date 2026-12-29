@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:43:10Z",
+ "segundos": 2.708,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSyQsKEAgkGAI4AUIIdGhpbmtpbmcSDAtV31KmwkJQeXSz+xoMzE6I6skPiCTOGJJSIjB8bIEA9jTuoFQIU/IUuqzGxym/H8K3hhUUyNd9xm6/d6hy7wfbvl69hgPDIQ41to4q5go80Lsw9SO5E+8XyfWzwjkwiH8IWFGTucI69JAjKnn6TkPt3DvfXorhtvWwdeqZRrg2dVWTRxdtA2o2KMQwc+IctsAtIdzLiutfxMYqvG7WNuv2c2mcmWL8owJ/+0LGZZMQW6giC6cFVSwYR6uDEwJSqezakFbJqxsdYI71bBQ0i1ZLkFqoLDjYTcxrh1/QwGckZJY0zW7Q7oOx5+VL3wQFsa2C4AgCh35wHtgyPpGYM5jpiwW81sI3UdLYSGSOzdypfTsojcfzgl/1j31JU8t9wGUKaxCWyL1ibrukiGRuHe91FoPcWbRX8rOI1jcaJDyPg77Sfb7qf61fTXAMqUVprzYyIE3K0IA9XY3YEYvGA+lK7AEvnujWKA0NkkLDpno+dGrY3MMyDWnym6/DDyqhEQYpejE84vlM6fKWsVLGyJFF2YRHyfVvIbTOZ0+Zr78kM6545fHBilu1kl3jir0nEb2BKEi5S4+8poGGlyR712B8f6LdfqCbz2Uul90Q/ayBeH4a46zlIDrb4RJ/LOPONSBY0jTJkf9J+fDvTBWuENf0XpATXLLCbSiP2YitqVv7KSQZ2Hy22EB4lzywba8RFwB8OqNDaWx80KMkFsxA7vFjQ3gMZPAvQa1IroIHyGmAzlTVYnESg9zWTkzU+KWApQTm3A6Ylhijy6rGi8f8qi1i2FBUbCetqsP6fYiJ1JIQ65Sq8GBZNCQD/Vvr2CcD9gIHuW82RIrtin+xV1Sv3koOnp05zjhcbthND0FIPenpSPEQLLYtHJAy79cG+wUhAhWdmwvXAl/vfTlWLtDM+zPaIRchZkje0r46vRW7B8BHqpg/eXBDXpO9o4zGl9HfPwAoq1onjLX1+mq3yJR9IkqF+0TzYkHRsf7JFsyYx+omHgs76B1Hftk44tihoXPhX43Sp28XnXklUFEOr9s3202Kjy63YVtYQoZWo2YYZdOYxebd2p7IqeMriH3ODoukP2+IgYsnLwVKYM3ZYUDCVqBEAbHitTTD2zGq942tr7yjV/PsKMZZQHy90e6HazclFx5lMMUJyo4Mbn6gRxJxJn1ot24cm9MTpFhlo6sDwur2vr1H/RAjdS4/TCM3Ck8qyTcvcPalHnK5kVcT9j1STXZBUVO4SDfaAomNZ/F7A0Ns4DwJ+7Y+zfx1CgVaN7IexcapcCWDlLvh8G1fIqB6WzP6/mHxqmKHFmKyRldcyqHVUjPFQF1pLdFYDZH8cIFcu7FIOZzeFeR/6fqQy5VSLsVVaMNdKOTbtrrC0NuMXbgukWN/9gaRsFXBE5kvH9mkjFRNYKFBp35V+7MCwfCS/iRq0zdUCXzl0zhiVrctEI0ZAZpOP5VXlUzZbHDXPE/AllmWqgpUo7j5CMiZuE0MBEfMZsi5A609eAuVXROMZGZzerVRGyLi2ceftpvUfU+KXEGkUV9X8REHEc7sfhFnBNyOVyMqwmVIeSK63Qs7OlJingTF4PXGvqx9FW6/EeRwWbeWbctuKR0dMFj49tMxge6pjXQYBUGJsU/2pyaG0Drm6XR1VC2ljV8w6TgxuQBRuutqPsm2NfEPKOu0r5VWTmB6BFXCOUjtgUTZVyuoINZEskUX7wexEAeOKYYSakceYFavyGzRwSwXa3dXR8bwJ2LG7JcfpDFKjDW82l89194ivFyGqfrlWElk9L+sTGjHDREe06kKPHNroSgVO/OTUo29dUbkbi0AC2NHkHF4xKRng1mFL7fSyFEkODwRMiatCDQhOTgAhc59bKBAMdDBm5kyHQForkYstbaqvU/oJEHF3utZ9C4b+R8GH7Qu0h/xv9DQhO84DATTdNQ0Ubt7poh/Gi0TnxgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01GBvGLNcuf2ST1zuiEsgzk6",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "resumo": "Cliente relata que uma empresa deixou vazar seus dados pessoais e pergunta se a empresa é obrigada a avisá-lo. Data do incidente e de hoje não informadas.",
+      "motivo": "Incidente envolvendo dado pessoal do próprio cliente, em que a comunicação prevista na LGPD, art. 48, cabe ao controlador. Requer avaliação por pessoa do jurídico."
+     },
+     "name": "registrar_escalonamento",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWezTpPaQcAzJFyx3Hm",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2344
+     },
+     "cache_creation_input_tokens": 2344,
+     "cache_read_input_tokens": 2344,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 461,
+     "output_tokens_details": {
+      "thinking_tokens": 248
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf5-9c5a-76ae-82b5-d5e091cf9ead-0",
+   "tool_calls": [
+    {
+     "name": "registrar_escalonamento",
+     "args": {
+      "resumo": "Cliente relata que uma empresa deixou vazar seus dados pessoais e pergunta se a empresa é obrigada a avisá-lo. Data do incidente e de hoje não informadas.",
+      "motivo": "Incidente envolvendo dado pessoal do próprio cliente, em que a comunicação prevista na LGPD, art. 48, cabe ao controlador. Requer avaliação por pessoa do jurídico."
+     },
+     "id": "toolu_01GBvGLNcuf2ST1zuiEsgzk6",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 4690,
+    "output_tokens": 461,
+    "total_tokens": 5151,
+    "input_token_details": {
+     "cache_read": 2344,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2344,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 248
+    }
+   }
+  }
+ }
+}

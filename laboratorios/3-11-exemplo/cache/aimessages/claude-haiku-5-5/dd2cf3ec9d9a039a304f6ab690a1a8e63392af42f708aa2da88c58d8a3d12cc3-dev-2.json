@@ -1,0 +1,137 @@
+{
+ "quando": "2026-12-28T03:57:05Z",
+ "segundos": 2.65,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSvggKEAgkGAI4AUIIdGhpbmtpbmcSDBZQx5sW9l/ag7C08hoMqsYALR6huZyRJx7eIjDzkbs6s7qG2La33jRI+WSWS79gKiS72d8eN/KBVs+l5IOKecMNnXrxaz1MxIp4aDkq2wcZcfz4zBH/WdbkEIU6C2pv+G3mRbUM2HfrieU4T2M+2B3y+UmpRKOoMT5TF3tB84F0LA4bOZiAYmUDQzgXjeE0hejk2+tTF//hM0yWTVFDxIMqabDuLRebDVwMz72vTBZgY8SSG/K6gWOihorl+Qdc8c6ayybjfZcE+SWTSPt8BmNteWpoIsOevKcyBZBxqjQNlTC0XweFIqzzNpsFFReNgfvTO4PpKHjg8iKcfGHMRRDHXAEzy6LZfH3GZh94Bp7Q817+XRlJpOp5cFVF8Scg2Yg/7HF8Kj0JXqzt1RHYEg82RCEosqIos0HMNxYuk/9AkX74mubdFOp//JEzkJ7iYzKHgFu5BfwLls0QF0EPnV9+hzgllXo0Qm/2edM3IIyk7qwuaU9jIs7Eubc1N1SW91g8J6+1OEvis0bYnYcN+4QyAq9kefdAUDPfg21MGlSNq15e4qoV9P+QeCx2rnO4/h0VYMKgrRHT9GzBvUyclgzMI12mBLlRpWJtCyMyCc5sahzCt/mp3/NOSwzBDVqWyNs1SVqOXt2NE6sSx/Ml5hrwbtnbHpQ+JSrMwOdaoKn/fd/VKkxJYG0WWyU3jC85fZ1FqEUvGL9TOhYbGgaQ7pbqpqpXRG2qz0L5WeXelJypSw7SfoXaLABDiEUpR08ftRz1KZBLM11O2ee7uDdlmrv+FPPmhZzv2umP6VgHAV4fBahT2/kDsFbGCAq4e6a9lWKx2xZ7KPlOOqkXwu9V3UbI5OnYh3nP7cFhKjca7jMAELHdXnMt6z4z3CJyN0883FhY8GP/AB2tHVsq+QWna8w4tP2AOFq98aKY3X1GWpJTVnI/EqAdp8EPVnNCVT3WCgOya0eC9VbO/j03Kvsv2u1iZ05J8IOfji/Lhg111lsrnO8PhpRn7txYzKRY8cqqcpLve0fRILU7b+s7pTUVINhnOee3Uzf+Czjvj/05nvsu49NurKxmiRZtmJXPBwTAqKpQuoUfOHIgDfK8OzD0HUeEq9ojWox8VU6LzJ8gjAc22wgws8UbknlztELfWwT7mxIQ2g8IjOf6TtxzqMxuKuI3BS2BP5KjVq00wf3ETiVKU/v5Rgs2qEd0ER4Z0Ms8fLTbqVNk94aWWQ7U8v9oBuBhD55qSqmHfAn2F4RBDCbGUdSTYvxmn92e3Wg1J2VkNr9q/l4K4B75p+b4L8U1iUbyLHSF6r+xWKZIywRRAeEoXxIIiCH6ZXeIkkB7DRsN1wUCF28GPv0kjaSMtfPBKkeMrarRjfhFNIuNli29+H3Iv73bxNXSMQE27tQojpU2D3mr1kWaX8mmY7oYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01WeLdCBFg7NWms7tVoBfnkz",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento sete dias",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01MZg392wmcKVbXTmxM72X57",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "data_inicio": "2026-12-03",
+      "dias": 7,
+      "tipo": "arrependimento"
+     },
+     "name": "contar_prazo",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01RVG8eqPEh8RDjG9E9uBbhs",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "comunicação de incidente de segurança com dados pessoais ao titular",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTT99nUMopvSAmZbr3SM",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2386,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 474,
+     "output_tokens_details": {
+      "thinking_tokens": 179
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bacb-6a18-73bf-8b57-ab9c07cc81a8-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento sete dias",
+      "k": 5
+     },
+     "id": "toolu_01WeLdCBFg7NWms7tVoBfnkz",
+     "type": "tool_call"
+    },
+    {
+     "name": "contar_prazo",
+     "args": {
+      "data_inicio": "2026-12-03",
+      "dias": 7,
+      "tipo": "arrependimento"
+     },
+     "id": "toolu_01MZg392wmcKVbXTmxM72X57",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "comunicação de incidente de segurança com dados pessoais ao titular",
+      "k": 5
+     },
+     "id": "toolu_01RVG8eqPEh8RDjG9E9uBbhs",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2390,
+    "output_tokens": 474,
+    "total_tokens": 2864,
+    "input_token_details": {
+     "cache_read": 2386,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 179
+    }
+   }
+  }
+ }
+}

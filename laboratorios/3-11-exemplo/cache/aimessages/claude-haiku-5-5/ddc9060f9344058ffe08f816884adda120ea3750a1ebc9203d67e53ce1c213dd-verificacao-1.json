@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:28:48Z",
+ "segundos": 3.078,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS/AkKEAgkGAI4AUIIdGhpbmtpbmcSDBNr+liD37KpbF5/GxoMlWQ/TAvR0wbe0eRsIjA/zZWMlXhyYzkYI5augng2J3s0TBevq22eL3OV+JUrnYoVYdoY6cx040hCsfK4CCAqmQmfLG67/rtkEhvTFk6uoZXwO2R9IyMnDZyi6XwBm42EZLQ3y1NyNvyqbhmsjlh8wiQmXaCos/7iRDnKAo2fY2X/FOxsfeGKW//SqP1C4xWaqb6mLDfIPMZs+k9svCfC3wifVH85Th6uwwfF0JLyhhEAx047cWfwRdlPuf4V+l6K4gf9123j9MKHqVIX4deD2N9qJDYB7WF389F9EbJSen5bY4FW/qROZCByQqIGR/hPX331JHtU4XWjW8gVxQ54DOG/PTzDgPAFjc6hAcvSfiIPkH83PrJjIX01sEBVfMv9t2BdUNkVeXlnn4y3D6VMm54CQT1CuKxKsXdWhvYrnW0gHJ1eEgRxdzjZYjoxd6tPbGgkyJqQqb8ZZYSNILUSbG69B7thRQzXIiEJEPCU3FsxejEvSjaaM5eSK3+UYmp6TnzI+ueB9pF5JDCKYrrj6I/ZopvS3WFaUV2INNaN/BqWi6Bjn5uHo+eUBC/A6qjxvYfi4IMlEbbXDZDlmGEKcxuuhs/o0IwWub0vnbb5Tk2Pzce/cA8eiIzIITtqfJjP8106vFiccD7tg3h3MMomAxWi/QIzrSTKS4ZMzhU1uRg9A/AV+7CCs4xAMAt8n6rsnXkeU+qvUZ1t3/4CkDlPUYVj20lvgxfXdswcgfXktbf79QPCMeOp5kw7v/2aAEUQRJukG7fAiLS2Ze8j2d+WJqRG+KKOB6EVeMgI/DmxavnWOfuC7O9ZWLt6Z1Nmww9+CdjWfnJFx56jAGYzV39uff4HsrpLQk/kSHhKNJjD193LtSbV6iG6m91wXGqKanS+Sa/h6jP7x6eeDeYjOBMScto9iOftm4TqdfyVcjVTj5ZjpCLhTtd5SP7nfk72vRqSKyrYyKzThYWMufT2Fc7xIvnbsZL0x2+Bpk9rnljuDYxzvQrPV4SmA7oqSWAffm9K45e1U/zlJllY7XrC4MLCbaZMJHKZUqg+NJgZMAixoKDZ9AR2BMAC6XQ2SQdk2U+dk4Zo151blO8gZ4co9J174Y+1ux3VhPHuwYTB15R3Sp9qsON+6PV5vbEccyzymg9t33UgadItWgq5oohoRuY8WodcSQHi3T3yV8tJyOu+iECSXpDn4BjZAZzPnpUzvKOycJQbacj03xOo8lhXDhWMGdLYRRrCe4Pw/3f0bRy+/Omyrla3I1OglKZQY0YtNFRrDZCez24e4uniX4LytXboWHjtCHxDU94nf++3zir0X97Za4uWKeX191i0E9NeuvPWjBURkDDa7mjbIvwK0GFYtcR5rihXEJveG8Nx9nOAVapgatND4DwvXR/YXJiq59AJ6OZ/CozteLduXR+BdqkoVWtYT74sBltAAKxoww6ERUzXGeOjf26NizZao5KjyJX+G2Tz90MYK3DCCXmqY7nWKgPG+rPSrZ8nPWvYZEKB+VNQ//9pP9huNPNtYjMaAZvnQDbCaKARZAV9f65M6pS1QiBUqvMBjarO7FaydUwRZHkzMRxdEPwVyHXtiPnrACyfNk/RjbaeG3H8DYvweipRe1LEX+R50rx2U1T+AQw5IAVUyybzo/unC7L7GAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Não encontrei, nas leis consultadas, um prazo específico para companhia aérea devolver a bagagem extraviada ou indenizar o passageiro. A busca não trouxe nenhum dispositivo sobre transporte aéreo ou extravio de bagagem. O prazo mais próximo no CDC é o do art. 18, § 1º, que dá ao fornecedor trinta dias para sanar um vício de produto antes de o consumidor poder escolher substituição, restituição da quantia paga ou abatimento do preço [cdc-art-018-p01]. Os trechos consultados não dizem se esse prazo se aplica a extravio de bagagem, e por isso não deve ser usado como resposta para o cliente sem verificação. A regra específica de transporte aéreo não está entre as leis consultadas, e não vou completá-la com outras fontes. Como não há data de início informada, também não calculei nenhum prazo.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVZPBH6YJAsbT4sBjKp",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 4021
+     },
+     "cache_creation_input_tokens": 4021,
+     "cache_read_input_tokens": 2359,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 505,
+     "output_tokens_details": {
+      "thinking_tokens": 192
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae8-712e-73c7-bf4a-d2ab891b3e48-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 6382,
+    "output_tokens": 505,
+    "total_tokens": 6887,
+    "input_token_details": {
+     "cache_read": 2359,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 4021,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 192
+    }
+   }
+  }
+ }
+}

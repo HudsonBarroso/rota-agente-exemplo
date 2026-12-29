@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T03:56:06Z",
+ "segundos": 5.521,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS7wkKEAgkGAI4AUIIdGhpbmtpbmcSDF0RqgblyUoTEzWN5hoMrPdsl1txcWBlAuDHIjCSGT+gY3FdiOODh2aqvtU3aU9eIngyMYQW2kLMEZ7aHSIHqpppmUdlUNXzS2kIm9AqjAmrgFdm8TSuYbbnpF2Hh3YKKCVXm9srRFAiKZ8FYEx64fRyJ2E+sl+eKkeFppJijKc/RBGqxvwwpTc1MPg4ryOfSSG/MI6JJAd7/HyaMRzOnZX4myvEDwp4r7MPi6TTyZIuAHWpWuiFzYykBX3jcNrxN6Nalpd2gwl5w0bNIFWCK8bQCapdKN3fZcjjmj06yy5ku0ZsRtsug4G6R7shh0N+XgRjM6z9zgxUBUDjdjUFn4bmGBPxnHy2nEJFqPN0uwXnh0IeAxZduKQy/TtV8DBhQiDCqeSpcYZ/DscFoX35Qowfgce50TyYq2aKucnAx/ClWPW82fQRMbuymyJO7tSij7NuGTXNWFVGc2hWsB83IHU50Yaf4DvQXHEzspaymwlD1ynQw4oA3le0Yrny8l/mwEKJseyxRwIGYLLzHTv2wS5i+Ei1Epv0dgXwnhe1MORs4S8N+q9FmXGXaX5BfCEeojqtjai5LfBQygd/syaS8N265SV4i8912KMu+2N73nJSxaxg755i/COVJpteb35Bto0Gtg0vZd6gowIbXlj39G1i1hKRL10dr6jwBIpZ4a9NicwH1JvccobLzcXMpOnWQXKMpWM7gSyH5746yNKoMyXN26JXdznyMlRAu1l7QxRNPHQSuk/+eenrlYnZbiHtzPCUaJ7jTXfJ+x3bYdsvE2uVokQbt87wqK3eTtXMggEMr/qdSsNYcdG4aOnhd59H80LQm4v1Hp/1W/BTUB/Xds+cX1cl/h565+wgBflqtR4HlHxrh5ovl3r4wqTMmJCtfhMq/qHP6IjGeOjl0KartimXPykvZMC0xyGh+E79+YOkJTaMoUGYMdtCw1jdNCW+4Rsi5o9ULQMMggJhhfEGrmesQMSOrO3Fv9R3VCoyMQGWvSqFWODitB3MSkge53L2timpG2vHf0mKxpmvHr8fwef0VhgihtfjlPXca3MXB9J4dnN3KMEuF/bwUgd+wtmDlMJb+kYTHaKgYckYDsWjKjHfIX1tsAr5qn4gc7lORZPIYoTwDmC2/quFFJQ36lloD3Ufp1z1OLlFCJjHAovn6+U7rPXPVelo7vmPFHiI68m7F4URlm2JXP7nXXXZOj0lqvyGCpuLe+R9nPDja5aXBwcDVw5BXItzzmAClDk0Gt2hpJz5WWnedi70X3lB3Nm9qBVWl6/3le3zmxBiLcYUyHPXCusnX4QCZFLoUlc+VfIO+16HtXSpOwYbZ7sjyz3G2rA2z7QgoJrufxGs4ih0RVoy1zTFhDf6Dh2VBvyqSJZRcUE/gC10jAnEVqmIivGEUEI9KnsGeMOkR39rEhAQJI4Cco0txS9io0hx/JhQxNLxXQPGJ+OQXbGKi/TIRcfvzBcCatlsQfzJyqb0BF40SMF7DJmGoujXcf94cCDCNHLspOAwt9crODHM5HKhyG8bwqH9BcNTrXwkrdSZ1gYsNXqz8XA679DHSGea2WaDNxN7H/HAusJPPbs3h5ON8BaH+I9tw2y7OWNO+ZgVb0YmmaqhyoQEvndygGpMOG4Pu8WTLtvrukALF7FQWSIYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Não encontrei, nas leis consultadas (CDC e LGPD), nenhum prazo para devolução de caução paga pelo aluguel de salão de festas de condomínio. Os trechos mais próximos tratam de outras situações: o art. 49 e seu parágrafo único cuidam do direito de desistir de contratação fora do estabelecimento comercial [cdc-art-049-p01]. O art. 20, II, cuida da restituição da quantia paga quando o serviço tem vício de qualidade [cdc-art-020-p01]. Nenhum desses dispositivos trata de caução, por isso não se aplicam diretamente a esse caso. Para responder, seria preciso consultar o regulamento do salão e o contrato de locação ou de uso, que podem fixar o prazo. Como a pergunta não informou a data de início, também não é possível contar nenhum prazo.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTT4bEXfiByDmFDAV5CD",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 4079
+     },
+     "cache_creation_input_tokens": 4079,
+     "cache_read_input_tokens": 2350,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 478,
+     "output_tokens_details": {
+      "thinking_tokens": 180
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baca-785c-74b0-aca9-d410e9f7db49-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 6431,
+    "output_tokens": 478,
+    "total_tokens": 6909,
+    "input_token_details": {
+     "cache_read": 2350,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 4079,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 180
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:26:02Z",
+ "segundos": 2.163,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSlwgKEAgkGAI4AUIIdGhpbmtpbmcSDAioKYsFjDAe7Kl6HxoMYnLX6Mmu47safM6PIjBgWJ1QumSSP+8z4k2b+8B1L5cvXWlskgGrH7STFHy3t+HOHRudawTqCYR2cBsqR98qtAdY6zLmxYDMPXMwOaMnpwI/ptTtN+48aOy2zdPq367Qt4Np3OPr4d9bNK6+z2BEol87wuxX+xy025wJXYZvrBu2XQS9xLVs2zl0KmW8/4Yc00Q7HcfDJw2JKekUHP5UfV8A6zbDUOTK/wulWlsjiBJzLHBDFEEIQ5qUmexG3eypW4pt0U5WTmc2SCX/i86eZyvwGKxBX3TWeMocxm2X1xz9t4FdMv5o/TueeMuU0vw+KYiK8c5tFkVCbT9/zHkrPFHvQElkFetzUWGYEw3J3TmsxAMsa3tdbtiqFrt+lVj7h3KtOCc+tcpqe9ocJGhvnaTomAyXb1FaEsx5ZNEiS4Q8TmLAYY7qSufpXVJSoF3FOXVdAVCMubbMXcoLZDjiOwUT1ZsaEjLCgP6EYkl7iaymYgNxwgJC5HGu1Vm4Ji8vuNWKNOm7XtaKzEJ2DiEEJOBA4Uh7mSzeVPriFz5dUJMho8+yEq2MEYruxdP5oHBsyJ3MjWZEmqMm3ebytjlQsmrtnUxhkT/4VpcXh8ZO5exwEHZZ7uLryPrk3Bd2luNB5WYXZu/aEKn/1vRtutGfD87PN1MtfCwRXl21wV16wFnMoQghIj0wVoQ1B5aqC3F+QuvSGR1v+VtuuH3rpO+qVej2A55LJBitmg7R8xpOHLyArWMDJRv59/egKKWiXNQXdFGUNWSpy/OtwdtYidif7ANC7VAJ/txjp6po8P//GKlFXiyaV1dAOSZ+TCnhqC+6wM/l4+aokOklz+e3RLZ6orqXAug6tg00NWod0drm1yOmtUXAuM0VdeYwa1DAvY82EkSf7ncNfyON2twVRQ39baixFfL1cobnOAk67oDlWs5a19XHcy1aW0lEcMWHhLvVXL7pL7N5bOTrEbfZ1v0fpM1VBso2O+j/gRsWSaZQmDJ1e2m1cyCZ6rAO+xDCvz3zUYcHJcObvrvKVbh+KgROLCkmMuY7Yuiu9VJfry+eICVxxtnW6U7dvonNA34Q1PdJ1OE+itp9gwOtRtypfMKg7Y1BpXRgc+DM7PKL41jTyyFEMZL6MLvMbPXT/Fu8wayn8w+JXPdLf+PyvzVQ1i9vCH4VZH0dNJQJd6VNuhlh5VJ5Ib84xGiI7Jxzd+lJRmeJM/CAUHXJbKGsJjuzH/BEPgHMsky3IWhBnLL9nmdEYGwCx+nCVlJPCsFv3dnTiD+lbShi1TGTAKYaj/OHeIZoceRPCgbq1nzdkrtbFhijvwtyg1ruXK7UA8PONKhkjS/Tw89hyY8YAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01USQMmeGbu8DyfLHWaKN5yD",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento prazo de sete dias reembolso",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_015iqVEyryUmeVqV7aj5Jo3e",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "revogação do consentimento do titular de dados eliminação de dados tratados com consentimento",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVMFJAzVoUNmGHtduXV",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 171
+     },
+     "cache_creation_input_tokens": 171,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 337,
+     "output_tokens_details": {
+      "thinking_tokens": 133
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae5-ee8a-747d-9b5d-9984123e59e7-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento prazo de sete dias reembolso",
+      "k": 5
+     },
+     "id": "toolu_01USQMmeGbu8DyfLHWaKN5yD",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "revogação do consentimento do titular de dados eliminação de dados tratados com consentimento",
+      "k": 5
+     },
+     "id": "toolu_015iqVEyryUmeVqV7aj5Jo3e",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2396,
+    "output_tokens": 337,
+    "total_tokens": 2733,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 171,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 133
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T03:43:35Z",
+ "segundos": 2.997,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSigsKEAgkGAI4AUIIdGhpbmtpbmcSDGa5SnGrExK73q1YGRoMeJWnRpnBl9+M11MjIjAYP/0qe6k3ghOih2MCbfudPVRjaehbol6ndeg69OJ2TDmyrGB82pIsmJPy2le6PIIqpwqlrZA0JnESlISJILkHzU1oTU+eVC38RDXAiIiEwWPPCjwYXYtuIm2jb7CgUcHRqID5ghysntb432EDDfDS+RzU/KVwNYOZxgVL0rhjiABgne5d4wZOwm8OS93YTq5VxBDi7VxyF7W1BjHc+VuA4hVSBsia2UBUYE9tpf3ev8eZ5kOo9KnXvl8sw5N5IQAnpBDdjV3HpQ1fy1HsCodVCtgdaHfYAz4aqvqetV+rBx/ejSIybtUT96aESbSI7ydGTQrNkzE1UQKaE9eb0gR4gcsSrrzDNSSM6rOWKWKLt0iilsI4o8WUjIVVV1mQ54n9FU6O1HNMR2pmwQbAlSeCYDvdjLlbxToj/jZFYevugQK+6D2vWHqoY0cXqUbfwdldDtCphKUxslS948bCdXSH1nOQAgUv4hvyVza7qkUjoibYkrMmP0GT2CM8tUdXWu3Qr/w5WGfrG8ETLcWxXvMwqUTWjxiChTYs+utxxaB5y94/l1OK3Erx2zCwTRJUWSUZuM8Ds4j8Ek9aodv6gfQCgbHC31MswHzbWZfPvG3JK6QWELf3ERKHgBlb0+0nwg0ydOh8osqlanJXUx9I6KY7JnTcrttiKkO79PyUmXuONbXOS3D7EhgAZZmNYzZYqYIRs2YVcuArNTh7RncMFvkpO7i2UQzF5r86Ng9258l7HU6I4mGEpXNXdZQKjJ07+Rn3DFyU0YlU/nn579kKcwS8n73bSJPZEYsxgJ+ucMYHE44chnBTZ8P6eisVAhOi7fPDSmPzWvexAzaaW8PVRUlYzwPHqp9TGFygFl4yi703YYtyune9jF/sUHCh8+Chqk5y8gCnrNdg+UaH6h66EDhABzOfc1gbGMnn6CD8vZMnoo7wx7dQXueL+g52LhoNpFXrCeryMopVtbK7QXyVwSAiFM0lE3p5hIN2Spy8h6R9dej6PsNwwGK8xtQ1QtSj7zaR3Gl4O6ArVzkXSfOvOEQkerbt+Z1mWhhtm2/oCPtEGtVN7T9RlqmejfTHGxp8r/70tJPP0EdMGzFwZWbZDAPA4BZqOnIGwR4OlU6v/i3Tab4y1TAsmpdCKg8zaiKvdW+LOYO+FUOdOIwKSaONYmOjljOtnN77pEpElqbT1h0J8zDRTgJohpyBxwiGoL5RzGNgjh0AaD+0VqR+SuuUGnlVEXZJYyuq8ZhDOOf/UDupGr/duFkCieFJODXkxe+TGo4nXxgkXP0OWu/GJrGYCgXu9MUiJHbPBE39ypO+URBrLTLn93Mkd3A6ht/r06RFKnl+g+pnbNOVF2D8LfkJNg4ugkobWxexKc/hNhixLbfe4pqgnTmgGjvVOTG8SAkS87bjE5yddQ50r0sJW4dBhQ+y4OMhcSxz7K2tPgKx/Az1s8Q9PqvKgv5xioGxCjfOVAmB9HhmWNtVCrNlxgXmuuK0DMn1EuExzWLhp8anyWCDDM8CtwPvAUVE6IBHFrcTjcRqFFbcftWh3n8jvI1PHS72+oI6Kj3DcQq8Wxe0FeSHVVj2HtJdmGc5ezxlE9myFuIeQ/wgnWivNesPQ9bE6i3cc5ou/6v+b6zYQl/AFurBHMud/JnZ0jpehnmpdtXAxS3wZyOq1IV+SOHftht87uaaT2tbLgFlPR2qbmGJi6t8yQK/wUea25EVhDTWiiXQCmHIdLdT7JJyIyaf45gTQR8NsMr+7ZIjPZYHkGJ6VgHC+l+Z1dpQSGJK/9/T/ePkR66KbAzmXAWlupMsAOiylxG9npPvpwPFrV5niBgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01KTQLfn2XyK37rVpA2mRrar",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento internet prazo de sete dias",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01LYVzJFaaZD6wAsHnQcpzw5",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "incidente de segurança com dados pessoais comunicação ao titular controlador",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTS7RQQ17KQbTSLRVtZg",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 165
+     },
+     "cache_creation_input_tokens": 165,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 473,
+     "output_tokens_details": {
+      "thinking_tokens": 275
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2babf-0d4e-76d4-8577-04991f9818d2-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "direito de arrependimento compra fora do estabelecimento internet prazo de sete dias",
+      "k": 5
+     },
+     "id": "toolu_01KTQLfn2XyK37rVpA2mRrar",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "incidente de segurança com dados pessoais comunicação ao titular controlador",
+      "k": 5
+     },
+     "id": "toolu_01LYVzJFaaZD6wAsHnQcpzw5",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2390,
+    "output_tokens": 473,
+    "total_tokens": 2863,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 165,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 275
+    }
+   }
+  }
+ }
+}

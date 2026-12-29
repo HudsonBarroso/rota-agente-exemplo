@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:44:26Z",
+ "segundos": 2.58,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQS8AkKEAgkGAI4AUIIdGhpbmtpbmcSDJj3h0w5I9PrdhT6KRoMuD/T2gP+DCKQXzqSIjA/llkaqxatS1BM2rCOfrLyUWgoIycBrfm+sK1rDSScQPdn8+YYZjwMFA84Y4/RYToqjQkF1+K5gxPlmgvxmPYLH588544/5oMgYw6BknmaqFK+AYyVlCYEA9iB5zokG8Fd0aNIunBn62gcpKK7Eu/TGHkvihNvbjpWmNJm1USJnvwhr3vPmyKT3cLw3W0PsZGjO0JQAXlmZjaCHdDObEqznhF+91yg+2BFNsyFxXWC5rkYE3MQqjERDd/maZM9T0HAe7K9kBw9Gmheq0ilC5ssHg4JWiof11emw6kRnmLC7/fIryhnEKrTpdFATft7/ctC24bjnUGKNBNrfG+XlSj+BxYDMd4enko/+wWLzonkkJMAMB7FTFbxKvkKJb4AZRNnjF98X8l1H0jxhf0WMqlhueEnC6d42zwy5ab+SegAbpbFi8MQN97uMl6pWgW8/MMAJwFfAiv4sfYv92GDpmxbp/oPq4Ilw/59ZzQSxzvnTcCCCTuKmxCFuBhEDedVZvtIVj9bsGhCOi073d9T6OovOcOElBWR0zsZukpX1/FKmlQew60qeEWTcFKWGCDxdbAOAAWsgNevAEmsFhK3JRQPsrEV8YuiiX3hDPoxlV6NYrZ8mP7csoTqLsHzY1AD7hrrr583EZXHLKtgqP07On8nvpjQouJR/rJ20ggg8aSr3Hf0x5w1WEQI1btN9E4os0uh96qS5ryFsYnRlAVPiUXzrGva97CA1o5NE+EalOI+Jd9LUSz4W5JvL5eHeTxXQHBQS9XGCddT9COnJ8BWwiY/phgyVN59uOYXOsZXdAr4PkYXzNNPYA4dXVNXYl4H58On0d3ScNROZvRV/j/VdrXwG7dPyOuJn+bTflxNMaodlguD/ESaTjj2EEApfxtYwRfLSrq08lBnN3ampnRGzd8zPIv556xfJPkgbAccZNdGRroQKuOZD4Soj+CE5xmO8rG4ZqlU1vjcM8u0xB7Mmo4RdwulzWuCbdZbEaqgxSX+Xse+3nhudqeMifgF0XiueUgcy4GEJugkCj0fb1Uv2KNCGvzDi3RARr4JrpX42vuXDFVBMl1IJ7vI6FRTqgaumYSlouJ6+hQCxTjLK9vKCEMwWJo+mmL/gSCohd1Lo3aU79C8VVunDONssXuv483bX6HFVhdAVqt5C1cplh2jC+so0fleMSOZbkUCUlvD8Xd2jen2wxIpuPSmWOWmuJWNVYJMvcoEF5c6Iq8Gxan+ocneIiv7Q0AAozo95EKUKV6pcwlzngQDqOHRabhWSaMpNUqv3Ws8UJYqcAjxc46GyjvYcfblQ+6omVvbUQdDsrFLkKYP+OeG+44XadWBrJzanfOdSFDGKdsJYm/cDibscjH90EezYO+7Kp8hyoZD3JrlgfZyc3bijg+e5nU1KPyUmq3Z1Aq4c4wtlpx7yQKGlpQkH/lST5vlRsM9PHBxWb51hemSL3seF2TvuqZE6KWKwuaNXH+TIZYxphxUdgcajiuj1OHqz65VwunKfU/+bJR5boQb7a71PhvnSgGoLWMraUNCnpQJjvZwr/Y6DieWsUJ8IPkSE1kxy/MUU3UYag/Q754pgoyOoLof0ulyTz3EqT11I1khSn7wHIm1OzHW1yGUGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_012de1XuhUUNdthtPSouTWhA",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "comunicação à autoridade nacional e ao titular incidente de segurança com dados pessoais",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01Tch35zVto4zxCYrXD2jRDE",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "resumo": "Cliente relata que a empresa deixou vazar os seus dados pessoais e pergunta se a empresa é obrigada a avisá-lo. Trata-se de incidente com dado pessoal do próprio cliente.",
+      "motivo": "Incidente de vazamento de dado pessoal do próprio cliente; a comunicação ao titular está sob responsabilidade do controlador (LGPD, art. 48). Caso precisa de análise humana."
+     },
+     "name": "registrar_escalonamento",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWkY8i4VpaYaoatvoKA",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2344,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 522,
+     "output_tokens_details": {
+      "thinking_tokens": 202
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf6-c226-74fa-9e1e-82c6eaf84f2c-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "comunicação à autoridade nacional e ao titular incidente de segurança com dados pessoais",
+      "k": 5
+     },
+     "id": "toolu_012de1XuhUUNdthtPSouTWhA",
+     "type": "tool_call"
+    },
+    {
+     "name": "registrar_escalonamento",
+     "args": {
+      "resumo": "Cliente relata que a empresa deixou vazar os seus dados pessoais e pergunta se a empresa é obrigada a avisá-lo. Trata-se de incidente com dado pessoal do próprio cliente.",
+      "motivo": "Incidente de vazamento de dado pessoal do próprio cliente; a comunicação ao titular está sob responsabilidade do controlador (LGPD, art. 48). Caso precisa de análise humana."
+     },
+     "id": "toolu_01Tch35zVto4zxCYrXD2jRDE",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2348,
+    "output_tokens": 522,
+    "total_tokens": 2870,
+    "input_token_details": {
+     "cache_read": 2344,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 202
+    }
+   }
+  }
+ }
+}

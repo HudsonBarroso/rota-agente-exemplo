@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "vício do produto prazo de trinta dias para sanar o vício substituição do produto restituição da quantia paga abatimento",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-026-p01",
+  "cdc-art-019-p01",
+  "cdc-art-020-p01",
+  "cdc-art-035-p01",
+  "cdc-art-018-p02",
+  "cdc-art-049-p01",
+  "cdc-art-027-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-041-p01",
+  "cdc-art-050-p01",
+  "cdc-art-104-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-012-p01",
+  "cdc-art-058-p01",
+  "cdc-art-032-p01",
+  "cdc-art-023-p01",
+  "cdc-art-100-p01",
+  "cdc-art-024-p01",
+  "cdc-art-077-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.9410579800605774,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.72013258934021,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.690517783164978,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6139524579048157,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.562019407749176,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.48228850960731506,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.4726477861404419,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.4425628185272217,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.43351083993911743,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.4161190986633301,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.39409780502319336,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.388674259185791,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.380831241607666,
+   "index": 14
+  },
+  {
+   "relevance_score": 0.3743898868560791,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.3471318185329437,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.3378458321094513,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.3155404329299927,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.3054238557815552,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.30053234100341797,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.24879975616931915,
+   "index": 19
+  }
+ ],
+ "tokens": 4158,
+ "segundos": 20.995,
+ "quando": "2026-12-28T03:55:18Z"
+}

@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:43:00Z",
+ "segundos": 1.924,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSvQYKEAgkGAI4AUIIdGhpbmtpbmcSDM6RUvKGyxfzPy7DNBoMwJU8nxGtT5DFSX7cIjDl9MifcGZnTIJM/Bk+QfRoiMt5rzEztpBqHypsZX6Ri9UCFqzObk/tgZEDV6UMnX8q2gVTws80dNrxmRX5Cv56iPPOWbEbjNdlPmMVMy34uXZ3wLP/8E/Bq82z6DAWOuGh/naTySJBKz896x1aWp7102ju8qKrZ8yjKd3Q/UI11Nd5B2jogx2w4250YWz93ewUsj/6HHnX68XXhd9wioGCTojvS8uOnl/KYLwIBdpkPGCDaS7J3oszWz0zFx+6PSlJn7Ldq5TcUV85S8bXHS5oGgrrvTrXEyRKMoZjwqPnSJjub795RsJy68HUsSyB/0QOeYNVlGT7LAZiDmSGPVLkUrSaqo2MeB14ECBu2miXo7fBGGtcYFFW3vwLKR+x3vf3W53iPgFhsYL/s+Qv8+OyZUbPdHPtED3aBmhf5f4MpY+5Qk68rGkECg0qlOaSbkqKVFZhST9HBgS1WAgwSze49Ile/qlLM4P2EkFMSVsJQ1+su7Dw/Y0M1uuK8ea+e9B/dOWW/O1NS84axth4Ua5vzxH3Av6iU1ujX4wpDAn7nPAT/JhU8pBETLMFvwRdwaIlDBU9Uy/7eM7f6DuTEGmW0UqYWuchedZ9ZSIjQDoOPamY/rmmmRfV+V8YgrEsWQpXNrYpP2UyaGo1JSSO5IRVMI4/o8NIem7NySnR3WD7MHJjWfCF77CuN2qG2mrrkAedxAOccLb2HF3FyHBULP3djTDZm1WZLBzpgN1N9WK7DiboayN0sPRAvkfI/xvHMZu2+4T75nhUHyKEsNwodoV8SN6O4cumL4Y3/f4kqSwqntuFH9E+TLOJztMUmvSUyV/IGDF9IUq+gpROYdX9XNdlp5Bzipw9kOaZKF4RwLRob0lAsoFlw5ZXdy5jTf9D8bSl+Srom6UAHkrndXOnrohwdEP3IvPv4+lJpYWqBTC1PKixOS2kcfNq3g61EjX6CCScJ8S9n+paDeJTNO6xpiD5mf6EXQWBLm0lRKFjTfkypNcb9DCKnEaEmG7Gyxuup1e3W9D7ixZsYWM1UxhPGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01RdF5q8LYiaRMs1W6Habj3D",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "desistência contrato fora do estabelecimento comercial prazo de sete dias",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWeLssWgQFMPk1pbGCe",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 130
+     },
+     "cache_creation_input_tokens": 130,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 159,
+     "output_tokens_details": {
+      "thinking_tokens": 59
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf5-785c-7643-a19f-eb6ba639b9ed-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "desistência contrato fora do estabelecimento comercial prazo de sete dias",
+      "k": 5
+     },
+     "id": "toolu_01RdF5q8LYiaRMs1W6Habj3D",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2355,
+    "output_tokens": 159,
+    "total_tokens": 2514,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 130,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 59
+    }
+   }
+  }
+ }
+}

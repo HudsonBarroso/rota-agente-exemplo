@@ -1,0 +1,53 @@
+{
+ "quando": "2026-12-28T03:34:33Z",
+ "segundos": 1.989,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTRRXKyciBkgmTbtDtiP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSrgkKEAgkGAI4AUIIdGhpbmtpbmcSDLdf8Km2FWQymGMQvRoM3UnnBUUqOst0EeJzIjBQuuHiNcAt28QHkygm0PW4YQLpQD6muqy5LgAtNhevnBUhxoQgniZxgRRsveTyjZ4qywjHqbV8Jis8Xl1TO19Vmv8X5kZRO/qS4S7NBaD3QZMQrAzQcOYDsMBZQY6I1T63rplZNG0cX5/uOa4rj3+Gj7W+YBFyRNx8RFqhunxDjy/g/rP5Ykn2i6mmRrfm/GZZZ6Fag5Y2Fb/RLuk7XHNst6CTjs4qk+cQdweuWixMs8ZYXgqx6VmC4AjkkFfsR6QHDXnzsbdMY8vvga8qN0vLq875O9Lox/v84J9qhuJUFv0Ft1Hhf7LYtrEyM1JDXTKCzJsszH5SBHoRtxRTXSFH+GB8ihPunu9ek5gGX+Mp9YACkQqVTDBkP5VPSd1L5S2UgN7hBspSwB+J/RzzTln6KwTimIPCs1OIBWN0oC9kNgPgscpABa/YiRhnQa0TZLWJkYZ9QYDqhm6a7PR6PHLdUTf3WObhRJMnviZhYLCE2K5PTucdx0nIhUy2AWIX/lXWws8o9v0tFBmU9LqXE3JfcfdhfYUvIXGMiaamJZ/hfKzKZO0Bn0sYlsuPlYI3ue+TNuUD4M6m/0j0BIFiRPglRmq2NdeHPi4MRKuOTIMhhTbeE0CW4OK2rwJg5pYlYaVtjJKbK1eT9ybnfqkRjgtMpV+r4ggX+VnJLhm8QuZIW6RbV3Kxddv88PdJcyyabOWapTBW51SDHLVxD70mCbHsloirXd2lmcSX//eaMK/xnQD0uwjLEh08c48R+g0h5vpyiKsmjFJ+K95Gyc9t17SO/xaPtYrzoECIRCGw1B9reo9Jw9J738Nlg8f1rsdqcy+xjXD2z1esFqbFYC+psgSpuF4H7cynn1zIQDwLY4anVEgfSFvSvujBDMIj6oSCZJQv42xaL9Aa1kYCaaCA40SHcWupbhhTk/sSBO7/QT6gtXUnm84F2qdZzhdpxygCgcOPVSViS/2nB5YZWxixlyuNqtBfddsw/kiqX9GouQbU9Kbcqn/P2MYH953aGr4QRN+G+taP9F3wGK78iMtOnSfSH4C7eRT0vKO4bAvqnkEZk/lSDbJrra36pWfmiedNSvDaFO/WjZS+iTKyO9lE56feuRxwGqVb9ThKV0P4Vmp1mJLRl3l6UhSogsbO0IsZfU7r9Xgl83pDoejp2J4W3un75MDsrrWZLKGY2xvIzIxrBP2M7fteKVrmCDRWtjSxK10yCAg7/wsqr5gfD/Mi/IqTdXhZb+Zeg1G8KxJ1pSJdpr23QUEkDusfD4j8XzYwIcqsuCe2WcdY1qJCLpTCHDEtMFDbhwjVV9isnN1fylewEcE9svfobSFk0I1055dwFGAqv2mvRonKCXEVQ2eTthhdCh9V9ZPzrMwfcfGDajhmB5ihWAn8kn0VwIlxg1BRKWcovqKlCyww4XkwJjPiBrj8JeqSqg6T6COymcxYNLZ2OS3ZnYghdqvhLDBAJrhWWXUbGJh106oJC4A3Lii8En4yc1iNa2atTreUVB4HYkjttNT48JYvBHw+DMfTo+bjGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Ksgqc3aNYNJqdEgBhuDfDj",
+    "name": "contar_prazo",
+    "input": {
+     "data_inicio": "2026-12-03",
+     "dias": 7,
+     "tipo": "arrependimento"
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4969,
+   "cache_read_input_tokens": 2386,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 4969,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 271,
+   "output_tokens_details": {
+    "thinking_tokens": 162
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

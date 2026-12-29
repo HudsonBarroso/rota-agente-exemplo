@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:20:30Z",
+ "segundos": 1.566,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSnAYKEAgkGAI4AUIIdGhpbmtpbmcSDKFXj3M3YIFnqXr/zBoMSWtwvsAhE27kqmbDIjAP9lcwKtEsZ4c+0gqRYsjVMiPb9C6X+b/9E8Db6qP2W8Z3KLEZgEVCt7/1ObnuQTIquQUz4OKZ/xHViy0sHYoLUh0mRXJjuNohvHKe+YTa00RL4TnyhLLQDhooHqJ+aUgMDfB0qHdy+EjGGYgSlWAqrA5YPqOLYt+gJ3LDhSelwUhfOD1uY+PYPr3RkoPEttWXtuCr9LLPpo/XHzMsxB/Miyw3NofWC63kNitPX25Nq0WoT4HS+Z+rb6OWVrCxm8llHEwpsX40SPoNhCsh2euuhif6eChHi9N4HUAXX/NuUzjEaywRCbJg/iHOuih98DsE92iTljJoljXhzNzvM4ORfZOJuJzAbvfKiaWHKPExxq6F65HZa47RYd/ofbxpjM5WgAiDVSR9kbgbkz+XYFPn0lMUwVrsimtALvRlT6YFf1K4Az98WLjIBL4Ma8JHhI5n3eaP5Wml6jaF57IBccEXVdN1TXfqYaXRC9K4Im/ToxDx8pWoqynb6VG/Ja+aLmdiLIoNy1A6hIly4gS16T6rEGVw7tEv7FpbIiwN0zeIum2scpTHmyYXh+PLDHyXIOHj7IHCzl/JNNqf/YyvQ+mXO5aZS28Kk2GuMjdDmyfE4/IMnbJXWtlQQOHlb0SCTI+mDPqt25KJ9PNLiGBa1U6Aszc1cY4f8GY8uGvzRCwBmOhxOnmpOe9hIMyMSfFvNu02hc7HorESZa5gMg8ebooWau+Ol/0ZsLfXUEEVvUvq4cFHGSHinAOndLGJRb43OlMyihStD2U0ABG0PVDlKOe7mocea3Z+ZvLOp5FPd7dZ0t4wVhRHecI30i+w5jNT2dUbi3Rd+hiiQOA3KPYM0obm4goqkHFpOrvrJYuCfdHuJ6mu+yxU/ijqH6VqlSHOcHmL/w+QhfAqV7wujLC8pKfJ74tjX5/ROGeCGMNcgxDcLouIGedfS3AdEaIsZRKmqu2Raif5X2jFS+qBxNW0LIfs4AJbiTcJenMzlHPYGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01CZMHY2FdoMCYDFVpjU1WFw",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "taxa de conveniência cobrança percentual máximo venda de ingressos",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01TrZPSeWEWoofigyxPBeJhL",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "venda casada cobrança de serviço não solicitado pelo consumidor",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTUvmn3PYoie31r7VgxJ",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2371,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 240,
+     "output_tokens_details": {
+      "thinking_tokens": 47
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae0-dd53-74e7-a3a7-bb4a8d2fade2-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "taxa de conveniência cobrança percentual máximo venda de ingressos",
+      "k": 5
+     },
+     "id": "toolu_01CZMHY2FdoMCYDFVpjU1WFw",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "venda casada cobrança de serviço não solicitado pelo consumidor",
+      "k": 5
+     },
+     "id": "toolu_01TrZPSeWEWoofigyxPBeJhL",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2375,
+    "output_tokens": 240,
+    "total_tokens": 2615,
+    "input_token_details": {
+     "cache_read": 2371,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 47
+    }
+   }
+  }
+ }
+}

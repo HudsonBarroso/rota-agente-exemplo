@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T03:55:35Z",
+ "segundos": 1.67,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSuAYKEAgkGAI4AUIIdGhpbmtpbmcSDG3y8d7n0Hk9JQ/duxoMD6mT0mWqW/eDWUYDIjBHr0MmqCFeNkCJ6uv4yPmk76cp9qpuKHE0F0jE+7DJ8ImrU9nZf0xkuqFAjLfkB0gq1QUt6SN9BIlGfrwrKecWyvG1U4aqvfsOl7cxZ6QNPyp8tLrt2d4IitNrl7T4jP5UuySb3c+IbYMd0cM8ZEzwe1IfjYJr+dDS4IFoviwdaq5XJTHqupT8w2d+XbIJNQDncIPx647nE/mFWjimkEtrnGVcZrr23Y3cxcXEI/jPcUf18Fqz6K5DX1IsaS3I74herQu9W/Mk+ROPvasRVHEHqrvT3lfYOzJ5DU279vHVH3eMhhWAYEjx3cvvAzlLCc4+Ylkl9s9rYhDFX8dwe5JYr84YD4XGouVP/kDw8geDIutdrrYTAyenWG96o8QXO09FH2x4C5opcyeUBDH3eUsQUXp/lvTC0FrWbGw4gluXUhAUwjYZ8tXM3uTW6oPD7hDrh2pxmrDByhgitzZauiN5M5/Z+lwmReiagHqJPXtEiRwaeZWQZPc7rOD8Ndjx0BRYNiySQowJw+MNtGTnh6UanJHvuGcs8Zf8BxjSzhlsSA0OikfryIrjZknOBM2CARAvy9Ub3e5uAPcbr1fx1BOVSfMYvcQ6osQaZQAd/bNLSP7qzawHa8PS8X+/9OYKTBm2fva28/i2mzPLLS1Yvr4z05kIHbNb1AdeFtBx/iSKrg99YQu4yq5gJJPw1bwyHV53Yly2Rrlps1C5bvhA4yeU35H6uwxb4nIpKKI5qwfKmlUzozGJKJX1FL9tFKQZHkAvFwJ+LiwxQtMD1YhYVabFIGIrRvnC2SD+QjOSy4oMBu2sn80I/b9oABPxTfV8dOHzDzQ2hABN5XkWF0inksqz4541hM7tqVs3vgPGLVJoIz4AbwAUvhwqhncsb4JzZB0yJ45DNXaM19Yn0Evbwiq0za4wYEw4n0BRqzi6m6kvHh0310ztpamPsZIWC/etzLNVM3s6UYnqOd92oNZZEOJh3VyZbJGebwED6kIANZ4YfAx3y+ln7FbTfFKtgBedYmF1RVIUxqM+3BgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_01JHDCYTanFzMTNjhKzEYtio",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "devolução de caução prazo para devolver valor pago em garantia",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_01HQcSMbH52tPjbJ7mmKCUgo",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "prazo para restituição de quantia paga pelo consumidor",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTT2b9GD9PPfzLKDPQSa",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 2350,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 238,
+     "output_tokens_details": {
+      "thinking_tokens": 53
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baca-0e8f-7351-b25a-ec651ca718e6-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "devolução de caução prazo para devolver valor pago em garantia",
+      "k": 5
+     },
+     "id": "toolu_01JHDCYTanFzMTNjhKzEYtio",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "prazo para restituição de quantia paga pelo consumidor",
+      "k": 5
+     },
+     "id": "toolu_01HQcSMbH52tPjbJ7mmKCUgo",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2354,
+    "output_tokens": 238,
+    "total_tokens": 2592,
+    "input_token_details": {
+     "cache_read": 2350,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 53
+    }
+   }
+  }
+ }
+}

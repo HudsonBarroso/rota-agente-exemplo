@@ -1,0 +1,44 @@
+{
+ "quando": "2026-12-28T04:00:35Z",
+ "segundos": 4.405,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTTQXDytNfsReD2ekr8L",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Pelo art. 26, I, do CDC, o direito de reclamar de vício aparente em serviço não durável caduca em 30 dias, contados do término da execução do serviço (art. 26, § 1º). [cdc-art-026-p01] Como a lavagem terminou em 2026-11-01, o prazo terminou em 2026-12-01, e hoje (2026-12-12) ele está vencido há 11 dias. [cdc-art-026-p01] Pela lei, a decadência só é obstada por reclamação comprovadamente feita ao fornecedor antes da resposta negativa, ou por inquérito civil. [cdc-art-026-p01] Se o cliente já tiver feito uma reclamação formal dentro desse prazo, a situação muda, e vale verificar essa comprovação. Esta análise cobre só a reclamação por vício, e não eventual pedido de reparação de danos. Como a própria ferramenta de contagem alerta, a conclusão deve ser confirmada pelo jurídico antes de a resposta ser dada ao cliente."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 482,
+   "cache_read_input_tokens": 4704,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 482,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 753,
+   "output_tokens_details": {
+    "thinking_tokens": 394
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

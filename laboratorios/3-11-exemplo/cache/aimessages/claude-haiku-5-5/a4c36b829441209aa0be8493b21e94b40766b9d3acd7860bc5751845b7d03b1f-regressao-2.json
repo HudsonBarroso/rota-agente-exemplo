@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:46:26Z",
+ "segundos": 2.959,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSxQcKEAgkGAI4AUIIdGhpbmtpbmcSDMogx7jNQXH1Z2JEqxoMBS580LW8IEzhl5gXIjDvS/WcqDY91WCkZ9MmUNh1gg4ftrxO9cECvOca/Cn6/IAoZ0HFfiB8gqPOxeHbi/4q4gb3YbhcSUy+CcNUZyuyJk0hBinIf0mhfbT3Mubg3m1bKMwrg+rB0g2wB10prjvJGn8UDXdKE/w6y+Yt5jXgSx0FMr8irMp1M8vluhrRiow1yhMZOnYgTaEcaQNSH+3gLtjQazFO/4KJXrtptnWirAvvzjTBrp1XsVwG3X2QrH1zmED8dHCJ3OhkWyNoi7XjIuDxhCNA6veRsNiySBJ5o7qgpnc+TnivWgLL+CRQhq0xoXn0bzXPOOvdvqBfTtGMXCzc9HaxZtQQsE3TnLcFObu44Whx653A7BiDQswHyCPq32gCVWJLaa4SAy0apiomi61kzIRv4qcX5+/pZMgi8NqnTcyk/EK3tFUKbVslo86VSNv5Ma13zD1yQYoQud6/Gm5qCGh9b3uLcft2ujeW3Xya7kAFDK4lDwcVoZo3kB9qUJhu/hClb233Q4QLpBDnkuENAREz+h032yCBeR5y2WK3dqSFRNrqcF0kN+wgjPCccXFtKB1lDzNomg6DH2QGVnP+SQYdzqnAG9bF3A/OZzbwku92t5CmAzLw4/RR7+tYOCnE8UONe3KaKIG3SXbY7ZxfFJUebSnupLS6GHiqGBTpcjZpAki3+Rjrh+QwSqmjp+AvEyIB62ecQyOTb0R07B4VR62vG11VkNCLyPkpk4eT9xzxCKPN8yeecT3/kO/pLeXNE8Lg3/Kji5gd/hFet9WpSWSAdcN9WbgMQW5OBOYNOjsj8Fi0zkAVIhq57sfGc8MvN761ekYr+rrzWQBzzQKOsMy/rZNOoDOlI7qdjkQga2CTu/R2GsRs+WaPBf+C7P44TvXiBClPlnhgMLodHimSZ9QVWywX9dDv6e3bvUQZphdmnJnN0UeVWwdOvcygr5oDv2b5XFo8RhDKJkf1v6uWn20FahQbTwfT6+W3iVhouWjmq1vKWtyAbp8YXR2O8Fx+ldQtP8cVfaS4QCP7kNepv7UBItO6sNarMIEe7EB2S2ANJ8EDTk2XOm0cxR5WsmQ9+jFiPzFoOOe5dFPVP+bjtDaRFckpMJyrS+wiJhxmJj7LqK3iJsTds5iSUQ4NoaTXV1CPN+n3jH/+JuOuftoQybnpudtVRsS/PfCZ+XJEtHLYXVkx+UxY2xO5JdAEdjgJTdGFdvmu3fW+NbBw2+ePKBgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Em regra, não. O CDC proíbe executar serviços sem orçamento prévio e autorização expressa do consumidor, ressalvadas as decorrentes de práticas anteriores entre as partes [cdc-art-039-p01]. O orçamento prévio deve discriminar o valor da mão de obra, dos materiais e equipamentos, as condições de pagamento e as datas de início e término [cdc-art-040-p01]. Se o serviço foi feito sem solicitação prévia, o consumidor não tem obrigação de pagar, pois equipara-se a amostra grátis [cdc-art-039-p02]. Também não responde por acréscimos decorrentes de serviços de terceiros que não estavam no orçamento prévio [cdc-art-040-p01]. Se houve orçamento ou um histórico de serviços anteriores entre vocês, a análise muda, e convém verificar esses documentos antes de responder ao cliente. Não informei a data do serviço, por isso não calculei nenhum prazo.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTWuQFwGS7mnJq4KwA2u",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3746
+     },
+     "cache_creation_input_tokens": 3746,
+     "cache_read_input_tokens": 2345,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 424,
+     "output_tokens_details": {
+      "thinking_tokens": 80
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baf8-9797-7452-92d2-9e15d6f1504e-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 6093,
+    "output_tokens": 424,
+    "total_tokens": 6517,
+    "input_token_details": {
+     "cache_read": 2345,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 3746,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 80
+    }
+   }
+  }
+ }
+}

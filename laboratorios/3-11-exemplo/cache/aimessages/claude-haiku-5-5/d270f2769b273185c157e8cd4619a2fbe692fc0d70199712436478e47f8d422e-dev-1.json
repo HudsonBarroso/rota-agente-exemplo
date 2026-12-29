@@ -1,0 +1,62 @@
+{
+ "quando": "2026-12-28T03:44:07Z",
+ "segundos": 3.216,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": "Sobre a desistência: o prazo de 7 dias do art. 49 do CDC conta da assinatura ou do recebimento do produto, e a compra online se enquadra nele [cdc-art-049-p01]. Se contarmos a partir da compra (03/12), o último dia foi 10/12 e o prazo está vencido; mas, como a data de recebimento não foi informada, antes de negar o pedido confirme quando o produto foi entregue, porque a contagem pode começar depois. Se a desistência for válida, os valores pagos devem ser devolvidos de imediato, monetariamente atualizados [cdc-art-049-p01]. Sobre o vazamento do CPF, o controlador deve comunicar à ANPD e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante, com os itens do § 1º do art. 48 [lgpd-art-048-p01]. Por envolver dado pessoal do cliente, registrei o caso para uma pessoa do jurídico (protocolo ESC-d60050dd) avaliar a comunicação e o prazo de resposta, que não consegui determinar pelos textos consultados. Não encontrei na lei um prazo fixo para a comunicação: o art. 48 fala em \"prazo razoável, conforme definido pela autoridade nacional\".",
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTS9m7sJhq8fy2MQxsZs",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 653
+     },
+     "cache_creation_input_tokens": 653,
+     "cache_read_input_tokens": 8075,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 451,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2babf-8952-7328-857c-5a7fa8744eef-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 8730,
+    "output_tokens": 451,
+    "total_tokens": 9181,
+    "input_token_details": {
+     "cache_read": 8075,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 653,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 0
+    }
+   }
+  }
+ }
+}

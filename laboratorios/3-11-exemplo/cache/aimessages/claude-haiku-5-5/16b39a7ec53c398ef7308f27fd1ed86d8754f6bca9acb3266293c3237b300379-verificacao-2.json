@@ -1,0 +1,113 @@
+{
+ "quando": "2026-12-28T04:36:32Z",
+ "segundos": 1.765,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSgQcKEAgkGAI4AUIIdGhpbmtpbmcSDAZnpDYHm5jAt5PQzBoMrNe76MNlh6qeistlIjB+COG7uubXhxq9HpO/CHAkZdw6PosbTxowYdNef3LzIFvbkdzjBym0BkGVr2uIgJ4qngbca+GXvQQV+TpOlu4i8McO8YsaganvUtnFLE6f4CuS3TcUwkT11e/uDnYqUOVD9XP2QCTT0WKFCIblaqq3nr/T9Mj2ObgUrA52Psdp5c+IW77M4hTEjZ3+0K7UY12HA2mKOuTYOFvsMgyalkNWc5AWWPPCCM0BQBlJDoHPRp0XttboerqeIQaB1PhCUJcv5ryvhER3s4x0dk4pV4WsiFme1SSCxsBJqWEn7dVJOCTqHroSGM12YFGK3YVy7dF/YCXSbxAFobOZ/AyWnFeBSc+n4Plj/fgO5zSaISZrHV6CR/R8LgYJNn0nVNXmNEhap+hKbWpeDEhM2TK0NpyfTFtUOqFfOGSyP89gxCEfYJqr0k3TCU6jO2w7r9Ikx8/7MrsLLnzPeQcFwrEPxddOgbaccgXJgSucg5jZEbEzLTMX1KdN8/rnsAKglanh+OeUO+pRV5TNDzkRlggyaZiGzT5VRVBy7xRUcYPCe2gM1xrLv6f32LTdf51XE6FJhfWS7gbEk9GiRcEoQ5BwS0RZt6WcjCmDpLiXWiu16cfpd/SPN/Yi+mN/4BSmjW10L8nizn/g/HUfeIPv6Jgj3Exuu/4j1W6vufueyM7D3UDXYUUj6cEHIrUpQ+QaoXYRgtwHYDN3pRW5XGmbvMHpHCfBOBNUV9aA3O/Ss1qJ3yaE9z5diSvdZm1FO0Ee5bN2XvCCIEnRHQWLwUnsvcRWuC5n+bWNSBReJu1U3lNPbFBfBgRZSRpKzcczsJhW8enFtazKD8FOvRNNqpU41SmYc5OKX/b4vUIDhlIJc/H59jworCSXFVL0h46I18NloP8f2mM6SC7XgFjJ3tR6ZC9vDxG60caef6HMxMOL3Lshk4IKggGKVzrq8RDZTIelbyzro61iCBRQFYPTPTq3rxCNp0I7AgFFC950uFh8soLQxi8MFM+b2TxEraQhKPNHgsVUi3+c5edO9bfHdChWkSHd1osJuNNYuomwaRLTi2rOP864nJlA/hBze6ymK9mqa2MajRZVPtVWTGlRNdfTY9z8Ql8bYobG2NHwDs2cRxdOb/tPk1EYAQ==",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_0138Z6oMvED5mWumW39upTxH",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "cadastro de inadimplentes correção de informação inexata prazo de cinco anos",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    },
+    {
+     "id": "toolu_018mFwbJuJCDq89DxgPCgf7u",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "consulta": "consumidor tem acesso às informações existentes em cadastros e registros sobre ele",
+      "k": 5
+     },
+     "name": "buscar_trechos",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTW9hhChmB2e22eU2n9m",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 147
+     },
+     "cache_creation_input_tokens": 147,
+     "cache_read_input_tokens": 2221,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 289,
+     "output_tokens_details": {
+      "thinking_tokens": 89
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2baef-8c40-73cf-818e-ae20921bfebc-0",
+   "tool_calls": [
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "cadastro de inadimplentes correção de informação inexata prazo de cinco anos",
+      "k": 5
+     },
+     "id": "toolu_0138Z6oMvED5mWumW39upTxH",
+     "type": "tool_call"
+    },
+    {
+     "name": "buscar_trechos",
+     "args": {
+      "consulta": "consumidor tem acesso às informações existentes em cadastros e registros sobre ele",
+      "k": 5
+     },
+     "id": "toolu_018mFwbJuJCDq89DxgPCgf7u",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 2372,
+    "output_tokens": 289,
+    "total_tokens": 2661,
+    "input_token_details": {
+     "cache_read": 2221,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 147,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 89
+    }
+   }
+  }
+ }
+}

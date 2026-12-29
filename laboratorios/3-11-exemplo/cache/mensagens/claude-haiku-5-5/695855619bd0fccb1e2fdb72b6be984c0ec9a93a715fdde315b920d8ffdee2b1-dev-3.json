@@ -1,0 +1,52 @@
+{
+ "quando": "2026-12-28T04:22:24Z",
+ "segundos": 1.866,
+ "tentativas": 1,
+ "versao_api": "2026-10-21",
+ "resposta": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiTV5D4Xz25iBWjAcb3TS",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSogcKEAgkGAI4AUIIdGhpbmtpbmcSDKw7+StqdUIrCWU4WhoMBzVhhJZZbkvVZp3AIjB1dy3hb5ii/hvqSXcLp02rw7pv8tMBA/0CqfdP/wWVHo8+gi3ln2+Fs2l20DnTKTwqvwbzG5YZk0973rGOJo4P1wh9+JZ9DLjexjuiMmpi47SCcDuW81fGs8PfZQrL2EaLGhgeXJ/uq8CiuJssnlfBTWZqNrUAqM3CEyUt00UhO9w7WPerq7zuCP9fbk83icqay3MAy+M1iV/iMywbchBRobTgf7DTibcbi11wsFqDLNg/0ek3RjKfJsObxkAt2JsIpIMTU30Sh6nz2CZsu4y9OQ3Inf+HTIZ18Xmj8RMI+yPDzEXetFyJsYl2cqdR5bWxCGYeYWlnozZ+jZU5X6I7935uCyP7NwAxLcVlex0Tlvx8e8TGUb/JWvWrkE7MipsGDJr0gvplN+aDVU33CPeCc5VocqGrth1g1kLU1J6EPpLeCDqhDZsMtfsTcdnyYs5+/LYcpsl7kRHRqibzsus9PkW9i8lj9G4voxiuBE3GQ4JKvB07hcoibw8Qh+z9f5EpKOGzHmqFzjW52UD4YiRe56/D9mSChoGoEdkFKNWWtXYCsBcPtWgM9JPV4ItYzJ9a3rJXM0ZNTdTN2igaEWlkzKt7ouCAMcZNZu15kn0xABUZRyWBu3pE0BCzD+L25nxOS5KDi5d3ZgZTdF1dy9Mc8J3fueKdxpHR/ohqS1HLMOFqug/gEowX6KxSzxy+Y4tDJavGO8za0FGtEigK3zBU9ZYcxvGUZXr3mzetHBkuL0oQF8NRX1E+Or86WdZ4SbKbQcqfs7hoxnOiUKa+j31UKtx6xmHW0OoItNjOlOvMS72nl9RjyQARARS7epVYzAuLfrXvV121ECvXaPWqvtYP+WdLWZIikppb8BSgEbKsu1yvJT/UEScv0l1iJpmE+Iez9gqiGjmZRNNLL47rrp5fkZUACajBRqMQeh/lv2gsZtMgr3EbuaPjSqp6z5gKa9oTkObxIEQNS6N+eu2iJW6uSSJ/ZFHS0CODwcACuSsbtZVjxGRWAw2vurhkHqdq8H5ZoSRsuWcgF1k1n6LxKRiuqcf5Bu/al/bmjo4uF25lpFSK3qIhDvV3jSRXW8es8Q3hUgHaX3IIVnCsaTUXDuBoqxbMQjhLWuVxbB86I3OozqFW+xAPjqYqX9/gh77rK1rEO5vECt1pu5dD5nXa+XTn4NoYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01KQUVFVxFPYu1NSz9JARmgg",
+    "name": "registrar_escalonamento",
+    "input": {
+     "resumo": "Cliente recebeu e-mail de outra empresa citando dados da compra feita na nossa empresa, o que indica possível vazamento ou uso indevido de dados pessoais dele. Ele afirma que pretende pedir indenização.",
+     "motivo": "Incidente envolvendo dado pessoal do próprio cliente (LGPD, art. 48, comunicação de incidente a cargo do controlador) e pedido de reparação de dano (LGPD, art. 42). Requer análise jurídica e apuração interna."
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5239,
+   "cache_read_input_tokens": 2369,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 5239,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 301,
+   "output_tokens_details": {
+    "thinking_tokens": 57
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "quando": "2026-12-28T04:28:52Z",
+ "segundos": 1.932,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSqAgKEAgkGAI4AUIIdGhpbmtpbmcSDBsadPbo0354IfzDqBoMIqlLkcHbBzRkYR/6IjANHorXfZA0u+r+GcWp7u6N2ed3ghu9q4ZYYgPYIff5DQ2BMZv4Nc5Y9HGetb8N94MqxQe2He56xrvkANbiQml/R3EHrmZFkqD7KVbs6/OBK9tfjJNaiFczAx/foqBNnghTibtv5asGKjaRxt3nile8OwKWcY41G916Gkgu0cwudhUX/8NHr4vf/Fe8bmnE0iIMIl/4wtCw72ByqQtYdU4qLvDXiM49bka11ccOaiKSQTh8U8A0O2ecbEIsHEhG5B8wJ2JaQ+iLWtSXN/sjUAGVDKA2rFpHshjDZQ9ri9E35D4A1v6Xxxwwxoym+J/b4hzjN0+qtbXrjUCckv+bDu7p4sVbSKQrZlWCjY+17vL2geuxL3burK6unyOP5CUwC4V2zsxYlGpqaBCrPUdDA6VhVQfDUW2Za9q8nwhMYMSkobTPRT3IbgkhOHwFn8eGTR6Qx8DyhqBmx8KJFytEzJ5JXSLo6vv+2UjCJ8EDhNmf851tTmeIJOijkfZMwDVGMbVbbuyw8A/9tNBrYPJcGW1epYpjiDNe/4yFA4jSuuZEavn6GM+n578Hoy8zL196FVlFI2ObUNlyQrCcjQa98QEXhx7Ya+8Ot3K1HMgRCdJFCkVcFQnCEPh7lNoCa2j8SR6sV3wT3G6HYxx+pPugZg9jAbyqpQw+AkP3XgXL0pd9GePUBH08mAB4QVVzLUuPFqJv/qCZdFLlmjVmBwHvRSQXd0YgSvGkaKaH8flcu8vdeTd6bGODjj0xa0PoOYHguH+ofliAHunGVa5SYS9AzNKVPM4IsUjPQGVitRY4xrglEJIgF6jDbF2dklNXSYKXduGoLLvnzWmdLnnRlctYsWJpJBopTtM0z6pRbwU/FwAXPsQbm7Q53KStOIosvoCLL7f46OXfFgi1LBej5RtWlfP1O2i+YTNk3GXCFZJFQBu/xiVdoUSNDqt7XQu+5Mq/bsdV5DBDl8QQwLF/O/Z2RNeT2ok/TVL/sbQDcJ67CZNbgybzm1CmK/HLRjOm7HjX7qeHHZl5YE7YDlU4RRw2vwsClX/cc2+ZLgLs7+EQ1K/XKASov+b1IIVQ5m4BBVFkKlJDq6KHYlWHvFKhiZuKAG3/gD6ums+145nXTZS4qcA+FnS4S2ef7GuoAl6ngKa7niuX3rGkYa0mm/T0HLUFBYkdQpLMrv2Ij8I7ZkC9G3v/0Q8kGfYD17aDEOtYg5HIJORI2eGx+lKgeNJIEJEuBK4iAPNItMU1IyCMjK4WIyz4IsLchVwc767HYse1UpJkVeX2zREFiPrB05T12B1pUBOX5uXzVUSeAzFd3E6lLPL2+vTJ0DbxZXojyce4/05FY3tVcaOZRwJGehgB",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "id": "toolu_011RsrsW3k9y2zwbjHZhJedJ",
+     "caller": {
+      "type": "direct"
+     },
+     "input": {
+      "resumo": "Cliente recebeu ligação de golpista que sabia o produto que ele comprou na empresa e seu endereço. Ele pede que a empresa comunique a ANPD sobre o caso.",
+      "motivo": "Relato de possível incidente de segurança envolvendo dados pessoais do próprio cliente; a avaliação de risco e a eventual comunicação à ANPD e ao titular (LGPD, art. 48) cabem ao controlador e precisam de análise de uma pessoa do jurídico."
+     },
+     "name": "registrar_escalonamento",
+     "type": "tool_use",
+     "toolset_name": null
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTVZjzuptCfH9aPL4ZaW",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2385
+     },
+     "cache_creation_input_tokens": 2385,
+     "cache_read_input_tokens": 2377,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 343,
+     "output_tokens_details": {
+      "thinking_tokens": 104
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "tool_use",
+    "normalized_finish_reason": "tool_call",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bae8-84b8-77ef-a385-c233a06908cf-0",
+   "tool_calls": [
+    {
+     "name": "registrar_escalonamento",
+     "args": {
+      "resumo": "Cliente recebeu ligação de golpista que sabia o produto que ele comprou na empresa e seu endereço. Ele pede que a empresa comunique a ANPD sobre o caso.",
+      "motivo": "Relato de possível incidente de segurança envolvendo dados pessoais do próprio cliente; a avaliação de risco e a eventual comunicação à ANPD e ao titular (LGPD, art. 48) cabem ao controlador e precisam de análise de uma pessoa do jurídico."
+     },
+     "id": "toolu_011RsrsW3k9y2zwbjHZhJedJ",
+     "type": "tool_call"
+    }
+   ],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 4764,
+    "output_tokens": 343,
+    "total_tokens": 5107,
+    "input_token_details": {
+     "cache_read": 2377,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2385,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 104
+    }
+   }
+  }
+ }
+}

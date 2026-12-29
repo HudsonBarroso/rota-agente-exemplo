@@ -1,0 +1,72 @@
+{
+ "quando": "2026-12-28T04:48:40Z",
+ "segundos": 2.645,
+ "tentativas": 1,
+ "mensagem": {
+  "type": "ai",
+  "data": {
+   "content": [
+    {
+     "signature": "CAQSjgoKEAgkGAI4AUIIdGhpbmtpbmcSDIVsrfEaSxTk54qFCxoMTOlQpGy4kOb/SImiIjCCCBnnoE0HtLYwJpuAmayp79Uo8Hkak2QR2M7EJnYvAlKYKNk4eT3hvO+YRlu2owAqqwlGzv0Jd0KYDDIEzqg/eLcIx+wcv0vbmmXZYzYs8dM6iZzOdMWobZOjvUB/Rn+qO2gZODphFR1C+Mr+hVOA1GpHN+Ue8ca7tNAedD/fjnJt5djVVNmQWhRyzh/tXF4zCEg8pZUILUUJHBeSIW9xPi6SSHL8X/AoJ7WL5qIpE0ruUq5+WVn0a89bTyF7k5hMKRZFq8swIdeUUgO5oBlWK6aBbmqY+v2rcZeL+s0n60fBNVHt+FcNpXnTzaUamBoiS5BdL11d54jgkTBw6So36aC2dqIQLN77aOqLUbz/wPyEOPV1GCTCuHJy+l4dgMzqm71WTNZ+tFhapBU8GZn3BNmQt5zU/fpk2sVzHTnF3zQqskG7pDuHmfEdR7p9zDnyJ6Hs2pGPuwteOxCkuTbxC+QC/knTJxIRhXKQu7D1SeWOTn02FX0mgNjd8/ELslJtWf+MewJkAhhziCwlOr3HzTlsZ5hpNMrJF+miExUvwd6mLnmcEmq7bFKvZ7JU1YDBs6meoOhynBhcDtn4FobCLADtbwc0wxUl/65wClbOj6uDcwwfTxP6vrMO69EcrQDUiu6D8ItThCYuEb1JG+ZXO/1XU3K6Ur/pAs/hIyX/4uKlCN/2b/hxh8YH38d6toIOEOPXej1v+7bpE4NoVWjn4a0xN1E2FGHlLbewUypUMvBXSyeHUoy7e77SglH+wY0SSEQXLptMYI7oz6ZRxg6enkcnFHForLngqVs4LTAa8mKvuX5f1BacXpMNhOxDIvOx+MAK6Y1qCWH2Piy6PqLWvTpaCqMgx0mFJf+rtSAL+5GeptPBVDjG3L8Z2x+UvEQMFTQ1UrnvPRJCMa1SyUhlloAtQ6krVEmDAS4/ORTJlSNNlqEJWhciBAuozimrmVNIvenSwUdZJSfVbrqjGLRaEK/nsY29c7chu1DoHC4SSrJId9V77gcBf6Uo1WxKX4BF7A4JzwbqAClKuTVS7hPkq7N79VI9ecr9C51OLZOORJGThjC/Q9YhE8j42DeLuKQ3d7uIDkjLhoy53oS2xCkXAkUxH51qDRA4EWkP6kyLvNVvFKldG1Ht1rHUXeOOvFm4zO1/IN81sx7ZRcjGKfr4LuO+7+cljmojNnZn7vm5EXCEwKGsm5vRvjoKRv7sCXN6oHBNcHbSQfFoxXYM/zrzkB5WikhBOGrmv1TAhwp50omVCizHmUhDcbIDQl4zG4j9O0ftu6azf0P7qvMVHAbOh0AzzXWV8uFiRrzdNvN6WOLI/L9SuehQnXNWaPK18JluNwlHH6+zunvx76fugKDS4BU7jhuC/SjNCVG1sE/t1Ns3nUfdOJZTbTJ0MNu0cpXYNr1GcR3qqOI7/rE4/t70LQFNDRY3S7QqNk0XT6ynHAonRenFXJIdCudY+wF5OhvJngIZvJIAkiiC/19jcr7vIfHeeFqmArwbmNI3n/Dd4U2RJcgSlrXBVhvdCaPcu5u1DHO0exSSx7GLuK2L2mYDTEWEp+0Ys2UAzy7NiWU4iCxfDaTtZcP9G/UvHLHcDWr7T/JNP+WfR7vCyxVoLw+ZjBQRTRprvAPl3eViZEWQ4Jg2v/KlAWOTKJiF3cBAGAE=",
+     "thinking": "",
+     "type": "thinking"
+    },
+    {
+     "text": "Não, pelo texto do art. 49 o direito de desistência de 7 dias não se aplica a compra feita dentro da loja física. Ele vale quando a contratação ocorre \"fora do estabelecimento comercial, especialmente por telefone ou a domicílio\" [cdc-art-049-p01]. Se a compra foi na loja, o artigo não garante essa desistência. A busca não trouxe outro trecho da lei que trate do arrependimento em compra presencial. Se o cliente comprou fora da loja, por telefone ou em casa, o prazo de 7 dias conta a partir da assinatura ou do recebimento do produto ou serviço [cdc-art-049-p01]. Se ele quiser informar a data, posso calcular se o prazo ainda está aberto.",
+     "type": "text"
+    }
+   ],
+   "additional_kwargs": {},
+   "response_metadata": {
+    "id": "msg_011CiTX5JUxAPjtvvL3jZFGR",
+    "container": null,
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 2243
+     },
+     "cache_creation_input_tokens": 2243,
+     "cache_read_input_tokens": 2338,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 449,
+     "output_tokens_details": {
+      "thinking_tokens": 185
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_provider": "anthropic",
+    "finish_reason": "end_turn",
+    "normalized_finish_reason": "stop",
+    "finish_state": "complete"
+   },
+   "type": "ai",
+   "name": null,
+   "id": "lc_run--01a2bafa-a4b4-76c2-b760-2d277b2377e2-0",
+   "tool_calls": [],
+   "invalid_tool_calls": [],
+   "usage_metadata": {
+    "input_tokens": 4583,
+    "output_tokens": 449,
+    "total_tokens": 5032,
+    "input_token_details": {
+     "cache_read": 2338,
+     "cache_creation": 0,
+     "ephemeral_5m_input_tokens": 2243,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_token_details": {
+     "reasoning": 185
+    }
+   }
+  }
+ }
+}

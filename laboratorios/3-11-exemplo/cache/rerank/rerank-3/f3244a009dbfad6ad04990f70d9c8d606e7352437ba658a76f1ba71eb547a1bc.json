@@ -1,0 +1,111 @@
+{
+ "modelo": "rerank-3",
+ "consulta": "prazo para restituição de quantia paga pelo consumidor",
+ "ids": [
+  "cdc-art-018-p01",
+  "cdc-art-020-p01",
+  "cdc-art-049-p01",
+  "cdc-art-054g-p01",
+  "cdc-art-041-p01",
+  "cdc-art-035-p01",
+  "cdc-art-019-p01",
+  "cdc-art-042-p01",
+  "cdc-art-026-p01",
+  "cdc-art-018-p02",
+  "cdc-art-040-p01",
+  "cdc-art-104b-p01",
+  "cdc-art-104a-p02",
+  "cdc-art-051-p01",
+  "cdc-art-054b-p02",
+  "cdc-art-039-p02",
+  "cdc-art-054c-p01",
+  "cdc-art-043-p01",
+  "cdc-art-054b-p01",
+  "cdc-art-044-p01"
+ ],
+ "data": [
+  {
+   "relevance_score": 0.7863618731498718,
+   "index": 0
+  },
+  {
+   "relevance_score": 0.7368566989898682,
+   "index": 2
+  },
+  {
+   "relevance_score": 0.6808980107307434,
+   "index": 1
+  },
+  {
+   "relevance_score": 0.6450323462486267,
+   "index": 6
+  },
+  {
+   "relevance_score": 0.5770202875137329,
+   "index": 5
+  },
+  {
+   "relevance_score": 0.5738028287887573,
+   "index": 3
+  },
+  {
+   "relevance_score": 0.5734573602676392,
+   "index": 7
+  },
+  {
+   "relevance_score": 0.544178307056427,
+   "index": 8
+  },
+  {
+   "relevance_score": 0.539924144744873,
+   "index": 4
+  },
+  {
+   "relevance_score": 0.5376205444335938,
+   "index": 13
+  },
+  {
+   "relevance_score": 0.46514204144477844,
+   "index": 12
+  },
+  {
+   "relevance_score": 0.45057350397109985,
+   "index": 9
+  },
+  {
+   "relevance_score": 0.43488138914108276,
+   "index": 11
+  },
+  {
+   "relevance_score": 0.4187045693397522,
+   "index": 10
+  },
+  {
+   "relevance_score": 0.4136069416999817,
+   "index": 18
+  },
+  {
+   "relevance_score": 0.39069366455078125,
+   "index": 17
+  },
+  {
+   "relevance_score": 0.3784221410751343,
+   "index": 15
+  },
+  {
+   "relevance_score": 0.36634624004364014,
+   "index": 19
+  },
+  {
+   "relevance_score": 0.3382764160633087,
+   "index": 16
+  },
+  {
+   "relevance_score": 0.3373165428638458,
+   "index": 14
+  }
+ ],
+ "tokens": 5179,
+ "segundos": 20.525,
+ "quando": "2026-12-28T03:56:00Z"
+}
